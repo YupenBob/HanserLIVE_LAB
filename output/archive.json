@@ -464,7 +464,13 @@
     "page": null,
     "source": "catalogue+search",
     "confidence": "suspected",
-    "alternates": [],
+    "alternates": [
+     {
+      "url": "https://v.youku.com/v_show/id_XMjk0MzUwMTA0NA==.html",
+      "title": "hanser2017.8.3（优酷 40:32）",
+      "duration_sec": 2432
+     }
+    ],
     "note": "标题含当日日期，但为片段/合集或弱证据，待核实"
    },
    "bili_conf": "suspected",
