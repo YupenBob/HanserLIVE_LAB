@@ -1,0 +1,134 @@
+{
+ "channel": "bili-joint",
+ "generated_at": "2026-12-05T13:20:00Z",
+ "results": {
+  "2017-08-10": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV12x411n7Be",
+   "platform": "bilibili",
+   "title": "【170810 YUKIri直播录制】唱歌聊天+YH的世界",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 12395,
+   "published": "2017-08-10",
+   "confidence": "medium",
+   "playable": true,
+   "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 3P，206m35s",
+   "note": "优酷另有同日 27m37s 片段（id_XMjk2MTE5MTgwNA）",
+   "alternatives": [
+    {
+     "url": "https://v.youku.com/v_show/id_XMjk2MTE5MTgwNA==.html",
+     "title": "2017-08-10_21_14_17Hanser",
+     "duration_sec": 1658
+    }
+   ]
+  },
+  "2017-08-14": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV19x411E7GF",
+   "platform": "bilibili",
+   "title": "【170814 YUKIri直播录制】唱歌教日语+YH的世界",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14819,
+   "published": "2017-08-14",
+   "confidence": "medium",
+   "playable": true,
+   "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 5P，246m59s",
+   "note": "",
+   "alternatives": []
+  },
+  "2017-08-16": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Ex411J7P2",
+   "platform": "bilibili",
+   "title": "【170816 YUKIri直播录制】唱歌教日语+YH的世界大冒险",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14032,
+   "published": "2017-08-16",
+   "confidence": "medium",
+   "playable": true,
+   "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 4P，233m52s",
+   "note": "",
+   "alternatives": []
+  },
+  "2017-08-21": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Gx411b7dJ",
+   "platform": "bilibili",
+   "title": "【170821 YUKIri直播录制】唱歌聊天教日语+YH的世界大冒险",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14102,
+   "published": "2017-08-21",
+   "confidence": "medium",
+   "playable": true,
+   "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 2P，235m02s，覆盖站点歌单的晚间场",
+   "note": "同日早间早餐场：BV1kx411b7jd（53:39）",
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1kx411b7jd",
+     "title": "【Hanser录播】简单做个翻车早餐（同日 07:00 早间场）",
+     "duration_sec": 3219
+    }
+   ]
+  },
+  "2017-08-23": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Ux411b7GE",
+   "platform": "bilibili",
+   "title": "【170823 YUKIri直播录制】唱歌+你是怪物吗？+YH的世界",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14071,
+   "published": "2017-08-23",
+   "confidence": "low",
+   "playable": true,
+   "evidence": "标题含 YH，但 tag 未标 HANSER，hanser 是否全程在场待确认",
+   "note": "",
+   "alternatives": []
+  },
+  "2017-09-06": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Qx411x7UN",
+   "platform": "bilibili",
+   "title": "【170906 YUKIri直播录制】唱歌聊天+YH的世界大冒险！",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14073,
+   "published": "2017-09-06",
+   "confidence": "low",
+   "playable": true,
+   "evidence": "标题含 YH，但 tag 未标 HANSER，待确认",
+   "note": "",
+   "alternatives": []
+  },
+  "2017-09-08": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV15x41147kJ",
+   "platform": "bilibili",
+   "title": "【170908 YUKIri直播录制】唱歌聊天+YH的世界大冒险",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 13354,
+   "published": "2017-09-08",
+   "confidence": "medium",
+   "playable": true,
+   "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 2P，222m34s",
+   "note": "",
+   "alternatives": []
+  },
+  "2017-09-22": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1sx411G7y2",
+   "platform": "bilibili",
+   "title": "【170922 YUKIri直播录制】聊天唱歌+你画我猜+YH的世界大冒险online",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14094,
+   "published": "2017-09-22",
+   "confidence": "medium",
+   "playable": true,
+   "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 2P，234m54s",
+   "note": "",
+   "alternatives": []
+  }
+ },
+ "notes": [
+  "biliplus 返回的 tag 字段可判定 hanser 是否同场：HANSER,YUKIri → 在场；仅 YUKIri → 不在场。",
+  "YH = YUKIri×Hanser 固定联机栏目，憨八嘎汉堡铺签名自述「YH的录播可以看@小笼包包子铺」。"
+ ]
+}

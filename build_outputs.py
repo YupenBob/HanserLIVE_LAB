@@ -74,9 +74,19 @@ def rec_link(r):
     if lb:
         return lb, "站点·含弹幕"
     st = r.get("bili_status") or ""
+    url = r.get("bili_url") or ""
+    if st in ("matched", "continuation"):
+        conf = CONF_ZH.get(r.get("bili_conf"), r.get("bili_conf") or "")
+        if "youku.com" in url:
+            label = "优酷匹配（%s置信度）" % conf
+        elif "douyu.com" in url:
+            label = "斗鱼匹配（%s置信度）" % conf
+        else:
+            label = "B站匹配（%s置信度）" % conf
+        return url, label
     if st == "matched":
         conf = CONF_ZH.get(r.get("bili_conf"), r.get("bili_conf") or "")
-        return r.get("bili_url") or "", "B站匹配（%s置信度）" % conf
+        return url, "B站匹配（%s置信度）" % conf
     if st == "continuation":
         return r.get("bili_url") or "", "B站匹配（跨零点续接）"
     if st == "suspected":
@@ -252,8 +262,13 @@ def render_stream(r, tr_prefix="transcripts/"):
         elif bm.get("source") == "continuation":
             meta.append("**录播**：[与前夜同一录播](%s) — %s" % (link, bm.get("note") or ""))
         else:
-            meta.append("**录播**：[B站匹配 · %s置信度](%s) — %s（%s）" % (
-                conf, link, t, bm.get("author") or ""))
+            src_name = "B站匹配"
+            if "youku.com" in link:
+                src_name = "优酷匹配"
+            elif "douyu.com" in link:
+                src_name = "斗鱼匹配"
+            meta.append("**录播**：[%s · %s置信度](%s) — %s（%s）" % (
+                src_name, conf, link, t, bm.get("author") or ""))
     else:
         meta.append("**录播**：未找到（站点未登记，B站检索无可靠匹配）")
     lines.extend("- " + m for m in meta)

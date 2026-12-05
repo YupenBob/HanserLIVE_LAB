@@ -1,0 +1,886 @@
+{
+  "channel": "community",
+  "generated_at": "2026-12-05T13:30:00Z",
+  "results": {
+    "2017-07-18": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "优酷 hyatt77 有同日《2017-07-18_22_12_49Hanser》但仅 13:15（795s），只能算片段；同组 cn 渠道已用 openapi+手机页双验。YUKIri 同日有个人场整场（BV1ox411v7Ex，3h32m），但标题/tag 无 YH 或 Hanser 标记，不能充作憨色录播。589P 合集起点为 2017-10-24，本日无分P。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://v.youku.com/v_show/id_XMjkwMjgzMTM0MA==.html",
+          "platform": "youku",
+          "title": "2017-07-18_22_12_49Hanser",
+          "uploader": "hyatt77",
+          "duration_sec": 795,
+          "published": "2017-07-19",
+          "note": "13:15 片段；优酷播放需登录，未直验",
+          "playable": null
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1ox411v7Ex",
+          "platform": "bilibili",
+          "title": "【170718 YUKIri直播录制】唱歌聊天猫叫还是吃不到鸡",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 12699,
+          "published": "2017-07-18",
+          "note": "同日 YUKIri 个人场整场，标题无 YH/Hanser 标记，不能算憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2017-07-25": {
+      "found": true,
+      "url": "https://v.youku.com/v_show/id_XMjkyMDE1NDM5Ng==.html",
+      "platform": "youku",
+      "title": "2017-07-25_21_46_18Hanser",
+      "uploader": "hyatt77",
+      "duration_sec": 7601,
+      "published": "2017-07-26",
+      "evidence": "优酷 hyatt77 连续录像 2:06:41，标题即起录时间 21:46:18（当日斗鱼 2550505 晚间档）；同组 cn 渠道用 openapi.youku.com/v2/videos/show.json + 手机版页面双验，标题/时长/上传者三方一致。优酷匿名播放被拦，需登录，故 playable=null。YUKIri 同日个人场（BV1Mx411W7uu）无 YH 标记，只作旁证。",
+      "confidence": "medium",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Mx411W7uu",
+          "platform": "bilibili",
+          "title": "【170725 YUKIri直播录制】聊天唱歌+绝地求生大逃杀",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 12047,
+          "published": "2017-07-27",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-08-01": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集无本日分P（起点 2017-10-24）。优酷未检索到 hyatt77 本日条目；YUKIri 同日有个人场整场（BV1ix411H7Et，3h49m），但标题无 YH/Hanser 标记，不能充作憨色录播。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ix411H7Et",
+          "platform": "bilibili",
+          "title": "【170801 YUKIri直播录制】唱歌聊天+绝地求生大逃杀",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 13737,
+          "published": "2017-08-01",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-08-02": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "优酷 hyatt77 有同日两段：《2017-08-02_21_26_16hanser》1:07:16（4036s）与凌晨 02:38 的 4:05 片段；同组 cn 渠道双验。1:07 短于整场，按本文件口径只算补档级，不标 found。589P 合集无本日分P。YUKIri 同日个人场（BV12x411H7R9）无 YH 标记。",
+      "confidence": "medium",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk0MTk0MjQ1Mg==.html",
+          "platform": "youku",
+          "title": "2017-08-02_21_26_16hanser",
+          "uploader": "hyatt77",
+          "duration_sec": 4036,
+          "published": "2017-08-03",
+          "note": "1:07:16 连续录像，部分覆盖；需登录播放",
+          "playable": null
+        },
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk0MDEyNDAwNA==.html",
+          "platform": "youku",
+          "title": "2017-08-02_02_38_16憨色",
+          "uploader": "hyatt77",
+          "duration_sec": 245,
+          "published": "2017-08-02",
+          "note": "凌晨场 4:05 片段",
+          "playable": null
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV12x411H7R9",
+          "platform": "bilibili",
+          "title": "【170802 YUKIri直播录制】唱歌鱼汤+绝地求生大逃杀",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 14850,
+          "published": "2017-08-03",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-08-08": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集起点 2017-10-24，无本日分P；优酷仅见 violet61991 的 8.3/8.10/8.12/8.14 四条，无 8.8。YUKIri 录播组 8 月目录为 170809/170811/170814…，无 170808（170809 标题「YH的世界」但日期不符，不能充作本日）。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2017-08-10": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV12x411n7Be",
+      "platform": "bilibili",
+      "title": "【170810 YUKIri直播录制】唱歌聊天+YH的世界",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 12395,
+      "published": "2017-08-10",
+      "evidence": "YUKIri 录播组「小笼包录制组」同日全场（3h26m），标题「YH的世界」= YUKIri×Hanser 联动；萌娘百科 2017-08-10《我的世界 YH》条目直接链到 av13217372（即本视频）。为 YUKIri 主视角，非憨色 POV。优酷另有 hyatt77 27:37 与 violet61991 5:08 两段碎片，均不完整。",
+      "confidence": "medium",
+      "playable": true,
+      "alternatives": [
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk2MTE5MTgwNA==.html",
+          "platform": "youku",
+          "title": "2017-08-10_21_14_17Hanser",
+          "uploader": "hyatt77",
+          "duration_sec": 1658,
+          "published": "2017-08-11",
+          "note": "27:37 片段；hyatt77 同日另有 5:07（violet61991）；均短于整场",
+          "playable": null
+        },
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk1OTA3NTIyNA==.html",
+          "platform": "youku",
+          "title": "hanser2017.8.10",
+          "uploader": "violet61991",
+          "duration_sec": 308,
+          "published": "2017-08-10",
+          "note": "5:08 片段；账号受限",
+          "playable": null
+        }
+      ]
+    },
+    "2017-08-12": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "优酷 hyatt77 同日两段：《2017-08-12_22_31_47Hanser》1:41:12（6072s）与《2017-08-12_23_15_27Hanser》38:27（2308s，时间窗重叠，疑另开窗口）；加 violet61991《hanser2017.8.12》49:03，三段合计覆盖 22:31–次日 00:2x，是同组 cn 渠道认定的「全网最完整该日存档」，但缺 20:00–22:31 段，仍非完整整场，故 found=false。YUKIri 录播组当日无 170812 投稿（170811/170814 均不吻合）。",
+      "confidence": "medium",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk2NjQ4NzMwMA==.html",
+          "platform": "youku",
+          "title": "2017-08-12_22_31_47Hanser",
+          "uploader": "hyatt77",
+          "duration_sec": 6072,
+          "published": "2017-08-13",
+          "note": "1:41:12，本日最长连续段；需登录播放",
+          "playable": null
+        },
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk2NjUwNjAyNA==.html",
+          "platform": "youku",
+          "title": "2017-08-12_23_15_27Hanser",
+          "uploader": "hyatt77",
+          "duration_sec": 2308,
+          "published": "2017-08-13",
+          "note": "38:27，与上一段重叠",
+          "playable": null
+        },
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk2NDY4ODgwNA==.html",
+          "platform": "youku",
+          "title": "hanser2017.8.12-生活-高清完整正版视频在线观看-优酷",
+          "uploader": "violet61991",
+          "duration_sec": 2944,
+          "published": "2017-08-13",
+          "note": "49:03；既有报告实测账号被限播，playable=false",
+          "playable": false
+        }
+      ]
+    },
+    "2017-08-14": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV19x411E7GF",
+      "platform": "bilibili",
+      "title": "【170814 YUKIri直播录制】唱歌教日语+YH的世界",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 14819,
+      "published": "2017-08-15",
+      "evidence": "YUKIri 同日全场（4h07m），标题「YH的世界」；萌娘百科 2017-08-14《我的世界 YH》条目链到 av13371571（即本视频）。YUKIri 主视角。",
+      "confidence": "medium",
+      "playable": true,
+      "alternatives": [
+        {
+          "url": "https://v.youku.com/v_show/id_XMjk3MDM1NjMwMA==.html",
+          "platform": "youku",
+          "title": "hanser2017.8.14",
+          "uploader": "violet61991",
+          "duration_sec": 252,
+          "published": "2017-08-14",
+          "note": "仅 4:12 片段；播放受限，未验证",
+          "playable": null
+        }
+      ]
+    },
+    "2017-08-16": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV1Ex411J7P2",
+      "platform": "bilibili",
+      "title": "【170816 YUKIri直播录制】唱歌教日语+YH的世界大冒险",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 14032,
+      "published": "2017-08-16",
+      "evidence": "YUKIri 同日全场（3h54m），标题「YH的世界大冒险」；萌娘百科 2017-08-16《我的世界 YH》条目链到 av13447934（即本视频）。YUKIri 主视角。",
+      "confidence": "medium",
+      "playable": true,
+      "alternatives": []
+    },
+    "2017-08-21": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV1Gx411b7dJ",
+      "platform": "bilibili",
+      "title": "【170821 YUKIri直播录制】唱歌聊天教日语+YH的世界大冒险",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 14102,
+      "published": "2017-08-21",
+      "evidence": "YUKIri 同日全场（3h55m），标题含「YH的世界大冒险」；萌娘百科 2017-08-21《我的世界 YH》条目链到 av13650228（即本视频）。站点当日另有 07:00 早餐场，憨八嘎汉堡铺有 53:39 搬运（BV1kx411b7jd），与本条晚间联动不同场。",
+      "confidence": "medium",
+      "playable": true,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1kx411b7jd",
+          "platform": "bilibili",
+          "title": "【Hanser录播】简单做个翻车早餐",
+          "uploader": "憨八嘎汉堡铺",
+          "duration_sec": 3219,
+          "published": "2017-08-23",
+          "note": "站点 08-21 早间 07:00 场，53:39，非晚间目标场",
+          "playable": true
+        }
+      ]
+    },
+    "2017-08-23": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV1Ux411b7GE",
+      "platform": "bilibili",
+      "title": "【170823 YUKIri直播录制】唱歌+你是怪物吗？+YH的世界",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 14071,
+      "published": "2017-08-24",
+      "evidence": "3h54m 同日全场，标题含「YH的世界」；但简介/tag 未像 09-12 那样逐字写 Hanser，置信低于 08-10/14/16/21。另有被窝的爆米花 BV1gF411j7S4「hanser早期的过膝袜（20170823）」4:21 片段，直证当日 hanser 有播。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1gF411j7S4",
+          "platform": "bilibili",
+          "title": "hanser早期的过膝袜（20170823）",
+          "uploader": "被窝的爆米花",
+          "duration_sec": 261,
+          "published": "2022-05-22",
+          "note": "4:21 片段，仅证明当日有播",
+          "playable": true
+        }
+      ]
+    },
+    "2017-08-30": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集无本日分P（起点 2017-10-24）。YUKIri 录播组最近为 170828（08-28，标题 YH歌会+MC，但日期不吻合），无 170830；优酷无 hyatt77 本日条目。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2017-09-02": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集无本日分P。YUKIri 同日整场存在（BV1dx411t7Jj，2h15m），但标题「聊聊天 唱唱歌」无 YH/Hanser 标记，不能充作憨色录播；优酷无 hyatt77 本日条目。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1dx411t7Jj",
+          "platform": "bilibili",
+          "title": "【170902 YUKIri直播录制】聊聊天 唱唱歌",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 8127,
+          "published": "2017-09-02",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-09-04": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集无本日分P。YUKIri 同日整场存在（BV1ax411x7An，2h08m），标题「唱歌聊天+MC」但无 YH/Hanser 标记，不能充作憨色录播；优酷无 hyatt77 本日条目。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ax411x7An",
+          "platform": "bilibili",
+          "title": "【170904 YUKIri直播录制】唱歌聊天+MC",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 7714,
+          "published": "2017-09-04",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-09-06": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV1Qx411x7UN",
+      "platform": "bilibili",
+      "title": "【170906 YUKIri直播录制】唱歌聊天+YH的世界大冒险！",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 14073,
+      "published": "2017-09-07",
+      "evidence": "YUKIri 同日全场（3h54m），标题「YH的世界大冒险」；萌娘百科 2017-09-06《我的世界 YH》条目链到 av14239216（即本视频）。YUKIri 主视角。",
+      "confidence": "medium",
+      "playable": true,
+      "alternatives": []
+    },
+    "2017-09-08": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV15x41147kJ",
+      "platform": "bilibili",
+      "title": "【170908 YUKIri直播录制】唱歌聊天+YH的世界大冒险",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 13354,
+      "published": "2017-09-09",
+      "evidence": "YUKIri 同日全场（3h42m），标题「YH的世界大冒险」；萌娘百科 2017-09-08《我的世界 YH》条目链到 av14312494（即本视频）。YUKIri 主视角。",
+      "confidence": "medium",
+      "playable": true,
+      "alternatives": []
+    },
+    "2017-09-12": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV11x41147R2",
+      "platform": "bilibili",
+      "title": "【170912 YUKIri直播录制】唱歌聊天+YH的世界大冒险！",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 14262,
+      "published": "2017-09-12",
+      "evidence": "简介逐字写明「YUKIri和Hanser2017.09.12直播实录」，3h57m 全场；萌娘百科 2017-09-12 条目链到 av14416164（即本视频）。既有档案已收，社区未再发现第二份。",
+      "confidence": "high",
+      "playable": true,
+      "alternatives": []
+    },
+    "2017-09-15": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集无本日分P。YUKIri 同日整场存在（BV16x411s75C，3h30m），标题「吃鸡唱歌ow」无 YH/Hanser 标记，不能充作憨色录播；优酷无 hyatt77 本日条目。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV16x411s75C",
+          "platform": "bilibili",
+          "title": "【170915 YUKIri直播录制】吃鸡唱歌ow",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 12602,
+          "published": "2017-09-15",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-09-18": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集无本日分P。YUKIri 同日整场存在（BV1ux411x7h2，2h57m），标题「唱歌聊天大吃鸡」无 YH/Hanser 标记，不能充作憨色录播；优酷无 hyatt77 本日条目。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ux411x7h2",
+          "platform": "bilibili",
+          "title": "【170918 YUKIri直播录制】唱歌聊天大吃鸡",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 10611,
+          "published": "2017-09-18",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-09-20": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "hanser 本人 2017-09-20 鱼吧帖（https://ihan.club/backup/737662139505933544）明说「今天的录播会放出来」，证明当时有档；但斗鱼原生回放已失效，B站无搬运，589P 合集亦无该日分P。YUKIri 同日个人场整场（BV14x411x71g，4h07m）标题无 YH/Hanser 标记，不能充作憨色录播。属「曾有档、现已失」。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV14x411x71g",
+          "platform": "bilibili",
+          "title": "【170920 YUKIri直播录制】唱歌聊天+OW+绝地求生大逃杀",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 14825,
+          "published": "2017-09-20",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-09-22": {
+      "found": true,
+      "url": "https://www.bilibili.com/video/BV1sx411G7y2",
+      "platform": "bilibili",
+      "title": "【170922 YUKIri直播录制】聊天唱歌+你画我猜+YH的世界大冒险online",
+      "uploader": "小笼包包子铺",
+      "duration_sec": 14094,
+      "published": "2017-09-23",
+      "evidence": "YUKIri 同日全场（3h55m），标题「YH的世界大冒险online」；萌娘百科 2017-09-22《我的世界 YH》条目链到 av14725728（即本视频）。YUKIri 主视角。",
+      "confidence": "medium",
+      "playable": true,
+      "alternatives": []
+    },
+    "2017-10-03": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集首 P 为 2017-10-24，无本日分P。B站仅有 hanser 歌曲合集（BV1kq4y1a7g7，非直播档）；优酷无 hyatt77 本日条目；未见网盘补档。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2017-10-06": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集无本日分P。YUKIri 同日整场存在（BV11x41137N9，4h42m），标题「唱歌聊天吃鸡MC」无 YH/Hanser 标记，不能充作憨色录播；优酷无 hyatt77 本日条目。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV11x41137N9",
+          "platform": "bilibili",
+          "title": "【171006 YUKIri直播录制】唱歌聊天吃鸡MC",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 16933,
+          "published": "2017-10-06",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2017-10-07": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集首 P 为 10-24，无本日分P。YUKIri 同日整场存在（BV1fx411379d，2h21m），标题「绝地求生大逃杀」无 YH/Hanser 标记；泠鸢yousa 录播索引有 2017.10.07 条目，但为泠鸢个人场。两者均不能充作憨色本日整场。",
+      "confidence": "low",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1fx411379d",
+          "platform": "bilibili",
+          "title": "【171007 YUKIri直播录制】绝地求生大逃杀",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 8496,
+          "published": "2017-10-07",
+          "note": "同日 YUKIri 个人场，无 Hanser/YH 标记",
+          "playable": true
+        }
+      ]
+    },
+    "2018-03-06": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=71 2018.3.5 → p=72 2018.3.7），无 3.6 分P；站点该日 0 歌单、无标题/起止，可能未播或未录。B站/贴吧/网盘检索无整场。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2018-04-23": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "hanser 本人 2018-04-24 鱼吧帖（https://ihan.club/backup/897831116470320317）直证：「昨晚八点场的录播因为咱们一起看了石头门 所以录播不能通过」；评论区「没看直播的只能看录播混日子，结果录播也没了」。589P 合集亦断档（4.20 → 4.24）。该日无整场，属平台审核拦截。",
+      "confidence": "high",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1VW411L7ad",
+          "platform": "bilibili",
+          "title": "【180423 YUKIri 直播录制】唱歌聊天+asmr+吃鸡",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 16549,
+          "published": "2018-04-23",
+          "note": "同日 YUKIri 个人场，非憨色；憨色录播已被本人帖子确认审核拦截",
+          "playable": true
+        }
+      ]
+    },
+    "2018-04-30": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集断档（p=98 2018.4.27 → p=99 2018.5.1），无 4.30 分P；站点仅 6 首歌单。B站/贴吧/网盘无整场。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV17W41137YA",
+          "platform": "bilibili",
+          "title": "【180430 YUKIri 直播录制】唱歌+吃鸡",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 18550,
+          "published": "2018-04-30",
+          "note": "同日 YUKIri 个人场，非憨色",
+          "playable": true
+        }
+      ]
+    },
+    "2018-06-16": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集断档（p=112 2018.6.15 → p=113 2018.6.18），无 6.16 分P；站点仅 2 首歌单。B站/贴吧/网盘无整场。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2019-03-21": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=221 → p=222），无 3.21 分P；站点该日 0 歌单/无信息，可能未播或未录。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2019-03-24": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=222 → p=223），无 3.24 分P；站点该日 0 歌单/无信息，可能未播或未录。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2019-04-08": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=228 → p=229），无 4.8 分P；站点该日 0 歌单/无信息，可能未播或未录。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。 同日 YUKIri 有个人场整场（BV1fb411G7TS），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1fb411G7TS",
+          "platform": "bilibili",
+          "title": "【190408 YUKIri 直播录制】CODE CRACKER",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 14315,
+          "published": "2019-04-08",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2019-04-16": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=233 → p=234），无 4.16 分P；站点有 9 首歌单，确认有直播；属「播了但没录/没传」。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。 同日 YUKIri 有个人场整场（BV1Zb411G7F1），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Zb411G7F1",
+          "platform": "bilibili",
+          "title": "【190416 YUKIri 直播录制】传说法师+只狼+APEX",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 17331,
+          "published": "2019-04-16",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2019-04-17": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=233 → p=234），无 4.17 分P；站点有 18 首歌单，确认有直播；属「播了但没录/没传」。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。 同日 YUKIri 有个人场整场（BV1Fb411V77o），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Fb411V77o",
+          "platform": "bilibili",
+          "title": "【190417 YUKIri 直播录制】Pummel Party+Move Or Die+雨中冒险",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 18566,
+          "published": "2019-04-17",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2019-04-18": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=233 → p=234），无 4.18 分P；站点该日 0 歌单/无信息，可能未播或未录。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    },
+    "2019-05-11": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=244 → p=245），无 5.11 分P；站点该日 0 歌单/无信息，可能未播或未录。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。 同日 YUKIri 有个人场整场（BV1p4411a7NM），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1p4411a7NM",
+          "platform": "bilibili",
+          "title": "【190511 YUKIri 直播录制】唱歌聊天+Dungreed+雨中冒险",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 18453,
+          "published": "2019-05-11",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2019-06-06": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=251 → p=252），无 6.6 分P；站点该日 0 歌单/无信息，可能未播或未录。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。 同日 YUKIri 有个人场整场（BV1A4411u7SH），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1A4411u7SH",
+          "platform": "bilibili",
+          "title": "【190606 YUKIri 直播录制】Tricky Towers+仙剑奇侠传之98柔情篇",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 14517,
+          "published": "2019-06-06",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2019-07-01": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=260 → p=261），无 7.1 分P；站点有 17 首歌单，确认有直播；属「播了但没录/没传」。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。 同日 YUKIri 有个人场整场（BV1nx41197ZY），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1nx41197ZY",
+          "platform": "bilibili",
+          "title": "【190701 YUKIri 直播录制】Tricky Towers+仙剑奇侠传三外传+刀塔霸业",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 20306,
+          "published": "2019-07-01",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2019-07-29": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在该日前后断档（p=278 → p=279），无 7.29 分P；站点有 18 首歌单，确认有直播；属「播了但没录/没传」。B站全局检索、ihan.club 鱼吧备份、贴吧/网盘均无该日整场。 同日 YUKIri 有个人场整场（BV1Ut411u7DF），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Ut411u7DF",
+          "platform": "bilibili",
+          "title": "【190729 YUKIri 直播录制】Tricky Towers+仙剑奇侠传五+超级马里奥制造2",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 22420,
+          "published": "2019-07-29",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2019-09-30": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "589P 合集在 2019.9.11（p=293）后直接跳到 2019.11.4（p=294），9 月下旬整段缺失，无 9.30 分P；站点有 15 首歌单，确认有直播。hanser 2019-10-24 鱼吧帖（https://ihan.club/backup/1304438676146715748）说明唱歌录播因版权无法过审、改由 aisaka 投稿，可解释此段缺失。B站/网盘无该日整场。 同日 YUKIri 有个人场整场（BV1dE411X7J8），但为 YUKIri 单播，不能算。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": [
+        {
+          "url": "https://www.bilibili.com/video/BV1dE411X7J8",
+          "platform": "bilibili",
+          "title": "【190930 YUKIri 直播录制】塞尔达传说：旷野之息+超级马里奥制造2",
+          "uploader": "小笼包包子铺",
+          "duration_sec": 24841,
+          "published": "2019-09-30",
+          "note": "同日 YUKIri 个人场，非憨色，不能充作憨色录播",
+          "playable": true
+        }
+      ]
+    },
+    "2022-10-05": {
+      "found": false,
+      "url": "",
+      "platform": "",
+      "title": "",
+      "uploader": "",
+      "duration_sec": 0,
+      "published": "",
+      "evidence": "站点记录：20:05:18–21:11:00，标题「你几天没懒觉了」，仅 66 分钟；官方「直播回放」系列（series 407852）在 2022-10-03 与 2022-10-11 之间无 10-05（10-07 亦缺）。B站搜「你几天没懒觉了」「2022.10.5」「2022-10-5」均无当日录播；无社区搬运/网盘。",
+      "confidence": "none",
+      "playable": null,
+      "alternatives": []
+    }
+  },
+  "notes": [
+    "口径：found=true 仅当存在可覆盖当日主要直播时段的连续录像（可为他人主视角/联动全场）；短片段、优酷零散段、同日 YUKIri 单播一律放 alternatives，并在 note 说明。",
+    "覆盖：任务清单实际 40 个日期（2017×24、2018×4、2019×11、2022×1）；只写可打开链接，未找到即 found=false。",
+    "社区最全档是 東方延續《HANSER 直播合集》BV1Gb4y1k7MX（589P，约 1555 小时，2017-10-24 起）。40 个目标日期在该合集中全部无分P——不是检索遗漏，而是合集本身在这些日期断档；2017-07-18～10-07 整段早于合集起点。",
+    "整场级补档：YUKIri 录播组「小笼包包子铺」在 2017-08-10/14/16/21/23、09-06/08/12/22 留下 9 场同日全场（3h26–4h14），标题含「YH的世界」（YH=YUKIri×Hanser）；萌娘百科《我的世界 YH》条目把 08-10/14/16/21、09-06/08/12/22 直接链到对应 av 号，是最强交叉印证。均为 YUKIri 主视角，非憨色 POV。",
+    "优酷 hyatt77 是本次另一条线：2017-07-25（2:06:41，整场级）、08-02（1:07:16）、08-12（1:41:12+38:27+49:03 三段）、07-18（13:15）、08-10（27:37）均有同日连续录像；同组 cn 渠道用 openapi+手机页双验。优酷匿名播放被拦，均需登录，playable=null。",
+    "2018-04-23 有 hanser 本人鱼吧帖直证录播因一起看《石头门》无法过审，评论区确认「录播也没了」——该日不是没找，而是当年就没放出来。",
+    "2019-10-24 hanser 鱼吧帖说明唱歌录播因版权无法过审、后台下载后交 aisaka 投稿；与 2019 年 9 月下旬起的大段断档吻合，也解释 2019-04-16/17、07-01、07-29 等「有歌单却无档」。",
+    "2017-09-20 鱼吧帖称「今天的录播会放出来」，说明曾有档；但斗鱼原生回放已失效，B站无搬运，属「曾有档、现已失」。",
+    "同日 YUKIri 单播（标题无 YH/Hanser 标记）覆盖了几乎所有 2017-2018 日期，但只能证明 YUKIri 当日开播，不能证明憨色在场，均未标 found。",
+    "建议私信/追查：①小笼包包子铺（YUKIri 录播组，问 2017-08-08/08-12/08-30、09-02/09-04/09-15/09-18/09-20 是否有未上传的憨色同场原始档）；②hyatt77（优酷，问 2017 年 7-10 月其余日期的原始文件）；③毛怪俱乐部 uid 1 / hanserLIVE（斗鱼后台录播原件，尤其 2017-09-20）；④hanser的aisaka（2019 年代理投稿，问 04-16/17、07-01、07-29、09-30）；⑤東方延續（589P 合集是否还有未公开/被删 P）。",
+    "渠道限制：百度贴吧 403「百度安全验证」，微博 m.weibo.cn 跳 visitor 且需 JS，NGA/知乎搜索需登录，未能站内直查；结论基于 ihan.club 公开接口与鱼吧备份、B站 API（search/view/related/series）、Bing/web_search 索引、优酷视频页与萌娘百科，并与同组 global_bili/global_cn 结果交叉对齐。",
+    "本文件只写 research/global_community.json，未改动仓库数据文件。"
+  ]
+}

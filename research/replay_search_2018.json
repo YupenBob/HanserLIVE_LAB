@@ -1,0 +1,279 @@
+{
+ "era": "2018",
+ "generated_at": "2026-12-05T12:13:22Z",
+ "results": {
+  "2018-03-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "站点档案有该日条目但为残页：0 首歌、无 start/end、无标题、link_pure/link_barrage/info_link 全空 → 站点自身从未提供录播链接。B站 589P 合集 BV1Gb4y1k7MX 缺此日（相邻为 p71【2018.3.5】9747s、p72【2018.3.7】18101s，p70-p74 之间无 3-6 分P）。B站全站检索 12 组关键词（hanser 2018-03-06 / hanser 2018-3-6 / hanser 2018年3月6日 / hanser 直播录制 2018年4月 等，逐页 20 条人工过筛）仅返回 Rayzggz（覆盖 2017-10-25～2018-03-02，末日为 2018-02-28 场）与中打码の゜（最早 2018-11-17）的旧稿，无本场；YouTube 镜像频道「youtube频道 hanser」的【Hanser录播】系列最早为 19 10 16，2018 年整体无镜像；AcFun 站内检索 7 组关键词无 hanser 2018 录播。结论：B站/YouTube/AcFun 均无该场整场录像。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1QW411s7Yf",
+     "title": "【hanser】2018-02-28 直播录制",
+     "platform": "bilibili",
+     "reason": "归档脚本曾把它配到 2018-03-06（score 43, rejected）：标题日期=2018-02-28、时长 16394s，与 3-6 无关，非本场"
+    }
+   ]
+  },
+  "2018-04-23": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "站点该日仅有 3 首歌（21:59 Only my railgun / 22:48 コネクト / 23:10 some like it hot!），无标题、无 start/end、无任何录播链接。589P 合集缺此日：前后为 p94【2018.4.20】14409s、p95【2018.4.24】9632s，无 4-23 分P；p95 为 4-24 场（站点 2018-04-23 的歌曲 21:59 起唱说明当晚已在播，与 4-24 场不是同一场）。B站检索（hanser 2018-04-23 / hanser 4.23 直播 / hanser 2018年4月23日 / hanser 2018-4-23 等）无本场；YouTube 2018 年段无镜像；AcFun 无。另：考古向 UP「背负毛怪之名我不能输」(mid 3493260936874954) 已枚举 3 个合集共 309 个视频，只有 2017-11-22～2018-03-30 的 MC 段，无 4-23。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=95",
+     "title": "【2018.4.24】大家展示一下推的二次元角色（9632s）",
+     "platform": "bilibili",
+     "reason": "相邻日期，非本场：站点 2018-04-23 有独立歌单（21:59 起），p95 标注 4.24"
+    }
+   ]
+  },
+  "2018-04-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "站点该日 6 首歌（20:36 Lemon / 20:40 平行線 / 21:33 白金ディスコ / 23:41 遇见 / 23:46 1/6 / 23:52 着迷），无标题、无 start/end、无录播链接。589P 合集缺 4-30：相邻 p98【2018.4.27】16029s、p99【2018.5.1】3840s；站点 2018-05-01 记录 start=21:00:00、5 首歌 23:00-23:59，是独立的一场，故 p99 不能当 4-30 场。B站检索 4 组日期写法 + 憨色 2018 录播 + hanser 斗鱼 直播回放 2018 均无本场；YouTube/AcFun 无。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=99",
+     "title": "【2018.5.1】劳动节快乐！（3840s）",
+     "platform": "bilibili",
+     "reason": "相邻日期，非本场：站点 2018-05-01 另有一条独立记录（21:00 开播、5 首歌）"
+    }
+   ]
+  },
+  "2018-06-16": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "站点该日仅 2 首歌（22:03 アスノヨゾラ哨戒班 / 23:59 スバラシイセカイ），无标题、无 start/end、无录播链接。589P 合集缺 6-16：相邻 p112【2018.6.15】12052s、p113【2018.6.18】12387s，无 6-16 分P；p1/p2 之外全 589 个分P 里只有 2 个无日期分P（p311 【19-12-6】、p331 【20201.10】＝2020.1.10 笔误），均已核对，无 2018-06-16。B站检索（hanser 2018-06-16 / hanser 2018-6-16 / hanser 2018年6月16日 / 憨色 2018 录播）无本场；YouTube/AcFun 无。research/bili_notes.md 第二轮结论亦把 2018-06-16 列进「8 个连同日他人录像都没有」的日期。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=112",
+     "title": "【2018.6.15】大家一起聊天鸭~（12052s）",
+     "platform": "bilibili",
+     "reason": "相邻日期，非本场"
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=113",
+     "title": "【2018.6.18】大家展示一下看过最好看的cos（12387s）",
+     "platform": "bilibili",
+     "reason": "相邻日期，非本场"
+    }
+   ]
+  }
+ },
+ "compilation_only_dates": {
+  "2017-12-15": {
+   "p": 28,
+   "page": 28,
+   "title": "【2017.12.15】 MC大冒险 / 【2017.12.15】 MC大冒险",
+   "duration_sec": 9363,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。Rayzggz BV1GW41187kt《【hanser】2017-12-15 直播录制》9362s（2017-12-19 上传，带斗鱼 P1/P2 原链）≈ p28+p29 的 9363s；考古向 UP BV1e6421f7cr《hanser我的世界实况2017-12-15（下半）》4368s 恰等于 p29。站点 12-14 只有 1 首歌（20:19），不可能容纳本场 → 非续场"
+  },
+  "2017-12-27": {
+   "p": 33,
+   "page": 33,
+   "title": "【2017.12.27】 MC大冒险啊",
+   "duration_sec": 14717,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（跨零点到 12-28）。Rayzggz BV1PW411b7ab《【hanser】2017-12-27/28 直播录制》14717s 与 p33 时长完全相同（斗鱼原链 P1-P3 齐全）。站点有 12-29（18 首 20:07-21:57）而无 12-27/28，且 Rayzggz 另有 12-29 场（10889s），说明 12-29 是另一场 → 非续场"
+  },
+  "2018-01-10": {
+   "p": 44,
+   "page": 44,
+   "title": "【2018.1.10】 真心话打茂县",
+   "duration_sec": 14410,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。Rayzggz BV1dW411i7Bs《【hanser】2018-01-10 直播录制》14409s ≈ p44+p45 的 14410s（斗鱼 P1/P2 原链）。站点 2018-01-09 记录 20:00-23:39 收场（19 首），与 1-10 是两晚 → 非续场"
+  },
+  "2018-02-09": {
+   "p": 60,
+   "page": 60,
+   "title": "【2018.2.9】 和yousa连麦 / 【2018.2.9】 YH的MC大冒险",
+   "duration_sec": 14416,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。Rayzggz BV1pW411E7Gm《【hanser】2018-02-09 直播录制》14414s ≈ 14416s（斗鱼 P1/P2 原链）；考古向 UP BV1C7421R7L3 7206s＝p60、BV1a1421r79K 7210s＝p61（下半）逐P对上。站点 2018-02-07 21:21-23:59 收场 → 非续场"
+  },
+  "2018-03-12": {
+   "p": 74,
+   "page": 74,
+   "title": "【2018.3.12】到日本啦~",
+   "duration_sec": 6545,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记，日本旅行期间）。站点 ±3 天内只有 2018-03-09（6 首 20:16-20:39）；无相邻场可续"
+  },
+  "2018-03-25": {
+   "p": 79,
+   "page": 79,
+   "title": "【2018.3.25】-上/-中/-下（吃绿毛巾）",
+   "duration_sec": 14472,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。合集按 上/中/下 三段切分（8340+3273+2859），站点 03-23（11 首）、03-27（10 首）各有独立记录 → 非续场"
+  },
+  "2018-04-24": {
+   "p": 95,
+   "page": 95,
+   "title": "【2018.4.24】大家展示一下推的二次元角色",
+   "duration_sec": 9632,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 04-23 只有 3 首（21:59-23:10）、04-25 3 首（20:14-22:42），两人均从傍晚开播，各为独立一晚；p95 为 160 分钟整段 → 非 4-23 的跨零点续场"
+  },
+  "2018-05-04": {
+   "p": 100,
+   "page": 100,
+   "title": "【2018.5.4】泰国之旅",
+   "duration_sec": 4087,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记，泰国行，68 分钟短场）。站点 5 月只有 05-01/05-14/05-16，05-01 为 21:00-24:00 的另一场 → 非续场"
+  },
+  "2018-05-10": {
+   "p": 101,
+   "page": 101,
+   "title": "【2018.5.10】旅游闲聊",
+   "duration_sec": 2332,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立短场（39 分钟，站点 05-02～05-13 无任何条目）。站点 05-08 4 首、05-13 22 首，均独立 → 非续场"
+  },
+  "2018-05-30": {
+   "p": 106,
+   "page": 106,
+   "title": "【2018.5.30】 茶话会看评论",
+   "duration_sec": 7321,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 06-01 记录 19 首（20:19-23:07），是 6-1 场 → 非续场"
+  },
+  "2018-07-20": {
+   "p": 126,
+   "page": 126,
+   "title": "【2018.7.20】 今天我是憨评委",
+   "duration_sec": 14403,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 07-18（17 首 20:46-23:57）、07-23（7 首）分别为独立场 → 非续场"
+  },
+  "2019-04-15": {
+   "p": 233,
+   "page": 233,
+   "title": "【2019.4.15】大家说说被骗的经历",
+   "duration_sec": 14413,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 2019-04-16 有 9 首（20:12-23:41，傍晚开播），是 4-16 自己的场；4-17/4-18 亦独立 → 非续场（站点这一周连记 16/17/18 却独缺 15）"
+  },
+  "2019-05-10": {
+   "p": 243,
+   "page": 243,
+   "title": "【2019.5.10】连接一下手机 上/下",
+   "duration_sec": 7261,
+   "maps_to_archive_date": "",
+   "confidence": "low",
+   "basis": "低置信度：唯一不能排除跨零点的日期。p243 仅 1410s（23.5min）、p244 5851s，疑似 23:3x-00:00 / 00:00-01:3x 切成 上/下；而站点恰好有 2019-05-11 空页（0 首歌、无 start/end）而无 05-10。若成立则本场应并入 2019-05-11（站点侧日期）；但站点 05-11 无任何内容可对照，故 maps 留空、标低"
+  },
+  "2019-06-05": {
+   "p": 251,
+   "page": 251,
+   "title": "【2019.6.5】唱~",
+   "duration_sec": 14408,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。单文件 4h00m（14408s）不像是被午夜切段的尾部；站点 06-06 为空页、06-07 有 19 首（20:23-23:59）→ 非续场"
+  },
+  "2019-11-08": {
+   "p": 297,
+   "page": 297,
+   "title": "【2019.11.8】（无副标题）",
+   "duration_sec": 14333,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 11-06 记录 20:00-00:06（5 首），当晚 00:06 已收；11-08 是 4h 整场（7204+7129）→ 非续场"
+  },
+  "2020-01-02": {
+   "p": 326,
+   "page": 326,
+   "title": "【2020.1.2】",
+   "duration_sec": 7201,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 01-03 有 16 首（20:43-23:59，20:00 开播）为 1-3 自己的场；p326 为 2h 整段 → 非续场"
+  },
+  "2020-01-20": {
+   "p": 336,
+   "page": 336,
+   "title": "【2020.1.20】",
+   "duration_sec": 7201,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 ±2 天内无任何条目（最近 01-17 已 23:33 收场）→ 非续场"
+  },
+  "2020-02-15": {
+   "p": 347,
+   "page": 347,
+   "title": "【2020.2.15】",
+   "duration_sec": 14786,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 2020-02-14 记录 20:00:55-00:07:44（247min/16 首），当晚 00:07 收；p347 为 4h06m 整场 → 非续场"
+  },
+  "2020-07-10": {
+   "p": 447,
+   "page": 447,
+   "title": "【2020.7.10】",
+   "duration_sec": 2537,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立短场（42 分钟）。站点 07-08（20:02-23:05）、07-13（20:01-22:10）均各自独立 → 非续场"
+  },
+  "2020-08-31": {
+   "p": 484,
+   "page": 484,
+   "title": "【2020.8.31】流血不流泪！ 上/下",
+   "duration_sec": 9789,
+   "maps_to_archive_date": "",
+   "confidence": "medium",
+   "basis": "独立场次（站点漏记）。站点 09-02（20:00-22:10，0 首）为 9-2 场；8-31 为 2h43m（4795+4994）→ 非续场"
+  }
+ },
+ "notes": [
+  "数据源与口径：dates/行程取自仓库 output/archive.json（站点 song.2550505.com 抓取结果，只读，未改动）；B站分P取自 /x/player/pagelist?bvid=BV1Gb4y1k7MX（589P，缓存 tools/.cache/parts_BV1Gb4y1k7MX.json）。",
+  "4 场缺失回放（2018-03-06 / 2018-04-23 / 2018-04-30 / 2018-06-16）：全部判为「未找到可用回放」。站点这 4 天都是残页（无标题/无起止/无 link_pure/link_barrage/info_link）；589P 合集恰好跳过这 4 天；B站全站检索（13 组关键词）、YouTube（镜像频道仅覆盖 2019-10 起）、AcFun（7 组关键词）均无整场。",
+  "已排除的假候选：BV1QW411s7Yf 是 Rayzggz 的 2018-02-28 场（16394s），曾被归档脚本误配给 2018-03-06；2018-04-23/04-30/06-16 的三个「相邻分P」(p95 4.24、p99 5.1、p112 6.15) 均与站点相邻日期的歌单时间（傍晚开播）冲突，不是同一场。",
+  "20 个合集独有日期的结论：20/20 都是「站点漏记的独立场次」，没有一个能认定为相邻日期的续场。判据：(a) 站点匹配的相邻日歌单都从 20:0x-21:5x 开始唱（是各自独立的傍晚场），(b) 合集分P总时长多为 1-4 小时整场（不是跨零点后的短尾），(c) 2017-12-15 / 2017-12-27 / 2018-01-10 / 2018-02-09 四天有 Rayzggz 独立投稿，时长与合集分P逐秒吻合（9362≈9363、14717=14717、14409≈14410、14414≈14416），证明这些是单独的一晚。",
+  "唯一存疑：2019-05-10（p243 1410s「上」+ p244 5851s「下」，疑似 23:3x 跨零点切开），且站点恰好有 2019-05-11 空页（0 首）而无 05-10 —— 若后续拿到站点侧 05-11 内容可考虑并入 2019-05-11；目前 maps_to_archive_date 留空、confidence=low。",
+  "整体一致性校验：2017-10-24～2021-06-23 区间内，合集 452 个日期与站点 481 个日期有 432 个重合（95.6%），且逐月几乎完全一致，说明两套日期不存在系统性「+1 天」偏移 → 合集的日期标注可直接当直播日期用，缺的只是站点侧数据丢失。反向也有 49 个站点独有日期（含本次要补的 4 天），即两边各有缺口。",
+  "顺带收集的斗鱼原始链接（均已失效，仅作溯源）：2017-12-15 P1 https://v.douyu.com/show/o8KxjMd6V2nvVLwb P2 https://v.douyu.com/show/kJmbBMkmkwNv40XA；2017-12-27 P1 https://v.douyu.com/show/o8KxjMdr3NOvVLwb P2 https://v.douyu.com/show/YAox276b81K7Vz8Z P3 https://vmobile.douyu.com/show/zBjq4MekONAv5Ea8；2018-01-10 P1 https://vmobile.douyu.com/show/a3rob7jeo0bvgkZl P2 https://vmobile.douyu.com/show/9DO84vreRnYWedGr；2018-02-09 P1 https://v.douyu.com/show/YAox276LRK2WVz8Z P2 https://v.douyu.com/show/JwLjGvL8Ve0vmO90（来源：Rayzggz 对应投稿简介的「转载地址」）。",
+  "可用的「分区录像」（非整场）：考古向 UP「背负毛怪之名我不能输」mid 3493260936874954 —— 2017-12-15 下半 BV1e6421f7cr 4368s（恰等于 p29）、2017-12-27 BV1Gr421w7vE 7201s（只有 p33 前半）、2018-01-10 BV1af421D7wa 7208s（＝p45）、2018-02-09 上半 BV1C7421R7L3 7206s（＝p60）/ 下半 BV1a1421r79K 7210s（＝p61）。均为 MC 段的半场/分段，可与合集分P互补，但不是该场完整录音，不能替代回放 URL。",
+  "检索的限速与风控：B站 search/type 按 ≥1.3-1.6s/次；space/wbi/arc/search 在本机 IP 直连 412，按 lead 提示走 SOCKS5 127.0.0.1:1080 后部分成功（每 2-3 页仍会 412，退避 5-30s），未做任何硬闯；YouTube/AcFun 各 ≤1.5s/次。",
+  "未改动任何仓库数据文件；本文件为唯一新增产物（research/replay_search_2018.json）。",
+  "置信度口径：results 里 4 场均为 none（无任何可播放整场）；compilation_only_dates 里 19 个 medium（站点漏记、有 B站合集为证），2019-05-10 low（可能跨零点并到 05-11）。"
+ ]
+}

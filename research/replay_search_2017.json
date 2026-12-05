@@ -1,0 +1,641 @@
+{
+ "era": "2017",
+ "generated_at": "2026-12-05T20:17:57+08:00",
+ "results": {
+  "2017-08-21": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1kx411b7jd",
+   "platform": "bilibili",
+   "title": "【Hanser录播】简单做个翻车早餐",
+   "uploader": "憨八嘎汉堡铺 (mid 192997626)",
+   "duration_sec": 3219,
+   "evidence": "B站站内 UP「憨八嘎汉堡铺」投稿（2017-08-23 17:01 上传，经 hanser 授权转载）：简介明写「hanser在8月21日早7点的直播 传说中让人看了想学拍照技术的早餐直播 转载已经过同意 斗鱼房间号2550505」，时长 53:39（3219s），/x/web-interface/view 校验 title/duration/owner 一致。属该日早 7 点场（做饭/早餐）的可播放片段式存档，并非当日完整流水（当日歌单 11 首未体现在该片段中）。",
+   "confidence": "medium",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1RS4y1H798?p=1",
+     "title": "【hanser】コネクト/Connect 18P合集 P1「2017.8.21」(4:28)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 268,
+     "evidence": "P 标题即「2017.8.21」；コネクト 在当日歌单第 4 位，可确认该 4:28 音频片段出自本场，但仅单曲。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Gx411b7dJ",
+     "title": "【170821 YUKIri直播录制】唱歌聊天教日语+YH的世界大冒险",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14102,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ],
+   "note": "同日早间场（07:00 早餐直播，53:39），非站点歌单所列的 20:10–21:58 晚间场；晚间场仍无档。"
+  },
+  "2017-09-12": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV11x41147R2",
+   "platform": "bilibili",
+   "title": "【170912 YUKIri直播录制】唱歌聊天+YH的世界大冒险！",
+   "uploader": "小笼包包子铺 (mid 39713106)",
+   "duration_sec": 14262,
+   "evidence": "联动场存档（YUKIri 主视角，非 hanser 视角）。简介原文：「YUKIri和Hanser2017.09.12直播实录，本视频最终解释权以及版权归YUKIri所有，录制：小笼包录制组」——标题/简介直接出现 Hanser，是全批 24 天中唯一有文字证据表明 hanser 同场的主播侧录像。时长 237:42（14262s），2017-09-13 01:42 上传，/x/web-interface/view 校验通过。当日 hanser 歌单 9 首（含 天ノ弱、oath sign），与该录像「唱歌聊天」内容相容，但无法核对具体曲目。",
+   "confidence": "medium",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Hr4y1u7Xr?p=1",
+     "title": "【hanser】天ノ弱/天之弱 13P全合集 P1「2017.9.12 一部分」(3:11)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 191,
+     "evidence": "P 标题「2017.9.12 一部分」；天ノ弱 在当日歌单第 5 位，可确认这 3:11 是 hanser 本人在本场的演唱音频。",
+     "confidence": "low"
+    }
+   ]
+  },
+  "2017-07-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播。B站全局搜索（6 组关键词，--online always）+ 发布时间窗 2017-07-01~2018-06-30 全部 269 条 hanser 相关投稿复核，无该日录播；斗鱼 2017 回放已删（见 notes）。仅有单曲片段：不得不爱（P 标题「2017.7.18」，248s，当日歌单第 13 位）与 サリシノハラ 吉他版（265s，当日歌单第 1 位），均为 4 分钟级单曲，不是回放。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1XB4y1S7vg?p=1",
+     "title": "【hanser】不得不爱 15P全合集 P1「2017.7.18」(4:08)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 248,
+     "evidence": "合集最早 P 标注 2017.7.18；不得不要 与当日歌单第 13 位一致。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Hu411k7dX?p=1",
+     "title": "【hanser】サリシノハラ 吉他版 17P全合集 P1「2017.7.18」(4:25)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 265,
+     "evidence": "合集从 2017.7.18 起算；サリシノハラ 为当日歌单第 1 首。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1ox411v7Ex",
+     "title": "【170718 YUKIri直播录制】唱歌聊天猫叫还是吃不到鸡",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 12699,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-07-25": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，也无单曲片段。B站 6 组关键词 + 2017-2018 时间窗 269 条复核为空；同日 YUKIri 录像 BV1Mx411W7uu（200:47）简介只写「YUKIri2017.07.25直播实录」，不含 hanser，不能算联动场。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Mx411W7uu",
+     "title": "【170725 YUKIri直播录制】聊天唱歌+绝地求生大逃杀",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 12047,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-08-01": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，也无片段。同日 YUKIri 录像（BV1ix411H7Et，228:57）为单人视角，简介无 hanser。B站搜索无该日 hanser 录播。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1ix411H7Et",
+     "title": "【170801 YUKIri直播录制】唱歌聊天+绝地求生大逃杀",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 13737,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-08-02": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播。唯一线索：优酷用户 violet61991 于 2017-08-02 23:21 上传《hanser的猫叫》(42.67s，分类 动漫)，但该账号全部视频均被优酷限制播放（-6004「该账号检测到有可疑违规、侵权等行为，已限制播放」），且 43 秒内容无法证明是本场。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "youku",
+     "url": "https://v.youku.com/v_show/id_XMjk0MTM0ODQyNA==.html",
+     "title": "hanser的猫叫",
+     "uploader": "violet61991",
+     "duration_sec": 43,
+     "evidence": "openapi 元数据：published 2017-08-02 23:21:34, duration 42.67s, state normal；但 yt-dlp 播放报 -6004 账号被限制，不可播放。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV12x411H7R9",
+     "title": "【170802 YUKIri直播录制】唱歌鱼汤+绝地求生大逃杀",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14850,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-08-08": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "确认无解：B站无该日任何 hanser 录播；同日连 YUKIri 录像也没有（小笼包合集 2017-08-07→08-09 之间缺 08-08）。",
+   "confidence": "none",
+   "alternatives": []
+  },
+  "2017-08-10": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播。可播放的仅单曲片段（サリシノハラ 吉他版 P3，4:26，当日歌单第 3 首）。优酷 violet61991 有《hanser2017.8.10》5:08 录像（2017-08-10 23:25 上传），但账号被限制播放，不可用。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Hu411k7dX?p=3",
+     "title": "【hanser】サリシノハラ 吉他版 P3「2017.8.10」(4:26)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 266,
+     "evidence": "P 标题 2017.8.10；サリシノハラ 为当日歌单第 3 首。",
+     "confidence": "low"
+    },
+    {
+     "platform": "youku",
+     "url": "https://v.youku.com/v_show/id_XMjk1OTA3NTIyNA==.html",
+     "title": "hanser2017.8.10",
+     "uploader": "violet61991",
+     "duration_sec": 308,
+     "evidence": "openapi：published 2017-08-10 23:25:07, duration 307.60s, state normal, category 生活；播放返回 -6004 账号限制。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV12x411n7Be",
+     "title": "【170810 YUKIri直播录制】唱歌聊天+YH的世界",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 12395,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-08-12": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "最接近整场的一次，但不可播放：优酷 violet61991 上传《hanser2017.8.12》，时长 2943.73s（49:03），2017-08-13 00:30:41 上传（紧接该场直播之后），分类 生活，state=normal —— 元数据层面是当日 49 分钟的完整度较高的录像。但该账号被优酷以「可疑违规、侵权」限制播放（-6004），页面 v.youku.com 可打开、播放不可用；B站、A站、YouTube 均无该日 hanser 录像。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "youku",
+     "url": "https://v.youku.com/v_show/id_XMjk2NDY4ODgwNA==.html",
+     "title": "hanser2017.8.12",
+     "uploader": "violet61991",
+     "duration_sec": 2944,
+     "evidence": "openapi 元数据完整（49:03、上传时间紧贴直播）；yt-dlp 拉流报 -6004 账号限制播放。若日后该账号解封，这是本批 24 天里最有价值的单条链接。",
+     "confidence": "low"
+    }
+   ]
+  },
+  "2017-08-14": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播；有 2 条可播放单曲片段（letter song 5:34、secret base 5:42，二者均在当日歌单：第 4、第 1 位）。优酷《hanser2017.8.14》4:12 同样因账号限制不可播放。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1TB4y1i7eu?p=1",
+     "title": "【hanser】letter song 12P全合集 P1「2017.8.14」(5:34)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 334,
+     "evidence": "合集最早 P 即 2017.8.14；letter song 为当日歌单第 4 首。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1qB4y1U7Jb?p=1",
+     "title": "【hanser】secret base 合集 P1「2017.8.14」(5:42)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 342,
+     "evidence": "P 标题 2017.8.14；secret base 为当日歌单第 1 首。",
+     "confidence": "low"
+    },
+    {
+     "platform": "youku",
+     "url": "https://v.youku.com/v_show/id_XMjk3MDM1NjMwMA==.html",
+     "title": "hanser2017.8.14",
+     "uploader": "violet61991",
+     "duration_sec": 252,
+     "evidence": "openapi：published 2017-08-14 23:34:48, duration 252.40s, category 游戏；播放 -6004 账号限制。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV19x411E7GF",
+     "title": "【170814 YUKIri直播录制】唱歌教日语+YH的世界",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14819,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-08-16": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，也无片段。同日 YUKIri 录像 BV1Ex411J7P2（233:52）简介仅「YUKIri2017.08.16直播实录」，无 hanser 证据。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Ex411J7P2",
+     "title": "【170816 YUKIri直播录制】唱歌教日语+YH的世界大冒险",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14032,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-08-23": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播；有 1 条可播放单曲片段（コネクト 4:28，P 标题「2017.8.23」，当日歌单第 7 位）。另有 UP「被窝的爆米花」的《hanser早期的过膝袜（20170823）》仅 261s 且为二次剪辑，非本场主体。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1RS4y1H798?p=2",
+     "title": "【hanser】コネクト 18P合集 P2「2017.8.23」(4:28)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 268,
+     "evidence": "P 标题 2017.8.23；コネクト 在当日歌单第 7 位。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Ux411b7GE",
+     "title": "【170823 YUKIri直播录制】唱歌+你是怪物吗？+YH的世界",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14071,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-08-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播；仅 1 条单曲片段（コネクト P3「2017.8.30」4:29，当日歌单第 5 位）。同日连 YUKIri 也无录像（小笼包 08-29→09-01 缺 08-30）。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1RS4y1H798?p=3",
+     "title": "【hanser】コネクト 18P合集 P3「2017.8.30」(4:29)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 269,
+     "evidence": "P 标题 2017.8.30；コネクト 为当日歌单第 5 位。",
+     "confidence": "low"
+    }
+   ]
+  },
+  "2017-09-02": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，无片段。同日 YUKIri 录像 BV1dx411t7Jj（135:27）为单人视角，简介无 hanser。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1dx411t7Jj",
+     "title": "【170902 YUKIri直播录制】聊聊天 唱唱歌",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 8127,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-09-04": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播；有 1 条 3:29 单曲片段《阴阳先生》，简介明写「截取自hanser在2017-09-04的直播录像」，且 阴阳先生 正是当日歌单第 1 首，来源可确认；但时长仅 209s，不是回放。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1ix411x73U",
+     "title": "【Hanser录播】阴阳先生",
+     "uploader": "憨八嘎汉堡铺 (mid 192997626)",
+     "duration_sec": 209,
+     "evidence": "2017-09-05 11:58 上传，简介：「截取自hanser在2017-09-04的直播录像 转载已经过同意 斗鱼房间号2550505」；与当日歌单第 1 首一致。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1ax411x7An",
+     "title": "【170904 YUKIri直播录制】唱歌聊天+MC",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 7714,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-09-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，无片段。同日 YUKIri 录像（BV1Qx411x7UN）简介仅写 YUKIri，标题虽含「YH的世界大冒险」但缺 hanser 在场证据。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1Qx411x7UN",
+     "title": "【170906 YUKIri直播录制】唱歌聊天+YH的世界大冒险！",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14073,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-09-08": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，无片段。同日 YUKIri 录像（BV15x41147kJ，222:34）简介仅写 YUKIri。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV15x41147kJ",
+     "title": "【170908 YUKIri直播录制】唱歌聊天+YH的世界大冒险",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 13354,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-09-15": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，无片段；该日 hanser 档案亦无歌单（song_count=0），B站/优酷/A站/YouTube 均无对应录像。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV16x411s75C",
+     "title": "【170915 YUKIri直播录制】吃鸡唱歌ow",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 12602,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-09-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，无片段。同日 YUKIri 录像（BV1ux411x7h2，176:51）简介仅写 YUKIri。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1ux411x7h2",
+     "title": "【170918 YUKIri直播录制】唱歌聊天大吃鸡",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 10611,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-09-20": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，无片段（当日仅 3 首歌）。同日 YUKIri 录像（BV14x411x71g，247:05）简介仅写 YUKIri。另：UP「憨八嘎汉堡铺」当日上传的《7岁憨翻唱os宇宙人》自述截取自 2017-09-16，不是本日。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV14x411x71g",
+     "title": "【170920 YUKIri直播录制】唱歌聊天+OW+绝地求生大逃杀",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14825,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-09-22": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播；有 1 条单曲片段（サリシノハラ 低音版 P1「2017.9.22」4:36，当日歌单第 7 位）。同日 YUKIri 录像（BV1sx411G7y2）简介仍只写 YUKIri。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1zZ4y117Hq?p=1",
+     "title": "【hanser】サリシノハラ 低音版 7P合集 P1「2017.9.22」(4:36)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 276,
+     "evidence": "合集最早 P 即 2017.9.22；サリシノハラ 为当日歌单第 7 位。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1sx411G7y2",
+     "title": "【170922 YUKIri直播录制】聊天唱歌+你画我猜+YH的世界大冒险online",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 14094,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-10-03": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播；有 1 条单曲片段（ダンスフロアの果実 P1「2017.10.3」3:49，当日歌单第 8 位）。同日无 YUKIri 录像。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1kq4y1a7g7?p=1",
+     "title": "【hanser】ダンスフロアの果実 18P合集 P1「2017.10.3」(3:49)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 229,
+     "evidence": "合集最早 P 即 2017.10.3；该曲为当日歌单第 8 位。",
+     "confidence": "low"
+    }
+   ]
+  },
+  "2017-10-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播；有 2 条单曲片段（不得不爱 P2 3:24、ダンスフロアの果実 P2 3:46，均在当日歌单）。10-06 已接近 589P 合集起点（2017-10-24），但合集在该日之前确实没有场次。",
+   "confidence": "low",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1XB4y1S7vg?p=2",
+     "title": "【hanser】不得不爱 15P合集 P2「2017.10.6」(3:24)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 204,
+     "evidence": "P 标题 2017.10.6；不得不爱 在当日歌单第 9 位。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1kq4y1a7g7?p=2",
+     "title": "【hanser】ダンスフロアの果実 18P合集 P2「2017.10.6」(3:46)",
+     "uploader": "宇佐见莲子-Official (mid 319193472)",
+     "duration_sec": 226,
+     "evidence": "P 标题 2017.10.6；该曲为当日歌单第 1 位。",
+     "confidence": "low"
+    },
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV11x41137N9",
+     "title": "【171006 YUKIri直播录制】唱歌聊天吃鸡MC",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 16933,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  },
+  "2017-10-07": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无整场录播，无片段。同日 YUKIri 录像（BV1fx411379d，141:36）为吃鸡单人视角。B站 589P 合集起点为 2017-10-24（P3），本日不在其中。",
+   "confidence": "none",
+   "alternatives": [
+    {
+     "platform": "bilibili",
+     "url": "https://www.bilibili.com/video/BV1fx411379d",
+     "title": "【171007 YUKIri直播录制】绝地求生大逃杀",
+     "uploader": "小笼包包子铺 (mid 39713106)",
+     "duration_sec": 8496,
+     "evidence": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据",
+     "confidence": "none"
+    }
+   ]
+  }
+ },
+ "notes": [
+  "【口径】found=true 仅当存在「可播放、且覆盖该场 30 分钟以上」的录像（整场或大段）。4-6 分钟的单曲/单段片段一律 found=false，但完整记入 alternatives（platform/url/duration/证据俱全），共 9 个日期有这类可播放片段：07-18、08-10、08-14、08-23、08-30、09-04、09-22、10-03、10-06（另 08-21 也有 1 条）。",
+  "【B站】对 24 天逐日跑 tools/bili_search.py --date X --online always（每日 6 组关键词，含 'hanser 录播/直播录制/直播录像/直播回放 + 日期' 各式写法），全部 0 条整场候选；另做发布时间窗定向扫描（order=pubdate + pubtime_begin_s/end_s）：'hanser' 2017-07-01~2018-06-30 命中 269 条、'憨色' 12 条、'hanser 斗鱼' 29 条、'hanser 录播' 16 条、'hanser 2017' 88 条、'hanser 17年' 225 条、'hanser 早期直播' 20 条，逐条人工过目后无一为本批任一日期的整场录像。结论与仓库既有结论一致：2017-07~10-07 这段 B站无存档。",
+  "【B站边界复核】東方延續·HANSER直播合集 BV1Gb4y1k7MX 的 589P 中，最早直播 P 为 P3「【 2017.10.24】」(7201s)，P1/P2 是 2019-05-03、2020-07-31 的 vlog（非直播）；Rayzggz(10501326) 最早投稿 2017-10-29（对应 10-24 场）；hanser的aisaka(7521963) 最早 2020-01-08；中打码の゜ 的斗鱼回放最早 2018-11。均晚于 24 个目标日期。",
+  "【斗鱼抽查】从 Rayzggz / 中打码の゜ 的简介里取出 14 条真实 v.douyu.com/show 链接逐条请求（间隔 1.3s）：10 条 2017-10~2017-12 的全部返回 HTTP 200 但正文是错误页，<title>「啊哦，出错了 - 斗鱼视频」+「视频信息未找到」；3 条 2018-11/12 的同样失效；但 2018-11-16 场（v.douyu.com/show/a4Jj7lZY0N2WDk01）仍正常，<title>「hanser】调制生活 改变饮料！ 2018-11-16 20点场-斗鱼视频」。即：斗鱼视频站整体工作正常，是 2017 年（以及部分 2018 年）的录像被逐条删除/下架，而不是站点故障——本批 24 天对应的斗鱼原生回放可以判定为已彻底失效。",
+  "【优酷 · 重要线索与结论】通过 UP「被窝的爆米花」(mid 180119) 的转载视频 BV1PY4y1k7o1《hanser早期直播逗鸟鸟套套（2017年8月3日）》（2434s）简介里的「原视频地址：https://v.youku.com/v_show/id_XMjk0MzUwMTA0NA==.html」追到优酷频道 violet61991（https://i.youku.com/u/UMTY0MTU4MzkzMg==，uid 1641583932），全站仅 5 个视频，正是 hanser 2017 年 8 月的直播录像：hanser2017.8.3(40:32)、hanser2017.8.10(5:08)、hanser2017.8.12(49:03)、hanser2017.8.14(4:12)、hanser的猫叫(0:43)。元数据由优酷 openapi（client_id=53e6cc67237fc59a，videos/show_basic.json）取到，published 时间紧贴对应直播日。但 5 条全部无法播放：yt-dlp/优酷播放接口返回 -6004「该账号检测到有可疑违规、侵权等行为，已限制播放」。其中 hanser2017.8.12 的 49:03 是本批 24 天里唯一一条「时长上像整场」的现存录像，建议作为长期监控对象（若账号解封即可用）。",
+  "【优酷搜索受限】so.youku.com 搜索页对本机 IP 与代理 IP 均返回滑块验证/惩罚页（阿里云 IP 直接被 cloud_ip_bl 拦截），因此无法用关键词穷举优酷上是否还有别的 hanser 2017 上传者；本结论仅覆盖上述频道与已被 B站 转载线索覆盖到的内容。",
+  "【YUKIri / 小笼包包子铺 39713106】用发布时间窗扫描其 2017-06~12 全部投稿（'YUKIri直播录制' 117 条、'YUKIrixHanser' 11 条），并按标题里的 17MMDD 与 24 个目标日期逐日比对：19 个目标日期有同日 YUKIri 录像，但只有 2017-09-12 一条简介写明「YUKIri和Hanser2017.09.12直播实录」；其余全部是「YUKIri2017.M.D直播实录」，即 YUKIri 单人视角，无 hanser 在场证据。（标题里的「YH」经 UP「憨八嘎汉堡铺」简介「YH的录播可以看@小笼包包子铺」证实指 YUKIri×Hanser，但「YH的世界大冒险」只是他们共用的 MC 地图名，YUKIri 单人进去玩很常见，不能当作联动证据。）2017-08-08、08-12、08-30、10-03 连 YUKIri 录像都没有。",
+  "【其它平台】A站（acfun.cn rest/pc-direct/search/video）：keyword=hanser 共 162 条、'hanser 录播' 15 条、'憨色' 19 条，最新的 2017 相关内容只有 2022 年的解说视频，无任何 2017 直播录像。YouTube：yt-dlp 搜 'hanser 2017 直播录像'、'【Hanser录播】'、'hanser 斗鱼 录播'、以及日期串（'hanser 2017.8.14' 等）均无 2017 结果；找到的搬运频道「youtube频道 hanser」(UCnhHvrPDcdk3aF_SXeD7IyA) 154 个视频只覆盖 19xx 年录播 + 歌曲/切片。微博（m.weibo.cn 搜索跳 Sina Visitor System）、百度贴吧（403 百度安全验证）、爱奇艺（301 跳转）在本机均被风控拦截，**没有取到证据，因此不能断言「不存在」**，只能记为未核实。网易CC 已停止直播业务，未再单独探测。百度网盘/夸克网盘类分享需要登录态与分享码，公开搜索（web_search）未命中与本批日期相关的分享。",
+  "【另一个 B站 上的片段源，供人工抽听】UP「宇佐见莲子-Official」(mid 319193472) 有一批按歌曲做的多P合集，P 标题就是录制日期，其中最早 P 落在目标日期的有：不得不爱(07-18,10-06)、サリシノハラ吉他版(07-18,08-10)、letter song(08-14)、secret base(08-14)、コネクト(08-21,08-23,08-30)、天ノ弱(09-12)、サリシノハラ低音版(09-22)、ダンスフロアの果実(10-03,10-06)。每条片段对应的歌都出现在该日 hanser 歌单里，交叉验证成立，说明「该日存在 hanser 直播录音」是确定的，缺的只是整场文件。",
+  "【其它 B站 相关 UP，均无整场】憨八嘎汉堡铺(192997626) 仅 8 个投稿，与目标日期相关的只有 08-21 的 53:39 早餐场（已计入 found）和 09-04 的 3:29《阴阳先生》；-芙蘭醬-(550431953) 有数百条 2017 单曲切片，但日期集中在 9-14 之后（9.16、10.24、11.x），与本批 24 天基本不重合；被窝的爆米花(180119) 只有 2016-05-09、2016-06-01、2017-08-03、2017-08-23 等零星早期片段。",
+  "【限速与风控】全程 B站请求 min-interval=1.5s、优酷/斗鱼 ≥1.3s；B站搜索未触发 412（cookie 引导生效），仅 www.bilibili.com/video/ 的 HTML 在无 cookie 时返回 412，改用 /x/web-interface/view API 校验；优酷直连在约 8 次请求后开始要求滑块，改用 openapi + web_fetch + 冷却时间绕过；leads 提供的 SOCKS5 代理（127.0.0.1:1080，阿里云韩国出口）对 B站可用但对优酷是 cloud_ip 黑名单，反而更差。",
+  "【建议的后续动作】(1) 定期重试优酷 violet61991 的 2017-08-12 那条 49:03 视频；(2) 私信 B站 UP 宇佐见莲子-Official，他的多P合集里有 07-18/08-14/09-12 等日期的原始音频，可能持有整场源文件；(3) 私信 小笼包包子铺 要 2017-07~09 的 YUKIri 原始录制，09-12 那场已被证实 hanser 同场；(4) 微博/贴吧/网盘渠道需带登录态再查。"
+ ]
+}

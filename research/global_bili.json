@@ -1,0 +1,745 @@
+{
+ "channel": "bili",
+ "generated_at": "2026-12-05T21:15:33+08:00",
+ "results": {
+  "2017-07-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 整场录像(BV1ox411v7Ex, 211:39) tag 仅 YUKIri、标题无 YH，判为 YUKIri 单播；宇佐见莲子歌切合集(BV1Hu411k7dX)首P 为 2017.7.18，只证明当日有播、有片段。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ox411v7Ex",
+     "title": "【170718 YUKIri直播录制】唱歌聊天猫叫还是吃不到鸡",
+     "duration_sec": 12699,
+     "published": "2017-07-19",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1Hu411k7dX",
+     "title": "【hanser】サリシノハラ/离去之原 吉他版17P全合集(2017.7.18—2022.2.13)",
+     "duration_sec": 4326,
+     "published": "2022-05-07",
+     "note": "宇佐见莲子-Official(319193472) 歌切合集，首P 即 2017.7.18，仅片段"
+    }
+   ]
+  },
+  "2017-07-25": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 整场录像(BV1Mx411W7uu, 200:47) tag 仅 YUKIri、标题无 YH，判为 YUKIri 单播。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Mx411W7uu",
+     "title": "【170725 YUKIri直播录制】聊天唱歌+绝地求生大逃杀",
+     "duration_sec": 12047,
+     "published": "2017-07-27",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-08-01": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 整场录像(BV1ix411H7Et, 228:57) tag 仅 YUKIri、简介只写「YUKIri2017.08.01直播实录」，判为 YUKIri 单播。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ix411H7Et",
+     "title": "【170801 YUKIri直播录制】唱歌聊天+绝地求生大逃杀",
+     "duration_sec": 13737,
+     "published": "2017-08-02",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-08-02": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 整场录像(BV12x411H7R9, 247:30) tag 仅 YUKIri、标题无 YH。另有 hanser 本场单曲片段 BV1Pv4y1w7gV/BV1PY4y1z7Hj（2022 年补传，1–3 分钟）。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV12x411H7R9",
+     "title": "【170802 YUKIri直播录制】唱歌鱼汤+绝地求生大逃杀",
+     "duration_sec": 14850,
+     "published": "2017-08-03",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-08-08": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无本场任何形态录像（YUKIri 目录当日无投稿、589P 合集 2017-10-24 才开始、长尾搜索无果）",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-08-10": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV12x411n7Be",
+   "platform": "bilibili",
+   "title": "【170810 YUKIri直播录制】唱歌聊天+YH的世界",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 12395,
+   "published": "2017-08-11",
+   "evidence": "biliplus tag = HANSER,YUKIri,八月新番；标题「唱歌聊天+YH的世界」（YH=YUKIri×Hanser 固定联机栏目）。3 分 P 共 206:35 整场。憨八嘎汉堡铺签名自述「YH的录播可以看@小笼包包子铺」= 官方授权。非 hanser 本机录屏。",
+   "confidence": "medium",
+   "playable": true,
+   "alternatives": []
+  },
+  "2017-08-12": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无本场任何形态录像（YUKIri 目录当日无投稿；优酷有 49 分钟转载但 B站无）",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-08-14": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV19x411E7GF",
+   "platform": "bilibili",
+   "title": "【170814 YUKIri直播录制】唱歌教日语+YH的世界",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14819,
+   "published": "2017-08-15",
+   "evidence": "biliplus tag 含 HANSER（BV19x411E7GF）；标题为 YH 联机栏目；小笼包录制组按 YYMMDD 命名的 YUKIri 主视角整场录像（246 分钟）。憨八嘎汉堡铺(192997626) 签名「YH的录播可以看@小笼包包子铺」= 官方授权。非 hanser 本机录屏，故置信 medium 而非 high。",
+   "confidence": "medium",
+   "playable": true,
+   "alternatives": []
+  },
+  "2017-08-16": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Ex411J7P2",
+   "platform": "bilibili",
+   "title": "【170816 YUKIri直播录制】唱歌教日语+YH的世界大冒险",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14032,
+   "published": "2017-08-17",
+   "evidence": "biliplus tag 含 HANSER（BV1Ex411J7P2）；标题为 YH 联机栏目；小笼包录制组按 YYMMDD 命名的 YUKIri 主视角整场录像（233 分钟）。憨八嘎汉堡铺(192997626) 签名「YH的录播可以看@小笼包包子铺」= 官方授权。非 hanser 本机录屏，故置信 medium 而非 high。",
+   "confidence": "medium",
+   "playable": true,
+   "alternatives": []
+  },
+  "2017-08-21": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Gx411b7dJ",
+   "platform": "bilibili",
+   "title": "【170821 YUKIri直播录制】唱歌聊天教日语+YH的世界大冒险",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14102,
+   "published": "2017-08-22",
+   "evidence": "biliplus tag 含 HANSER（BV1Gx411b7dJ）；标题为 YH 联机栏目；小笼包录制组按 YYMMDD 命名的 YUKIri 主视角整场录像（235 分钟）。憨八嘎汉堡铺(192997626) 签名「YH的录播可以看@小笼包包子铺」= 官方授权。非 hanser 本机录屏，故置信 medium 而非 high。",
+   "confidence": "medium",
+   "playable": true,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1kx411b7jd",
+     "title": "【Hanser录播】简单做个翻车早餐",
+     "duration_sec": 3219,
+     "published": "2017-08-23",
+     "note": "憨八嘎汉堡铺(192997626)，53:39，biliplus 简介明写「hanser在8月21日早7点的直播」「斗鱼房间号2550505」——hanser 本机侧当日早间场片段，非晚间整场"
+    }
+   ]
+  },
+  "2017-08-23": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Ux411b7GE",
+   "platform": "bilibili",
+   "title": "【170823 YUKIri直播录制】唱歌+你是怪物吗？+YH的世界",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14071,
+   "published": "2017-08-24",
+   "evidence": "标题「【170823 YUKIri直播录制】唱歌+你是怪物吗？+YH的世界」含 YH 栏目（同日 tag 未标 HANSER），参照 09-12 同栏目简介明写「YUKIri和Hanser…直播实录」，判为同场合录；另有被窝的爆米花 BV1gF411j7S4「hanser早期的过膝袜（20170823）」4 分钟片段佐证当日有播。非 hanser 本机录屏，故置信 low。",
+   "confidence": "low",
+   "playable": true,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1gF411j7S4",
+     "title": "hanser早期的过膝袜（20170823）",
+     "duration_sec": 261,
+     "published": "2022-05-22",
+     "note": "被窝的爆米花(180119)，4分21秒片段，仅证明当日有播"
+    }
+   ]
+  },
+  "2017-08-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无本场任何形态录像（YUKIri 目录当日无投稿）",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-09-02": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 录像(BV1dx411t7Jj, 135:27) tag 仅 YUKIri。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1dx411t7Jj",
+     "title": "【170902 YUKIri直播录制】聊聊天 唱唱歌",
+     "duration_sec": 8127,
+     "published": "2017-09-03",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-09-04": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 录像(BV1ax411x7An, 128:34) tag 仅 YUKIri。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ax411x7An",
+     "title": "【170904 YUKIri直播录制】唱歌聊天+MC",
+     "duration_sec": 7714,
+     "published": "2017-09-04",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-09-06": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1Qx411x7UN",
+   "platform": "bilibili",
+   "title": "【170906 YUKIri直播录制】唱歌聊天+YH的世界大冒险！",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14073,
+   "published": "2017-09-07",
+   "evidence": "标题「【170906 YUKIri直播录制】唱歌聊天+YH的世界大冒险！」含 YH 栏目（tag 仅 YUKIri），同 08-10/14/16 的 YH 栏目形制；非 hanser 本机录屏，置信 low。",
+   "confidence": "low",
+   "playable": true,
+   "alternatives": []
+  },
+  "2017-09-08": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV15x41147kJ",
+   "platform": "bilibili",
+   "title": "【170908 YUKIri直播录制】唱歌聊天+YH的世界大冒险",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 13354,
+   "published": "2017-09-09",
+   "evidence": "biliplus tag 含 HANSER（BV15x41147kJ）；标题为 YH 联机栏目；小笼包录制组按 YYMMDD 命名的 YUKIri 主视角整场录像（222 分钟）。憨八嘎汉堡铺(192997626) 签名「YH的录播可以看@小笼包包子铺」= 官方授权。非 hanser 本机录屏，故置信 medium 而非 high。",
+   "confidence": "medium",
+   "playable": true,
+   "alternatives": []
+  },
+  "2017-09-12": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV11x41147R2",
+   "platform": "bilibili",
+   "title": "【170912 YUKIri直播录制】唱歌聊天+YH的世界大冒险！",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14262,
+   "published": "2017-09-13",
+   "evidence": "biliplus tag = HANSER,YUKIri，且简介逐字写明「YUKIri和Hanser2017.09.12直播实录」，同日 tag 含 YUKIri；3 分 P 共 237:42 整场。这是全部 40 场里证据最硬的一条同场合录。非 hanser 本机录屏，置信 medium。",
+   "confidence": "medium",
+   "playable": true,
+   "alternatives": []
+  },
+  "2017-09-15": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 录像(BV16x411s75C, 210:02) tag 仅 YUKIri；站点该日无歌曲记录。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV16x411s75C",
+     "title": "【170915 YUKIri直播录制】吃鸡唱歌ow",
+     "duration_sec": 12602,
+     "published": "2017-09-16",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-09-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 录像(BV1ux411x7h2, 176:51) tag 仅 YUKIri。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ux411x7h2",
+     "title": "【170918 YUKIri直播录制】唱歌聊天大吃鸡",
+     "duration_sec": 10611,
+     "published": "2017-09-18",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-09-20": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 录像(BV14x411x71g, 247:05) tag 仅 YUKIri。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV14x411x71g",
+     "title": "【170920 YUKIri直播录制】唱歌聊天+OW+绝地求生大逃杀",
+     "duration_sec": 14825,
+     "published": "2017-09-21",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-09-22": {
+   "found": true,
+   "url": "https://www.bilibili.com/video/BV1sx411G7y2",
+   "platform": "bilibili",
+   "title": "【170922 YUKIri直播录制】聊天唱歌+你画我猜+YH的世界大冒险online",
+   "uploader": "小笼包包子铺",
+   "duration_sec": 14094,
+   "published": "2017-09-23",
+   "evidence": "biliplus tag 含 HANSER（BV1sx411G7y2）；标题为 YH 联机栏目；小笼包录制组按 YYMMDD 命名的 YUKIri 主视角整场录像（234 分钟）。憨八嘎汉堡铺(192997626) 签名「YH的录播可以看@小笼包包子铺」= 官方授权。非 hanser 本机录屏，故置信 medium 而非 high。",
+   "confidence": "medium",
+   "playable": true,
+   "alternatives": []
+  },
+  "2017-10-03": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站考古 UP 全目录 + 长尾搜索均未见本场录像",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1kq4y1a7g7",
+     "title": "【hanser】ダンスフロアの果実/舞池之实 18P合集(2017.10.3-2022.5.26)",
+     "duration_sec": 4110,
+     "published": "2022-05-07",
+     "note": "宇佐见莲子歌切合集，首P 为 2017.10.3，仅片段"
+    }
+   ]
+  },
+  "2017-10-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 录像(BV11x41137N9, 282:13) tag 仅 YUKIri。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV11x41137N9",
+     "title": "【171006 YUKIri直播录制】唱歌聊天吃鸡MC",
+     "duration_sec": 16933,
+     "published": "2017-10-07",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2017-10-07": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "B站无 hanser 本场录播。同日 YUKIri 录像(BV1fx411379d, 141:36) tag 仅 YUKIri。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1fx411379d",
+     "title": "【171007 YUKIri直播录制】绝地求生大逃杀",
+     "duration_sec": 8496,
+     "published": "2017-10-08",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2018-03-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2018-03-05 与 03-07 都在、独缺 03-06；Rayzggz 止于 2018-03-02；背负毛怪之名我不能输(3493260936874954) 的 MC 整场实录有 2018-03-02/03-09/03-30，独缺 03-06；站点该日无歌曲记录（纯聊天/游戏场）。B站无档。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2018-04-23": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2018-04-20/24/25 在、独缺 04-23；背负毛怪 397 条目录无 04-23；YUKIri 当日有整场录像但 tag 仅 YUKIri、无 hanser 痕迹。B站无 hanser 本场录播。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1VW411L7ad",
+     "title": "【180423 YUKIri 直播录制】唱歌聊天+asmr+吃鸡",
+     "duration_sec": 16549,
+     "published": "2018-04-25",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2018-04-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2018-04-27/05-01 之间无 04-30；背负毛怪目录无 04-30；YUKIri 当日整场录像 tag 仅 YUKIri。B站无 hanser 本场录播。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV17W41137YA",
+     "title": "【180430 YUKIri 直播录制】唱歌+吃鸡",
+     "duration_sec": 18550,
+     "published": "2018-05-01",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2018-06-16": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2018-06-15/06-18 都在、独缺 06-16；背负毛怪目录无 06-16；YUKIri 当日无投稿。B站无档。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-03-21": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2019-03-20/03-22 都在、独缺 03-21；YUKIri 目录当日无投稿；站点日志该日无歌曲记录（聊天/游戏场），本身就不易被录播 UP 收录",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-03-24": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2019-03-22/03-25 都在、独缺 03-24；YUKIri 目录当日无投稿；站点日志该日无歌曲记录（聊天/游戏场），本身就不易被录播 UP 收录",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-04-08": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "同日存在 YUKIri 直播录像但无 hanser 证据（a）；B站未见 hanser 本场录播；站点日志该日无歌曲记录（聊天/游戏场），本身就不易被录播 UP 收录",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1fb411G7TS",
+     "title": "【190408 YUKIri 直播录制】CODE CRACKER",
+     "duration_sec": 14315,
+     "published": "2019-04-20",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2019-04-16": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2019-04-15/04-22 之间无 04-16；YUKIri 当日有整场录像但 tag 仅 YUKIri、无 hanser 痕迹；站点该日有 9 首歌记录，说明确实唱了但没被录。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Zb411G7F1",
+     "title": "【190416 YUKIri 直播录制】传说法师+只狼+APEX",
+     "duration_sec": 17331,
+     "published": "2019-04-20",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2019-04-17": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2019-04-15/04-22 之间无 04-17；YUKIri 当日整场录像 tag 仅 YUKIri；站点该日 18 首歌。B站无 hanser 本场录播。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Fb411V77o",
+     "title": "【190417 YUKIri 直播录制】Pummel Party+Move Or Die+雨中冒险",
+     "duration_sec": 18566,
+     "published": "2019-04-20",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2019-04-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2019-04-15/04-22 之间无 04-18；YUKIri 目录当日无投稿；站点日志该日无歌曲记录（聊天/游戏场），本身就不易被录播 UP 收录",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-05-11": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "同日存在 YUKIri 直播录像但无 hanser 证据（a）；B站未见 hanser 本场录播；站点日志该日无歌曲记录（聊天/游戏场），本身就不易被录播 UP 收录",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1p4411a7NM",
+     "title": "【190511 YUKIri 直播录制】唱歌聊天+Dungreed+雨中冒险",
+     "duration_sec": 18453,
+     "published": "2019-05-13",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2019-06-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "同日存在 YUKIri 直播录像但无 hanser 证据（a）；B站未见 hanser 本场录播；站点日志该日无歌曲记录（聊天/游戏场），本身就不易被录播 UP 收录",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1A4411u7SH",
+     "title": "【190606 YUKIri 直播录制】Tricky Towers+仙剑奇侠传之98柔情篇",
+     "duration_sec": 14517,
+     "published": "2019-06-07",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2019-07-01": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2019-06-28/07-03 之间无 07-01；YUKIri 当日整场录像 tag 仅 YUKIri；站点该日 17 首歌。B站无 hanser 本场录播。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1nx41197ZY",
+     "title": "【190701 YUKIri 直播录制】Tricky Towers+仙剑奇侠传三外传+刀塔霸业",
+     "duration_sec": 20306,
+     "published": "2019-07-03",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2019-07-29": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "589P 合集 2019-07-26/07-31 之间无 07-29；YUKIri 当日 373 分钟整场录像 tag 仅 YUKIri；站点该日 18 首歌。B站无 hanser 本场录播。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Ut411u7DF",
+     "title": "【190729 YUKIri 直播录制】Tricky Towers+仙剑奇侠传五+超级马里奥制造2",
+     "duration_sec": 22420,
+     "published": "2019-08-03",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    }
+   ]
+  },
+  "2019-09-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "同日存在 YUKIri 直播录像但无 hanser 证据（a）；B站未见 hanser 本场录播",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://www.bilibili.com/video/BV1dE411X7J8",
+     "title": "【190930 YUKIri 直播录制】塞尔达传说：旷野之息+超级马里奥制造2",
+     "duration_sec": 24841,
+     "published": "2019-10-01",
+     "note": "同日 YUKIri 主视角整场录像，a，无 hanser 在场的任何标记（tag/简介/标题均未提 hanser），不能算作 hanser 录播"
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1KE411Q7Ks",
+     "title": "震惊！KB弟弟竟然嚣张的叫憨色叫妹妹！…『Hanser直播精剪第八期』",
+     "duration_sec": 2243,
+     "published": "2019-10-02",
+     "note": "Hanser直播高能精剪(317478069) 精剪；biliplus 简介明写「素材时间：2019年9月30号晚八点场——十二点场」「Hanser直播间：某鱼2550505」，是当日 20:00–24:00 开播的直接书证，但本身只是 37 分钟精剪"
+    }
+   ]
+  },
+  "2022-10-05": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "published": "",
+   "evidence": "站点日志：当日 20:05:18–21:11:00 一场「你几天没懒觉了」，仅 66 分钟，有完整转录 → 确实播过。但 hanser 官方「直播回放」系列 407852（2021-10-08 起 556 条，2022 年 10 月有 10-03/09/10/11/12/14/17/19/21/24/26/28/31 共 13 场）独缺 10-05；高能精剪 1265 条目录（2019-10-21→2026-11-14）亦无。B站查无此场任何形态录像。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  }
+ },
+ "notes": [
+  "方法：recon 全部走 B站内部接口 —— ①x/space/wbi/arc/search 枚举考古 UP 全投稿（小笼包包子铺 1331 条、Hanser直播高能精剪 1265 条、宇佐见莲子 129 条、憨八嘎汉堡铺 8 条、被窝的爆米花 35 条、Rayzggz 56 条、中打码の゜ 250 条）；②x/player/pagelist 逐 P 解析 BV1Gb4y1k7MX（589P，2017-10-24→2021-06-23）的日期；③x/series/archives 官方直播回放系列 407852；④search/type 长尾词 19 组；⑤biliplus /api/view?id=<bvid> 取 tag/简介/分P/播放量（B站列表接口不返回 tag）。",
+  "biliplus 实际用途：不是\"找回已删视频\"，而是**补出 B 站列表接口拿不到的 tag 字段**。本轮 37 个候选 bvid 用 x/web-interface/view 复核，返回 code=0 全部在线，**没有一条是已删/仅元数据**。根因：这 40 个日期从没在 B 站存在过整场存档，不是\"曾经有、后来被删\"，所以镜像里也没有可捞的已删记录。",
+  "biliplus 的关键判据：小笼包录制组发「YUKIri直播录制」时，凡 hanser 在场必打 tag=HANSER（2017-08-10/14/16/21、09-08、09-12、09-22），不在场则只有 tag=YUKIri（07-18/25、08-01/02、09-02/04/15/18/20、10-06/07、2018-04-23/30、2019 全部）。09-12 的简介更直接写「YUKIri和Hanser2017.09.12直播实录」。这一条把此前\"30 个同日 YUKIri 录像无法确认 hanser 是否在场\"的问题彻底判开。",
+  "「YH」= YUKIri×Hanser 联机栏目（YH的世界 / YH的世界大冒险 / YH歌会），不是随便的缩写。憨八嘎汉堡铺(192997626) 的 B站签名自述：「这边负责放一些经过授权的hanser录播，YH的录播可以看@小笼包包子铺」——官方确认 YH 合录 = hanser 授权录播，托管在小笼包包子铺(39713106)。",
+  "结论：38（实为 40）场中 9 场在 B 站有可播放录像，全部是 2017 年 7–10 月斗鱼开播首季的 YUKIri 侧同场合录（2 分 P～5 分 P，3.5–4 小时），非 hanser 本机客户端录屏；medium 7 场、low 2 场。其余 31 场 B 站确无任何整场录像。",
+  "589P 合集（BV1Gb4y1k7MX）逐 P 解析出 587 个带日期分 P，与 40 个目标日期**零命中**。可作反证：2018-03-05 与 03-07 都在而 03-06 缺；2018-06-15 与 06-18 都在而 06-16 缺；2019-03-20 与 03-22 都在而 03-21 缺；2019-03-22 与 03-25 都在而 03-24 缺。另发现合集在 2019-09-11→2019-11-04 整段空白（上传者停更），所以 2019-09-30 的缺失不能当反证。",
+  "2019-09-30 是最可惜的一场：合集停更期无法覆盖，但 Hanser直播高能精剪 的 BV1KE411Q7Ks 简介写明「素材时间：2019年9月30号晚八点场——十二点场」「Hanser直播间：某鱼2550505」，直接证明当晚 20:00–24:00 有播；该稿现在仍在线（view code=0），只是 37 分钟精剪。",
+  "2022-10-05：官方系列 407852 覆盖 2021-10-08→2026-11-30 共 556 条，2022 年 10 月有 13 场、独缺 10-05；高能精剪 1265 条（2019-10-21→2026-11-14）目录亦无。判断为当日直播未生成/未发布回放。",
+  "中打码の゜(45471875) 现目录 250 条只到 2022-09-26，其 2018-08→2019-02 的斗鱼回放已不在空间列表（搜索快照里仍可见 BV1mt411q7Xk 等），说明该账号老稿确有下架；但其覆盖期不落在本 40 日之内。",
+  "被窝的爆米花(180119) 35 条、宇佐见莲子(319193472) 129 条均为考古向：前者放 hanser 2015/2016/2017 短片与优酷转载，后者是「YYYY.M.D—YYYY.M.D 歌切合集」形制，只能证明\"当日有播\"并提供分钟级片段，不能当整场录播。",
+  "已完成补做：背负毛怪之名我不能输(3493260936874954) 397 条投稿全部枚举，其中仅 19 条标题带日期，跨 2017-11-22→2018-03-30，全是「hanser我的世界实况」2–5 小时整场（如 BV1DJ4m1u7C5 2018-3-2 240:10、BV1DS421d7JQ 2018-3-9 240:05、BV1XSe46pEYX 2018-3-30 156:50）。**对本 40 日 0 命中**：2018-03-06 两侧的 03-02、03-09 都在，独缺 03-06；04-23/04-30/06-16 全无。该 UP 证明 2018 年 3 月 hanser 仍在被系统性录制，因此 03-06 的缺失是\"当天没被录\"，不是\"没人录\"。"
+ ]
+}

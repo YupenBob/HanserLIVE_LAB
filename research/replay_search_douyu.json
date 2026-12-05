@@ -1,0 +1,25 @@
+{
+ "channel": "douyu",
+ "generated_at": "2026-12-05T13:10:00Z",
+ "results": {
+  "2019-07-29": {
+   "found": true,
+   "url": "https://v.douyu.com/show/DrwnvzA6ZPOWPNaX",
+   "platform": "douyu",
+   "title": "hanser】一如既往的周一 2019-07-29 20点场",
+   "uploader": "hanserLIVE",
+   "duration_sec": 7154,
+   "published": "2019-07-29",
+   "confidence": "medium",
+   "playable": true,
+   "evidence": "斗鱼视频站 up_id=Mn7MajgQ17j2 的 130 场回放列表中命中；页面标题含日期，getShowReplayList 返回 video_duration 119:14；getStreamUrlWeb 成功签名并返回 playlist.m3u8（录制时间戳 20190729200041），确认可播。注意：该 VOD 仅覆盖前 2 小时（约 20:00–21:59），原场 replay_duration 4:12:47，22:00 后段落无档。",
+   "note": "斗鱼 VOD 仅保留前 2 小时（至约 21:59），22:06 起的歌曲段落无档",
+   "alternatives": []
+  }
+ },
+ "notes": [
+  "斗鱼视频站 authorShowVideoList(up_id=Mn7MajgQ17j2) 现存 130 场回放，范围 2017-12-15～2021-05-14（唯一覆盖的目标缺口是 2019-07-29）。",
+  "2017-07～10 早于斗鱼最早的 2017-12-15，确认无档。",
+  "getStreamUrlWeb 签名链可用（parseVideo: window.$DATA + 页面倒数第二个 script 的 decode 函数），可对任意存活 hash_id 取 m3u8。"
+ ]
+}
