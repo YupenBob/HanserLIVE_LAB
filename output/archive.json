@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-10-31T23:05:23",
+ "generated_at": "2026-12-06T04:23:20",
  "source": "https://song.2550505.com/livestreams (API: https://2550505.com/song)",
- "stream_count": 1035,
+ "stream_count": 1036,
  "rows": [
   {
    "date": "2017-07-18",
@@ -95,7 +95,7 @@
     }
    ],
    "song_count": 15,
-   "prevDate": null,
+   "prevDate": "",
    "nextDate": "2017-07-25",
    "has_link": false,
    "bili_match": {
@@ -213,7 +213,7 @@
    "song_count": 13,
    "prevDate": "2017-07-18",
    "nextDate": "2017-08-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "https://v.youku.com/v_show/id_XMjkyMDE1NDM5Ng==.html",
     "url": "https://v.youku.com/v_show/id_XMjkyMDE1NDM5Ng==.html",
@@ -374,7 +374,7 @@
    "song_count": 8,
    "prevDate": "2017-08-01",
    "nextDate": "2017-08-03",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "https://v.youku.com/v_show/id_XMjk0MTk0MjQ1Mg==.html",
     "url": "https://v.youku.com/v_show/id_XMjk0MTk0MjQ1Mg==.html",
@@ -452,7 +452,7 @@
    "song_count": 5,
    "prevDate": "2017-08-02",
    "nextDate": "2017-08-08",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1PY4y1k7o1",
     "url": "https://www.bilibili.com/video/BV1PY4y1k7o1",
@@ -725,7 +725,7 @@
    "song_count": 19,
    "prevDate": "2017-08-08",
    "nextDate": "2017-08-12",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV12x411n7Be",
     "url": "https://www.bilibili.com/video/BV12x411n7Be",
@@ -859,7 +859,7 @@
    "song_count": 14,
    "prevDate": "2017-08-10",
    "nextDate": "2017-08-14",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "https://v.youku.com/v_show/id_XMjk2NjQ4NzMwMA==.html",
     "url": "https://v.youku.com/v_show/id_XMjk2NjQ4NzMwMA==.html",
@@ -968,7 +968,7 @@
    "song_count": 10,
    "prevDate": "2017-08-12",
    "nextDate": "2017-08-16",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV19x411E7GF",
     "url": "https://www.bilibili.com/video/BV19x411E7GF",
@@ -1082,7 +1082,7 @@
    "song_count": 10,
    "prevDate": "2017-08-14",
    "nextDate": "2017-08-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Ex411J7P2",
     "url": "https://www.bilibili.com/video/BV1Ex411J7P2",
@@ -1168,7 +1168,7 @@
    "song_count": 8,
    "prevDate": "2017-08-16",
    "nextDate": "2017-08-21",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1ig411R7xs",
     "url": "https://www.bilibili.com/video/BV1ig411R7xs",
@@ -1266,7 +1266,7 @@
    "song_count": 11,
    "prevDate": "2017-08-18",
    "nextDate": "2017-08-23",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gx411b7dJ",
     "url": "https://www.bilibili.com/video/BV1Gx411b7dJ",
@@ -1367,7 +1367,7 @@
    "song_count": 11,
    "prevDate": "2017-08-21",
    "nextDate": "2017-08-30",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Ux411b7GE",
     "url": "https://www.bilibili.com/video/BV1Ux411b7GE",
@@ -1822,7 +1822,7 @@
    "song_count": 10,
    "prevDate": "2017-09-04",
    "nextDate": "2017-09-08",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Qx411x7UN",
     "url": "https://www.bilibili.com/video/BV1Qx411x7UN",
@@ -1901,7 +1901,7 @@
    "song_count": 7,
    "prevDate": "2017-09-06",
    "nextDate": "2017-09-12",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV15x41147kJ",
     "url": "https://www.bilibili.com/video/BV15x41147kJ",
@@ -1992,7 +1992,7 @@
    "song_count": 9,
    "prevDate": "2017-09-08",
    "nextDate": "2017-09-14",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV11x41147R2",
     "url": "https://www.bilibili.com/video/BV11x41147R2",
@@ -2131,7 +2131,7 @@
    "song_count": 18,
    "prevDate": "2017-09-12",
    "nextDate": "2017-09-15",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1TA4y1o7Vh",
     "url": "https://www.bilibili.com/video/BV1TA4y1o7Vh",
@@ -2271,7 +2271,7 @@
    "song_count": 12,
    "prevDate": "2017-09-15",
    "nextDate": "2017-09-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1PY4y147nm",
     "url": "https://www.bilibili.com/video/BV1PY4y147nm",
@@ -2546,7 +2546,7 @@
    "song_count": 10,
    "prevDate": "2017-09-20",
    "nextDate": "2017-10-03",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1sx411G7y2",
     "url": "https://www.bilibili.com/video/BV1sx411G7y2",
@@ -2994,7 +2994,7 @@
    "song_count": 9,
    "prevDate": "2017-10-07",
    "nextDate": "2017-10-24",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1WZ4y1y7jL",
     "url": "https://www.bilibili.com/video/BV1WZ4y1y7jL",
@@ -3099,7 +3099,7 @@
    "song_count": 12,
    "prevDate": "2017-10-08",
    "nextDate": "2017-10-25",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Dx411775J",
     "url": "https://www.bilibili.com/video/BV1Dx411775J",
@@ -3221,7 +3221,7 @@
    "song_count": 3,
    "prevDate": "2017-10-24",
    "nextDate": "2017-10-27",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Dx41177Mv",
     "url": "https://www.bilibili.com/video/BV1Dx41177Mv",
@@ -3433,7 +3433,7 @@
    "song_count": 21,
    "prevDate": "2017-10-25",
    "nextDate": "2017-10-30",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV14x411E7qH",
     "url": "https://www.bilibili.com/video/BV14x411E7qH",
@@ -3639,7 +3639,7 @@
    "song_count": 20,
    "prevDate": "2017-10-27",
    "nextDate": "2017-11-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV14x411E7km",
     "url": "https://www.bilibili.com/video/BV14x411E7km",
@@ -3752,7 +3752,7 @@
    "song_count": 1,
    "prevDate": "2017-10-30",
    "nextDate": "2017-11-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Wx411j7qW",
     "url": "https://www.bilibili.com/video/BV1Wx411j7qW",
@@ -3893,7 +3893,7 @@
    "song_count": 7,
    "prevDate": "2017-11-01",
    "nextDate": "2017-11-10",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Rx411j7Cw",
     "url": "https://www.bilibili.com/video/BV1Rx411j7Cw",
@@ -4060,7 +4060,7 @@
    "song_count": 12,
    "prevDate": "2017-11-06",
    "nextDate": "2017-11-13",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Sx41157Md",
     "url": "https://www.bilibili.com/video/BV1Sx41157Md",
@@ -4237,7 +4237,7 @@
    "song_count": 14,
    "prevDate": "2017-11-10",
    "nextDate": "2017-11-17",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Tx411L73E",
     "url": "https://www.bilibili.com/video/BV1Tx411L73E",
@@ -4383,7 +4383,7 @@
    "song_count": 8,
    "prevDate": "2017-11-13",
    "nextDate": "2017-11-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Kx411j73F",
     "url": "https://www.bilibili.com/video/BV1Kx411j73F",
@@ -4529,7 +4529,7 @@
    "song_count": 8,
    "prevDate": "2017-11-17",
    "nextDate": "2017-11-22",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Sx411V7E8",
     "url": "https://www.bilibili.com/video/BV1Sx411V7E8",
@@ -4674,7 +4674,7 @@
    "song_count": 8,
    "prevDate": "2017-11-20",
    "nextDate": "2017-11-24",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV11x411V7dq",
     "url": "https://www.bilibili.com/video/BV11x411V7dq",
@@ -4789,7 +4789,7 @@
    "song_count": 2,
    "prevDate": "2017-11-22",
    "nextDate": "2017-11-29",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV11x41157Sq",
     "url": "https://www.bilibili.com/video/BV11x41157Sq",
@@ -4914,7 +4914,7 @@
    "song_count": 4,
    "prevDate": "2017-11-24",
    "nextDate": "2017-12-04",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1WW411a7Ms",
     "url": "https://www.bilibili.com/video/BV1WW411a7Ms",
@@ -5049,7 +5049,7 @@
    "song_count": 6,
    "prevDate": "2017-11-29",
    "nextDate": "2017-12-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1tW411Y7iC",
     "url": "https://www.bilibili.com/video/BV1tW411Y7iC",
@@ -5210,7 +5210,7 @@
    "song_count": 11,
    "prevDate": "2017-12-04",
    "nextDate": "2017-12-12",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1KW411h71p",
     "url": "https://www.bilibili.com/video/BV1KW411h71p",
@@ -5381,7 +5381,7 @@
    "song_count": 13,
    "prevDate": "2017-12-06",
    "nextDate": "2017-12-13",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1KW411a7yy",
     "url": "https://www.bilibili.com/video/BV1KW411a7yy",
@@ -5493,7 +5493,7 @@
    "song_count": 1,
    "prevDate": "2017-12-12",
    "nextDate": "2017-12-14",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1jW411a7Kn",
     "url": "https://www.bilibili.com/video/BV1jW411a7Kn",
@@ -5604,7 +5604,7 @@
    "song_count": 1,
    "prevDate": "2017-12-13",
    "nextDate": "2017-12-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1nW411a7eG",
     "url": "https://www.bilibili.com/video/BV1nW411a7eG",
@@ -5771,7 +5771,7 @@
    "song_count": 12,
    "prevDate": "2017-12-14",
    "nextDate": "2017-12-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1GW41187zp",
     "url": "https://www.bilibili.com/video/BV1GW41187zp",
@@ -5951,7 +5951,7 @@
    "song_count": 15,
    "prevDate": "2017-12-18",
    "nextDate": "2017-12-29",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1aW41187p3",
     "url": "https://www.bilibili.com/video/BV1aW41187p3",
@@ -6145,7 +6145,7 @@
    "song_count": 18,
    "prevDate": "2017-12-20",
    "nextDate": "2018-01-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1qW411b7si",
     "url": "https://www.bilibili.com/video/BV1qW411b7si",
@@ -7987,7 +7987,7 @@
    "song_count": 10,
    "prevDate": "2018-02-28",
    "nextDate": "2018-03-05",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=70",
@@ -8104,7 +8104,7 @@
    "song_count": 2,
    "prevDate": "2018-03-02",
    "nextDate": "2018-03-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=71",
@@ -8353,7 +8353,7 @@
    "song_count": 17,
    "prevDate": "2018-03-06",
    "nextDate": "2018-03-09",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=72",
@@ -8470,7 +8470,7 @@
    "song_count": 6,
    "prevDate": "2018-03-07",
    "nextDate": "2018-03-17",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=73",
@@ -8536,7 +8536,7 @@
    "song_count": 0,
    "prevDate": "2018-03-09",
    "nextDate": "2018-03-19",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=75",
@@ -8581,7 +8581,7 @@
    "song_count": 0,
    "prevDate": "2018-03-17",
    "nextDate": "2018-03-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=76",
@@ -8772,7 +8772,7 @@
    "song_count": 29,
    "prevDate": "2018-03-19",
    "nextDate": "2018-03-23",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=77",
@@ -8873,7 +8873,7 @@
    "song_count": 11,
    "prevDate": "2018-03-20",
    "nextDate": "2018-03-27",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=78",
@@ -8969,7 +8969,7 @@
    "song_count": 10,
    "prevDate": "2018-03-23",
    "nextDate": "2018-03-28",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=82",
@@ -9100,7 +9100,7 @@
    "song_count": 17,
    "prevDate": "2018-03-27",
    "nextDate": "2018-03-30",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=83",
@@ -9191,7 +9191,7 @@
    "song_count": 9,
    "prevDate": "2018-03-28",
    "nextDate": "2018-04-02",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=84",
@@ -9317,7 +9317,7 @@
    "song_count": 16,
    "prevDate": "2018-03-30",
    "nextDate": "2018-04-04",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=85",
@@ -9408,7 +9408,7 @@
    "song_count": 9,
    "prevDate": "2018-04-02",
    "nextDate": "2018-04-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=86",
@@ -9479,7 +9479,7 @@
    "song_count": 5,
    "prevDate": "2018-04-04",
    "nextDate": "2018-04-09",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=87",
@@ -9609,7 +9609,7 @@
    "song_count": 9,
    "prevDate": "2018-04-06",
    "nextDate": "2018-04-11",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=90",
@@ -9730,7 +9730,7 @@
    "song_count": 15,
    "prevDate": "2018-04-09",
    "nextDate": "2018-04-16",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=91",
@@ -9856,7 +9856,7 @@
    "song_count": 16,
    "prevDate": "2018-04-11",
    "nextDate": "2018-04-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=92",
@@ -9912,7 +9912,7 @@
    "song_count": 2,
    "prevDate": "2018-04-16",
    "nextDate": "2018-04-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=93",
@@ -9963,7 +9963,7 @@
    "song_count": 1,
    "prevDate": "2018-04-18",
    "nextDate": "2018-04-23",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=94",
@@ -10078,7 +10078,7 @@
    "song_count": 3,
    "prevDate": "2018-04-23",
    "nextDate": "2018-04-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=96",
@@ -10139,7 +10139,7 @@
    "song_count": 3,
    "prevDate": "2018-04-25",
    "nextDate": "2018-04-27",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=97",
@@ -10184,7 +10184,7 @@
    "song_count": 0,
    "prevDate": "2018-04-26",
    "nextDate": "2018-04-30",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=98",
@@ -10723,7 +10723,7 @@
    "song_count": 19,
    "prevDate": "2018-05-23",
    "nextDate": "2018-06-04",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=107",
@@ -10804,7 +10804,7 @@
    "song_count": 7,
    "prevDate": "2018-06-01",
    "nextDate": "2018-06-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=108",
@@ -10890,7 +10890,7 @@
    "song_count": 8,
    "prevDate": "2018-06-04",
    "nextDate": "2018-06-11",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=109",
@@ -10981,7 +10981,7 @@
    "song_count": 9,
    "prevDate": "2018-06-06",
    "nextDate": "2018-06-14",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=110",
@@ -11077,7 +11077,7 @@
    "song_count": 10,
    "prevDate": "2018-06-11",
    "nextDate": "2018-06-15",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=111",
@@ -11238,7 +11238,7 @@
    "song_count": 23,
    "prevDate": "2018-06-14",
    "nextDate": "2018-06-16",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=112",
@@ -11408,7 +11408,7 @@
    "song_count": 14,
    "prevDate": "2018-06-16",
    "nextDate": "2018-06-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=113",
@@ -11514,7 +11514,7 @@
    "song_count": 12,
    "prevDate": "2018-06-18",
    "nextDate": "2018-06-22",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=114",
@@ -11610,7 +11610,7 @@
    "song_count": 10,
    "prevDate": "2018-06-20",
    "nextDate": "2018-06-25",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=115",
@@ -11696,7 +11696,7 @@
    "song_count": 8,
    "prevDate": "2018-06-22",
    "nextDate": "2018-06-27",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=116",
@@ -11762,7 +11762,7 @@
    "song_count": 4,
    "prevDate": "2018-06-25",
    "nextDate": "2018-07-02",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=117",
@@ -11843,7 +11843,7 @@
    "song_count": 7,
    "prevDate": "2018-06-27",
    "nextDate": "2018-07-04",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=118",
@@ -11894,7 +11894,7 @@
    "song_count": 1,
    "prevDate": "2018-07-02",
    "nextDate": "2018-07-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=119",
@@ -12025,7 +12025,7 @@
    "song_count": 17,
    "prevDate": "2018-07-04",
    "nextDate": "2018-07-09",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=120",
@@ -12161,7 +12161,7 @@
    "song_count": 18,
    "prevDate": "2018-07-06",
    "nextDate": "2018-07-11",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=121",
@@ -12232,7 +12232,7 @@
    "song_count": 5,
    "prevDate": "2018-07-09",
    "nextDate": "2018-07-13",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=122",
@@ -12283,7 +12283,7 @@
    "song_count": 1,
    "prevDate": "2018-07-11",
    "nextDate": "2018-07-16",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=123",
@@ -12394,7 +12394,7 @@
    "song_count": 13,
    "prevDate": "2018-07-13",
    "nextDate": "2018-07-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=124",
@@ -12525,7 +12525,7 @@
    "song_count": 17,
    "prevDate": "2018-07-16",
    "nextDate": "2018-07-23",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=125",
@@ -12606,7 +12606,7 @@
    "song_count": 7,
    "prevDate": "2018-07-18",
    "nextDate": "2018-07-25",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=127",
@@ -12667,7 +12667,7 @@
    "song_count": 3,
    "prevDate": "2018-07-23",
    "nextDate": "2018-07-30",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=128",
@@ -12763,7 +12763,7 @@
    "song_count": 10,
    "prevDate": "2018-07-25",
    "nextDate": "2018-08-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=129",
@@ -15314,7 +15314,7 @@
    "song_count": 24,
    "prevDate": "2018-09-25",
    "nextDate": "2018-10-03",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=151",
@@ -15420,7 +15420,7 @@
    "song_count": 12,
    "prevDate": "2018-10-01",
    "nextDate": "2018-10-08",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=152",
@@ -15486,7 +15486,7 @@
    "song_count": 4,
    "prevDate": "2018-10-03",
    "nextDate": "2018-10-10",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=153",
@@ -15552,7 +15552,7 @@
    "song_count": 4,
    "prevDate": "2018-10-08",
    "nextDate": "2018-10-15",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=154",
@@ -15643,7 +15643,7 @@
    "song_count": 9,
    "prevDate": "2018-10-10",
    "nextDate": "2018-10-17",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=155",
@@ -15744,7 +15744,7 @@
    "song_count": 11,
    "prevDate": "2018-10-15",
    "nextDate": "2018-10-19",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=156",
@@ -15820,7 +15820,7 @@
    "song_count": 6,
    "prevDate": "2018-10-17",
    "nextDate": "2018-10-22",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=157",
@@ -15921,7 +15921,7 @@
    "song_count": 11,
    "prevDate": "2018-10-19",
    "nextDate": "2018-10-24",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=158",
@@ -16017,7 +16017,7 @@
    "song_count": 10,
    "prevDate": "2018-10-22",
    "nextDate": "2018-10-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=159",
@@ -16108,7 +16108,7 @@
    "song_count": 9,
    "prevDate": "2018-10-24",
    "nextDate": "2018-10-29",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=160",
@@ -16184,7 +16184,7 @@
    "song_count": 6,
    "prevDate": "2018-10-26",
    "nextDate": "2018-10-31",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=161",
@@ -16295,7 +16295,7 @@
    "song_count": 13,
    "prevDate": "2018-10-29",
    "nextDate": "2018-11-02",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=162",
@@ -16381,7 +16381,7 @@
    "song_count": 8,
    "prevDate": "2018-10-31",
    "nextDate": "2018-11-05",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=163",
@@ -16492,7 +16492,7 @@
    "song_count": 13,
    "prevDate": "2018-11-02",
    "nextDate": "2018-11-07",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=164",
@@ -16593,7 +16593,7 @@
    "song_count": 11,
    "prevDate": "2018-11-05",
    "nextDate": "2018-11-09",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=165",
@@ -16669,7 +16669,7 @@
    "song_count": 6,
    "prevDate": "2018-11-07",
    "nextDate": "2018-11-12",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=166",
@@ -16765,7 +16765,7 @@
    "song_count": 10,
    "prevDate": "2018-11-09",
    "nextDate": "2018-11-14",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=167",
@@ -16916,7 +16916,7 @@
    "song_count": 21,
    "prevDate": "2018-11-12",
    "nextDate": "2018-11-16",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=168",
@@ -16961,7 +16961,7 @@
    "song_count": 0,
    "prevDate": "2018-11-14",
    "nextDate": "2018-11-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=169",
@@ -17012,7 +17012,7 @@
    "song_count": 1,
    "prevDate": "2018-11-16",
    "nextDate": "2018-11-21",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=170",
@@ -17063,7 +17063,7 @@
    "song_count": 1,
    "prevDate": "2018-11-20",
    "nextDate": "2018-11-23",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=171",
@@ -17144,7 +17144,7 @@
    "song_count": 3,
    "prevDate": "2018-11-21",
    "nextDate": "2018-11-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=173",
@@ -17200,7 +17200,7 @@
    "song_count": 2,
    "prevDate": "2018-11-23",
    "nextDate": "2018-11-28",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=174",
@@ -17326,7 +17326,7 @@
    "song_count": 16,
    "prevDate": "2018-11-26",
    "nextDate": "2018-12-03",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=175",
@@ -18308,7 +18308,7 @@
    "song_count": 29,
    "prevDate": "2018-12-31",
    "nextDate": "2019-01-04",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=186",
@@ -18414,7 +18414,7 @@
    "song_count": 12,
    "prevDate": "2019-01-02",
    "nextDate": "2019-01-07",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=187",
@@ -18515,7 +18515,7 @@
    "song_count": 11,
    "prevDate": "2019-01-04",
    "nextDate": "2019-01-08",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=188",
@@ -18616,7 +18616,7 @@
    "song_count": 11,
    "prevDate": "2019-01-07",
    "nextDate": "2019-01-09",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=189",
@@ -18707,7 +18707,7 @@
    "song_count": 9,
    "prevDate": "2019-01-08",
    "nextDate": "2019-01-16",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=190",
@@ -18798,7 +18798,7 @@
    "song_count": 9,
    "prevDate": "2019-01-09",
    "nextDate": "2019-01-17",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=191",
@@ -18879,7 +18879,7 @@
    "song_count": 7,
    "prevDate": "2019-01-16",
    "nextDate": "2019-01-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=192",
@@ -18965,7 +18965,7 @@
    "song_count": 8,
    "prevDate": "2019-01-17",
    "nextDate": "2019-01-21",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=193",
@@ -19061,7 +19061,7 @@
    "song_count": 10,
    "prevDate": "2019-01-18",
    "nextDate": "2019-01-23",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=194",
@@ -19147,7 +19147,7 @@
    "song_count": 8,
    "prevDate": "2019-01-21",
    "nextDate": "2019-01-27",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=195",
@@ -19273,7 +19273,7 @@
    "song_count": 16,
    "prevDate": "2019-01-23",
    "nextDate": "2019-01-28",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=196",
@@ -19399,7 +19399,7 @@
    "song_count": 16,
    "prevDate": "2019-01-27",
    "nextDate": "2019-01-30",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=197",
@@ -19460,7 +19460,7 @@
    "song_count": 3,
    "prevDate": "2019-01-28",
    "nextDate": "2019-02-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=198",
@@ -19516,7 +19516,7 @@
    "song_count": 2,
    "prevDate": "2019-01-30",
    "nextDate": "2019-02-05",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=199",
@@ -19602,7 +19602,7 @@
    "song_count": 8,
    "prevDate": "2019-02-01",
    "nextDate": "2019-02-11",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=200",
@@ -19703,7 +19703,7 @@
    "song_count": 11,
    "prevDate": "2019-02-05",
    "nextDate": "2019-02-13",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=201",
@@ -19804,7 +19804,7 @@
    "song_count": 11,
    "prevDate": "2019-02-11",
    "nextDate": "2019-02-14",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=202",
@@ -19880,7 +19880,7 @@
    "song_count": 6,
    "prevDate": "2019-02-13",
    "nextDate": "2019-02-15",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=203",
@@ -19961,7 +19961,7 @@
    "song_count": 7,
    "prevDate": "2019-02-14",
    "nextDate": "2019-02-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=204",
@@ -20052,7 +20052,7 @@
    "song_count": 9,
    "prevDate": "2019-02-15",
    "nextDate": "2019-02-19",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=205",
@@ -20193,7 +20193,7 @@
    "song_count": 19,
    "prevDate": "2019-02-18",
    "nextDate": "2019-02-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=206",
@@ -20304,7 +20304,7 @@
    "song_count": 13,
    "prevDate": "2019-02-19",
    "nextDate": "2019-02-27",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=207",
@@ -20495,7 +20495,7 @@
    "song_count": 25,
    "prevDate": "2019-02-26",
    "nextDate": "2019-03-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=209",
@@ -20586,7 +20586,7 @@
    "song_count": 9,
    "prevDate": "2019-02-27",
    "nextDate": "2019-03-04",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=210",
@@ -20682,7 +20682,7 @@
    "song_count": 10,
    "prevDate": "2019-03-01",
    "nextDate": "2019-03-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=211",
@@ -20808,7 +20808,7 @@
    "song_count": 12,
    "prevDate": "2019-03-04",
    "nextDate": "2019-03-08",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=213",
@@ -20869,7 +20869,7 @@
    "song_count": 3,
    "prevDate": "2019-03-06",
    "nextDate": "2019-03-11",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=214",
@@ -20970,7 +20970,7 @@
    "song_count": 11,
    "prevDate": "2019-03-08",
    "nextDate": "2019-03-13",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=215",
@@ -21111,7 +21111,7 @@
    "song_count": 15,
    "prevDate": "2019-03-11",
    "nextDate": "2019-03-15",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=217",
@@ -21182,7 +21182,7 @@
    "song_count": 1,
    "prevDate": "2019-03-13",
    "nextDate": "2019-03-18",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=219",
@@ -21288,7 +21288,7 @@
    "song_count": 12,
    "prevDate": "2019-03-15",
    "nextDate": "2019-03-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=220",
@@ -21499,7 +21499,7 @@
    "song_count": 33,
    "prevDate": "2019-03-18",
    "nextDate": "2019-03-21",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=221",
@@ -21624,7 +21624,7 @@
    "song_count": 10,
    "prevDate": "2019-03-21",
    "nextDate": "2019-03-24",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=222",
@@ -21799,7 +21799,7 @@
    "song_count": 20,
    "prevDate": "2019-03-24",
    "nextDate": "2019-03-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=223",
@@ -21910,7 +21910,7 @@
    "song_count": 13,
    "prevDate": "2019-03-25",
    "nextDate": "2019-03-27",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=224",
@@ -22001,7 +22001,7 @@
    "song_count": 9,
    "prevDate": "2019-03-26",
    "nextDate": "2019-03-28",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=225",
@@ -22062,7 +22062,7 @@
    "song_count": 3,
    "prevDate": "2019-03-27",
    "nextDate": "2019-04-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=226",
@@ -22113,7 +22113,7 @@
    "song_count": 1,
    "prevDate": "2019-03-28",
    "nextDate": "2019-04-08",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=227",
@@ -22273,7 +22273,7 @@
    "song_count": 13,
    "prevDate": "2019-04-08",
    "nextDate": "2019-04-10",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=229",
@@ -22379,7 +22379,7 @@
    "song_count": 12,
    "prevDate": "2019-04-09",
    "nextDate": "2019-04-11",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=230",
@@ -22540,7 +22540,7 @@
    "song_count": 23,
    "prevDate": "2019-04-10",
    "nextDate": "2019-04-12",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=231",
@@ -22626,7 +22626,7 @@
    "song_count": 8,
    "prevDate": "2019-04-11",
    "nextDate": "2019-04-16",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=232",
@@ -22949,7 +22949,7 @@
    "song_count": 10,
    "prevDate": "2019-04-18",
    "nextDate": "2019-04-24",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=234",
@@ -23100,7 +23100,7 @@
    "song_count": 21,
    "prevDate": "2019-04-22",
    "nextDate": "2019-04-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=235",
@@ -23256,7 +23256,7 @@
    "song_count": 18,
    "prevDate": "2019-04-24",
    "nextDate": "2019-04-29",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=237",
@@ -23377,7 +23377,7 @@
    "song_count": 15,
    "prevDate": "2019-04-26",
    "nextDate": "2019-05-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=238",
@@ -23687,7 +23687,7 @@
    "song_count": 15,
    "prevDate": "2019-05-03",
    "nextDate": "2019-05-08",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=241",
@@ -23753,7 +23753,7 @@
    "song_count": 4,
    "prevDate": "2019-05-06",
    "nextDate": "2019-05-11",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=242",
@@ -23939,7 +23939,7 @@
    "song_count": 22,
    "prevDate": "2019-05-11",
    "nextDate": "2019-05-15",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=245",
@@ -24020,7 +24020,7 @@
    "song_count": 7,
    "prevDate": "2019-05-13",
    "nextDate": "2019-05-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=246",
@@ -24146,7 +24146,7 @@
    "song_count": 16,
    "prevDate": "2019-05-15",
    "nextDate": "2019-05-22",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=247",
@@ -24222,7 +24222,7 @@
    "song_count": 6,
    "prevDate": "2019-05-20",
    "nextDate": "2019-05-24",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=248",
@@ -24303,7 +24303,7 @@
    "song_count": 3,
    "prevDate": "2019-05-22",
    "nextDate": "2019-06-06",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=250",
@@ -24474,7 +24474,7 @@
    "song_count": 19,
    "prevDate": "2019-06-06",
    "nextDate": "2019-06-10",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=252",
@@ -24615,7 +24615,7 @@
    "song_count": 19,
    "prevDate": "2019-06-07",
    "nextDate": "2019-06-12",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=253",
@@ -24696,7 +24696,7 @@
    "song_count": 7,
    "prevDate": "2019-06-10",
    "nextDate": "2019-06-17",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=254",
@@ -24797,7 +24797,7 @@
    "song_count": 11,
    "prevDate": "2019-06-12",
    "nextDate": "2019-06-19",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=255",
@@ -24908,7 +24908,7 @@
    "song_count": 13,
    "prevDate": "2019-06-17",
    "nextDate": "2019-06-21",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=256",
@@ -24964,7 +24964,7 @@
    "song_count": 2,
    "prevDate": "2019-06-19",
    "nextDate": "2019-06-24",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=257",
@@ -25075,7 +25075,7 @@
    "song_count": 13,
    "prevDate": "2019-06-21",
    "nextDate": "2019-06-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=258",
@@ -25191,7 +25191,7 @@
    "song_count": 14,
    "prevDate": "2019-06-24",
    "nextDate": "2019-06-28",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=259",
@@ -25297,7 +25297,7 @@
    "song_count": 12,
    "prevDate": "2019-06-26",
    "nextDate": "2019-07-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=260",
@@ -26561,7 +26561,7 @@
    "song_count": 18,
    "prevDate": "2019-07-26",
    "nextDate": "2019-07-31",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "https://v.douyu.com/show/DrwnvzA6ZPOWPNaX",
     "url": "https://v.douyu.com/show/DrwnvzA6ZPOWPNaX",
@@ -27389,7 +27389,7 @@
    "song_count": 0,
    "prevDate": "2019-09-03",
    "nextDate": "2019-09-09",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1u4411C7yf",
     "url": "https://www.bilibili.com/video/BV1u4411C7yf",
@@ -29002,7 +29002,7 @@
    "song_count": 18,
    "prevDate": "2019-10-25",
    "nextDate": "2019-10-30",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1UE411b71N",
     "url": "https://www.bilibili.com/video/BV1UE411b71N",
@@ -29897,7 +29897,7 @@
    "song_count": 1,
    "prevDate": "2019-12-02",
    "nextDate": "2019-12-04",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=309",
@@ -35406,7 +35406,7 @@
    "song_count": 3,
    "prevDate": "2020-05-25",
    "nextDate": "2020-05-29",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1bg4y1i7oB",
     "url": "https://www.bilibili.com/video/BV1bg4y1i7oB",
@@ -35460,7 +35460,7 @@
    "song_count": 3,
    "prevDate": "2020-05-27",
    "nextDate": "2020-06-01",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1qi4y1s7Co",
     "url": "https://www.bilibili.com/video/BV1qi4y1s7Co",
@@ -44153,7 +44153,7 @@
    ],
    "song_count": 4,
    "prevDate": "2021-08-06",
-   "nextDate": null,
+   "nextDate": "2021-10-03",
    "has_link": true,
    "bili_status": "none"
   },
@@ -44173,7 +44173,7 @@
    "info_link": "",
    "songs": [],
    "song_count": 0,
-   "prevDate": null,
+   "prevDate": "2021-08-23",
    "nextDate": "2021-10-05",
    "has_link": true,
    "bili_status": "none"
@@ -56059,7 +56059,7 @@
    "song_count": 7,
    "prevDate": "2023-05-24",
    "nextDate": "2023-05-26",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1yg4y1c71Q",
     "url": "https://www.bilibili.com/video/BV1yg4y1c71Q",
@@ -56324,7 +56324,7 @@
    "song_count": 0,
    "prevDate": "2023-06-09",
    "nextDate": "2023-06-15",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1Ez4y1i7R2",
     "url": "https://www.bilibili.com/video/BV1Ez4y1i7R2",
@@ -63471,7 +63471,7 @@
    "song_count": 1,
    "prevDate": "2024-06-18",
    "nextDate": "2024-06-20",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1wx4y1t79g",
     "url": "https://www.bilibili.com/video/BV1wx4y1t79g",
@@ -65736,7 +65736,7 @@
    "song_count": 8,
    "prevDate": "2025-08-30",
    "nextDate": "2025-10-09",
-   "has_link": false,
+   "has_link": true,
    "bili_match": {
     "bvid": "BV1D7n5zfEiL",
     "url": "https://www.bilibili.com/video/BV1D7n5zfEiL",
@@ -66948,9 +66948,139 @@
    "songs": [],
    "song_count": 0,
    "prevDate": "2026-10-07",
-   "nextDate": null,
+   "nextDate": "2026-11-14",
    "has_link": true,
    "bili_status": "none"
+  },
+  {
+   "date": "2026-11-14",
+   "weekday": "周六",
+   "title": "什么 这就年底了",
+   "start": "2026-11-14 20:58:00",
+   "end": "2026-11-14 23:22:00",
+   "duration_min": 144,
+   "brief": "",
+   "content": "2026年11月14日 星期六\n期号：2026-18-A585期\nTitle：什么 这就年底了\n\n本期直播投稿线下计划预报：\n绝区零live确认参演，三天都在\n戒断要拍mv，预计明年年初发\n冲动是小天使预计明年一月发\n\n-0.03；<!-- 开播 -->\n晚上好 你们看我电脑这条字是清晰的还是有一条一条格子的\n没有？害！那就是我的电脑坏啦！\n这老电脑，我感觉应该是硬件出问题了，不是软件出问题了\n一般电脑用几年要换啊，我这个好像用五年了\n换个显示器？我这个是一体机，要换就是整个一起换了，我电脑开机超过十个小时就会修复\n<!-- 五颜六色五花八门的显示器界面 -->\n我感觉不是显卡坏了，好像是屏幕坏了，看来是硬件问题\n但也不是不能用，我电脑上面2/3是这样的，底下1/3是好的\n图片不影响，反正在我眼神看来都是一样\n每次都要预热十个小时，我声音又变小了？\n我直播间声音一直都很小的，那我把声音调大一点？这样呢？是不是大一点了\nfes票你们都抢到了吗？根本抢不到，我也尝试了一下真的好难抢\n0.02；憨憨去fes吗？诶，你等下我看下fes的页面\n你把我问蒙了\n我看看，我不知道怎么回答你，我看下那个页面，写着有我呢！哦我看弹幕问我说我去吗？我以为不能公开\n我最近刷短视频被那个洗脑了，真的要烦死了\n漫展的部分我不在，live的部分我三天都在的\n长记性了，先确认下官宣信息再说\n又要开始学舞蹈了，我想偷会懒，唱跳真的特别难\n还是唱橘福福嘛，想搞点差异化嘛，我自己看下安排哪里跳\n去年绝区零fes办的时候花葱还没定下来，但是去年的测试服是为了绝区零fes搞的测试服\n你们不知道我真的当时紧张得要吐了\n花葱已经是三个月前的事情了，花葱之后的时间就像水一样地溜走了\n我感觉我的时间停在那里了，我感觉这个游戏的主线好像已经推完了，其他的线没什么进展一样\n一直有人问戒断什么时候发，戒断我想拍个mv，没尝试过的都尝试一下吧\n没目标是这样的？有啊其实我是有目标的，对就没尝试过mv嘛，今年拍是能拍完的，但是发应该是\n冲动是小天使可能是明年一月份发\n目标是全国巡演？你当是这是什么少女乐队嘛？\n我fes结束就去拍戒断mv了\n三专？我不打算搞三专了，我以后做视频就打算投稿发了，我不喜欢搞cd。\n好麻烦哟～～\n大家是想要三专是想要周边还是新歌？电子专不就是发新歌？！\n想要听歌？象征？这么有仪式感的嘛？\n我觉得应该不会搞三专了，应该是不会搞三专了。\n你可以自己刻嘛，诶～趁这个机会难得把那个你觉得难听的歌打上面\n我猜大部分是广告歌？蓝蓝路不可以，蓝蓝路你必须得听\n<!-- 怎么什么答案都有 -->\n网线的现场相当好。\n我以为大家都是说的都是冷门歌，我非常能理解，我有非常喜欢的歌手也是，我也会觉得这什么鸟选曲\n0.12；你们别发错了，别发成自己想听的，我说的是不好听的\n<!-- 认真的？！ -->\n你们要认真地说啊，别串啊！！！\n网易云最近更新了好几首，你们的弹幕会影响我的选曲的\n哦就不喜欢那种抖音上大热的那种是吧。\n我最近发的几个翻唱night dancer数据是最好的\n我觉得我最近那个热气球唱得很满意\n整的好像我在带憨色节奏一样，我真的是在调查大家听歌取向\n反正喜欢的人自然去听\n说起毛吧，等一下哦，我昨天经过路边的时候在路边看到了毛吧\n找一下哈\n0.16；自助脱毛吧～～我没想到这个品类如此新颖\n<!-- 这么个毛吧？！ -->\n就很神奇，没有进去看看，我当时有事匆忙路过，在机场有卖花的自动贩售机，创业的年轻人是不是越来越多了\n就搞些稀奇古怪的需求<!-- 万一呢？！ -->\n如果你有想送的预谋不应该是从市区带过来的嘛？\n脱毛吧听起来像是毛吧账号注销了\n我没说需求不存在，但是这种需求能被商家发现就很天才\n路边毛吧哈哈哈哈毛吧变成路边一间了\n我一般发翻唱都是发网易云的\n毛吧不是路边，毛吧就在路边！！！\n来都来了逛逛毛吧吧，我下次毛吧探店\n诶你们不是用网易云用得比较多嘛？你看我很多伴奏都是下载到电脑里，我现在在网易云免费领了个黑胶vip\n网易云的评论比较有意思，哇好多诗人啊，各行各业带着自己的感悟解析这首歌\n<!-- 举例分析 -->\nqq音乐就少了这种氛围，喜欢看网易云的生活诗人，一个灵感积蓄，虽然我写词写得少，我需要观看人类不同视角的感受\n0.22；憨色的词不能说写得很好吧，我更擅长翻填，或者是做润色，日语很啰嗦嘛，但是写中文就会只剩下一句，就是拓展延伸\n空白写我还是写得挺头疼的\n在出发之前写得很便秘，戒断写得很便秘，网线写得很便秘\n你放屁～～～我觉得那个应该拉长一点\n二专上架？可能要上会员购去了\n诶？我现在多少粉丝了？诶我已经515.5万了？什么时候发生的事情？！\n有个五百万粉感谢视频，还是有的\n正在锐意蓄谋中，新建文件夹都没有\n前两天就515了？什么时候感谢？可能到明年一月份就发了\n因为我每天都在练习，训练自己的手脚，没有出差的日子在练剑练舞\n我练舞完全是为了提高体能，光是拉伸完我就已经寄了，四月份还是五月份之前一个礼拜上两节课？\n我要去报更密集的课，我跟销售说要加课，销售都震惊了，我当时就醒了不能暴露啊\n<!-- 震惊！某五百万粉丝主播提升体能竟然是为了......-->\n诶你们不觉得这一听就是屁话嘛？我都怕我上课的机构楼下多几个肠粉摊子\n你这么拼感觉不像，对啊双重否定表示肯定\n0.30；说起扳手腕，我去看录播，弹幕看完的时候发现还是有明白的人的，我是在放水的，我那个角度是根本不可能发力的\n我那个姿势竟然是和她僵持！！！这不合理！！！\n我觉得应该是一下能秒的那种\n不是压腕的问题，如果你离身体特别远就不能发力\n翻腕影响其实会在差距特别大的时候影响很大，但是两个人菜鸡互啄影响不是很大的\n我习惯鸭子坐发力，但是一般是盘腿发力好一点\n我没有参加过正规比赛，没有办法啊，我手腕是短的\n比我高的我一定是会被压腕的\n0.33；为什么中古店的pv跟歌词是两个故事？来说说你的看法\n小臂长度和脚长差不多？我小臂比脚长好多\n可能有人是有人不是\n小腿那更不可能啊，怎么会有人小腿那么短啊\n我核心很弱的\n不拿大家当外人，这个还好吧～～～\n增肌试试？我没有增肌的需求～\n诶你们那个公交车卡都是怎么用的，还要往里充钱还要拿实体卡不会觉得麻烦嘛？\n有折扣嘛？<!-- 部分城市有的 -->\n丢在家里没拆封，你的人生到底是有多少东西是拿来收藏的？\n这是周边，这个卡面印刷也不是很能，emmmm我不懂\n说起来花葱的巴士我自己都没看到过<!-- 花葱那几天巴士刚好坏了 -->\n比支付宝快，快这一点倒是确实\n这三张其实我最喜欢花葱主图，戒断那张我感觉不太适合印在公交卡上\n我也拆开用用好了\n比较好看花葱那张不拆了，我拆破屏那张用，我觉得背面比较好看\n这应该是全国通用的哈<!-- 并不是全部城市支持交通联合：具体支持城市[](https://baike.baidu.com/item/交通联合/22155524) -->\n我们上次直播唱到哪了我有点不记得了\n0.41；《红莲华》\n0.46；这首歌用来开个嗓子\n腰好酸，我今天是虚弱状态\n憨的肺活量有多少？我高中测的时候是一千一\n是因为debuff吧，说起来抖音的评论，很多路人问，为什么大家都在嘲讽啊，诶那些人发的那些评论，很像那种小学男生吸引那个人的注意的方式，但是路人看起来就是霸凌\n我觉得被电的这个梗真的太恶心了，炼铜的梗一点都不要玩好嘛？\n不能让大家失去对肮脏不合理的警觉性好嘛！！！！！这种太恶心啦！\n0.49；《勇者》\n0.55；不应该没有复习就直接唱的\n这个上次有唱嘛？\n这几个熟啊\n0.56；《离去之原》\n今天不适合唱歌，但是姨妈完了没时间了\n就这么唱吧，嗓子开了就好了\n1.02；《apple.com》\n1.07；这个应该能开嗓了\n刚才那首直播没唱过嘛？\n1.08；《addiction》\n1.12；哎呀我的嘴皮子好笨～～～\n对，萌混过关了\n群青啊，又是一首不熟的歌\n1.13；《群青》\n1.18；这个歌简单\n1.21；《ポケットにファンタジー（口袋里的幻想）》\n好长的啦啦啦，我还在找千花的伴奏\n天国地狱国这个直播唱过嘛？\n1.25；《天天天国地狱国》\n还行前面都跟上了\n这首歌要调动很久远的记忆了\n1.30；《cat`s dance》\n1.36；不乱不破为什么会出现在这里？！\n这个歌有力气\n《不乱不破》\n1.41；孤独的小虾前面好像有人提过不喜欢，但是我很喜欢这首歌诶\n《孤独的小虾》\n1.46；《拼凑的断音》\n对啊我很喜欢删稿子，为啥呢？\n1.50；《被害妄想手机女子》\n1.53；这个歌有点难太快了\n乙女解剖可以挑战一下\n1.54；《乙女解剖》\n1.58；好狠好狠呐姨妈的日子唱得这么高\n我指的是点歌的毛怪狠 列表轮到这之前就有人刷这首歌了\n1.59；《ninelie》\n2.03；天呐，憨色不语只是一味地唱列表\n为什么老是直播时候碰上大姨妈，上个月播的时候没有大姨妈\n都到这了烟嗓猫耳开关来一个\n2.04；《猫耳开关》\n2：10：53\n花葱的时候没有姨妈真是太好了 看我这烟嗓 如果花葱的时候来姨妈简直不敢想对不对 好像确实嗓子哑了不影响夹 可见我的夹子完全是假声\n可我觉得现在声音学小男孩更像 是不是 就唱小男孩很像 说起小男孩 小孩哥在花葱我把他鸽了之后 他就没理我了 我是不是把他给伤了 唉 \n晚安歌唱热气球吧 热气球我居然没有和声伴奏 \n就说之前被盗号了 可以 可以这么说 我的手机被偷了 终于找回来了 唉还是不要骗小孩了 我总不能说我是个大网红 之前开演唱会去了 不能说吧 但还是不要骗小孩了 唉咋办呢 善意的谎言也是谎言 我觉得现在谎言已经足够多了 但是 唉去看演唱会了 看演唱会了不会不能回吧 \n给他下一场演唱会门票 你这算盘简直就是噼啪响 帮我把下一场演唱会都安排好了是吧 \n从你读几年级开始 这谎言太多了ww\n2：15：32 《热气球》\n烟嗓热气球\n\n2:19:31 晚安~等我出完差回来看看再找一天播播吧，十二月上旬再找一天\n2:19:49 绝区零fes见！太好了嘿，太好了，在fes来之前吧姨妈给来完了\n啥时候播空轨？我跟你讲，我自己都还没打完~\n最近出差特别多\n2:20:20 没抢到票，但是你相信咱们的站哥，咱们的站哥一定会整很多直拍的，站哥应该会去吧，站哥站姐们\n开玩笑，不是站哥站姐，就是肯定会有毛怪拍的\n2:20:55 觉得中古店爱情pv和歌词音画不同步所以觉得是两个故事？不是呀就是同一个故事呀，没有音画不同步\n万一站哥站姐也没票呢？有道理，这是个问题\n2:21:30  呵我看弹幕说“我要动用米哈游内部关系了”，你的米哈游内部关系不会是你要找你的女武神帮你抢票吧。那我也跟琪亚娜芽衣很熟啊，我当了她们好多年舰长嘞。她们在我的指挥下打了好多年仗\n2:22:06 晚安啦~感谢大家收看，感谢大家收听，感谢大家的荧光棒，感谢大家今天晚上的陪伴~拜拜~\n还唱戒断，我这破嗓子就不唱了吧。我感觉到顶了，姨妈期还是少唱，你问问豆包嘛，姨妈期唱过了其实可能造成声带永久性损伤的。\n说是这么说，但是我没有办法，好像近半年好几次直播都在刚好姨妈，就这么巧\n2:23:00 晚安，拜拜~ \n戒烟，戒了烟我不习惯~没有你我怎么办~三年零一个礼拜~\n拜拜，拜拜\n\n记录负责：我可能是个假的极客\n校对：爱猛龙的虚午躬身自省",
+   "has_transcript": true,
+   "transcript_chars": 4659,
+   "link_pure": "",
+   "link_barrage": "",
+   "info_link": "",
+   "songs": [
+    {
+     "time": "21:41:00",
+     "name": "红莲华",
+     "author": "LiSA"
+    },
+    {
+     "time": "21:52:00",
+     "name": "勇者",
+     "author": "YOASOBI"
+    },
+    {
+     "time": "21:57:00",
+     "name": "サリシノハラ（离去之原）",
+     "author": "Rib"
+    },
+    {
+     "time": "22:03:00",
+     "name": "Apple.com",
+     "author": "初音ミク"
+    },
+    {
+     "time": "22:09:00",
+     "name": "[A]ddiction",
+     "author": "ギガP&EVO+"
+    },
+    {
+     "time": "22:13:00",
+     "name": "群青",
+     "author": "YOASOBI"
+    },
+    {
+     "time": "22:21:00",
+     "name": "ポケットにファンタジー（口袋里的幻想）",
+     "author": "小林幸子,井端珠里"
+    },
+    {
+     "time": "22:26:00",
+     "name": "天天天国地狱国",
+     "author": "hanser,米汀Nagisa"
+    },
+    {
+     "time": "22:32:00",
+     "name": "cat's dance",
+     "author": "初音未来,触手猴"
+    },
+    {
+     "time": "22:38:00",
+     "name": "不乱不破",
+     "author": "Reol"
+    },
+    {
+     "time": "22:41:00",
+     "name": "孤独的小虾",
+     "author": "初音未来,ンチャP"
+    },
+    {
+     "time": "22:46:00",
+     "name": "さよならスーヴェニア（告别的记忆）",
+     "author": "初音ミク"
+    },
+    {
+     "time": "22:50:00",
+     "name": "被害妄想手机女子（笑）",
+     "author": "初音ミク"
+    },
+    {
+     "time": "22:54:00",
+     "name": "乙女解剖",
+     "author": "初音未来,DECO*27"
+    },
+    {
+     "time": "22:59:00",
+     "name": "NINELIE",
+     "author": "Amier,chelly"
+    },
+    {
+     "time": "23:04:00",
+     "name": "ねこみみスイッチ（猫耳开关）",
+     "author": "初音未来,daniwell"
+    },
+    {
+     "time": "23:13:00",
+     "name": "热气球",
+     "author": "黄淑慧"
+    }
+   ],
+   "song_count": 17,
+   "prevDate": "2026-10-26",
+   "nextDate": "",
+   "has_link": true,
+   "bili_status": "matched",
+   "bili_match": {
+    "bvid": "BV1pgsV6gE4u",
+    "url": "https://www.bilibili.com/video/BV1pgsV6gE4u",
+    "title": "【直播回放】什么 这就年底了 2026年11月14日20点场",
+    "author": "hanser",
+    "mid": 11073,
+    "pubdate": 1794672284,
+    "duration": 8621,
+    "score": 142,
+    "reasons": [
+     "title-date-exact",
+     "pub_delta_1d",
+     "up:hanser (official)",
+     "kw:直播回放",
+     "title_hint",
+     "dur_plausible",
+     "catalog:series"
+    ],
+    "source": "catalogue",
+    "confidence": "high"
+   },
+   "bili_conf": "high",
+   "bili_url": "https://www.bilibili.com/video/BV1pgsV6gE4u"
   }
  ]
 }
