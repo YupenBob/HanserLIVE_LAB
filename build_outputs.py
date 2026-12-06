@@ -270,7 +270,10 @@ def render_stream(r, tr_prefix="transcripts/"):
             meta.append("**录播**：[%s · %s置信度](%s) — %s（%s）" % (
                 src_name, conf, link, t, bm.get("author") or ""))
     else:
-        meta.append("**录播**：未找到（站点未登记，B站检索无可靠匹配）")
+        if r.get("stream_status") == "no_stream":
+            meta.append("**录播**：当天未开播（站点占位行，非缺回放）")
+        else:
+            meta.append("**录播**：未找到（站点未登记，B站检索无可靠匹配）")
     lines.extend("- " + m for m in meta)
 
     if r["songs"]:

@@ -302,10 +302,16 @@
    "bili_status": "none",
    "replay_clips": [
     {
-     "url": "https://www.bilibili.com/video/BV1ix411H7Et",
-     "title": "【170801 YUKIri直播录制】唱歌聊天+绝地求生大逃杀",
-     "duration_sec": 13737,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
+     "url": "https://music.163.com/program?id=2488309603",
+     "title": "Donut Hole 17-8.1",
+     "duration_sec": 242,
+     "type": "audio_clip"
+    },
+    {
+     "url": "https://music.163.com/program?id=2488278443",
+     "title": "3年目の浮気 17-8.1",
+     "duration_sec": 210,
+     "type": "audio_clip"
     }
    ]
   },
@@ -595,7 +601,15 @@
    },
    "bili_conf": "none",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "replay_clips": [
+    {
+     "url": "https://music.163.com/program?id=2488307592",
+     "title": "HIBIKASE 17-8.8",
+     "duration_sec": 226,
+     "type": "audio_clip"
+    }
+   ]
   },
   {
    "date": "2017-08-10",
@@ -1485,10 +1499,10 @@
    "bili_status": "none",
    "replay_clips": [
     {
-     "url": "https://www.bilibili.com/video/BV1RS4y1H798?p=3",
-     "title": "【hanser】コネクト 18P合集 P3「2017.8.30」(4:29)",
-     "duration_sec": 269,
-     "note": "P 标题 2017.8.30；コネクト 为当日歌单第 5 位。"
+     "url": "https://music.163.com/program?id=2488325598",
+     "title": "欧尼酱~一本满足（混剪，素材含 17-8.30）",
+     "duration_sec": 306,
+     "type": "audio_mashup"
     }
    ]
   },
@@ -2909,10 +2923,10 @@
    "bili_status": "none",
    "replay_clips": [
     {
-     "url": "https://www.bilibili.com/video/BV1fx411379d",
-     "title": "【171007 YUKIri直播录制】绝地求生大逃杀",
-     "duration_sec": 8496,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
+     "url": "https://music.163.com/program?id=2488289424",
+     "title": "病名为爱 17-10.7",
+     "duration_sec": 229,
+     "type": "audio_clip"
     }
    ]
   },
@@ -45281,7 +45295,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2021-11-16",
@@ -49315,7 +49330,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2022-04-25",
@@ -53156,7 +53172,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2022-12-31",
@@ -61774,7 +61791,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2024-03-20",
@@ -62953,7 +62971,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2024-05-22",
@@ -63335,7 +63354,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2024-06-11",
@@ -64520,7 +64540,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2024-08-23",
@@ -66798,7 +66819,8 @@
    },
    "bili_conf": "rejected",
    "bili_url": "",
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2026-09-21",

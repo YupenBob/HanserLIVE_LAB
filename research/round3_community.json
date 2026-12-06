@@ -1,0 +1,476 @@
+{
+ "round": 3,
+ "agent": "community",
+ "results": {
+  "2017-07-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "東方延續 1555 小时合集 BV1Gb4y1k7MX 经 pagelist 核验共 589P，最早一场为【2017.10.24】（P3），本日不在其中；毛怪俱乐部帖 341877 也只把 2017 年档指向该合集与 Rayzggz。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-08-01": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云电台「hanser直播曲目精选」存有本日 2 首单曲录音（见 alternatives，可播、audio-only）；整场仍无。网盘/社区/BT 均无。 社区/网盘/BT/TG 侧仍为负：豆瓣「hanser 录播」0、B站专栏无早期整场、盘搜搜「hanser 录播」仅教辅与翻唱 wav、盘搜「hanser」0、小白盘仅翻唱、nyaa/sukebei 0、TG 无公开频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://music.163.com/program?id=2488309603",
+     "platform": "网易云音乐",
+     "type": "audio_clip",
+     "note": "当日直播单曲录音 Donut Hole（4:02）。网易云电台「hanser直播曲目精选」，外链 mp3 实测 302→200/audio/mpeg 3.87MB 可播；仅单曲片段，非整场。"
+    },
+    {
+     "url": "https://music.163.com/program?id=2488278443",
+     "platform": "网易云音乐",
+     "type": "audio_clip",
+     "note": "当日直播单曲录音 3年目の浮気（3:30），同电台；仅片段，非整场。"
+    }
+   ]
+  },
+  "2017-08-08": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云存本日单曲 HIBIKASE 17-8.8（见 alternatives）；整场仍无。同日 B 站旧结论为无专属存档，本轮社区/网盘未出现新链接。 社区/网盘/BT/TG 侧仍为负：豆瓣「hanser 录播」0、B站专栏无早期整场、盘搜搜「hanser 录播」仅教辅与翻唱 wav、盘搜「hanser」0、小白盘仅翻唱、nyaa/sukebei 0、TG 无公开频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://music.163.com/program?id=2488307592",
+     "platform": "网易云音乐",
+     "type": "audio_clip",
+     "note": "当日直播单曲录音 HIBIKASE（3:46），标题即「HIBIKASE 17-8.8」；仅片段，非整场。"
+    }
+   ]
+  },
+  "2017-08-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云仅有混剪 2488325598 的素材来源列表含 17-8.30（见 alternatives），非独立录音；整场无。 社区/网盘/BT/TG 侧仍为负：豆瓣「hanser 录播」0、B站专栏无早期整场、盘搜搜「hanser 录播」仅教辅与翻唱 wav、盘搜「hanser」0、小白盘仅翻唱、nyaa/sukebei 0、TG 无公开频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://music.163.com/program?id=2488325598",
+     "platform": "网易云音乐",
+     "type": "audio_mashup",
+     "note": "混剪「欧尼酱~一本满足，血赚升天！」(5:06)，简介「素材来源」列出 17-8.30 / 17-9.12 / 17-11.13 等 10 个直播日期，含本日素材；是混剪片段，不是本日独立录音/整场。"
+    }
+   ]
+  },
+  "2017-09-02": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云裸标「9.2」的节目上传于 2020-08-15/2020-10-01，判定为 2020-09-02 场，不能算本日；无 17-9.2 标签。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-09-04": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "关键否定：网易云裸标「9.4」共 7 条（吉祥三宝/不值得/崩坏世界的歌姬/ヤキモチ 等）全部上传于 2020-09-08，属 2020-09-04 场，与 2017-09-04 无关。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-09-15": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无任何「9.15/17-9.15」标签节目；社区与网盘亦无该日条目。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-09-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "关键否定：网易云裸标「9.18」6 条（王妃/香水百合/梦里花/看我72变 等）上传于 2020-10-01，属 2020-09-18 场；无 17-9.18。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-09-20": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 19-9.20（2019 场，大江户Julia-Night），无 17-9.20；站点曾称「今天录播放出来」，但斗鱼原生已失效（round2）。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-10-03": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 18-10.3（原谅/晚安钉宫三连）与 17-10.30 群，无 17-10.3；本日不在 589P 合集（起 10.24）内。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-10-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无日期标签命中；网易云/社区/网盘/BT 0。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2017-10-07": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云存本日单曲 病名为爱 17-10.7（见 alternatives，可播）；整场仍无。 社区/网盘/BT/TG 侧仍为负：豆瓣「hanser 录播」0、B站专栏无早期整场、盘搜搜「hanser 录播」仅教辅与翻唱 wav、盘搜「hanser」0、小白盘仅翻唱、nyaa/sukebei 0、TG 无公开频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": [
+    {
+     "url": "https://music.163.com/program?id=2488289424",
+     "platform": "网易云音乐",
+     "type": "audio_clip",
+     "note": "当日直播单曲录音 病名为爱（3:49），标题即「病名为爱 17-10.7」；仅片段，非整场。"
+    }
+   ]
+  },
+  "2018-03-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "毛怪俱乐部官方置顶（space/10234）称 2018.03.02 之后整场由 B站 space/7521963（aisaka）存档，但该日在 B站/网易云/网盘均无；社区帖只指路不回链。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2018-04-23": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "B 站侧 round1 已证当日「录播不能通过」（版权）；本轮网易云无 18-4.23，网盘/社区/BT 0。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2018-04-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 21-4.23；无 18-4.30。社区 0。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2018-06-16": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云「小幸运 18-6.16」(2488246678) 经 program detail 核验属「泠鸢yousa直播歌曲精选」电台，是 yousa 的场，不是 hanser，已排除。网易云 hanser 侧无 18-6.16 标签；网盘/社区/BT 0（round1 记该日连他人同场录像都无）。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-03-21": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云无 19-3.21；B站/网盘/社区 0。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-03-24": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云无 19-3.24；0。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-04-08": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "关键否定：网易云裸标「4.8」8 条（一直很安静/我们的爱/偏爱/六月的雨 等）上传于 2020-08-15，属 2020-04-08 场，与 2019-04-08 无关。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-04-16": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 18-4.16（silky heart）与 21-4.16，无 19-4.16。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-04-17": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无日期标签；0。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-04-18": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "无日期标签；0（round1 记该日连他人同场录像都无）。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-05-11": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 19-5.20（着迷），无 19-5.11；0。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-06-06": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云裸标「6.6」实为 18-6.6（我要做你女朋友/同桌的你，上传 2021-03-29），非 2019。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-07-01": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云裸标「7.1」仅 1 条 雪の華，上传 2020-08-17，判为 2020-07-01 场；无 19-7.1。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2019-09-30": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "关键否定：网易云裸标「9.30」3 条（月亮代表我的心/别找我麻烦/荷塘月色）上传于 2020-10-01，属 2020-09-30 场，非 2019。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2021-11-12": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "站点为空占位行（前一场口播下周出差）；网易云无 21-11.12（只有 18-11.12 プラチナ）。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2022-04-23": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 21-4.23（傻瓜），无 22；站点该日无 info（没播）。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2022-10-05": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云无该日；GitHub 逐字稿已在 round2 记录（zhukongqwq/hanser-live-text），本轮未新增音视频。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2022-12-28": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云无；站点空占位（没播）。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2024-03-19": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 21-3.19（好自唯之/生日祝福歌），无 24；站点没播。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2024-05-20": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 19-5.20 与裸标 5.20（2020 场），无 24-5.20；站点没播。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2024-06-10": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云只有 19-6.10（海尔兄弟/白龙马/少年英雄小哪吒 等 8 条），无 24-6.10；站点没播。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2024-08-22": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云无 24-8.22；站点没播。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  },
+  "2026-08-28": {
+   "found": false,
+   "url": "",
+   "platform": "",
+   "title": "",
+   "uploader": "",
+   "duration_sec": 0,
+   "evidence": "网易云最新片段到 2026-09-21，无 08-28；站点没播。 本轮中文社区/音频/网盘/BT/TG 五类渠道复核：豆瓣小组「hanser 录播」0 条、B站专栏 31-50 页无早期整场、CSDN 全站 56 条无关、博客园 0 篇、搜狐 totalHits=0、贴吧/知乎 403、小红书登录墙、NGA 需注册、S1 连不上、网易云 1819 个 hanser 相关电台节目（均为单曲片段）无该日、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud 无、盘搜搜/盘搜/小白盘 0、nyaa/sukebei 0、TG 候选频道 /s/ 预览全部 302 无频道。",
+   "confidence": "none",
+   "playable": null,
+   "alternatives": []
+  }
+ },
+ "notes": [
+  "【口径】本文件 found=true 仅指「找到可播放的该日整场录像或整场音频存档」；单曲/混剪片段一律放 alternatives（type=audio_clip / audio_mashup），不置 found。35 个目标日期均未找到整场。",
+  "【社区·豆瓣】小组讨论搜索 https://www.douban.com/group/search?cat=1013&q=hanser%20%E5%BD%95%E6%92%AD 返回「没有找到与“hanser 录播”相关的内容」；q=憨色 录播（30KB 页面）仅命中其他圈层的「色/录播」字样（糖点史记、憨色业务能力、憨龙染色、德云色看创三录播等），无 hanser 存档；q=hanser 得到 20+ 条 2018-2026 讨论，内容为演唱会/CP/瓜，无一条给下载。豆瓣全网搜索需登录，未取到条目/播客结果。",
+  "【社区·知乎/贴吧/NGA/S1/A岛】知乎 www.zhihu.com/search 403（与 round2 一致），API 加 x-requested-with 只返 {\"HitLabels\":null} 空壳；贴吧 f?kw=hanser 与 /f/search/res 均 403「百度安全验证」；NGA thread.php?key=hanser&__output=11 返回 JSON error 2048「注册用户/威望大于0方可用搜索」；S1 bbs.saraba1st.com 两次均 curl 000（连接失败）；A岛已迁至 X岛 https://www.nmbxd1.com（页面 200），搜索表单需 __hash__ 且结果区由 JS 渲染（仅「正在载入…」模板），未取到结果串。",
+  "【社区·小红书/简书/CSDN/博客园/搜狐/网易号】小红书 search_result 302→登录页，r.jina.ai 读取为「登录后查看搜索结果」，未登录无结果；简书 /search/do 与 /asimov/search/notes 均 404，web_search site:jianshu.com 只找到同名无关用户；CSDN q=hanser total=56（2 页）全为德国 Hanser 出版社/汉瑟光学方法/学号，q=hanser 录播 total=1（LiveAutoRecord 教程）；博客园 zzk 搜索「找到相关内容 0 篇」并弹人机验证；搜狐 search/meta API status=0 totalHits=0；网易号/网易站内检索只出现 2020-06-07《忘川风华录》首测直播宣传稿（dream.163.com/m/news/20200608/30120_885347.html），非录播。",
+  "【社区·B站专栏（本轮新增检索类型）】api search_type=article：q=hanser 直播合集 / hanser 录播 网盘 / hanser 早期 各 numPages=50，q=憨色 2017 numPages=31；头部结果为同人图、文字转播（cv 转播期号）、Hanser同人作整理，唯一「直播录制」专栏是 2024-01-08 场（cv29685580），无 2017-2019 早期资源。",
+  "【社区·毛怪俱乐部（ihan.club = club.hanser.fun）】/post/search 需登录（401），/post/detail/<id> 公开。相关三帖：341877「录播指路求助」（推荐 BV1Gb4y1k7MX / 東方延續 1555h、Rayzggz、aisaka）；116285「斗鱼憨憨的记录还真的无了」（Rayzggz 本人在 2023-08-02 回帖「17 18年的在我这哦」，只给 B站 space 链接）；336938「想做晚安合集dlc」（2026-08 征集整场录像，留邮箱收集）。三帖都只指回 B站，无网盘/磁力/直链。官方置顶（ihan.club/space/10234）写明「直播完整录像 2018.03.02 之前 → space.bilibili.com/10501326；2018.03.02 至今 → space.bilibili.com/7521963」。",
+  "【1555 小时合集核验】毛怪俱乐部帖提到的「1555 小时」即 東方延續 BV1Gb4y1k7MX；pagelist 实测 589P，P1/P2 为 vlog，P3=【2017.10.24】、末 P=【2021.6.23】。因此 2017-07-18～2017-10-07 的 12 个目标日期全部早于合集起点，不可能在其中。",
+  "【音频·网易云音乐（关键发现）】type=1009 电台检索 4 组关键词（hanser 直播 / 憨色 直播 / hanser 录播 / hanser 2017）得 20+ 个相关电台（hanser 主号 + YH 联动期 YUKIri 歌单）；实抓 12 个 hanser/YH 相关电台（主要 4 个：795024988「hanser直播曲目精选」671、795687466「hanser直播」390、795016133「hanser直播歌单备用」308、984417700「hanser」318；其余 8 个 3-170 条）共 2244 条节目（去重 1819 个 pid）。其中可读时长的 1408 条里 1406 条是 1-9 分钟单曲/清唱片段（中位 3.88 分钟）；仅「Hanser铃声」电台 2 条 60 分钟节目（2496398450 / 2496373825，标题「hanser」、简介「茶话会」、2022-01-03 上传）无任何日期标注，无法对应 35 个目标日期中的任何一场。→ 无目标日期的整场音频。命名规则经 2487712839「你好（三无、hanser）17-12.20」交叉验证＝直播日期。命中 4 个目标日期：2017-08-01（Donut Hole 4:02、3年目の浮気 3:30）、2017-08-08（HIBIKASE 3:46）、2017-10-07（病名为爱 3:49），以及 2017-08-30 仅出现在混剪素材来源表；前 3 日的节目页可开（<title> 带曲名/电台名），外链 https://music.163.com/song/media/outer/url?id=1838507523.mp3 实测 302→200、audio/mpeg、3,870,764 字节，可播可下。 另：泠鸢yousa 电台里的「小幸运 18-6.16」(2488246678) 属 yousa 的直播场，不是 hanser，已排除（防止 2018-06-16 误判）。",
+  "【音频·其余平台】喜马拉雅 revision/search core=all 查 hanser 直播 / 憨色 / hanser 录播：album total 35327 / 1 / 1057，前三页文档全是「直播荟萃」「憨爸英语」「陶白白星座录播」等无关项；同名 4 个专辑（20218280/32868256/21128064/41747583）getTracksList 均 0 音轨。猫耳 dramaapi/search?s=hanser 仅 3 条广播剧（花花与大魔王、搏一搏竹马变老婆、圈圈），hanser 是 CV 不是直播。荔枝 /api/search 403（空 body）。Spotify open.spotify.com/search/hanser SSR 无结果、需登录/令牌，hanser 只是音乐人页（专辑曲目），非直播录音。SoundCloud 搜索页 SSR 无结果（hydration 无搜索结果），web_search site:soundcloud.com hanser 只有德国 Hanser 出版社播客与一首 Moon Halo 翻唱。",
+  "【网盘】盘搜搜 m.pansoso.com：hanser 录播 → 第 1 页 10 条全是「34-8『录播』生态…mp4」教辅 + hanser-室内系的trackmaker(dj版).wav（无任何直播录像）；hanser 2017 → 第 1 页 10 条为同一 wav + 2017 年小说 txt；憨色 直播 → 第 1 页 10 条为 美食美色[直播].txt / 橙色直播.apk。盘搜 pansou.cc：/s/hanser-1.html「约 0 条」；/s/憨色-1.html 72 条全为「色」误命中（憨爸英语、潘通色卡）；/s/hanser 1555小时-1.html 540 条全为「小时」误命中（四小时专利课等）。小白盘：list-hanser 仅 3 条翻唱视频（Lost one 的号哭 2016-12、是萝莉控真是太好了 2016/2017），list-憨色「当前没有搜到结果」。阿里盘搜 alipansou.com 403（CF），bt4g 跳 bt4gprx 后 CF 403，城通 545c.com 仅 JS 壳。百度/阿里/夸克/115/天翼/123/蓝奏/微云均无公开搜索接口，只能依赖上述聚合站，聚合站指数为 0。",
+  "【BT/磁力】nyaa.si/?q=hanser 与 sukebei.nyaa.si/?q=hanser 均「No results found / Displaying results 0-0 out of 0」；btdig.com（hanser 与 憨色 两个查询）域名不可达 curl 000；cilisou.com 跳 /lander 停放页；btsearch.org 仅 296 字节 JS 壳。电驴/迅雷无公开索引可查。",
+  "【Telegram/X】t.me/hanser 打开是个人账号「Contact @hanser / Send Message」，非频道；对 hanser_record、hanserlive、hanser_live、hanser255、hanser_fans、hanserlive255 六个候选名请求 t.me/s/<name> 全部 302 且 body 0 字节（无公开频道预览）；tgstat.com 403（CF）；x.com/search?q=hanser 录播 返回 32KB 登录壳（正文仅「X - 包罗万象的应用」）；web_search 未见任何 t.me 资源频道或 X 资源号发布 hanser 录播。",
+  "【与 round2 的关系】round2 已穷尽 GitHub/Gitee/知乎/微信/微博/抖音系/优酷/网盘×4；本轮新增/补强：网易云电台（唯一真实新增，3 个日期的可播单曲片段）、豆瓣小组、B站专栏、毛怪俱乐部、NGA/A岛/S1/贴吧状态、喜马拉雅/猫耳/荔枝/Spotify/SoundCloud、盘搜/小白盘/阿里盘搜、nyaa/sukebei/btdig、Telegram/X。结论不变：35 场无整场可播；2017-08-01、2017-08-08、2017-10-07 存在当日单曲音频片段。",
+  "【复核方式】所有 curl 响应体与解析脚本留在 research/r3/（probe.sh、ne_dump*.py、body_*.html、ne_programs*.json、pagelist.json），可逐条重跑。"
+ ]
+}
