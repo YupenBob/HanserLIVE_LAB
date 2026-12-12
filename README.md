@@ -64,6 +64,9 @@ build_outputs.py                 由 archive.json 生成全部交付物
 
 ## 更新机制
 
+- **实时探子**：常驻进程每 15s 查站点、每 90s 查 B 站，新场次一出现立刻更新（日志 `logs/scout.log`）
+- **每日兜底**：cron 每天 04:17 UTC 全量增量更新
+
 每天自动更新（系统 cron；服务器时钟为 UTC，04:17 UTC = 北京时间 12:17）：
 
 ```bash
