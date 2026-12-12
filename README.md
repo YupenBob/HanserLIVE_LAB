@@ -64,7 +64,7 @@ build_outputs.py                 由 archive.json 生成全部交付物
 
 ## 更新机制
 
-每月 1 日凌晨自动更新（系统 cron）：
+每月 1 日自动更新（系统 cron；服务器时钟为 UTC，即北京时间 12:17）：
 
 ```bash
 17 4 1 * * cd /home/ubuntu/HanserLIVE_SUPERLIB && flock -n /tmp/hanser_monthly.lock \
