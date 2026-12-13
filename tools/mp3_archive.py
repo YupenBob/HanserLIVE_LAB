@@ -178,17 +178,31 @@ def build_job(job: dict, workdir: Path, server: str = "") -> Path:
         for p in parts:
             v = m.bili_view(p["bvid"], p.get("page") or 1)
             pl = m.bili_playurl(p["bvid"], v["cid"])
-            a = m.pick_audio(pl)
-            src = workdir / f"{p['bvid']}_{v['page']}.m4s"
-            m.download(a["baseUrl"], src, alts=[u for u in (a.get("backupUrl") or []) if isinstance(u, str)])
-            sources.append(src)
+            try:
+                a = m.pick_audio(pl)
+                src = workdir / f"{p['bvid']}_{v['page']}.m4s"
+                m.download(a["baseUrl"], src,
+                           alts=[u for u in (a.get("backupUrl") or []) if isinstance(u, str)])
+                sources.append(src)
+            except RuntimeError:
+                # 2017-era videos only expose durl (muxed flv/mp4)
+                durl = pl.get("durl") or []
+                if not durl:
+                    raise
+                for i, seg in enumerate(durl):
+                    src = workdir / f"{p['bvid']}_{v['page']}_{i}.flv"
+                    m.download(seg["url"], src)
+                    sources.append(src)
     if sources:
         m.encode_mp3(sources, out, bitrate=BITRATE)
         for s in sources:
             Path(s).unlink(missing_ok=True)
-    if out.stat().st_size > MAX_BYTES:
-        m.encode_mp3([out], out.with_suffix(".64.mp3"), bitrate=64)
-        out.with_suffix(".64.mp3").replace(out)
+    for br in (64, 48, 32):
+        if out.stat().st_size <= MAX_BYTES:
+            break
+        tmp = out.with_suffix(f".{br}.mp3")
+        m.encode_mp3([out], tmp, bitrate=br)
+        tmp.replace(out)
     idx = m.build_index(out, date, job["title"], job["source"],
                         json.loads(job["songs"]), job["transcript"])
     idx["partial"] = bool(job["partial"])
@@ -447,6 +461,15 @@ def cmd_serve(args):
     conn = db()
     init_db(conn)
     BUF_DIR.mkdir(parents=True, exist_ok=True)
+    # pick up files left in the buffer by a previous coordinator
+    for f in sorted(BUF_DIR.glob("*.mp3")):
+        date = f.stem
+        row = conn.execute("SELECT id FROM jobs WHERE date=?", (date,)).fetchone()
+        if row:
+            with LOCK:
+                upd(conn, row["id"], status="uploading")
+            UPLOAD_Q.put((row["id"], f))
+            print("requeued", f.name)
     for _ in range(args.uploaders):
         threading.Thread(target=uploader_loop, args=(conn,), daemon=True).start()
     Handler.conn = conn

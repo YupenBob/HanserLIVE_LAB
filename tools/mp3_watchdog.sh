@@ -36,7 +36,14 @@ start_local() { # name workers sources workdir buffer
 
 start_local local 2 official,fan,douyu /var/tmp/mp3work-local 20
 start_local local2 1 official,fan /var/tmp/mp3work-l2 6
+start_local local3 1 official,fan /var/tmp/mp3work-l3 6
+start_local local4 1 official,fan /var/tmp/mp3work-l4 6
+start_local local5 1 fan /var/tmp/mp3work-l5 6
+start_local local6 1 fan /var/tmp/mp3work-l6 6
 start_local local-dy1 1 douyu /var/tmp/mp3work-dy1 6
+start_local local-dy2 1 douyu /var/tmp/mp3work-dy2 6
+start_local local-dy3 1 douyu /var/tmp/mp3work-dy3 6
+start_local local-dy4 1 douyu /var/tmp/mp3work-dy4 6
 
 
 # remote node helper: $1 name, $2 workers, $3 sources, $4 workdir, $5 buffer
@@ -52,7 +59,7 @@ start_remote() {
     echo \$! > /var/tmp/mp3-$name.pid
   " >> "$LOG" 2>&1
 }
-start_remote amd 1 official,fan /var/tmp/mp3work 30
+start_remote amd 2 official,fan /var/tmp/mp3work 30
 start_remote amd-dy 1 douyu /var/tmp/mp3work-dy 8
 
 # clean stale partial downloads (>30 min old)
