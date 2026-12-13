@@ -93,6 +93,24 @@ python3 tools/monthly_update.py --apply --commit
 5. 站点转录最早从 2020 年开始，2017～2019 的场次只有歌单。
 6. 部分 B 站链接为多 P 合集，必须带 `?p=N` 才能定位到正确分 P。
 
+
+## 音频归档（MP3 → 有道云盘）
+
+把官方回放 / 斗鱼原始档 / 通过校验的粉丝档转成 **96kbps 单声道 MP3**，上传到有道云盘专辑 `hanser直播回放_MP3`，并给每个文件内嵌 ID3 索引（10 分钟分段 + 歌单锚点 + 转录锚点），供网页检索与跳转。
+
+```bash
+python3 tools/mp3_archive.py plan          # 建任务库 data/mp3/jobs.db
+python3 tools/mp3_archive.py serve         # 协调器（默认 :8765）
+python3 tools/mp3_archive.py work --server http://127.0.0.1:8765 --node local --workers 2
+python3 tools/mp3_archive.py status
+python3 tools/mp3_archive.py catalog       # 生成 output/mp3_catalog.json
+```
+
+- 播放器：`output/player.html`（需通过 HTTP 打开，读同目录 `mp3_catalog.json`）。
+- 索引格式：ID3 TXXX `hanser_index`，含 `segments`（字节区间）、`songs`、`transcript` 锚点；配合 HTTP Range 可秒级跳转。
+- 有道 ASR：`tools/ydc_asr.py`（`status` / `submit --lang zh-CHS` / `poll` / `fetch`），接口为 `POST /cloud/file/subtitle/make`。
+- 看门狗：`tools/mp3_watchdog.sh`（cron 每 10 分钟，pidfile 防重复，清理残留分片）。
+
 ## 文档索引
 
 - [使用指南](docs/使用指南.md) —— 三种使用方式 + 常见问题
