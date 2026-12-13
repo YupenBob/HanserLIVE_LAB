@@ -1,0 +1,8835 @@
+{
+ "article": {
+  "createTime": 1797158514000,
+  "product": "apollo",
+  "columnKey": "C_CBED533B29214C5C87FCBA595670BA1D",
+  "articleKey": "A_093C870CA0D24341A71103E4C5EDCB95",
+  "articleType": "SYNC",
+  "userId": "urs-phoneyd.7b618617548144eb9@163.com",
+  "title": "2019-08-23.mp3",
+  "syncContent": "",
+  "encryptLrcContent": "",
+  "audioUrl": "https://hardware-yd.nosdn.127.net/4fa7e4039cc65bdfb0b7fc73a45ff445.mp3",
+  "audioDuration": 7196,
+  "audioSize": 86360331,
+  "audioLang": "en",
+  "status": 1,
+  "publishTime": 1797158514000,
+  "version": "2",
+  "lrcStatus": 1,
+  "isVideo": 1
+ },
+ "subtitleList": [
+  {
+   "data": {
+    "text": "还 有 一些 地 方 是 给 未 来 的 冰 案 留 出 的 空 档， 我 们 先 找 找 看， 看 来 玛 丽 不 在 这 里 心 理 咨 询 室 吗？ "
+   },
+   "endTs": 14690,
+   "startTs": 0,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 前 经 常 来 这 儿， 有 点 怀 念 你 个 怕 冷 的， 还 会 有 心 理 问 题 吗？ "
+   },
+   "endTs": 19130,
+   "startTs": 14690,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 冰 之 魔 法 师 也 有 需 要 找 牧 师 小 姐 支 援 的 时 候， 没 办 法 呢。 "
+   },
+   "endTs": 25560,
+   "startTs": 19130,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 现 在 已 经 不 需 要 了。 资。 "
+   },
+   "endTs": 28150,
+   "startTs": 25560,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "料 库 哇， 好 多 卷 轴 啊。 调 查 不 能 稍 等， 排 放 很 密 集 整 齐 的 地 方 就 先 略 过。 "
+   },
+   "endTs": 40650,
+   "startTs": 30350,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 觉 得 不 会 在 这 么 厚 实 的 书 底 下 压 人， 看 来 玛 丽 不 在 这 里。 "
+   },
+   "endTs": 46750,
+   "startTs": 40650,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 设 备 的 地 方 锁 住 了， 开 不 了， 打 不 开。 "
+   },
+   "endTs": 54100,
+   "startTs": 47640,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 虽 然 很 在 意， 但 还 是 先 去 没 有 锁 住 的 地 方 寻 找 吧。 "
+   },
+   "endTs": 60320,
+   "startTs": 54100,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "越 不 可 能 的 地 方 就 是 越 可 能 的 地 方。 "
+   },
+   "endTs": 65160,
+   "startTs": 60484,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黑 暗 的 魔 王 会 是 发 布 委 托 的 老 国 王 吗？ "
+   },
+   "endTs": 68640,
+   "startTs": 65160,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "直 使 开 门。 直 使 开 门 还 行， 锁 住 打 不 开。 "
+   },
+   "endTs": 73535,
+   "startTs": 68640,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 时 间 了， 院 长 办 公 室 肯 定 锁 起 来 了， 咱 们 先 去 看 看 其 他 地 方 好 了。 "
+   },
+   "endTs": 81310,
+   "startTs": 73722,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么 运 动 的 照 片？ 头 像 还 行。 "
+   },
+   "endTs": 84730,
+   "startTs": 81466,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是。 这 是 他 的 qq 吗？ 还 头 像。 "
+   },
+   "endTs": 87635,
+   "startTs": 84730,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 相 往 往 隐 藏 在 最 寒 冷 的 地 方， 我 深 知 这 一 点。 "
+   },
+   "endTs": 92700,
+   "startTs": 87796,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 什 么 藏 尸 事 吗？ "
+   },
+   "endTs": 95680,
+   "startTs": 92700,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 100540,
+   "startTs": 98420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 用 来 储 储 存 电 力 的 机 器， 调 控 电 力 果 然 需 要 很 大 的 装 置 才 安 全 吗？ "
+   },
+   "endTs": 111760,
+   "startTs": 102740,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莫 迪 先 生， 这 个 是 电 表 吗？ 看 上 去 像 个 奇 怪 的 蘑 菇。 "
+   },
+   "endTs": 120080,
+   "startTs": 112140,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "奇 怪 的 蘑 菇 在 哪 里？ 呜 呜 呜， 居 然 发 现 了 暗 黑 丛 林 中 的 诡 异 存 在， 不 愧 是 勇 者 的 同 伴 呀。 "
+   },
+   "endTs": 127815,
+   "startTs": 120080,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "让 我 看 看。 与 其 出 示 电 表， 不 如 说 是 特 殊 的 装 置。 "
+   },
+   "endTs": 132150,
+   "startTs": 127815,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "上 方 的 旋 钮 和 下 方 的 四个 彩 色 指 示 灯， 让 我 想 到 某 些 保 险 柜 或 者 特 殊 的 门 锁 锁 吗？ "
+   },
+   "endTs": 141360,
+   "startTs": 132150,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "重 点 是 谜 题 本 身 还 是 解 谜 的 过 程 呢？ "
+   },
+   "endTs": 143970,
+   "startTs": 141400,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 他 发 现 上 面 这 里 有 个 奇 怪 的 图 标， 哎， 是 宝 箱 在 这 里 哦 的 标 记 吗？ "
+   },
+   "endTs": 153305,
+   "startTs": 143970,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 记 下 来 吧， 说 不 定 真 的 有 其 意 义。 "
+   },
+   "endTs": 157780,
+   "startTs": 153305,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈。 如 果 在 场 的 诸 位 都 不 清 楚 这 个 装 置 是 什 么 的 话， 我 这 位 勇 者 资 格 奋 勇 转 动 旋 钮 100圈。 "
+   },
+   "endTs": 165430,
+   "startTs": 157780,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 好 意 思， 你 要 转 8千圈。 下 面 四个一个8千圈。 "
+   },
+   "endTs": 170260,
+   "startTs": 165430,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "暂 时 还 不 能 确 定 随 便 转 动 会 发 生 什 么， 先 去 其 他 地 方 找 找 看 吧。 "
+   },
+   "endTs": 176020,
+   "startTs": 170260,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "人 的 记 忆 是 短 暂 的， 一般 会 把 不 想 忘 记 的 事 情 记 录 下 来， 有 时 候 还 会 借 助 只 有 有 心 人 才 能 看 懂 的 提 示 来 确 保 讯 息 的 安 全。 "
+   },
+   "endTs": 185710,
+   "startTs": 176020,
+   "id": 48,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 四楼 确 实 比 较 重 要， 但 玛 丽 也 可 能 在 其 他 的 楼 层 排 除 掉 尽 可 能 多 的 错， 错 误 答 案 也 是 收 获。 "
+   },
+   "endTs": 195335,
+   "startTs": 185710,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 么 我 们 去 其 他 楼 层 调 查 一下 吧， 也 说 不 定 玛 丽 被 送 往 了 我 们 接 触 不 到 的 地 方。 "
+   },
+   "endTs": 202020,
+   "startTs": 195335,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "总 之， 在 接 下 来 的 调 查 中， 我 们 多 多 调 查 任 何 异 常 的 东 西 就 好， 希 望 是 我 多 想 了 啊。 "
+   },
+   "endTs": 211020,
+   "startTs": 202020,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 可 是 勇 者 队 伍 哟。 当 然 要 探 索 整 座 魔 王 宫 殿 啦。 "
+   },
+   "endTs": 215940,
+   "startTs": 211020,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 存 档 啊？ "
+   },
+   "endTs": 217950,
+   "startTs": 216066,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走 吧， 不 要 耽 误 时 间 了， 那 我 就 存 个 档。 "
+   },
+   "endTs": 222490,
+   "startTs": 218118,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好。 "
+   },
+   "endTs": 225810,
+   "startTs": 223690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "像 没 有 死 亡 案 例 什 么 的。 既 然 存 了 党， 咱 们 现 在 下 就 摁 一波， 要 开 始 尝 试 吗？ "
+   },
+   "endTs": 233420,
+   "startTs": 226810,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是。 "
+   },
+   "endTs": 234570,
+   "startTs": 233420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "把 它 自 动 存 档， 要 转 动 几 圈 旋 转 波 波。 "
+   },
+   "endTs": 245070,
+   "startTs": 235690,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 254690,
+   "startTs": 252570,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "发 生 了 什 么？ 我 们 陷 入 魔 王 的 奇 迹 吗？ "
+   },
+   "endTs": 260920,
+   "startTs": 257610,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 觉 很 糟 糕 的 情 况 要 发 生 了 呀。 "
+   },
+   "endTs": 264670,
+   "startTs": 260920,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 时 候 需 要 我 讲 个 笑 话， 混 合 气 氛 吗？ "
+   },
+   "endTs": 267685,
+   "startTs": 264670,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 刚 的 是 警 报， 看 来 我 们 的 异 常 行 为 被 捕 捉 到 了， 但 是 警 报 又 怎 么 样？ "
+   },
+   "endTs": 276340,
+   "startTs": 267685,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "会 有 人 来 惩 罚 我 们 吗？ 真 遗 憾， 晚 上 好 几 位， 看 上 去 你 们 对 偶 然 事 件 产 生 了 不 必 要 的 怀 疑 情 绪， 怀 疑 情 绪 支 配 了 你 们 居 然 试 图 破 坏 养 养 室 宝 贵 的 设 施。 "
+   },
+   "endTs": 289970,
+   "startTs": 276340,
+   "id": 60,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 很 不 好 很 不 好， 是 绝 对 错 误 不 得 分 的 选 项 啊。 "
+   },
+   "endTs": 297490,
+   "startTs": 289970,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 要， 你 要 歼 灭 我 们 吗？ "
+   },
+   "endTs": 299720,
+   "startTs": 297490,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 力 是 植 入 虚 假 的 记 忆。 哎 呀， 好 恐 怖。 "
+   },
+   "endTs": 305875,
+   "startTs": 301440,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 是 莱 特 小 姐， 你 能 告 诉 我 你 为 什 么 要 如 此 对 待 我 们 吗？ "
+   },
+   "endTs": 312250,
+   "startTs": 306034,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛 丽 的 失 踪 或 者 增 多 对 你 来 说 并 不 是 这 般 要 紧 的 事 情 吗？ "
+   },
+   "endTs": 318370,
+   "startTs": 312250,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 是 勇 者 小 队， 翻 山 倒 柜 也 是 理 所 当 然 的。 "
+   },
+   "endTs": 323080,
+   "startTs": 318514,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 开 我 们 了。 "
+   },
+   "endTs": 324580,
+   "startTs": 323080,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 冷 啊。 这 个 房 间 没 有 暖 气， 是 备 用 的 冰 箱 吗？ "
+   },
+   "endTs": 329560,
+   "startTs": 324590,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "喂， 莱 特， 你 是 不 是 哪 坏 了？ 我 可 以 帮 忙 检 修 哦。 "
+   },
+   "endTs": 333130,
+   "startTs": 329560,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "七嘴八舌 可 不 利 于 数 据 传 达 哦。 还 好 我 是 机 器 人， 首 先 是 莫 迪 先 生， 我 莫 迪 先 生 是 这 里 唯 11个 普 通 人。 "
+   },
+   "endTs": 344910,
+   "startTs": 333130,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 确， 我 没 有 能 力。 莫 迪 先 生 觉 得 异 能 力 者 是 普 通 人 吗？ "
+   },
+   "endTs": 350260,
+   "startTs": 344910,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "电 波 与 音 符 开 始 摇 动， 大 量 的 抗 议 讯 息 涌 入 目 的 的 大 脑。 "
+   },
+   "endTs": 355940,
+   "startTs": 350260,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 肯 定 不 是 吧。 异 能 力 者 就 是 能 力 者。 "
+   },
+   "endTs": 360435,
+   "startTs": 356096,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "bingo 加 十分 混 乱。 混 乱。 太 混 乱 了。 "
+   },
+   "endTs": 366730,
+   "startTs": 360602,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "异 能 力 只 是 被 讨 厌 的 存 在， 异 化 的 人 肯 定 会 被 排 斥。 "
+   },
+   "endTs": 371410,
+   "startTs": 366898,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 没 有 什 么 问 题。 "
+   },
+   "endTs": 373415,
+   "startTs": 371410,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 恶， 你 居 然 用 一堆 废 话 让 我 同 伴 陷 入 了 混 乱 状 态。 "
+   },
+   "endTs": 377880,
+   "startTs": 373576,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 废 话 吗？ 沃 兹 小 姐 是 因 为 什 么 才 被 送 到 这 里 来 的 呢？ "
+   },
+   "endTs": 382680,
+   "startTs": 377880,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "当 然 真 是 陪 我 妹 啊， 她 一个 人 来 这 里 会 迷 失 在 风 中 的。 "
+   },
+   "endTs": 389110,
+   "startTs": 382680,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 沃 兹 小 姐 的 妹 妹 又 是 因 为 什 么 被 送 到 这 里 来 的 呢？ "
+   },
+   "endTs": 392850,
+   "startTs": 389210,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "因 为 有 治 疗 异 能 力。 "
+   },
+   "endTs": 396410,
+   "startTs": 392850,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 错， 你 们 和 普 通 人 不 一样， 对 于 你 们 普 通 的 父 母， 朋 友， 邻 居 来 说 是 异 类， 异 类 是 无 法 跟 他 们 一起 生 活 的， 除 非 变 成 同 类。 "
+   },
+   "endTs": 407550,
+   "startTs": 396542,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 所。 所 以 呢， 很 遗 憾， 院 长 先 生 并 没 有 让 你 们 失 去 异 能 力 的 方 法， 你 们 至 死 都 只 能 是 异 能 力 者。 "
+   },
+   "endTs": 416505,
+   "startTs": 407550,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 普 通 人 来 说， 异 能 力 者 是 异 端， 是 危 险 分 子， 让 人 厌 恶 的 社 会 垃 圾。 "
+   },
+   "endTs": 422660,
+   "startTs": 416505,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 全 都 是 被 抛 弃 在 这 里 的。 "
+   },
+   "endTs": 425960,
+   "startTs": 422660,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 你 在 说 些 什 么 呀？ 莱 特， 我 只 是 在 对 需 要 清 醒 的 你 们 陈 述 事 实 而 已。 "
+   },
+   "endTs": 435975,
+   "startTs": 425960,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "被 胜 在 疗 养 院 的 我 们 就 只 能 做 成 咸 鱼 罐 头 了 吗？ "
+   },
+   "endTs": 441150,
+   "startTs": 435975,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 你 人 家 还 没 开 始 说 你， 你 咋 就 开 始？ "
+   },
+   "endTs": 443430,
+   "startTs": 441150,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "已 经 已 经 混 乱 了。 "
+   },
+   "endTs": 445660,
+   "startTs": 443430,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "比 起 陷 入 绝 望， 不 想 看 看 理 想 乡 吗？ "
+   },
+   "endTs": 451850,
+   "startTs": 445902,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 和 我 一起 体 会 独 属 于 异 能 者 的 幸 福 啊。 "
+   },
+   "endTs": 458800,
+   "startTs": 451850,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "虚 假 的 记 忆 随 着 能 力 的 发 动 汇 入 学 员 大 脑， 音 符 跟 电 波 大 量 放 松。 "
+   },
+   "endTs": 464440,
+   "startTs": 458992,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了， 他 们 要 开 始 disco 了 吗？ ladies gentlemme dii meet guy you see 掩 盖 在 不 必 要 理 性 下 的 崇 高 画 面。 "
+   },
+   "endTs": 474180,
+   "startTs": 464440,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 们 都 开 始 嗨 了 吗？ "
+   },
+   "endTs": 481510,
+   "startTs": 475490,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他。 "
+   },
+   "endTs": 487790,
+   "startTs": 485670,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 在 嗑 药 吧？ "
+   },
+   "endTs": 493750,
+   "startTs": 491430,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "都 出 现 幻 觉 了。 "
+   },
+   "endTs": 496190,
+   "startTs": 493790,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 他 还 有 个 女 儿 啊。 "
+   },
+   "endTs": 506230,
+   "startTs": 503090,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "已。 "
+   },
+   "endTs": 512210,
+   "startTs": 510090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "经 没 有 人 需 要 治 疗 了。 怎 么 感 觉 这 句 话 像 那 个 魔 法 少 女 小 圆 灵？ "
+   },
+   "endTs": 520510,
+   "startTs": 515550,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 学 姐 啊， 那 你 们 可 爱 可 爱。 "
+   },
+   "endTs": 524080,
+   "startTs": 520510,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还。 "
+   },
+   "endTs": 529560,
+   "startTs": 527440,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 在 蹦 迪 这 群 人。 "
+   },
+   "endTs": 535620,
+   "startTs": 532540,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 540410,
+   "startTs": 538290,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 bad 恩 的 吧 哟。 "
+   },
+   "endTs": 546800,
+   "startTs": 542370,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 笑 的 好 痴 汉 啊。 你 看 他 这 个 表 情。 "
+   },
+   "endTs": 550380,
+   "startTs": 546932,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还。 "
+   },
+   "endTs": 556910,
+   "startTs": 554790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 是 被 电 了。 试 探 之 恶。 "
+   },
+   "endTs": 564590,
+   "startTs": 560790,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 570010,
+   "startTs": 567890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 我 自 己 存 的 吧。 "
+   },
+   "endTs": 575710,
+   "startTs": 572810,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 580810,
+   "startTs": 578690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 机 器 人 主 角 的 梦 想 很 诡 异 啊。 "
+   },
+   "endTs": 589055,
+   "startTs": 583610,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "主 主 角， 他 他 他 平 时 天 天 在 讲 说 啊， 异 能 者 也 也 不 是 什 么 特 殊 存 在 啊， 特 别 并 不 是 一件 罪 恶 的 事 情 啊。 "
+   },
+   "endTs": 600760,
+   "startTs": 589212,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 他 刚 刚 嗨 起 来 的 时 候， 他 说 什 么 什 么 什 么 劣 等 品 终 于 都 消 失 了， 我 住 进 了 一个 完 美 的 世 界。 "
+   },
+   "endTs": 607040,
+   "startTs": 600760,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 这 个 主 角 也 很 有 问 题 啊。 "
+   },
+   "endTs": 609690,
+   "startTs": 607040,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 他 其 实 心 里 也 觉 得 这 些 人 是 劣 等 品。 "
+   },
+   "endTs": 614130,
+   "startTs": 609898,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "厕 所 里 面 终 于 有 东 西 了。 "
+   },
+   "endTs": 620695,
+   "startTs": 615070,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 里 似 乎 有 些 奇 怪， 隔 间 的 门 很 紧， 帮 我 一起 拉 一下 吧。 "
+   },
+   "endTs": 628080,
+   "startTs": 620740,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 问 题 没 问 题。 这 种 小 事 交 给 由 着 我 就 好 了 呀。 "
+   },
+   "endTs": 632010,
+   "startTs": 628120,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咋 啦 哦， 发 现 了 不 得 了 的 秘 密 通 道。 "
+   },
+   "endTs": 639360,
+   "startTs": 632080,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 按 门 啊。 居 然 会 在 厕 所 的 隔 间 里。 "
+   },
+   "endTs": 644590,
+   "startTs": 639360,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 锁 住 了。 暂 时 没 有 办 法 进 入。 "
+   },
+   "endTs": 649400,
+   "startTs": 645310,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "钥 匙 一定 在 哪 儿 吧？ "
+   },
+   "endTs": 651730,
+   "startTs": 649400,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "找 钥 匙 用 这 个。 妈， 吓 死 我 了。 "
+   },
+   "endTs": 659010,
+   "startTs": 651902,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吓 死 我 了。 我 还 以 为 又 要 响 一次 警 报。 "
+   },
+   "endTs": 661930,
+   "startTs": 659010,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "钥 匙。 "
+   },
+   "endTs": 666265,
+   "startTs": 664310,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 有 的 那 个 钥 匙 是 哪 儿 的 钥 匙 来 着？ "
+   },
+   "endTs": 671340,
+   "startTs": 666396,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "光 疗 室。 那 我 们 就 去 下 光 疗 室 好 了。 "
+   },
+   "endTs": 674800,
+   "startTs": 671340,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "光 疗 室。 光 疗 室。 光 疗 室。 "
+   },
+   "endTs": 680840,
+   "startTs": 674800,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "磁。 "
+   },
+   "endTs": 684740,
+   "startTs": 682620,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "疗 治 疗。 治 疗 师， 那 就 在 二层。 不 是 平 面 图 有 两个 吗？ "
+   },
+   "endTs": 691810,
+   "startTs": 685980,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 看 第 二个 啊？ 嗯。 "
+   },
+   "endTs": 694220,
+   "startTs": 691810,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 不 了 第 二个 呀。 "
+   },
+   "endTs": 700810,
+   "startTs": 697370,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 729150,
+   "startTs": 727030,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 这 样 使 用 医 师 的 钥 匙 是 不 是 太 好 呢？ "
+   },
+   "endTs": 741360,
+   "startTs": 737090,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "算 了， 当 务 之 急 是 找 到 玛 丽。 "
+   },
+   "endTs": 743070,
+   "startTs": 741360,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 光 疗 市 整 个 疗 养 院 最 重 要 的 治 疗 场 所 之 一大 家 绝 对 不 能 随 便 乱 碰 啊。 "
+   },
+   "endTs": 749030,
+   "startTs": 743070,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 先 生 特 别 的 说 明 过， 所 有 人 都 需 要 依 靠 光 良 得 到 治 愈， 弄 坏 仪 器 的 话 会 受 到 莱 特 小 姐 的 惩 罚 的。 "
+   },
+   "endTs": 757140,
+   "startTs": 749030,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 760940,
+   "startTs": 758820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "旁 边 那 个 房 间 是 要 干 嘛 呢？ "
+   },
+   "endTs": 765130,
+   "startTs": 762660,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "也 想 进 去 看 看。 哇， 这 不 是 灭 星 级 别 的 激 光 炮 吗？ "
+   },
+   "endTs": 770800,
+   "startTs": 765130,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 让 我 来 使 用 你 吧。 这 个 叫 光 疗 仪。 "
+   },
+   "endTs": 775070,
+   "startTs": 770800,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "使 用 灭 星 级 别 的 激 光 炮 可 得 好 好 背 诵 使 用 手 册 哦。 "
+   },
+   "endTs": 779690,
+   "startTs": 775070,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "先 不 要 乱 动 光 疗 仪 啊。 使 用 说 明 是 在 三层 的 医 疗 办 公 室 吧， 犹 豫 就 会 败 北。 "
+   },
+   "endTs": 788260,
+   "startTs": 779690,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 在 就 要 去 寻 找 使 用 手 册 吧。 "
+   },
+   "endTs": 790120,
+   "startTs": 788260,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 等 心。 调 查 完 别 急， 按 下 开 关 后， 激 光 炮 的 封 印 就 可 以 解 除 了。 "
+   },
+   "endTs": 797750,
+   "startTs": 790120,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 别 别 别 别 别 别。 "
+   },
+   "endTs": 801960,
+   "startTs": 797750,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怀 孕 又 要 响 警 报 了。 "
+   },
+   "endTs": 807660,
+   "startTs": 802640,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 奇 怪 的 小 球 为 什 么 会 放 在 风 流 室 呢？ "
+   },
+   "endTs": 811580,
+   "startTs": 807804,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哆 啦 宫 波 旅 剩 下 六个 在 哪 里。 "
+   },
+   "endTs": 816920,
+   "startTs": 811580,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇？ "
+   },
+   "endTs": 821390,
+   "startTs": 819270,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "78度 污 蔑 实 验 区， 78度 未 获 得 防 具 的 挑 战 者。 "
+   },
+   "endTs": 829960,
+   "startTs": 823710,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "会 在 这 里 融 化 的 吧？ 跟 棒 冰 一样 哇。 "
+   },
+   "endTs": 833190,
+   "startTs": 829960,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "听 上 去 真 暖 和 呀。 "
+   },
+   "endTs": 835930,
+   "startTs": 833190,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 装 饰 装 置 的 作 用 是， 这 个 是 调 控 温 度 的 装 置， 我 修 理 过 一次， 装 置 上 也 有 刚 刚 看 到 的 星 球 标 志 呢 哦， 需 要 调 到 刚 刚 看 到 的 78度 吧。 "
+   },
+   "endTs": 851050,
+   "startTs": 837650,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 会 出 现 什 么 线 索 吗？ 请 务 必 让 我 在 这 观 察。 "
+   },
+   "endTs": 854200,
+   "startTs": 851120,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别 忘 了 我 的 异 能 力 可 以 无 视 炎 热。 "
+   },
+   "endTs": 856480,
+   "startTs": 854200,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "78度 真 的 很 想 试 试 有 多 舒 服 呢？ "
+   },
+   "endTs": 859000,
+   "startTs": 856480,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 么 就 拜 托 你 了， 小 心 啊， 太 热 的 话 就 赶 紧 出 来 哦。 "
+   },
+   "endTs": 864400,
+   "startTs": 859000,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 冰 之 魔 法 使 的 决 心 还 真 是 不 一般 呀， 至 少 给 我 一个 更 帅 气 点 的 称 号 嘛。 "
+   },
+   "endTs": 871430,
+   "startTs": 864400,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "温。 "
+   },
+   "endTs": 875190,
+   "startTs": 873070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "度 上 升 至 78度 后， 六号 花 盆 中 的 花 朵 逐 渐 呈 现 出 金 黄 色， 但 那 花 不 会 死 吗？ "
+   },
+   "endTs": 884190,
+   "startTs": 876310,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 六号 花 盆 金 黄 色 原 来 如 此。 "
+   },
+   "endTs": 888730,
+   "startTs": 884190,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么 提 示 吗？ "
+   },
+   "endTs": 894310,
+   "startTs": 891350,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 898440,
+   "startTs": 896320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "去 三楼 找 一下 使 用 手 册。 "
+   },
+   "endTs": 903900,
+   "startTs": 899920,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 他 就 一副 懂 了 的 样 子 呢？ "
+   },
+   "endTs": 914570,
+   "startTs": 912010,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 倒 是 告 诉 我 在 什 么 事 来 着， 医 疗 什 么 室 来 着？ "
+   },
+   "endTs": 923040,
+   "startTs": 914570,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 923850,
+   "startTs": 923040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 这 里 建 议 散 步 一群 岛 有 这 么 恐 怖 吗？ "
+   },
+   "endTs": 931330,
+   "startTs": 924000,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 "
+   },
+   "endTs": 939010,
+   "startTs": 936890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 觉 这 里 能 搜 索 到 很 多 尚 未 回 复 药 品。 "
+   },
+   "endTs": 948510,
+   "startTs": 944930,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 啊， 我 找 到 咖 啡 了。 "
+   },
+   "endTs": 951850,
+   "startTs": 948510,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "两位， 请 不 要 随 便 乱 动 药 和 私 私 人 物 品 啊。 "
+   },
+   "endTs": 959670,
+   "startTs": 952320,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "找 到 了 光 疗 仪 说 明 书， 有 了 它 就 可 以 使 用 光 疗 仪 的 设 备 了。 "
+   },
+   "endTs": 965640,
+   "startTs": 959862,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "虽 然 感 觉 隐 藏 隐 藏 什 么 丝 丝 线 索 的 大 哥 哥。 "
+   },
+   "endTs": 971760,
+   "startTs": 965778,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "上。 "
+   },
+   "endTs": 975190,
+   "startTs": 973070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "面 介 绍 了 光 疗 仪 的 特 性， 治 疗 范 围 和 相 关 的 信 息。 "
+   },
+   "endTs": 980850,
+   "startTs": 976250,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 个 是 特 殊 模 式， 你 这 样 说 谁 记 得 住 啊？ "
+   },
+   "endTs": 989920,
+   "startTs": 980850,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来， 让 我 拍 一张。 "
+   },
+   "endTs": 991940,
+   "startTs": 989920,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "记 住 了， 很。 "
+   },
+   "endTs": 996140,
+   "startTs": 993480,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "令 人 在 意。 总 之 还 是 先 记 下 来 吧， 明 天 来 归， 明 天 来 归 还 万疗 室 的 钥 匙 的 时 候 再 一并 交 给 医 师。 "
+   },
+   "endTs": 1007535,
+   "startTs": 998160,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 不 能 看 完 之 后 记 在 脑 子 里 吗？ "
+   },
+   "endTs": 1012410,
+   "startTs": 1007686,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 这 样 偷 走 了 是 会 被 人 抓 到 把 柄 啊。 "
+   },
+   "endTs": 1017810,
+   "startTs": 1013710,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要。 "
+   },
+   "endTs": 1039510,
+   "startTs": 1037390,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如 何 调 整 光 疗 仪 的 模 式？ "
+   },
+   "endTs": 1046110,
+   "startTs": 1042250,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "当 然 是 特 殊 模 式 啦。 我 看 看 用 那 个 绿 框 框 啊。 "
+   },
+   "endTs": 1054640,
+   "startTs": 1046330,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 好 复 杂。 十 点 先。 "
+   },
+   "endTs": 1061640,
+   "startTs": 1055880,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "上 下 向 左 向 上 向 右 向 下 向 右 向 上 向 左 向 下。 "
+   },
+   "endTs": 1085260,
+   "startTs": 1063660,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "向 右。 "
+   },
+   "endTs": 1088600,
+   "startTs": 1086500,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "特 殊 模 式 成 功 啦。 让 我 来 见 证 激 光 炮 发 射 的 奇 迹 一幕。 "
+   },
+   "endTs": 1096540,
+   "startTs": 1088784,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "伟 大 的 沃 兹 队 长 不 畏 惧 强 光， 能 穿 到 黑 暗。 "
+   },
+   "endTs": 1101140,
+   "startTs": 1096540,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 啊 啦 啦， 上 面 写 着 一个 十 十写 在 哪 里？ "
+   },
+   "endTs": 1108790,
+   "startTs": 1101770,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈， 这 我 能 看 到 了。 那 个 紧 闭 着 绿 色 的 盒 子， 里 面 写 着 一个 石。 "
+   },
+   "endTs": 1114100,
+   "startTs": 1108790,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 哈。 "
+   },
+   "endTs": 1118310,
+   "startTs": 1114100,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 呢。 "
+   },
+   "endTs": 1122750,
+   "startTs": 1120390,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 1131660,
+   "startTs": 1129540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "它 是 能 看 看 清 楚 强 光 之 下 的 东 西。 "
+   },
+   "endTs": 1142755,
+   "startTs": 1138360,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "16what's you 六号 花 盆 是 哪 个 呀？ "
+   },
+   "endTs": 1156920,
+   "startTs": 1142770,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黄。 "
+   },
+   "endTs": 1164940,
+   "startTs": 1162820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "柳 绿 石。 "
+   },
+   "endTs": 1172890,
+   "startTs": 1170440,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 呢？ 可。 "
+   },
+   "endTs": 1176060,
+   "startTs": 1173036,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 解 了 吗？ 就 没 了 吗？ 只 有 这 两个 数 字 需 要 您 吗？ "
+   },
+   "endTs": 1190810,
+   "startTs": 1184140,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "害。 "
+   },
+   "endTs": 1199240,
+   "startTs": 1197120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怕 成 个 大。 "
+   },
+   "endTs": 1207520,
+   "startTs": 1204800,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 跟 他 说。 "
+   },
+   "endTs": 1214470,
+   "startTs": 1211930,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 他 他 好 好 亲 切 啊， 再 弄 几 圈 哈。 "
+   },
+   "endTs": 1226840,
+   "startTs": 1215840,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 还 有 两个 呀。 对 啊。 "
+   },
+   "endTs": 1231240,
+   "startTs": 1226980,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 不 起。 "
+   },
+   "endTs": 1235760,
+   "startTs": 1233800,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了 又 来 一遍 了。 对 不 起 对 不 起。 "
+   },
+   "endTs": 1242240,
+   "startTs": 1235892,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 快 速 跳 过 呢？ "
+   },
+   "endTs": 1244980,
+   "startTs": 1242384,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "让。 "
+   },
+   "endTs": 1248990,
+   "startTs": 1246870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 重 我 重 开 一遍。 嘿， 我 不 要 再 看 一次 死 亡 结 局 了。 "
+   },
+   "endTs": 1258120,
+   "startTs": 1250110,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 1268210,
+   "startTs": 1266090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 还 差 两个 东 西。 "
+   },
+   "endTs": 1278950,
+   "startTs": 1275870,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 蹦 迪 了， 蹦 多 了 腰 疼。 "
+   },
+   "endTs": 1285940,
+   "startTs": 1279620,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 还 是 找 这 里 的 钥 匙。 "
+   },
+   "endTs": 1304500,
+   "startTs": 1300280,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1310210,
+   "startTs": 1308090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "层 应 该 没 东 西 了 吧， 算 了。 "
+   },
+   "endTs": 1319680,
+   "startTs": 1313670,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "剧。 "
+   },
+   "endTs": 1326160,
+   "startTs": 1324040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "透 了， 封 他 个 30天。 "
+   },
+   "endTs": 1333300,
+   "startTs": 1330340,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1338510,
+   "startTs": 1336390,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "层 也 没 东 西 了 再 下 楼。 "
+   },
+   "endTs": 1346730,
+   "startTs": 1340890,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚。 "
+   },
+   "endTs": 1350960,
+   "startTs": 1348840,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "才 那 个 中 间 也 可 以 走 的 吗？ "
+   },
+   "endTs": 1355060,
+   "startTs": 1352740,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 说 这 里 吗？ "
+   },
+   "endTs": 1357980,
+   "startTs": 1355060,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "说。 "
+   },
+   "endTs": 1364490,
+   "startTs": 1362370,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "起 来 很 久 之 前 就 已 经 注 意 到 了 墙 的 上 面 有 一个 奇 怪 的 方 格， 并 不 清 楚 是 用 来 做 什 么 的， 要 在 墙 上 的 方 格 中 放 入 什 么 吗？ "
+   },
+   "endTs": 1378590,
+   "startTs": 1368490,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 乔， 什 么 也 没 有 发 生， 那 就 身 份 牌。 "
+   },
+   "endTs": 1389470,
+   "startTs": 1378590,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 个 拼 图 行。 "
+   },
+   "endTs": 1395700,
+   "startTs": 1390520,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吧。 "
+   },
+   "endTs": 1399480,
+   "startTs": 1397360,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还。 "
+   },
+   "endTs": 1401990,
+   "startTs": 1399870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "差 两个。 "
+   },
+   "endTs": 1408290,
+   "startTs": 1405750,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 要 找 厕 所 的 钥 匙， 一个 要 找 小 求， 我 要 找 拼 图。 "
+   },
+   "endTs": 1430520,
+   "startTs": 1415840,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 "
+   },
+   "endTs": 1431580,
+   "startTs": 1430520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿， 大 家 愉 快。 "
+   },
+   "endTs": 1441930,
+   "startTs": 1436060,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "the。 "
+   },
+   "endTs": 1450260,
+   "startTs": 1448140,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "monkey 再 来 一块。 "
+   },
+   "endTs": 1461830,
+   "startTs": 1456120,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "地。 "
+   },
+   "endTs": 1473090,
+   "startTs": 1470970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "毯 式 搜 索 银 图 出 来 吧。 "
+   },
+   "endTs": 1489130,
+   "startTs": 1482010,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 1499440,
+   "startTs": 1497320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "觉 得 音 乐 好 忙 啊， 一直 在 听。 "
+   },
+   "endTs": 1510720,
+   "startTs": 1507160,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "唉， 快 出 现 吧。 这 地 毯 式 搜 索 只 能 一间一间 的 做 呀。 "
+   },
+   "endTs": 1545460,
+   "startTs": 1535840,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "爸。 "
+   },
+   "endTs": 1551810,
+   "startTs": 1549690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "爸 爸 爸 爸 爸 爸 爸 爸 爸 爸。 "
+   },
+   "endTs": 1564265,
+   "startTs": 1556290,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 咦 咦 哦， 这 边 有 三层。 "
+   },
+   "endTs": 1578030,
+   "startTs": 1564320,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咱。 "
+   },
+   "endTs": 1587990,
+   "startTs": 1585870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 应 该 是 只 差 一张 了 吧。 "
+   },
+   "endTs": 1599100,
+   "startTs": 1595710,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "眼。 "
+   },
+   "endTs": 1605590,
+   "startTs": 1603470,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "睛 在 这 里。 "
+   },
+   "endTs": 1612030,
+   "startTs": 1609890,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "出 来 出 来 出 来 出 来。 "
+   },
+   "endTs": 1618980,
+   "startTs": 1612162,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 1627460,
+   "startTs": 1625340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼， 不 可 能 在 四楼 呀。 这 已 经 三楼 最 后 一个 走 廊 了， 你 只 在 那， 我 觉 得 也 不 在 那 儿 啊。 "
+   },
+   "endTs": 1649050,
+   "startTs": 1633740,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别 走 到 这 多 少 吧， 可 以 了 哦 哦， 厕 所 的 钥 匙 还 没 有， 厕 所 钥 匙 不 会 也 要 我 这 样 子 11个一个 找 吧， 那 有 点 脑 壳 疼。 "
+   },
+   "endTs": 1678220,
+   "startTs": 1649440,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1685760,
+   "startTs": 1683640,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "回 总 可 以 让 我 塞 啦。 "
+   },
+   "endTs": 1693920,
+   "startTs": 1690840,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 1700110,
+   "startTs": 1697990,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "曾 经 在 自 己 的 口 中 含 过 一个 空 杯 子， 紧 接 着 我 的 嘴 就 变 成 了 凹。 "
+   },
+   "endTs": 1709400,
+   "startTs": 1703750,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 拼 图 凹 下 去 了， 这 气 息 难 道 是 魔 王 要 出 来 了？ "
+   },
+   "endTs": 1713990,
+   "startTs": 1709470,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 家 不 慌， 这 次 交 给 我。 "
+   },
+   "endTs": 1716370,
+   "startTs": 1713990,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1719990,
+   "startTs": 1717870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一定 是 什 么 什 么 重 要 机 关 吧。 "
+   },
+   "endTs": 1723940,
+   "startTs": 1721110,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 设 计 出 这 种 东 西 的 人 思 维 还 真 奇 怪， 是 拼 图 呢。 "
+   },
+   "endTs": 1728980,
+   "startTs": 1723940,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 来 试 试 看 吧。 "
+   },
+   "endTs": 1730415,
+   "startTs": 1728980,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 应 该 不 会 说 要 死 了 什 么 什 么 啊。 "
+   },
+   "endTs": 1734580,
+   "startTs": 1730420,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 样 子 的。 "
+   },
+   "endTs": 1737620,
+   "startTs": 1734620,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 我 不 要 动 脑， 我 没 有 智 商。 "
+   },
+   "endTs": 1745340,
+   "startTs": 1738420,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 哈 哈， 我 没 有 动 能， 我 没 有 智 商。 "
+   },
+   "endTs": 1762270,
+   "startTs": 1750970,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 啊。 "
+   },
+   "endTs": 1782140,
+   "startTs": 1768380,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯。 "
+   },
+   "endTs": 1839930,
+   "startTs": 1836670,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 1846050,
+   "startTs": 1843930,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈。 "
+   },
+   "endTs": 1866270,
+   "startTs": 1864150,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哎 等 等。 要 怎 样 让 他 在 他 的 头 顶 上？ "
+   },
+   "endTs": 1879280,
+   "startTs": 1870990,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 这 样 这 样， 他 就 在 他 头 顶 上。 "
+   },
+   "endTs": 1882850,
+   "startTs": 1879280,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 底 下 还 有 一块， 底 下 那 块 是 要 去 哪？ "
+   },
+   "endTs": 1886080,
+   "startTs": 1882850,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "will you want to go 你 要 去 哪 儿？ 你 要 去 哪？ "
+   },
+   "endTs": 1894450,
+   "startTs": 1886222,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 知 道 咋 骗， 但 问 题 是 我 根 本 就 根 本 就 移 不 过 去。 "
+   },
+   "endTs": 1903500,
+   "startTs": 1895990,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "唉。 "
+   },
+   "endTs": 1934160,
+   "startTs": 1932040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 真 的 不 想 动 脑， 我 刚 才 瞎 摁， 最 后 一下 稍 微 用 了 一下 脑 子， 最 后 一下 稍 微 用 了 一 点 点 脑 子。 "
+   },
+   "endTs": 1951750,
+   "startTs": 1941280,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拼 图， 按 照 特 定 的 顺 序 摆 房 后 门 缓 缓 打 开 了。 "
+   },
+   "endTs": 1956465,
+   "startTs": 1952270,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 大 家， 我 寻 找 已 久 的 心， 藏 在 的 疗 养 院 中 的 意 识 界 的 传 送 门。 "
+   },
+   "endTs": 1962300,
+   "startTs": 1956648,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "终 于 这 这 如 同 夜 晚 中 坐 着 颈 部 运 动 的 太 阳 花 一样 不 可 思 议。 "
+   },
+   "endTs": 1968930,
+   "startTs": 1962300,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "果 果 然 有 隔 阂。 疗 养 院 中 修 这 种 东 西 干 什 么 啊？ "
+   },
+   "endTs": 1972140,
+   "startTs": 1969056,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 用 的 话 拆 药 不 就 都 好 了？ "
+   },
+   "endTs": 1973580,
+   "startTs": 1972140,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 就 好 了。 "
+   },
+   "endTs": 1974870,
+   "startTs": 1973580,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "原 来 右 边 有 一侧 吗？ "
+   },
+   "endTs": 1977330,
+   "startTs": 1975008,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "和 二层三层一样 的 结 构， 四层 那 边 也 是 这 样 吧。 "
+   },
+   "endTs": 1981500,
+   "startTs": 1977340,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 是 的， 我 在 疗 养 院 中 工 作 了 这 么 多 年， 居 然 都 没 有 发 现 过 这 样 的 话。 "
+   },
+   "endTs": 1986870,
+   "startTs": 1981500,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 先 生 一定 也 是 知 情 者 吧， 是 出 于 什 么 原 因 修 建 的 呢？ "
+   },
+   "endTs": 1991290,
+   "startTs": 1986870,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "隐 藏 房 间 当 是 畏 畏 缩 缩， 可 不 符 合 勇 者 的 作 风。 "
+   },
+   "endTs": 1996010,
+   "startTs": 1991290,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "暂 时 不 用， 勇 者 暂 时 不 用 顾 虑 那 么 多 就 好 了。 "
+   },
+   "endTs": 1999520,
+   "startTs": 1996010,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走 吧， 接 下 来 就 是 探 索 异 世 界 的 征 程 了。 "
+   },
+   "endTs": 2002920,
+   "startTs": 1999520,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "门。 "
+   },
+   "endTs": 2006810,
+   "startTs": 2004690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "关 得 很 紧， 不 过 里 面 好 像 有 什 么 声 音。 "
+   },
+   "endTs": 2011750,
+   "startTs": 2008530,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 儿 童 儿 童 不 宜 1杠1疗 养 室 牌 子 似 乎 被 擦 得 很 干 净。 "
+   },
+   "endTs": 2020480,
+   "startTs": 2011750,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "洁 净 的 床 铺 似 乎 刚 刚 才 被 谁 整 理 过。 "
+   },
+   "endTs": 2029850,
+   "startTs": 2025630,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "很 干 净 的 床 头 柜， 有 人 整 理 过 吗？ "
+   },
+   "endTs": 2036250,
+   "startTs": 2030170,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 发 现 了 这 个 淡 淡 的 三金 属 护 盾。 "
+   },
+   "endTs": 2045540,
+   "startTs": 2040730,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 再 放 下 金 属 护 盾 吧。 你 是 狂 战 士， 无 法 装 备 盾 牌 说 谎 我 明 明。 "
+   },
+   "endTs": 2053050,
+   "startTs": 2045672,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 吧 好 吧， 我 是 二倒 流 勇 者。 "
+   },
+   "endTs": 2056030,
+   "startTs": 2053050,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "很。 "
+   },
+   "endTs": 2061840,
+   "startTs": 2059720,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "方 便 的 电 梯 从 一楼 直 达 四楼， 可 惜 没 有 通 行 证 无 法 启 动。 "
+   },
+   "endTs": 2070320,
+   "startTs": 2065240,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "说 起 来 我 还 是 第 一次 知 道 疗 养 院 里 头 有 电 梯， 是 院 长 为 了 方 便 办 公 而 修 建 的 吗？ "
+   },
+   "endTs": 2078290,
+   "startTs": 2070320,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 的 休 息 室 也 锁 着， 不 过 附 近 看 起 来 都 很 干 很 干 净， 有 人 打 扫 过 吗？ "
+   },
+   "endTs": 2089395,
+   "startTs": 2079320,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "被 锁 住 了。 大 概 是 餐 厅。 "
+   },
+   "endTs": 2094870,
+   "startTs": 2089590,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 起 来 这 里 有 工 作 人 员 在 运 营 吗？ "
+   },
+   "endTs": 2097300,
+   "startTs": 2094970,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "被。 "
+   },
+   "endTs": 2098450,
+   "startTs": 2097300,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "锁 了。 "
+   },
+   "endTs": 2102405,
+   "startTs": 2100290,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "通 往 仓 库 堆 放 杂 物 与 必 要 储 备 品 的 地 方。 "
+   },
+   "endTs": 2107930,
+   "startTs": 2102568,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 是 仓 库 的 锁 好 像 坏 了， 打 不 开。 "
+   },
+   "endTs": 2111470,
+   "startTs": 2107930,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "餐 厅 那 扇 一直 以 来 无 法 打 开 的 门 的 对 面 似 乎 就 是 这 里 的 人， 有 更 多 的 知 情 者 的 话。 "
+   },
+   "endTs": 2120040,
+   "startTs": 2111656,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 2123710,
+   "startTs": 2121590,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "里 也 进 不 去， 不 过 好 像 只 是 普 通 的 厕 所， 从。 "
+   },
+   "endTs": 2129350,
+   "startTs": 2124830,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 可 以 隐 约 看 到 夜 空。 "
+   },
+   "endTs": 2134210,
+   "startTs": 2130890,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "接 待 处 或 许 是 或 许 是 负 责 接 待， 参 观 与 家 属 的 地 方， 是 吗？ "
+   },
+   "endTs": 2144700,
+   "startTs": 2135370,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 并 没 有 家 属 来 过 吗？ 究 竟 是 怎 么 回 事 也 暂 时 无 法 得 知 了。 "
+   },
+   "endTs": 2150190,
+   "startTs": 2144700,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "每 个 人 过 来 的 时 候 都 要 来 登 记 吧， 你 说 什 么？ "
+   },
+   "endTs": 2156340,
+   "startTs": 2150190,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 说 什 么？ 等 什 么。 "
+   },
+   "endTs": 2158405,
+   "startTs": 2156340,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如 果 有 离 开 的 那 一天， 还 会 再 来 吗？ "
+   },
+   "endTs": 2162670,
+   "startTs": 2158542,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不。 "
+   },
+   "endTs": 2170410,
+   "startTs": 2168290,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是。 我 搜 了 三张 平 面 图， 但 是 却 只 能 看 第 三层 了， 就 很 难 受。 "
+   },
+   "endTs": 2180290,
+   "startTs": 2175670,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 深 暗 的 深 渊 中 听 见 听 不 见 小 玛 丽 克 里 的 呼 救 声。 "
+   },
+   "endTs": 2185570,
+   "startTs": 2180290,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 2192790,
+   "startTs": 2190670,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 觉 得 这 个 很 奇 怪 吗？ 这 个 是 钟 表 吗？ "
+   },
+   "endTs": 2202850,
+   "startTs": 2198230,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 有 的 数 字 都 是 螺 丝， 并 且 看 不 到 指 针。 "
+   },
+   "endTs": 2206690,
+   "startTs": 2202890,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 种 设 计 忽 视 了 数 字， 失 去 了 计 时 的 作 用。 "
+   },
+   "endTs": 2210470,
+   "startTs": 2206690,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "任 何 设 计 都 有 其 目 的。 莫 迪 先 生， 能 帮 忙 取 下 来 看 一看 吗？ "
+   },
+   "endTs": 2215115,
+   "startTs": 2210602,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "交 给 我 吧。 哇。 "
+   },
+   "endTs": 2217400,
+   "startTs": 2215115,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 觉 是 不 得 了 的 罪 恶 装 置， 让 风 云 以 其 中 的 黑 暗 气 息 释 放 吧。 "
+   },
+   "endTs": 2229390,
+   "startTs": 2223680,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莫 迪 先 生。 螺 丝 可 以 拆 卸 吗？ "
+   },
+   "endTs": 2232815,
+   "startTs": 2229390,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 行， 螺 丝 似 乎 被 内 部 的 什 么 机 关 卡 住 了， 无 法 转 动。 "
+   },
+   "endTs": 2236810,
+   "startTs": 2232942,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 既 然 是 表， 或 许 可 以 从 调 节 的 时 间 的 部 分 入 手。 "
+   },
+   "endTs": 2240470,
+   "startTs": 2236810,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 琳 娜， 要 不 要 试 试 看？ 嗯， 交 给 我 吧。 "
+   },
+   "endTs": 2244340,
+   "startTs": 2240470,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 按 左 或 右 方 向 调 整 看 不 见 的 表 针， 寻 找 指 针 正 确 的 位 置。 "
+   },
+   "endTs": 2251150,
+   "startTs": 2244526,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 成 后 请 按 空 格 键 确 定。 "
+   },
+   "endTs": 2253590,
+   "startTs": 2251150,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "诶。 "
+   },
+   "endTs": 2261240,
+   "startTs": 2259120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "指 针 写 信 出 来 了。 "
+   },
+   "endTs": 2269060,
+   "startTs": 2266560,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 有 一根 指 向 七的 指 针 吗？ "
+   },
+   "endTs": 2272180,
+   "startTs": 2269160,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "七是 重 要 线 索 吧。 凯 丽 娜， 把 她 交 给 我。 "
+   },
+   "endTs": 2276640,
+   "startTs": 2272280,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘎 嘎， 这 枚 螺 丝 钉 可 有 意 思 了。 "
+   },
+   "endTs": 2283640,
+   "startTs": 2276640,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 丽 娜， 你 拿 着 吧。 后 半 段 是 钥 匙， 绝 对 是 有 对 应 的 锁 孔 嘛。 "
+   },
+   "endTs": 2289220,
+   "startTs": 2283640,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈， 那 就 是 那 个 房 间 的 钥 匙 了。 "
+   },
+   "endTs": 2294830,
+   "startTs": 2289370,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不， 这 个 七。 "
+   },
+   "endTs": 2296820,
+   "startTs": 2294840,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 漆 没 有 对 应 颜 色 啊。 "
+   },
+   "endTs": 2302930,
+   "startTs": 2299490,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "蓝。 "
+   },
+   "endTs": 2308190,
+   "startTs": 2306070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吗？ 这 真 的 是 蓝 吗？ 这 不 是 紫 色 的 吗？ "
+   },
+   "endTs": 2315690,
+   "startTs": 2311230,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 2323860,
+   "startTs": 2321740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 正 门。 "
+   },
+   "endTs": 2332010,
+   "startTs": 2329600,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 为 什 么 要 这 么 做？ 就 算 要 防 止 激 进 的 疗 养 员 离 开， 也 没 必 要 封 锁 工 作 人 员 啊。 "
+   },
+   "endTs": 2340335,
+   "startTs": 2332196,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 还 记 得 我 来 的 那 天， 好 像 就 是 从 这 边 上 去 登 记 的， 好 奇 怪 啊。 "
+   },
+   "endTs": 2346030,
+   "startTs": 2340390,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 2350090,
+   "startTs": 2347970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "红 呢？ "
+   },
+   "endTs": 2354280,
+   "startTs": 2352410,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "红 色 的 能 干 嘛？ 我 们 现 在 还 是 不 知 道 红 色 的 那 个 那 个 数 字， 我 们 先 去 把 那 个 密 门 给 密 门， 是 在 二层 吗？ "
+   },
+   "endTs": 2371710,
+   "startTs": 2354350,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 就 把 那 个 密 门 给 开 了。 "
+   },
+   "endTs": 2374240,
+   "startTs": 2371710,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 2380560,
+   "startTs": 2378440,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 是 在 那 个 厕 所？ 是 在 二楼 的 还 是 三楼 啊？ "
+   },
+   "endTs": 2388545,
+   "startTs": 2384800,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "神 龙。 "
+   },
+   "endTs": 2390370,
+   "startTs": 2388545,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "厕。 "
+   },
+   "endTs": 2397240,
+   "startTs": 2395120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 有 红 包 吗？ 红 包 里 面 上 面 写 的 数 字 吗？ "
+   },
+   "endTs": 2406240,
+   "startTs": 2401600,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "打。 "
+   },
+   "endTs": 2413060,
+   "startTs": 2410940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "开 了。 原 来 是 用 在 这 里 的 钥 匙， 挂 着 危 险 符 号 的 门 啊。 "
+   },
+   "endTs": 2423550,
+   "startTs": 2417180,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如 果 能 做 好 准 备 就 好 了 哦。 "
+   },
+   "endTs": 2427430,
+   "startTs": 2423700,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "魔 王 城 果 然 会 存 在 普 通 石 壁， 危 险 的 燎 源 在 里 面 吗？ "
+   },
+   "endTs": 2431450,
+   "startTs": 2427430,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 心 情 不 好 的 话， 需 要 我 去 开 导 吗？ "
+   },
+   "endTs": 2433920,
+   "startTs": 2431450,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 先 在 这 等 我 一下。 我 是 专 业 的 工 作 人 员， 也 许 不 会 刺 激 到 他， 不 过 里 面 的 病 人 如 果 无 法 控 制 自 控 制 自 己 的 话， 我 需 要 提 前 做 一些 预 防 措 施。 "
+   },
+   "endTs": 2446265,
+   "startTs": 2433970,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "去 附 近 的 治 疗 室 找 一些 注 射 器 吧， 里 面 躲 了 一个 人。 "
+   },
+   "endTs": 2452300,
+   "startTs": 2446265,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "治 疗 室 看 看 这 个。 "
+   },
+   "endTs": 2460420,
+   "startTs": 2452300,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "妖。 "
+   },
+   "endTs": 2465710,
+   "startTs": 2463590,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "魔 鬼 怪 的 注 射 器 看 起 来 放 了 什 么 毒 药， 他 要 控 制 自 己。 "
+   },
+   "endTs": 2478730,
+   "startTs": 2468750,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 "
+   },
+   "endTs": 2479790,
+   "startTs": 2478730,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 人 看 起 来 有 点 哎 呦， 吓 死 我 了 啊。 "
+   },
+   "endTs": 2490760,
+   "startTs": 2484390,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 存 档 吗？ "
+   },
+   "endTs": 2493170,
+   "startTs": 2490910,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以。 "
+   },
+   "endTs": 2500090,
+   "startTs": 2497970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "防 万一。 我 将 注 射 器 插 入 自 己 的 身 体， 抽 出 了 一 点 血 液， 请 不 断 交 替 按 下， 左 右 注 射 追 击 者。 "
+   },
+   "endTs": 2516200,
+   "startTs": 2504690,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 顺 利 将 针 头 插 入 他 的 手 背， 血 液 被 成 功 推 送 进 去， 这 就 成 功 了。 "
+   },
+   "endTs": 2527220,
+   "startTs": 2517120,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 着 我 的 眼 睛， 现 在 你 有 什 么 想 对 我 说 的 吗？ "
+   },
+   "endTs": 2535465,
+   "startTs": 2528320,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "333只 有 这 句 吗？ "
+   },
+   "endTs": 2543110,
+   "startTs": 2535590,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "三好 嘛， 你 穿 红 衣 服 嘛， 那 就 是 红 三黄 六 绿 石 蓝 漆。 "
+   },
+   "endTs": 2558470,
+   "startTs": 2543242,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "红。 "
+   },
+   "endTs": 2589160,
+   "startTs": 2587040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "色 是 还 要 提 示 你 啊， 三 七 六 十。 "
+   },
+   "endTs": 2605560,
+   "startTs": 2595800,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 生 怕 你 不 记 得。 "
+   },
+   "endTs": 2611005,
+   "startTs": 2607940,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 为 什 么 第 一位 数 开 始 了。 "
+   },
+   "endTs": 2615990,
+   "startTs": 2611202,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 2655160,
+   "startTs": 2653040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 门 需 要 通 过 管 理 员 的 身 份 牌 才 可 以 通 过。 "
+   },
+   "endTs": 2671090,
+   "startTs": 2665520,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看。 "
+   },
+   "endTs": 2675440,
+   "startTs": 2673320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来 这 只 有 我 能 进 入， 感 谢 大 家 一路 的 帮 助， 你 就 不 能 门 打 开 了 之 后 把 自 己 卡 在 门 上 让 大 家 先 过 吗？ "
+   },
+   "endTs": 2686920,
+   "startTs": 2677400,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 可 以 用 自 己 的 胯 下， 左 右 腿 卡 住 门， 然 后 让 大 家 大 家 从 你 的 胯 下 钻 过 去， 这 样 大 家 都 可 以 吃 了。 "
+   },
+   "endTs": 2694670,
+   "startTs": 2686920,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 座 疗 养 院 一定 存 在 某 个 有 不 安 分 的 人 创 造 出 的 有 些 黑 暗 的 秘 密， 接 下 来 我 会 加 油 揭 开 这 一切 的。 "
+   },
+   "endTs": 2704055,
+   "startTs": 2694690,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 人 在 黑 暗 里 行 走 不 会 冷 吗？ "
+   },
+   "endTs": 2707340,
+   "startTs": 2704055,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "秘 密 什 么 的 听 上 去 就 很 冷， 我 要 是 有 能 够 攻 击 管 理 员 全 身 的 法 术 就 好 了。 "
+   },
+   "endTs": 2715610,
+   "startTs": 2707340,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 么 热 血 的 冒 险 东 镇 我 居 然 没 有 办 法 参 加 啊。 "
+   },
+   "endTs": 2719770,
+   "startTs": 2715610,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 会 在 附 近 等 着， 要 是 你 明 天 没 有 出 现， 我 会 想 办 法 报 警。 "
+   },
+   "endTs": 2724620,
+   "startTs": 2719770,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谢 谢。 请 各 位 等 待 我 的 好 消 息。 "
+   },
+   "endTs": 2729460,
+   "startTs": 2724620,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 一下 嘛。 "
+   },
+   "endTs": 2735050,
+   "startTs": 2730390,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 2737010,
+   "startTs": 2735218,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 2740860,
+   "startTs": 2738740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 把 它 在 这 里 断 了 继 续 播 吗？ "
+   },
+   "endTs": 2746910,
+   "startTs": 2742160,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 断 在 这 里？ "
+   },
+   "endTs": 2749260,
+   "startTs": 2746980,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "因。 "
+   },
+   "endTs": 2752760,
+   "startTs": 2750640,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 我 感 觉 一天 肯 定 播 不 完， 就 与 其 在 那 种 啊， 行 了， 已 经 十 二 点 了 啊， 那 就 下 播 吧， 在 这 种 时 候 断 掉， 还 不 如 自 己 掌 握 干 掉 他 的 权 利。 "
+   },
+   "endTs": 2768460,
+   "startTs": 2753880,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 短 嘛。 问 题 是 今 天 那 就 进 吧。 "
+   },
+   "endTs": 2773430,
+   "startTs": 2769520,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "进 进 进。 "
+   },
+   "endTs": 2774450,
+   "startTs": 2773430,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 么 各 位 现 在 都 去 好 好 休 息， 可 以 作 为 管 理 员 的 我 的 要 求。 "
+   },
+   "endTs": 2779430,
+   "startTs": 2774460,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 作 为 管 理 员 的 我 的 要 求。 "
+   },
+   "endTs": 2781590,
+   "startTs": 2779430,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "明 天 见。 "
+   },
+   "endTs": 2783220,
+   "startTs": 2781590,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 2791140,
+   "startTs": 2789020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呦， 这 是 红 外 线 吗？ "
+   },
+   "endTs": 2800260,
+   "startTs": 2796520,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 2802240,
+   "startTs": 2800482,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么 机 关 吗？ 密 集 度 真 是 可 怕， 居 然 在 管 理 员 专 用 的 通 道 里 设 置 机 关。 "
+   },
+   "endTs": 2809260,
+   "startTs": 2802390,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "也 就 是 说， 不 是 所 有 的 管 理 员 都 被 信 赖， 看 来 要 小 心 一些 了。 "
+   },
+   "endTs": 2815820,
+   "startTs": 2809270,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 2819710,
+   "startTs": 2817590,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 才 我 们 射 到 了 一下 对 不 对？ "
+   },
+   "endTs": 2838270,
+   "startTs": 2835300,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呼 的 一下， 呜 的 一下， 又 来 了 又 来 了。 "
+   },
+   "endTs": 2843270,
+   "startTs": 2838400,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 恐 怖。 "
+   },
+   "endTs": 2844720,
+   "startTs": 2843270,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 操 我 操。 我 操 操 操。 "
+   },
+   "endTs": 2853990,
+   "startTs": 2850550,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 有 点 难 呀 喂 嘿， 手 都 要 抽 筋 了。 "
+   },
+   "endTs": 2860050,
+   "startTs": 2854870,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 2884110,
+   "startTs": 2881990,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谢 谢 谢 谢 谢。 不 厉 害。 "
+   },
+   "endTs": 2889630,
+   "startTs": 2886370,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一些 颗 粒 状 的 袋 装 药 不 知 道 是 什 么 嚯。 "
+   },
+   "endTs": 2908840,
+   "startTs": 2894520,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嚯 可 以 出 去 了 呀 这 这 个 就 是 正 门 的 通 行 证 吧 拿 到 这 个 就 能 穿 过 疗 养 院 的 正 门 了 外 面 的 世 界 是 什 么 样 子 呢？ "
+   },
+   "endTs": 2922030,
+   "startTs": 2909900,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在。 "
+   },
+   "endTs": 2929060,
+   "startTs": 2926940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走 廊 尽 头， 我 所 看 到 的 是 一扇 黑 色 的 门， 或 许 那 里 就 是 隐 藏 的 真 相 的 场 所 了。 "
+   },
+   "endTs": 2942130,
+   "startTs": 2933780,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 去 我 还 没 有 啊。 "
+   },
+   "endTs": 2946940,
+   "startTs": 2942292,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 个 地 图， 这。 "
+   },
+   "endTs": 2954660,
+   "startTs": 2951360,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "里 有 地 图 值 班 室 一样 是 全 都 找 找 看 吧。 "
+   },
+   "endTs": 2964340,
+   "startTs": 2959680,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 2972460,
+   "startTs": 2970340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 红 外 线 没 得 啦 是。 "
+   },
+   "endTs": 2985900,
+   "startTs": 2980420,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是。 "
+   },
+   "endTs": 2989860,
+   "startTs": 2987620,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 2993910,
+   "startTs": 2991790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 刚 的 机 关 关 掉 了， 这 样 一来 就 可 以 在 这 层 进 行 调 查 了。 "
+   },
+   "endTs": 3001040,
+   "startTs": 2995150,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呦， 这 层 进 行 调 查 了， 里 面 有 微 弱 的 身 影， 很。 "
+   },
+   "endTs": 3008980,
+   "startTs": 3001040,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "糟 糕。 "
+   },
+   "endTs": 3012520,
+   "startTs": 3010160,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吓 死 我 了。 "
+   },
+   "endTs": 3021690,
+   "startTs": 3017470,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 好， 请 问 又 被 杀 了。 不 是 我 的 错。 "
+   },
+   "endTs": 3029450,
+   "startTs": 3024070,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是。 "
+   },
+   "endTs": 3030500,
+   "startTs": 3029450,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 问 两位 还 记 得 自 己 的 名 字 吗？ "
+   },
+   "endTs": 3033605,
+   "startTs": 3030638,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呜 呜。 不 要 留 下 我 一个 人。 爸 爸 妈 妈 刚 刚 残 余 的 血 液 或 许 可 以 再 次 利 用。 "
+   },
+   "endTs": 3042240,
+   "startTs": 3033605,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 3045960,
+   "startTs": 3043840,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 的 左 眼 是 蒙 起 来 的 呀， 左 眼 似 乎 有 什 么 能 力。 "
+   },
+   "endTs": 3053600,
+   "startTs": 3047560,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "两个 人 不 受 控 制， 更 加 混 乱。 "
+   },
+   "endTs": 3056120,
+   "startTs": 3053600,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 怎 么 可 能 对 你？ 你 太 快 了， 让 我 无 法 对 话。 "
+   },
+   "endTs": 3064640,
+   "startTs": 3056220,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 3090660,
+   "startTs": 3088540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 些 地 方 都 打 不 开。 "
+   },
+   "endTs": 3097800,
+   "startTs": 3094720,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 要 我 们 去 什 么 什 么 市 跟 什 么 什 么 市 看 一看。 "
+   },
+   "endTs": 3105930,
+   "startTs": 3098470,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 要 我 们 去 医 疗 室 跟 疗 养 室 看 一看， 但 是 我 们 出 不 去 啊， 不 可 以 溜 掉。 "
+   },
+   "endTs": 3122880,
+   "startTs": 3107290,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 们 身 上 物 品 有 什 么 东 西？ "
+   },
+   "endTs": 3127850,
+   "startTs": 3122880,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 正 门 通 行 证， 我 想 去 一下 正 门 啊。 "
+   },
+   "endTs": 3130830,
+   "startTs": 3127850,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对， 他 让 我 们 去 值 班 室 和 医 药 室 是 吧？ "
+   },
+   "endTs": 3135930,
+   "startTs": 3131650,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 3140240,
+   "startTs": 3138120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 黑 门 吗？ 我 想 去， 我 想 去 大 门。 "
+   },
+   "endTs": 3146770,
+   "startTs": 3142140,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 不 容 易 拿 到 了 大 门 的 钥 匙。 "
+   },
+   "endTs": 3149330,
+   "startTs": 3146770,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "偷。 "
+   },
+   "endTs": 3158640,
+   "startTs": 3156520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "听 吧。 "
+   },
+   "endTs": 3167540,
+   "startTs": 3165520,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "存 过 了。 存 过 了， 先 偷 听。 "
+   },
+   "endTs": 3172110,
+   "startTs": 3167708,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "爸。 "
+   },
+   "endTs": 3186210,
+   "startTs": 3184090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "爸 妈 妈， 我 在 这 里 很 听 话 哦， 因 为 卡 丽 娜 姐 姐 告 诉 我， 只 要 做 听 话 的 孩 子， 很 快 就 可 以 回 家 了。 "
+   },
+   "endTs": 3207150,
+   "startTs": 3197650,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "原 来 姐 姐 没 有 骗 我 呀。 可 以 回 家。 "
+   },
+   "endTs": 3210300,
+   "startTs": 3207190,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 好 开 心。 终 于 终 于 可 以 回 家 了 呢。 "
+   },
+   "endTs": 3214150,
+   "startTs": 3210300,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "抱。 "
+   },
+   "endTs": 3215210,
+   "startTs": 3214150,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "抱 妈 妈。 "
+   },
+   "endTs": 3222350,
+   "startTs": 3219150,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 是 玛 丽 亚， 真 是 的 弄 错 了 啦。 "
+   },
+   "endTs": 3232030,
+   "startTs": 3225920,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 要 的 不 是 这 个 原 来 的 坏 玛 丽， 我 们 还 我 们 的 孩 子 是 不 会 流 出 那 种 东 西 的。 "
+   },
+   "endTs": 3237400,
+   "startTs": 3232030,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛 丽， 哦， 对 对 对， 我 们 孩 子 当 然 是 没 有 异 能 力 的 好 孩 子 啦。 "
+   },
+   "endTs": 3244450,
+   "startTs": 3237400,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走。 "
+   },
+   "endTs": 3245570,
+   "startTs": 3244450,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啦。 玛 丽 双 亲 拉 着 不 知 从 哪 里 走 出 来 的 另 一个 玛 丽 的 手， 愉 快 地 进 入 了 车 子。 "
+   },
+   "endTs": 3253950,
+   "startTs": 3246810,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛 丽 这 张 被 丢 弃 在 疗 养 院 门 口， 看 着 车 子 远 去， 你 不 是 偷 听 吗？ "
+   },
+   "endTs": 3259110,
+   "startTs": 3253950,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 看 得 到 的？ "
+   },
+   "endTs": 3261190,
+   "startTs": 3259110,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 是 可 怜 啊。 玛 丽 他 们 宁 愿 多 给 很 多 钱 也 要 抛 弃 玛 丽， 真 是 过 分， 但 是 我 绝 对 不 会 这 样。 "
+   },
+   "endTs": 3277300,
+   "startTs": 3261420,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走 吧， 一起 回 疗 养 院， 回。 妹 妹， 我 会 为 玛 丽 你 建 造 一个 更 棒 的 家。 "
+   },
+   "endTs": 3283280,
+   "startTs": 3277300,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "正 如 你 所 见， 玛 丽， 外 面 那 些 人 已 经 无 法 接 受 我 们 了。 "
+   },
+   "endTs": 3292300,
+   "startTs": 3284220,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "即 使 是 自 己 的 孩 子， 只 要 拥 有 着 特 殊 的 能 力 便 是 异 类。 "
+   },
+   "endTs": 3296600,
+   "startTs": 3292300,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 们 已 经 变 质 了。 现 在 跟 我 回 家 吧。 "
+   },
+   "endTs": 3300270,
+   "startTs": 3296600,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 你 就 是 个 萝 莉 控 吗？ "
+   },
+   "endTs": 3303520,
+   "startTs": 3300270,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 力 是 人 体 复 制。 "
+   },
+   "endTs": 3307960,
+   "startTs": 3304940,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 我。 "
+   },
+   "endTs": 3315650,
+   "startTs": 3311970,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 希 望 是 最 垃 圾 的。 过 来 龙， 爸 爸 妈 妈， 好 的， 你， 我 担 心 的 可 多。 "
+   },
+   "endTs": 3324930,
+   "startTs": 3317010,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "貌 似 的 大 龙。 "
+   },
+   "endTs": 3326950,
+   "startTs": 3324930,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "梦。 "
+   },
+   "endTs": 3331190,
+   "startTs": 3329070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "耶， 你 开 了 来。 "
+   },
+   "endTs": 3335770,
+   "startTs": 3332850,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如 果 你， 我 多 了 些 感 恩， 你 走 上 啊， 他 在 打 打 你 脑 筋。 "
+   },
+   "endTs": 3345940,
+   "startTs": 3335938,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 错， 你 的 异 能 力 将 会 成 为 真 正 的 恩 赐， 而 并 非 过 错。 "
+   },
+   "endTs": 3350610,
+   "startTs": 3345970,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 这 里， 玛 丽 会 变 得 越 来 越 优 秀。 "
+   },
+   "endTs": 3353760,
+   "startTs": 3350610,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 像 玛 丽 这 样 懂 事 的 孩 子 啊， 一定 知 道 该 怎 么 做 吧。 "
+   },
+   "endTs": 3358270,
+   "startTs": 3353770,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他。 "
+   },
+   "endTs": 3361840,
+   "startTs": 3359720,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 两个 人 终 日 无 缝 接 无 无 无 缝 无 缝 衔 接， 顺 畅 的 交 流 着。 "
+   },
+   "endTs": 3371325,
+   "startTs": 3363020,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 这 么 快 院 长 就 摇 起 来 了 吗？ "
+   },
+   "endTs": 3374850,
+   "startTs": 3371325,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 院 长 对 玛 丽 说 的 这 些 的 时 候， 莱 特 将 整 个 仪 器 的 功 率 调 至 最 大， 玛 丽 剧 烈 的 抖 动 起 来， 几 乎 快 要 晕 过 去 了。 "
+   },
+   "endTs": 3383350,
+   "startTs": 3374850,
+   "id": 43,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 是 的， 多 亏 了 卡 丽 娜 的 能 力， 这 孩 子 才 不 会 有 反 抗 的 余 力 呢。 "
+   },
+   "endTs": 3393210,
+   "startTs": 3384370,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 力 是 植 入 虚 假 机， 我 已 经 知 道 了， 别 问 我 为 什 么 知 道 的， 别 这 么 说， 我 们 在 引 导 着 孩 子 做 出 正 确 的 选 择。 "
+   },
+   "endTs": 3403390,
+   "startTs": 3395170,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呀。 "
+   },
+   "endTs": 3410440,
+   "startTs": 3408320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 孩 子 的 承 受 能 力 真 是 差 呢。 "
+   },
+   "endTs": 3418590,
+   "startTs": 3415520,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 是 这 种 程 度 就 晕 过 去 了。 "
+   },
+   "endTs": 3420910,
+   "startTs": 3418590,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "亲 眼 见 证 自 己 的 双 亲 所 被 自 己 双 亲 遗 弃， 对 人 类， 特 别 是 对 小 孩 来 讲， 冲 击 力 还 是 很 大 的。 "
+   },
+   "endTs": 3426650,
+   "startTs": 3420910,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莱 特， 这 样 一来， 运 营 协 助 您 的 计 划 能 力， 为 您 所 用 的 能 力 者 也 就 越 来 越 多 了。 "
+   },
+   "endTs": 3432805,
+   "startTs": 3426650,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "或 者 说 疗 养 院 的 大 家， 每 个 人 都 期 望 着 您 的 计 划 达 成 吧。 "
+   },
+   "endTs": 3438330,
+   "startTs": 3432805,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 不 是 机 器 人 吗？ 你 不 是 机 器 人 吗？ "
+   },
+   "endTs": 3442815,
+   "startTs": 3438330,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 终 于 明 白 了 疗 养 员 们 对 外 界 的 那 份 绝 望， 那 份 恶 意 的 来 源 了。 "
+   },
+   "endTs": 3449640,
+   "startTs": 3442980,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 并 不 是 自 然 而 然 形 成 的 恶 意， 而 是 像 这 样 被 强 行 灌 输 于 记 忆 之 中 的 恶。 "
+   },
+   "endTs": 3455125,
+   "startTs": 3449680,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "原 来 是 这 样 啊。 疗 养 院 中 的 领 航 人 员 们 都。 "
+   },
+   "endTs": 3460230,
+   "startTs": 3455125,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 3465190,
+   "startTs": 3463070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "协 助 院 长。 "
+   },
+   "endTs": 3470470,
+   "startTs": 3467930,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "凯 丽 娜 小 姐， 请 不 要 打 扰 院 长 先 生 的 治 疗。 "
+   },
+   "endTs": 3476320,
+   "startTs": 3471890,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不， 我 不 是 来 阻 碍 院 长 先 生 的。 "
+   },
+   "endTs": 3480860,
+   "startTs": 3476370,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 先 生， 请 回 答 我 一个 问 题。 "
+   },
+   "endTs": 3484220,
+   "startTs": 3480860,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "问 吧， 凯 琳 娜， 你 凭 着 自 己 的 意 志 来 到 这 里， 那 么 你 也 有 知 道 真 相 的 权 利。 "
+   },
+   "endTs": 3488780,
+   "startTs": 3484346,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 先 生， 我 只 想 知 道 您 有 完 全 治 疗 异 异 能 力 的 方 法 吗？ "
+   },
+   "endTs": 3495290,
+   "startTs": 3488780,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "很 遗 憾， 莫 莫 得 果 然 如 此， 但 是 医 师 的 治 疗 确 实 有 效 啊。 "
+   },
+   "endTs": 3504140,
+   "startTs": 3495290,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "疗 养 员 们 的 能 力 得 到 控 制 后， 都 在 逐 渐 走 向 好 转， 不 是 吗？ "
+   },
+   "endTs": 3508640,
+   "startTs": 3504140,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "光 疗 看 上 确 实 有 点 用 啊， 实 际 上 痊 愈 出 院 的 不 都 是 疗 养 员 的 复 字 体 吗？ "
+   },
+   "endTs": 3513375,
+   "startTs": 3508640,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "它 的 治 疗 只 是 心 理 层 面 的 影 响， 类 似 安 慰 剂 不 足 为 奇 是 吗？ "
+   },
+   "endTs": 3521200,
+   "startTs": 3513375,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 我 也 没 有 其 他 选 择 了 吧？ "
+   },
+   "endTs": 3523960,
+   "startTs": 3521200,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 先 生， 请 让 我 协 助 您。 我 也 是 疗 养 院 的 员 工， 这 里 有 需 要 我 帮 忙 的 事 情 吗？ "
+   },
+   "endTs": 3530960,
+   "startTs": 3523960,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 望 向 已 经 昏 睡 过 去 的 玛 丽， 又 转 向 我， 那 么 让 这 孩 子 清 醒 过 来， 然 后 继 续 我 们 的 工 作 的 任 务 就 交 给 你 了。 "
+   },
+   "endTs": 3541310,
+   "startTs": 3531162,
+   "id": 43,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "尊 敏 舰 长 大 人， 卡。 "
+   },
+   "endTs": 3547600,
+   "startTs": 3541820,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "丽 娜 今 天 怎 么 特 地 赶 过 来 了？ "
+   },
+   "endTs": 3555380,
+   "startTs": 3551960,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 是 因 为 玛 丽 不 在 疗 养 室， 才 一路 走 到 这 里， 才 找 到 这 里 来 的。 "
+   },
+   "endTs": 3560740,
+   "startTs": 3555528,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 可 真 是 大 体 想 做。 说 实 话， 我 刚 刚 看 到 这 样 的 景 象 也 很 惊 异， 院 长 先 生， 您 的 手 段 看 起 来 并 不 恰 当， 但 这 一切 是 为 了 疗 养 院 的 未 来。 "
+   },
+   "endTs": 3571780,
+   "startTs": 3560740,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 了 异 能 者 的 未 来 吧。 比 起 对 异 能 者 充 满 恶 意 的 人 们， 我 认 为 您 的 做 法 才 是 正 确 的。 "
+   },
+   "endTs": 3579310,
+   "startTs": 3571780,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 能 够 理 解 您 了。 我 想 作 为 您 的 同 伴， 而 不 仅 仅 是 一位 员 工， 我 不 是 一个 坐 享 其 成 的 人， 也 不 愿 一无 所 知， 是 吗？ "
+   },
+   "endTs": 3592050,
+   "startTs": 3579320,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "即 使 我 会 利 用 你 的 血 液 控 制 更 多 的 人， 如 你 所 见， 我 要 复 制 疗 养 员 们， 并 从 他 们 的 亲 属 手 中 替 换， 将 他 们 留 在 这 里。 "
+   },
+   "endTs": 3599640,
+   "startTs": 3592050,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 普 通 人 来 说， 这 就 是 恶 行。 "
+   },
+   "endTs": 3602190,
+   "startTs": 3600180,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "头 脑 清 醒 的 你 选 择 站 在 我 这 边， 可 没 办 法 为 自 己 的 良 心 开 脱 啊。 "
+   },
+   "endTs": 3606960,
+   "startTs": 3602190,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 明 白 了， 如 果 这 是 恶 行， 请 让 我 成 为 恶 的 帮 凶。 "
+   },
+   "endTs": 3611730,
+   "startTs": 3607000,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 么 欢 迎 您 的 加 入。 卡 琳 娜， 您 做 出 了 正 确 的 选 择 呢？ "
+   },
+   "endTs": 3616440,
+   "startTs": 3611800,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 丽 娜 小 姐， 以 后 也 请 信 赖 我， 毕 竟 我 也 是 异 能 力 者。 "
+   },
+   "endTs": 3623290,
+   "startTs": 3616440,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 和 你 一样， 都 希 望 能 将 普 通 人 的 恶 意 和 我 们 隔 离 开 来。 "
+   },
+   "endTs": 3629690,
+   "startTs": 3623290,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你， 你 这 家 伙 啊。 你 看 到 了 吗？ "
+   },
+   "endTs": 3638230,
+   "startTs": 3630090,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哥， 刚 刚 你 在 做 什 么？ 看 到 了， 那 就 抱 歉 了。 "
+   },
+   "endTs": 3644780,
+   "startTs": 3638230,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请。 "
+   },
+   "endTs": 3649740,
+   "startTs": 3647620,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "和 我 一起 过 去 吧。 "
+   },
+   "endTs": 3655010,
+   "startTs": 3652240,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 是 对 他 的 精 神 控 制 就 很 变 态 啊。 "
+   },
+   "endTs": 3662600,
+   "startTs": 3655160,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莱 特 小 姐， 请 帮 我 一起 把 他 拖 进 去， 我 也 需 要 熟 悉 以 后 的 工 作。 "
+   },
+   "endTs": 3669290,
+   "startTs": 3662600,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "您 真 是 值 得 信 赖 的。 卡 丽 娜 小 姐。 "
+   },
+   "endTs": 3673990,
+   "startTs": 3669290,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "normal。 "
+   },
+   "endTs": 3721600,
+   "startTs": 3719480,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "end 童 话 之 路。 "
+   },
+   "endTs": 3727560,
+   "startTs": 3723860,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 来 阻 止 他 才 是 孤 单 的 喽。 "
+   },
+   "endTs": 3734880,
+   "startTs": 3730060,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "试。 "
+   },
+   "endTs": 3739660,
+   "startTs": 3737540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 开 门。 "
+   },
+   "endTs": 3744460,
+   "startTs": 3741980,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 真 亲 切。 "
+   },
+   "endTs": 3751120,
+   "startTs": 3748400,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 先 生， 你 在 做 什 么？ 正 玛 丽 会。 "
+   },
+   "endTs": 3758030,
+   "startTs": 3751690,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "凯 丽 娜 小 姐， 请 不 要 打 扰 院 长 先 生 的 治 疗， 你 给 我。 "
+   },
+   "endTs": 3768540,
+   "startTs": 3758030,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛 丽， 不 要 慌， 看 下 我 的 眼 睛， 现 在 发 动 你 的 能 力， 然 后 拉 住 我 的 手。 "
+   },
+   "endTs": 3774845,
+   "startTs": 3768690,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛 丽 瞬 间 从 迷 茫 中 脱 离， 尖 叫 的 涌 出 大 量 的 黑 色 液 体， 黑 色 液 体 吞 噬 了 大 量 的 一切， 更 多 的 黑 色 液 体 滴 落 在 地 板 上， 开 始 来 回 刮 蹭。 "
+   },
+   "endTs": 3788840,
+   "startTs": 3774984,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 和 莱 特 不 得 不 迅 速 的 远 离 玛 丽。 "
+   },
+   "endTs": 3792680,
+   "startTs": 3788840,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 借 此， 我 借 此 机 会 抱 起 玛 丽 向 外 跑 去。 "
+   },
+   "endTs": 3795530,
+   "startTs": 3792680,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 他 们 要 远 离 你 就 能 接 近 啊。 "
+   },
+   "endTs": 3797585,
+   "startTs": 3795530,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 想 象 玛 丽 在 卡 丽 娜 怀 里， 然 后 尽 全 力 奔 跑 奔 跑。 "
+   },
+   "endTs": 3801110,
+   "startTs": 3797585,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 不 需 要 想 象 的。 能 不 能 给 我 一个 洗 衣 机 啊？ "
+   },
+   "endTs": 3806910,
+   "startTs": 3801110,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别。 "
+   },
+   "endTs": 3810940,
+   "startTs": 3808820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怕， 玛 丽， 我 会 带 你 离 开 这 里 的。 "
+   },
+   "endTs": 3814380,
+   "startTs": 3811940,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "海 婴 儿 姐 姐。 "
+   },
+   "endTs": 3818320,
+   "startTs": 3814380,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 3823110,
+   "startTs": 3820990,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 好 意 思， 走 错 了。 "
+   },
+   "endTs": 3827550,
+   "startTs": 3824710,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 3834160,
+   "startTs": 3832040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 嘛 来 的？ 玛。 "
+   },
+   "endTs": 3840460,
+   "startTs": 3837500,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "丽 看 上 去 很 可 怜， 所 以 您 认 为 自 己 是 救 世 主 吗？ "
+   },
+   "endTs": 3847550,
+   "startTs": 3843080,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 是 救 世 主， 我 只 是 想 拯 救 这 孩 子。 "
+   },
+   "endTs": 3852250,
+   "startTs": 3847550,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "善 良 是 好 事， 过 于 天 真 可 不 是 呢。 "
+   },
+   "endTs": 3855460,
+   "startTs": 3852260,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 来 你 还 不 懂 院 长 先 生 的 苦 心， 所 以 不 得 不 安 排 您 和 玛 丽 一起 补 课 了。 "
+   },
+   "endTs": 3860885,
+   "startTs": 3855460,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "苦 心 是 说， 美 其 名 曰 治 好 了 病， 欺 骗 外 面 的 人 在 使 用 这 些 手 段， 将 恶 意 根 植 于 能 力 者 的 心 中， 从 而 利 用 这 些 能 力 的。 "
+   },
+   "endTs": 3872610,
+   "startTs": 3860885,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "问， 这 样 的 苦 心 吗？ 做 这 样 的 事 情 不 会 不 安 吗？ "
+   },
+   "endTs": 3876290,
+   "startTs": 3872610,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 先 生， 在 您 的 立 场 看 来， 我 的 确 是 邪 恶 的， 是 非 只 是 只 有 等 结 果 出 来 才 知 道。 "
+   },
+   "endTs": 3883610,
+   "startTs": 3876290,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 即 使 多 数 人 判 定 我 是 过 错 方， 我 也 会 坚 持 下 去， 而 您 和 玛 丽 很 快 就 能 加 入 我 们。 "
+   },
+   "endTs": 3890650,
+   "startTs": 3883610,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "普 通 人 愿 意 为 移 除 能 力 者 献 上 财 富， 那 么 我 只 是 希 望 用 这 笔 钱 为 大 家 建 立 第 二个 家 园。 "
+   },
+   "endTs": 3897110,
+   "startTs": 3890650,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 的， 就 是 这 样。 院 长 先 生 质 疑， 建 造 不 存 在 歧 视， 属 于 异 能 者 们 的 国 度， 两位 小 姐 都 是 异 能 力 者， 难 道 还 有 其 他 选 择？ "
+   },
+   "endTs": 3908860,
+   "startTs": 3897110,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 也 是 对 异 能 力 者 来 说 最 好 的 解 决， 是 吗？ "
+   },
+   "endTs": 3913520,
+   "startTs": 3908860,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 得 到 那 一天 吗？ 院 长 先 生， 我 会 燃 烧 我 的 生 命 去 照 亮 通 往 那 天 的 路。 "
+   },
+   "endTs": 3920240,
+   "startTs": 3913520,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "晚 安， 卡 丽 娜。 "
+   },
+   "endTs": 3922500,
+   "startTs": 3920240,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "晚。 "
+   },
+   "endTs": 3926010,
+   "startTs": 3923890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "安， 玛 丽， 我 们 要 开 始 蹦 迪 了 吗？ "
+   },
+   "endTs": 3933210,
+   "startTs": 3927190,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 3937810,
+   "startTs": 3935690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "也 绝 对 相 信 院 长 先 生 的 计 划， 要 和 大 家 永 远 在 一起， 来 客 气 些， 明 智 的 选 择， 在 外 界 的 压 力 下， 更 多 的 金 钱 与 同 伴 会 被 注 入 这 里。 "
+   },
+   "endTs": 3951350,
+   "startTs": 3939890,
+   "id": 49,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "乐 视 催 化 剂 也 是 院 长 先 生 和 植 和 和 种 植 善 意 花 朵 的 沃 土 呢。 "
+   },
+   "endTs": 3959130,
+   "startTs": 3951350,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 这 个 是 bad 的。 那 行 吧， 来 追 逐 run 跑 起 来。 "
+   },
+   "endTs": 3970900,
+   "startTs": 3960320,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "往。 "
+   },
+   "endTs": 3974940,
+   "startTs": 3972820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 边 跑 了？ "
+   },
+   "endTs": 3979080,
+   "startTs": 3976360,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "跑。 "
+   },
+   "endTs": 3984160,
+   "startTs": 3982040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 锤 子， 这 里 是 死 路。 我 该 怎 么？ "
+   },
+   "endTs": 3991210,
+   "startTs": 3986900,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦？ "
+   },
+   "endTs": 3999910,
+   "startTs": 3997790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 我 要 看 下 逃 跑 路 线 啊。 咱 们 往 哪 跑 了？ "
+   },
+   "endTs": 4010460,
+   "startTs": 4005710,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "三个 体。 "
+   },
+   "endTs": 4024710,
+   "startTs": 4022350,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "行 吧， 红 色 的 门 好 走。 "
+   },
+   "endTs": 4045230,
+   "startTs": 4038260,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 4048910,
+   "startTs": 4046790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呦， 跑 太 过 了 啦。 "
+   },
+   "endTs": 4053230,
+   "startTs": 4049970,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 是 是 是。 这 个 红 色 的 门 吧， 跑 太 过 了 啦。 "
+   },
+   "endTs": 4059410,
+   "startTs": 4054050,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "电 梯 左 边 的 门 吗？ 谁 拜 拜 您 嘞？ "
+   },
+   "endTs": 4070300,
+   "startTs": 4059636,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啥 又 拉 啦。 要 跑 太 快。 "
+   },
+   "endTs": 4076040,
+   "startTs": 4070444,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好。 "
+   },
+   "endTs": 4079460,
+   "startTs": 4077340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 差 一步。 "
+   },
+   "endTs": 4084320,
+   "startTs": 4080640,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "溜。 "
+   },
+   "endTs": 4091040,
+   "startTs": 4088920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "了 溜 了。 "
+   },
+   "endTs": 4097640,
+   "startTs": 4095280,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 4112070,
+   "startTs": 4101390,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "坏。 "
+   },
+   "endTs": 4113510,
+   "startTs": 4112070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "人， 嗯， 晚 安。 "
+   },
+   "endTs": 4117770,
+   "startTs": 4114510,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 4125360,
+   "startTs": 4123240,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 智 商， 不 要 让 我 解 谜， 我 没 有 操 作， 不 要 让 我 追 逐 啊。 "
+   },
+   "endTs": 4135450,
+   "startTs": 4130620,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "跑 错 方 向 了。 "
+   },
+   "endTs": 4137290,
+   "startTs": 4135450,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 4145810,
+   "startTs": 4143690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "冷 静 不 要 太 激 动， shift 键 啊， 有 时 候 不 是 好 好 好 东 西。 "
+   },
+   "endTs": 4155120,
+   "startTs": 4147090,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 没 有 智 商， 不 要 让 我 尽 力， 我 没 有 操 作， 不 要 让 我 追 逐。 "
+   },
+   "endTs": 4163030,
+   "startTs": 4155170,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 嗯 嗯 嗯， 哎， 这 里 过 不 去 他， 他 也 被 卡 住 了， 这 咋 办？ "
+   },
+   "endTs": 4191840,
+   "startTs": 4167240,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的？ "
+   },
+   "endTs": 4192980,
+   "startTs": 4191840,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 这 里 有 个 at field 我 这 边 过 不 去。 "
+   },
+   "endTs": 4197515,
+   "startTs": 4193020,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 是 让 我， 他 是 让 我 下 楼 是 吗？ "
+   },
+   "endTs": 4200730,
+   "startTs": 4197666,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 说， 雷 啊 雷 啊， 你 要 下 楼。 "
+   },
+   "endTs": 4202650,
+   "startTs": 4200730,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 趁 趁 他 过 去 的 时 候， 我 赶 紧 过 去， 可 不 可 以 快 你 快 过 去。 "
+   },
+   "endTs": 4207570,
+   "startTs": 4202750,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 有 一瞬 间， 他 有 一瞬 间 会 离 开 那 个 楼 梯 口 来 看 我。 "
+   },
+   "endTs": 4212250,
+   "startTs": 4207670,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "神 操 作 来 3213人， 我 准 备 好 了， 你 快 你 快， 你 快 过 去， 过 去 你， 你 瞬 间 离 开 我 真 的 哈 啊， 就 刚 刚 那 一下。 "
+   },
+   "endTs": 4222020,
+   "startTs": 4212250,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呃。 "
+   },
+   "endTs": 4223320,
+   "startTs": 4222020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 来 之 后 要 立 刻 右 转 吧， 不 然 左 转 很 容 易 被 他 逮 到。 "
+   },
+   "endTs": 4231100,
+   "startTs": 4224340,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 知 道 怎 么 走 了， 相 信 我。 "
+   },
+   "endTs": 4233900,
+   "startTs": 4231100,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 4237360,
+   "startTs": 4235240,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了， 做 好 腿 跑 断 的 准 备 吧。 "
+   },
+   "endTs": 4244490,
+   "startTs": 4238360,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 这 次 他 追 的 这 么 快？ "
+   },
+   "endTs": 4245900,
+   "startTs": 4244490,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 不 是 死 的 越 多 次 难 度 越 高 啊？ "
+   },
+   "endTs": 4249540,
+   "startTs": 4245900,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀 跑 过 来。 "
+   },
+   "endTs": 4254130,
+   "startTs": 4249766,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 操 作 真 的 很 菜， 为 什 么 要 这 样 为 难 我 啊？ "
+   },
+   "endTs": 4273980,
+   "startTs": 4267300,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀 哎 呀 哎。 "
+   },
+   "endTs": 4277710,
+   "startTs": 4274106,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呀。 "
+   },
+   "endTs": 4281670,
+   "startTs": 4279550,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 啊 哈 哈， 我 应 该 走 左 边 了。 "
+   },
+   "endTs": 4302630,
+   "startTs": 4286590,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 不 容 易 嗯。 "
+   },
+   "endTs": 4304530,
+   "startTs": 4302630,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 4308810,
+   "startTs": 4306690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一层一层 层， 当 初 你 那 的 时 候 不 会 来 咬 住， 冷 静 沉 着。 "
+   },
+   "endTs": 4319320,
+   "startTs": 4310350,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 4339430,
+   "startTs": 4322420,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈。 "
+   },
+   "endTs": 4342670,
+   "startTs": 4340550,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 这 里 出 来 是 靠 右 嘛？ "
+   },
+   "endTs": 4352150,
+   "startTs": 4347090,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎 哎， 老 年 人 玩 的 心 跳 好 快， 我 现 在 心 跳 是 平 时 的 三倍， 我 心 跳 是 他 妈 好。 "
+   },
+   "endTs": 4366470,
+   "startTs": 4352730,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 左。 "
+   },
+   "endTs": 4384490,
+   "startTs": 4371070,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "左 右。 "
+   },
+   "endTs": 4395170,
+   "startTs": 4390590,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 去， 右 右 右 右， 哪 里 嘛？ 这 边 是 要 走 哪 里 嘛？ "
+   },
+   "endTs": 4404650,
+   "startTs": 4396230,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 这 里 要 走 哪 里 啊？ 快 告 诉 我 走 哪 里 啊。 "
+   },
+   "endTs": 4411990,
+   "startTs": 4405140,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 看 一下 地 图， 刚。 "
+   },
+   "endTs": 4414400,
+   "startTs": 4411990,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "才 这 条 走 哪 里 啊？ "
+   },
+   "endTs": 4419845,
+   "startTs": 4417380,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 4421590,
+   "startTs": 4419970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "最 右 啊。 哦 不 是 往 下 是 最 右 先。 "
+   },
+   "endTs": 4427290,
+   "startTs": 4422410,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 4432960,
+   "startTs": 4430840,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 我 已 经 不 会 在 以 前 的 地 方 死 着 了。 "
+   },
+   "endTs": 4439980,
+   "startTs": 4436180,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 4446560,
+   "startTs": 4444440,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "左 右 右。 "
+   },
+   "endTs": 4456170,
+   "startTs": 4451590,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "左 右。 "
+   },
+   "endTs": 4462290,
+   "startTs": 4458910,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 4468240,
+   "startTs": 4466120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 啊。 "
+   },
+   "endTs": 4474540,
+   "startTs": 4471820,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛。 "
+   },
+   "endTs": 4478660,
+   "startTs": 4476540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "丽， 你 简 直 像 个 侏 儒。 你 这 身 高。 "
+   },
+   "endTs": 4483360,
+   "startTs": 4479780,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 是 蜡 笔 小 新 里 的 世 界 里 画 风 吗？ "
+   },
+   "endTs": 4486580,
+   "startTs": 4483360,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 等 一下 让 我 想 想， 让 我 想 不 是 老 年 人 心 脏 脏 的 不 好。 "
+   },
+   "endTs": 4495680,
+   "startTs": 4489640,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了。 我 现 在 手 也 在 抖， 心 也 在 抖， 头 也 在 抖， 哎， 我 缓 一下， 让 缓 一下。 "
+   },
+   "endTs": 4505840,
+   "startTs": 4495680,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "终 于 他 娘 的 出 来 了。 "
+   },
+   "endTs": 4508550,
+   "startTs": 4505840,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 4516060,
+   "startTs": 4513940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 尿 都 出 来 了。 嗯， 上 个 厕 所。 "
+   },
+   "endTs": 4525060,
+   "startTs": 4521320,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 等 我 一会 儿。 "
+   },
+   "endTs": 4527780,
+   "startTs": 4525060,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 4572240,
+   "startTs": 4570120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "肾 上 腺 素 会 利 尿。 我 信 了。 在 夜 色 的 掩 护 下， 我 们 逃 跑， 像 一处 便 于 组 成 的 脑， 脑 子 里， 巷 子 里。 "
+   },
+   "endTs": 4600660,
+   "startTs": 4586490,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 这 个 玛 丽 真 的 像 个 猪 乳 好 小 子。 "
+   },
+   "endTs": 4605040,
+   "startTs": 4600846,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 元 娜 姐 姐 我 们 要 去 哪 里？ "
+   },
+   "endTs": 4610290,
+   "startTs": 4605040,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "先 找 个 地 方 躲 藏 一下 吧， 明 天 早 上 我 送 你 回 家。 "
+   },
+   "endTs": 4615575,
+   "startTs": 4610290,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "亲 生 父 母 的 话， 一定 更 容 易 相 信 自 己 的 孩 子。 "
+   },
+   "endTs": 4619600,
+   "startTs": 4615620,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "再 怎 么 样 也 不 会 有 谁 伤 害 那 么 小 的 玛 丽 吧。 "
+   },
+   "endTs": 4623680,
+   "startTs": 4619600,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好， 我 好 想 回 家， 不 过 我 家 有 点 远， 没 事， 走 着 走 着 总 能 到 了。 "
+   },
+   "endTs": 4633300,
+   "startTs": 4623812,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "天 色 已 经 暗 下 来 了， 先 休 息 吧。 "
+   },
+   "endTs": 4636880,
+   "startTs": 4633340,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "找。 "
+   },
+   "endTs": 4641190,
+   "startTs": 4639070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "到 他 们 了， 是 从 疗 里 面 逃 出 来 的 异 危 险 异 能 者。 "
+   },
+   "endTs": 4650160,
+   "startTs": 4643210,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 家 快 散 开， 他 们 是 危 险 的 异 能 者。 "
+   },
+   "endTs": 4652800,
+   "startTs": 4650160,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "路 人 惊 慌 失 措 地 散 开， 只 剩 下 无 处 可 逃 的 两人。 "
+   },
+   "endTs": 4656690,
+   "startTs": 4652800,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 为 什 么 不 在 里 面 接 受 治 疗？ "
+   },
+   "endTs": 4658780,
+   "startTs": 4656690,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "按 照 法 律， 拒 绝 治 疗 异 能 者 都 会 被 处 死。 "
+   },
+   "endTs": 4661660,
+   "startTs": 4658780,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "处 死。 这 是 什 么 时 候 颁 布 的 法 律？ "
+   },
+   "endTs": 4665380,
+   "startTs": 4661660,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "已 经 有 好 几 年 了， 还 假 装 不 知 道 疯 了。 "
+   },
+   "endTs": 4670775,
+   "startTs": 4665380,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 我。 "
+   },
+   "endTs": 4673020,
+   "startTs": 4670918,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 都 做 了 些 什 么 呀？ "
+   },
+   "endTs": 4675270,
+   "startTs": 4673030,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "求 求 你 们 这 孩 子 是 无 辜 的， 他 是 被 我 强 行 带 出 来 的。 "
+   },
+   "endTs": 4680640,
+   "startTs": 4675370,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 有 父 母 和 家 人， 你 们 可 以 问 他， 你 们 如 果 愿 意 帮 忙 的 话， 他 们 会 很 感 激 的， 他 们 一定 会 把 他 送 回 疗 养 院 好 好 治 疗 的。 "
+   },
+   "endTs": 4690450,
+   "startTs": 4680640,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 丽 娜 姐 姐， 我 送 你 带 走 你 们， 你 们。 "
+   },
+   "endTs": 4696950,
+   "startTs": 4690450,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们。 拒 绝 治 疗 就 已 经 没 有 作 为 人 的 权 利 了。 "
+   },
+   "endTs": 4699440,
+   "startTs": 4696950,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 他 们 的 包 围 下， 卡 丽 娜 跟 玛 丽 还 是 被 拖 走 了。 "
+   },
+   "endTs": 4705210,
+   "startTs": 4699440,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "逃。 "
+   },
+   "endTs": 4709010,
+   "startTs": 4706890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "亡 之 路 终 结 了。 对 擅 自 离 开 疗 养 院 的 他 们， 对 十分 危 险 的 异 能 者， 没 有 一个 人 会 伸 出 援 手。 "
+   },
+   "endTs": 4718120,
+   "startTs": 4710490,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 丽 娜 的 视 线 越 过 玛 丽 的 尸 体， 看 向 欢 呼 的 人 群， 而 接 下 来 就 轮 到 她 了。 "
+   },
+   "endTs": 4725325,
+   "startTs": 4718120,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "又 一个 异 能 者 死 去 了， 又 一个 让 人 不 安 的 异 化 者 消 失 了。 "
+   },
+   "endTs": 4729500,
+   "startTs": 4725325,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "普 通 的 人 们 在 鼓 掌 与 欢 笑， 仿 佛 并 没 有 带 着 特 别 的 恶 意， 但 绝 对 不 止 一位 无 辜 者 在 这 样 的 欢 笑 中 停 止 呼 吸。 "
+   },
+   "endTs": 4740480,
+   "startTs": 4729500,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 4744790,
+   "startTs": 4742670,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "追 逐 的 那 么 辛 苦， 你 给 我 扒 蛋 的， 你 让 我 追 逐 那 么 辛 苦。 "
+   },
+   "endTs": 4752430,
+   "startTs": 4746690,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 以 为 啊， 人 干 的 事 啊。 "
+   },
+   "endTs": 4760070,
+   "startTs": 4752430,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "偷 听 偷 听。 还 有 一个 选 项。 "
+   },
+   "endTs": 4771450,
+   "startTs": 4767370,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "快。 "
+   },
+   "endTs": 4809560,
+   "startTs": 4807440,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "出 学 校 让 我 选。 "
+   },
+   "endTs": 4818260,
+   "startTs": 4815420,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 4824560,
+   "startTs": 4822440,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 空 格 按 太 快 不 小 心 选。 "
+   },
+   "endTs": 4832200,
+   "startTs": 4829460,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "选 到 了 我。 "
+   },
+   "endTs": 4834160,
+   "startTs": 4832200,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "当 然 是 选 这 个 啊。 "
+   },
+   "endTs": 4837715,
+   "startTs": 4835220,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 是 我 又 还 能 做 些 什 么 呢？ "
+   },
+   "endTs": 4840920,
+   "startTs": 4837846,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 家 都 已 经 被 院 长 灌 输 成 那 样 的 想 法 了。 "
+   },
+   "endTs": 4844790,
+   "startTs": 4840920,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "已 经 结 束 了 吧？ 太 迟 了。 我 已 经 无 法 解 救 疗 养 员 们 了。 "
+   },
+   "endTs": 4853320,
+   "startTs": 4844790,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 浑 浑 噩， 无 法 清 晰 回 忆 记 忆 我 是 如 何 回 到 自 己 房 间 的。 "
+   },
+   "endTs": 4857670,
+   "startTs": 4853446,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "再 次 醒 来 的 时 候 已 经 是 第 二天 了。 "
+   },
+   "endTs": 4860830,
+   "startTs": 4857670,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 4865110,
+   "startTs": 4862990,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 选 项 不 就 是 南 尼 莫 斯 奈 什 么 都 没 做 吗？ "
+   },
+   "endTs": 4873210,
+   "startTs": 4867310,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 4877940,
+   "startTs": 4875820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 记 忆 有 这 样 大 的 偏 差， 原 来 如 此。 "
+   },
+   "endTs": 4886080,
+   "startTs": 4880260,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 天 我 对 自 己 的 意 识 控 制 失 效 了， 一切 都 已 经 想 起 来 了， 原 来 就 连 我 自 己 也 是 院 长 所 完 成 的 复 制 题 啊。 "
+   },
+   "endTs": 4902710,
+   "startTs": 4886080,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "情 况 比 我 最 糟 糕 的 想 象 还 要 疯 狂。 "
+   },
+   "endTs": 4907550,
+   "startTs": 4902886,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 4908480,
+   "startTs": 4907550,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 的 聊， 还 有 的 聊 这 条 线， 还 有 的 聊。 "
+   },
+   "endTs": 4913110,
+   "startTs": 4908654,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 那 个 孩 子， 我 无 论 如 何 都 不 想 放 弃， 我 不 想 让 让 玛 丽 她 继 续 在 这 里 经 历 这 样 的 事。 "
+   },
+   "endTs": 4924490,
+   "startTs": 4913370,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "叮。 "
+   },
+   "endTs": 4928810,
+   "startTs": 4926690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咚， 对 了， 如 果 是 我 的 话， 说 不 定 可 以 帮 助 那 孩 子。 "
+   },
+   "endTs": 4937230,
+   "startTs": 4930590,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 一定 在 为 异 能 力 者 的 处 境 忧 心， 肯 定 不 会 对 玛 丽 坐 视 不 管。 "
+   },
+   "endTs": 4942355,
+   "startTs": 4937374,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拥 有 纳 般 能 力 的 我 的 本 体 一定 可 以 挽 回 这 一切。 "
+   },
+   "endTs": 4948060,
+   "startTs": 4942355,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对。 "
+   },
+   "endTs": 4953540,
+   "startTs": 4951420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 有 钥 匙， 我 们 可 以 出 去。 "
+   },
+   "endTs": 4960440,
+   "startTs": 4956460,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 你 的 本 体 能 量 就 在 仓 库 里。 "
+   },
+   "endTs": 4973580,
+   "startTs": 4969780,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 来 了， 你 这 眼 罩 戴 反 了 吗？ "
+   },
+   "endTs": 4979750,
+   "startTs": 4973798,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是。 "
+   },
+   "endTs": 4983860,
+   "startTs": 4981740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的， 我 想 起 来 了， 你 才 是 真 正 的 卡 丽 娜。 "
+   },
+   "endTs": 4989960,
+   "startTs": 4985580,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 错， 你 带 着 玛 丽 过 来 是 因 为 只 有 我 才 能 突 破 现 在 的 局 面， 帮 助 她 逃 离 现 在 的 困 境 吧。 "
+   },
+   "endTs": 4998210,
+   "startTs": 4989960,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 之 前 的 控 制 失 效 了， 请 再 次 将 我 控 制 起 来 吧。 "
+   },
+   "endTs": 5003680,
+   "startTs": 4998210,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 些 情 绪 我 并 不 想 承 担。 "
+   },
+   "endTs": 5006620,
+   "startTs": 5003780,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 你 能 帮 助 玛 丽 恢 复 到 过 往 的 状 态 并 且 脱 离 这 里 吗？ "
+   },
+   "endTs": 5011555,
+   "startTs": 5006660,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 那 些 无 辜 的 疗 养 员 们， 被 洗 脑 不 该 是 他 们 的 结 局。 "
+   },
+   "endTs": 5015830,
+   "startTs": 5011555,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 安 心 交 给 我 吧。 我 的 思 维 方 式 和 你 是 完 全 相 同 的， 我 们 之 间 不 同 的 只 有 一些 记 忆， 以 及 可 以 说 我 有 着 更 强 大 的 执 行 力。 "
+   },
+   "endTs": 5028740,
+   "startTs": 5015830,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 接 下 来 的 一切 请 交 给 我 来 解 决 吧。 "
+   },
+   "endTs": 5032370,
+   "startTs": 5028780,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拜 托 你 了， 我 做 不 到 的 事 情 全 都 需 要 你 来 帮 忙 完 成， 不 用 说 这 种 话。 "
+   },
+   "endTs": 5040710,
+   "startTs": 5032440,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 是 我 的 复 制 体， 你 我 是 相 同 的， 你 的 愿 望 就 是 我 的 愿 望。 "
+   },
+   "endTs": 5045300,
+   "startTs": 5040710,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 你 为 什 么 之 前 一个 人 的 时 候 不 干 呢？ "
+   },
+   "endTs": 5048160,
+   "startTs": 5045300,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然。 "
+   },
+   "endTs": 5054910,
+   "startTs": 5052790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 喝 下 了 自 己 的 血 液， 请 努 力 将 其 他 人 救 解 救 出 来 吧。 "
+   },
+   "endTs": 5065280,
+   "startTs": 5059390,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 就 在 这 儿， 不 论 何 时 都 会 帮 助 你 们。 "
+   },
+   "endTs": 5068920,
+   "startTs": 5065280,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "正。 "
+   },
+   "endTs": 5072460,
+   "startTs": 5070340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "常 者 与 异 化 者 无 法 共 存， 两方 之 间 并 不 存 在 完 全 的 善 恶。 "
+   },
+   "endTs": 5080065,
+   "startTs": 5073760,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 世 界 上 不 只 有 黑 色 和 白 色， 还 有 这 么 多 个 灰 色。 "
+   },
+   "endTs": 5084800,
+   "startTs": 5080065,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 敢 说 自 己 是 绝 对 善 意 的 一方， 我 只 是 在 这 个 灰 色 的 世 界 中 选 择 了 我 所 相 信 的 道 路， 那 一定 是 可 以 拯 救 这 里 所 有 人 的 道 路 吧。 "
+   },
+   "endTs": 5095930,
+   "startTs": 5084810,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 这 样 重 新 回 归 被 控 制 状 态 的 我 卡 琳 娜， 现 在 应 该 叫 做 复 制 体 卡 丽 娜 将 疗 养 员 们 一个 又 一个 的 送 到 我 这 里 来， 那 个 真 正 的 我 是 多 么 强 大。 "
+   },
+   "endTs": 5111290,
+   "startTs": 5096930,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "她 不 会 害 怕， 不 会 绝 望， 不 会 露 出 微 笑 以 外 的 表 情， 并 且 他 一定 能 够 引 领 这 里 的 疗 养 员 异 能 者 们 走 向 更 加 幸 福 的 未 来。 "
+   },
+   "endTs": 5123335,
+   "startTs": 5111290,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 把 让 那 个 本 体 把 他 们 那 些 被 洗 澡 的 人 的 脑 重 新 重 洗 回 来。 "
+   },
+   "endTs": 5130280,
+   "startTs": 5123440,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好。 "
+   },
+   "endTs": 5133540,
+   "startTs": 5131420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 说 我 姐 姐 在 那 边 等 我？ "
+   },
+   "endTs": 5137850,
+   "startTs": 5134960,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 的， 泽 一不 过 去 陪 陪 他 吗？ "
+   },
+   "endTs": 5141520,
+   "startTs": 5137920,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别。 "
+   },
+   "endTs": 5145240,
+   "startTs": 5143120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 为 我 不 知 道 你 做 了 什 么， 我 是 绝 对 不 会 相 信 你 的。 "
+   },
+   "endTs": 5151600,
+   "startTs": 5146480,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为。 "
+   },
+   "endTs": 5155140,
+   "startTs": 5153020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 如 此 怀 疑 我 呢？ 过 来 吧， 不 要 怀 疑， 很 害 怕 这 两种 情 绪 对 你 没 有 好 处。 "
+   },
+   "endTs": 5164080,
+   "startTs": 5156140,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "my。 "
+   },
+   "endTs": 5168860,
+   "startTs": 5166740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "doctor told the u have thought 怎 么 会？ 我 明 明 没 有 吃 那 些， 我 们 走 吧。 "
+   },
+   "endTs": 5180850,
+   "startTs": 5171600,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯。 "
+   },
+   "endTs": 5184070,
+   "startTs": 5181030,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 5190590,
+   "startTs": 5188470,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 刚 没 看 到 那 什 么 安 啊， 刚 刚 那 什 么 按 的。 "
+   },
+   "endTs": 5204200,
+   "startTs": 5199200,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "happy end 那 肯 定 还 有 个 true end 啊。 "
+   },
+   "endTs": 5211500,
+   "startTs": 5206140,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 5217460,
+   "startTs": 5215340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 上 出 问 的， 这 时 候 就 需 要 工 作 了 呀。 "
+   },
+   "endTs": 5225980,
+   "startTs": 5221040,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 5268860,
+   "startTs": 5266740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "找 不 到 公 寓。 "
+   },
+   "endTs": 5304260,
+   "startTs": 5300880,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "找。 "
+   },
+   "endTs": 5313110,
+   "startTs": 5310990,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 到 攻 略， 就 说 不 定 第 二遍 就 可 以 有 了。 "
+   },
+   "endTs": 5326480,
+   "startTs": 5319390,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对。 "
+   },
+   "endTs": 5330010,
+   "startTs": 5327890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "说 不 定 再 来 一遍 有 新 选 项。 看 一看。 "
+   },
+   "endTs": 5335350,
+   "startTs": 5331370,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是。 "
+   },
+   "endTs": 5342740,
+   "startTs": 5340620,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 在 刚 才 那 个 单 选 就 玛 丽 那 个 选 项 里 边 会 出 现 第 二个 选 项， 对 吗？ "
+   },
+   "endTs": 5354740,
+   "startTs": 5348240,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "照。 "
+   },
+   "endTs": 5382860,
+   "startTs": 5380740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "门 那 边 要 先 选 我 没 选 过 的 才 会 出 现 吗？ "
+   },
+   "endTs": 5390240,
+   "startTs": 5385540,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是。 "
+   },
+   "endTs": 5394410,
+   "startTs": 5392290,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 吗？ "
+   },
+   "endTs": 5398310,
+   "startTs": 5395950,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 这 里 这 里。 这 里 出 现 了。 疗 养 员 们 不 知 为 何 恢 复。 "
+   },
+   "endTs": 5409740,
+   "startTs": 5400390,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "记 得 我 又 再 次 想 起 了 那 天 夜 巡 遇 到 的 第 二个 玛 丽， 被 父 母 领 走 的 复 制 体。 "
+   },
+   "endTs": 5414510,
+   "startTs": 5409740,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛 丽 那 个 孩 子 的 眼 睛 我 无 法 形 容， 但 那 种 熟 悉 感 觉 自 然 而 然 的 落 入 心 底。 "
+   },
+   "endTs": 5426930,
+   "startTs": 5414510,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 5430440,
+   "startTs": 5428320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "终 于 在 反 复 的 日 常 中 察 觉 到 不 对 的 地 方。 "
+   },
+   "endTs": 5435440,
+   "startTs": 5431560,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 所 有 的 双 眼 为 何 都 如 此 黯 淡？ "
+   },
+   "endTs": 5438920,
+   "startTs": 5435440,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 如 同 摘 下 眼 罩 后 的 我 的 另 一只 眼 睛 一样。 "
+   },
+   "endTs": 5447770,
+   "startTs": 5439052,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼。 "
+   },
+   "endTs": 5448830,
+   "startTs": 5447770,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 的 眼 罩 果 然 有 问 题。 "
+   },
+   "endTs": 5453510,
+   "startTs": 5450130,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "总 之， 如 果 是 我 的 话， 说 不 定 可 以 帮 助 那 孩 子。 "
+   },
+   "endTs": 5460490,
+   "startTs": 5453722,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 先 去 找 我 吧。 "
+   },
+   "endTs": 5463850,
+   "startTs": 5460890,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 5487650,
+   "startTs": 5485530,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来 了。 "
+   },
+   "endTs": 5492990,
+   "startTs": 5490690,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是。 "
+   },
+   "endTs": 5496910,
+   "startTs": 5494790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的， 我 想 起 来 了， 你 才 是 真 正 的 卡 丽 娜。 "
+   },
+   "endTs": 5502900,
+   "startTs": 5498450,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 错， 你 带 着 玛 丽。 你 带 着 玛 丽 过 来， 是 因 为 只 有 我 才 能 突 破 现 在 的 局 面， 帮 助 她 逃 离 现 在 的 困 境 嘛。 "
+   },
+   "endTs": 5510310,
+   "startTs": 5502900,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 之 前 的 控 制 失 败 了， 请 再 次 将 我 控 制 起 来 吧。 "
+   },
+   "endTs": 5515090,
+   "startTs": 5510310,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 些 情 绪 我 并 不 想 承 担。 不 过 你 能 帮 助 玛 丽 恢 复 过 往 的 状 态 并 脱 离 这 里 吗？ "
+   },
+   "endTs": 5522070,
+   "startTs": 5515090,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 都 是 一样 的。 "
+   },
+   "endTs": 5524130,
+   "startTs": 5522070,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡。 "
+   },
+   "endTs": 5550740,
+   "startTs": 5548620,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "丽 娜 喝 下 了 本 体 的 血 液， 似 乎 没 有 理 由 阻 止 本 体 带 走 玛 丽 的 脚 步。 "
+   },
+   "endTs": 5561950,
+   "startTs": 5556240,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鬼 使 神 差 般 的 他 重 新 想 起 了 大 家 茫 然 的 双 眼。 "
+   },
+   "endTs": 5566880,
+   "startTs": 5561950,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 最 近 会 把 玛 丽 带 往 哪 里？ "
+   },
+   "endTs": 5571540,
+   "startTs": 5568360,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 有 草 莓 派 吗？ 那 有 温 暖 的 安 慰 吗？ "
+   },
+   "endTs": 5575730,
+   "startTs": 5571540,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 儿 会 有 得 救 的 其 他 人 吗？ "
+   },
+   "endTs": 5578790,
+   "startTs": 5575730,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "想 知 道。 想 知 道。 想 知 道。 "
+   },
+   "endTs": 5584200,
+   "startTs": 5578790,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 5588010,
+   "startTs": 5585890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "想 知 道。 "
+   },
+   "endTs": 5592390,
+   "startTs": 5589850,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡。 "
+   },
+   "endTs": 5618450,
+   "startTs": 5616330,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "丽 娜 挣 扎 着 移 动 向 另 一个 方 向， 一直 覆 盖 了 属 于 自 我 的 特 异 能 力。 "
+   },
+   "endTs": 5631040,
+   "startTs": 5624070,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "追。 "
+   },
+   "endTs": 5640540,
+   "startTs": 5638420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "逐 着 自 己 爬 来 到 一片 光 亮 下 看 到 的 一排一排 又 一排 的 人。 "
+   },
+   "endTs": 5655970,
+   "startTs": 5647780,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 些 人 类 仿 佛 人 偶 无 声 无 息 地 站 在 墙 体 边， 不， 也 许 比 人 偶 都 不 都 不 如 人 偶 不 会 这 样 层 层 叠 放。 "
+   },
+   "endTs": 5667710,
+   "startTs": 5655970,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 些 人 里 有 我 照 顾 者 的 疗 养 员， 你 为 什 么 这 样 对 待 他 们 啊？ "
+   },
+   "endTs": 5675440,
+   "startTs": 5668770,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "疗 养 员 对 待 你 在 说 些 什 么 呀？ "
+   },
+   "endTs": 5680440,
+   "startTs": 5675648,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 们 全 部 都 是 我 的 工 具 啊 工 具， 你 要 利 用 他 们 做 些 什 么？ "
+   },
+   "endTs": 5688795,
+   "startTs": 5680480,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 用 利 用 那 样 的 说 法。 为 了 完 成 宏 伟 的 计 划， 牺 牲 者 的 出 现 是 不 可 避 免 的。 "
+   },
+   "endTs": 5695860,
+   "startTs": 5688795,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 觉 得 你 也 应 该 也 理 解 这 一 点 吧。 "
+   },
+   "endTs": 5699970,
+   "startTs": 5695860,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 可 是 完 成 这， 这 可 是 完 成 善 举 不 可 或 缺 的 一步。 "
+   },
+   "endTs": 5704650,
+   "startTs": 5699970,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 说 你 已 经 相 信 了 劣 等 品 们 的 谎 言， 真 的 认 为 异 能 者 才 是 叶 等 品， 劣 等 品 呢？ "
+   },
+   "endTs": 5713130,
+   "startTs": 5704650,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "列 等 品 是 的 猎 等 品。 "
+   },
+   "endTs": 5719310,
+   "startTs": 5713302,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 些 没 有 学 习 能 力 的 正 常 人 才， 更 是 需 要 可 怜 的 有 缺 陷 的 人 哦。 "
+   },
+   "endTs": 5725770,
+   "startTs": 5719390,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "而 我 所 拥 有 的 治 愈 能 力， 不 仅 是 能 治 疗 肉 体 上 的 病 症， 还 可 以 治 疗 他 们 的 缺 陷。 "
+   },
+   "endTs": 5733850,
+   "startTs": 5725770,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "和 我 互 换 了 一半 身 体 的 你 难 道 不 清 楚 这 一 点 吗？ "
+   },
+   "endTs": 5739465,
+   "startTs": 5733870,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 它 可 以 让 正 常 人 变 得 有 超 能 力。 "
+   },
+   "endTs": 5744380,
+   "startTs": 5739656,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 啊， 求 别 让 我 喝 了 你 的 血。 "
+   },
+   "endTs": 5749010,
+   "startTs": 5744380,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "确 实， 一些 长 期 待 在 疗 养 院 里 的 疗 养 员 们 虽 然 没 有 治 愈 病 疾， 但 是 对 能 力 的 控 制 会 逐 渐 变 得 纯 熟， 可 那 应 该 只 是 知 识， 接 受 治 疗 的 效 果 和 我 的 能 力 没 有 关 系 吧。 "
+   },
+   "endTs": 5765045,
+   "startTs": 5749156,
+   "id": 63,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "治 疗 啊， 另 外 一半 的 我 还 真 是 天 真 呢。 "
+   },
+   "endTs": 5770030,
+   "startTs": 5765045,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 所 照 顾 的 疗 养 员 之 所 以 痊 愈， 仅 仅 是 因 为 他 们 本 来 就 是 没 有 能 力 的 复 制 体， 这 种 是 不 可 能 的 吧。 "
+   },
+   "endTs": 5780400,
+   "startTs": 5770162,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 敢 相 信 另 一个 我 所 所 说 的 话。 "
+   },
+   "endTs": 5784320,
+   "startTs": 5781340,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 那 些 疗 养 员 们， 他 们 黯 淡 的 双 眼 提 示 在 预 示 着 这 一点。 "
+   },
+   "endTs": 5790015,
+   "startTs": 5784320,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "通 过 意 识 控 制 诱 导 院 长 将 能 够 纯 熟 控 制 自 己 能 力 的 能 力 者 们 复 制 两次 这 种 事 情 很 容 易 做 到 的。 "
+   },
+   "endTs": 5800925,
+   "startTs": 5790170,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 我 说， 你 知 道 那 些 有 缺 陷 的 人 称 我 们 为 什 么 吗？ "
+   },
+   "endTs": 5807250,
+   "startTs": 5801020,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "列 等 品 啊。 真 正 的 劣 等 品 由 于 数 量 上 的 唯 一优 势 掌 握 着 主 权， 批 判 和 歧 视 着 完 美 进 化 的 能 力 者 们， 甚 至 要 消 除 能 力 者 们 的 存 在 存 在。 "
+   },
+   "endTs": 5822050,
+   "startTs": 5807250,
+   "id": 52,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 不 是 很 可 笑 的 事 吗？ "
+   },
+   "endTs": 5824870,
+   "startTs": 5822050,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 惜 这 个 世 界 上 劣 等 品 的 数 目 还 太 多， 暂 时 只 能 和 他 们 隔 离 开 来， 慢 慢 发 展。 "
+   },
+   "endTs": 5832950,
+   "startTs": 5824910,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 是 想 建 立 异 能 者 的 国 度。 "
+   },
+   "endTs": 5838630,
+   "startTs": 5833270,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 是 院 长 毫 无 意 义 的 理， 毫 无 意 义 的 理 想。 "
+   },
+   "endTs": 5844050,
+   "startTs": 5839750,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "难 道 你 要 永 远 和 那 些 自 负 的 劣 等 品 呼 吸 同 一片 空 气 吗？ "
+   },
+   "endTs": 5848425,
+   "startTs": 5844050,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 了 完 成 善 意 的 计 划， 我 不 会 计 较 他 们 的 恶 的， 我 只 是 想 加 快 他 们 觉 醒 能 力 的 速 度， 引 导 他 们 进 化 完 全 我 的 能 力。 "
+   },
+   "endTs": 5859740,
+   "startTs": 5848425,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "院 长 的 研 究， 还 有 我 工 具 中 的 特 殊 成 员， 都 能 将 普 通 人 向 异 能 者 转 化。 "
+   },
+   "endTs": 5866310,
+   "startTs": 5859740,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "功 率 全 开 的 话， 用 不 了 多 少 年， 这 个 世 界 上 将 全 都 是 异 能 者， 就 算 有 人 无 法 转 化， 杀 掉 不 就 好 了？ "
+   },
+   "endTs": 5878790,
+   "startTs": 5866320,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "反 正 那 些 劣 等 品 也 是 这 样 对 待 我 们 的 不 是 吗？ "
+   },
+   "endTs": 5883420,
+   "startTs": 5878922,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 不 觉 得 比 起 沉 浸 在 照 顾 那 些 被 复 制 出 来 的 无 用 人 偶 的 自 我 陶 醉 中， 我 的 善 举 更 有 意 义 得 多 吗？ "
+   },
+   "endTs": 5892315,
+   "startTs": 5883566,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 加 入 这 样 的 伟 大 计 划， 将 异 能 者 得 到 最 大 的 发 挥， 成 为 创 造 王 呸， 成 为 创 造 完 美 世 界 的 工 具， 才 是 他 们 无 上 的 幸 福。 "
+   },
+   "endTs": 5904645,
+   "startTs": 5892315,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "说 完 这 句 话， 卡 莉 娜 转 头 望 向 这 些 已 经 失 去 精 神， 清 醒 神 志 的 异 人。 "
+   },
+   "endTs": 5912290,
+   "startTs": 5904794,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 我 说 的 没 错 吧？ "
+   },
+   "endTs": 5917105,
+   "startTs": 5912290,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "异 能 者 们 随 即 整 齐 的 勾 起 笑 容 点 了 点 头， 仿 佛 每 个 人 在 从 计 划 中 不 断 的 获 取 幸 福 一样。 "
+   },
+   "endTs": 5927420,
+   "startTs": 5917252,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "并。 "
+   },
+   "endTs": 5930810,
+   "startTs": 5928690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "遭 到 口 福。 "
+   },
+   "endTs": 5934710,
+   "startTs": 5932050,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "唉。 "
+   },
+   "endTs": 5941360,
+   "startTs": 5939240,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 记 得 真 清 楚 呢。 不 对， 这 是 谁 啊？ "
+   },
+   "endTs": 5950705,
+   "startTs": 5946620,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 5952350,
+   "startTs": 5950842,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 记 得 真 清 楚 呢？ 这 些 语 句 很 顺 畅， 一丝一毫 都 没 有 错。 "
+   },
+   "endTs": 5957750,
+   "startTs": 5952518,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 样 子 我 的 意 识 控 制 非 常 成 功， 这 是 怎 么 表 世 界 的？ "
+   },
+   "endTs": 5968220,
+   "startTs": 5957750,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 隐 私 有 问 题 的。 "
+   },
+   "endTs": 5970150,
+   "startTs": 5968220,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "表 世 界 的 这 个 控 制 的 本 体 就 是 这 个 复 字 体 控 制 的 本 体， 然 后 本 体 嘎 子 在 背 台 词 的 意 思。 "
+   },
+   "endTs": 5978890,
+   "startTs": 5970730,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "英。 "
+   },
+   "endTs": 5987540,
+   "startTs": 5985420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "雄 学 园 的 前 传， 呵 呵， 对 碟 中 谍 22222重 反 转。 "
+   },
+   "endTs": 6003990,
+   "startTs": 5993880,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对。 "
+   },
+   "endTs": 6008590,
+   "startTs": 6006470,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "自 己 把 自 己 控 制 了， 本 体 被 你 复 制 题 给 控 制 的。 "
+   },
+   "endTs": 6015810,
+   "startTs": 6011090,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "反 正 他 们 也 是 同 一个 人 嘛， 就 算 不 控 制 他 们 两个 应 该 也 是 想 一样 的 东 西。 "
+   },
+   "endTs": 6021310,
+   "startTs": 6015810,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 前 面 那 个 坏 结 局 的 时 候， 他 不 是 讲 了 一句 话 嘛， 就 是 他 们 在 蹦 迪 的 时 候， 他 不 是 就 说 了 一句 我 终 于 治 愈 了 所 有 的 劣 等 品 吗？ "
+   },
+   "endTs": 6033455,
+   "startTs": 6021620,
+   "id": 48,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 原 来 他 不 是 觉 得 超 能 离 子 是 劣 劣 等 品， 他 是 觉 得 普 通 人 是 劣 等 品。 "
+   },
+   "endTs": 6038380,
+   "startTs": 6033470,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "原 来 那 个 地 方 就 是 伏 笔。 "
+   },
+   "endTs": 6041150,
+   "startTs": 6038380,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所。 "
+   },
+   "endTs": 6044690,
+   "startTs": 6042570,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 才 有 一个 戴 左 眼 罩， 一个 戴 右 眼 罩， 那 是 为 了 方 便 你 谁 在 讲 话 吧。 "
+   },
+   "endTs": 6051770,
+   "startTs": 6045870,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所。 "
+   },
+   "endTs": 6056790,
+   "startTs": 6054670,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 这 就 是 了。 "
+   },
+   "endTs": 6062200,
+   "startTs": 6059410,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个， 这 个， 这 个 剧 情 的 写 法 有 点 像 某 一部 很 有 名 的 推 理 小 说 啊， 有 一部 侦 探 小 说， 嗯， 挺 有 名 的 一个 小 说， 他 那 个 故 事 就 是 就 是 侦 探 探 了 半 天。 "
+   },
+   "endTs": 6080530,
+   "startTs": 6062354,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "结 果 发 现 自 己 是 凶 手 的 那 种 故 事， 就 是 类 似 这 样 子 的 一种 类 型。 "
+   },
+   "endTs": 6088910,
+   "startTs": 6080530,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "dvd 是 什 么 灵 吧？ 是 不， 那 不 叫 大 丸 灵。 "
+   },
+   "endTs": 6095480,
+   "startTs": 6089190,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 里 面 不 知 道 你 们 看 过 没 有 没 看 过， 那 不 就 变 成 剧 透 了？ "
+   },
+   "endTs": 6102740,
+   "startTs": 6095490,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 也 是 用 这 种 手 法 写 的， 就 是 你 们 应 该 看 过 封 面 吧？ "
+   },
+   "endTs": 6108280,
+   "startTs": 6102740,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 是 封 面 是 一个 红 头 发 的 长 发 的 女 孩 子 跟 一个 短 头 发 的， 头 有 点 爆 炸 头 的 黑 黑 头， 黑 黑 头 发 的 一个 男 的， 内 部 也 是 就 是 那 种 解 谜 解 谜 解 谜 解 到 最 后 发 现 在 找 的 凶 手 一直 都 是 自 己。 "
+   },
+   "endTs": 6127520,
+   "startTs": 6108280,
+   "id": 69,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "dvd 啊， 粉 色 的 粉 色 液 体 哇， 什 么 少 女 的 异 能 啊。 "
+   },
+   "endTs": 6140590,
+   "startTs": 6132840,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗨 嗨。 欢 迎 来 到 特 点 房 间 哦。 "
+   },
+   "endTs": 6156340,
+   "startTs": 6152670,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "特 点 房 间 疗 养 院。 什 么 时 候 经 历 了 这 个 事 实 啊？ "
+   },
+   "endTs": 6161140,
+   "startTs": 6156340,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 在 意 啊。 实 际 上 你 是 游 戏 的 人 物 啊。 "
+   },
+   "endTs": 6165310,
+   "startTs": 6161140,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走 了 我， 我 明 白 了， 这 里 应 该 是 我 的 梦 境。 "
+   },
+   "endTs": 6170640,
+   "startTs": 6165310,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 也 没 错 啦， 我 是 梦 境 位 面 的 主 人 小 卡 丽 娜， 你 的 想 法 是 正 确 的。 "
+   },
+   "endTs": 6176060,
+   "startTs": 6170640,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 么 我 想 问 你， 我 是 游 戏 世 界 里 的 人 物 的 话， 这 个 世 界 是 如 何 诞 生 的 呢？ "
+   },
+   "endTs": 6181420,
+   "startTs": 6176060,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "诶， 但 求 探 究 世 界 的 本 源 果 然 是 人 之 常 情 啊。 "
+   },
+   "endTs": 6185850,
+   "startTs": 6181420,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 这 个 问 题 就 说 来 话 长 了， 概 括 的 来 讲 呢， 这 个 世 界 是 我 在 这 里 的 诸 位 契 约 者 的 帮 助 下 成 功 构 建 出 来 的。 "
+   },
+   "endTs": 6194905,
+   "startTs": 6185850,
+   "id": 43,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 好 啦 好 啦， 那 你 的 故 事 就 暂 时 先 到 此 为 止。 "
+   },
+   "endTs": 6199520,
+   "startTs": 6195048,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "到 此 为 止 已 经 不 用 那 么 紧 张 了。 "
+   },
+   "endTs": 6202400,
+   "startTs": 6199520,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 冷 饮 屋 呢， 就 是 为 小 卡 琳 娜 还 有 屏 幕 面 前 的 你 提 供 了 一个 休 息 场 所， 那 就 像 是 建 设 立 在 终 点 的 补 给 站 之 类 的 东 西。 "
+   },
+   "endTs": 6212130,
+   "startTs": 6202400,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 尽 管 在 这 里 探 索 吧， 也 可 以 尝 试 看 这 里 冷 饮 哦。 "
+   },
+   "endTs": 6216060,
+   "startTs": 6212130,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如 果 被 挡 住 的 话 可 以 按 下 shit 隔 着 人 进 行 调 查。 "
+   },
+   "endTs": 6220500,
+   "startTs": 6216060,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 人 多 所 以 有 点 挤。 总 之 祝 您 愉 快 哈。 "
+   },
+   "endTs": 6225320,
+   "startTs": 6220500,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 6231960,
+   "startTs": 6229840,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 就 是 stuff 啊。 "
+   },
+   "endTs": 6237420,
+   "startTs": 6234520,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 史 大 夫 啊。 我。 "
+   },
+   "endTs": 6244640,
+   "startTs": 6238740,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 秘 密 基 地 暗 号 是 门 口 吊 刀 刀 刀， 门 口 吊 刀 刀 掉， 门 口 吊 刀 刀 倒 吊 子。 "
+   },
+   "endTs": 6257150,
+   "startTs": 6248460,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 就 是 画 师 之 一吧。 "
+   },
+   "endTs": 6278260,
+   "startTs": 6273740,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈。 "
+   },
+   "endTs": 6282110,
+   "startTs": 6279990,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "本 来 这 个 是 特 点， 房 间 的 扭 蛋 机 可 以 花 费 在 游 戏 中 收 集 到 的 积 分 在 这 里 扭 蛋， 不 过 由 于 拆 机 坐 着 没 时 间 做 完 了 等 于 是 个 摆。 "
+   },
+   "endTs": 6294050,
+   "startTs": 6283950,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有。 "
+   },
+   "endTs": 6307190,
+   "startTs": 6305070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 东 西 在 这 里 哇 哇， 被 抓 到 了。 "
+   },
+   "endTs": 6322890,
+   "startTs": 6317610,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 好 呀， 俺 是 来 帮 忙 画 小 破 动 图 的 鸟 米。 "
+   },
+   "endTs": 6327870,
+   "startTs": 6322890,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 是 画 g i f 的 画 师 吧。 "
+   },
+   "endTs": 6329820,
+   "startTs": 6327870,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "万 万 没 想 到 会 有 进 入 游 戏 的 一天， 脱 稿 给 大 家 添 了 很 多 麻 烦， 真 是 对 不 起。 "
+   },
+   "endTs": 6337450,
+   "startTs": 6329820,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 给 自 己 画 了 个 例 会。 这 里 是 取 士 哦。 "
+   },
+   "endTs": 6346520,
+   "startTs": 6338520,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 6350590,
+   "startTs": 6348470,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 游 戏 有 蛮 多 的 地 方 可 以 算 是 在 下 的 初 次 尝 试， 比 如 说 第 一次 给 游 戏 进 行 配 乐， 这 就 负 责 的 是 全 部 配 乐 当 中 的 12首 歌 当 中 的 九首 哦。 "
+   },
+   "endTs": 6364690,
+   "startTs": 6351770,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 第 一次 制 作 游 戏 的 音 效， 第 一次 真 正 的 参 与 一个 真 人 游 戏 的 解 谜 设 计 哦。 "
+   },
+   "endTs": 6371080,
+   "startTs": 6364840,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "解 谜 也 参 与 了。 "
+   },
+   "endTs": 6373040,
+   "startTs": 6371080,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 6378140,
+   "startTs": 6376020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 参 与 写 文 本 的 脚 本。 "
+   },
+   "endTs": 6385100,
+   "startTs": 6381000,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一人 血 书。 卡 丽 娜 乘 以 莱 特 的 百合 结 局。 "
+   },
+   "endTs": 6392030,
+   "startTs": 6385840,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么？ 卡 丽 娜 乘 以 卡 丽 娜 乘 以 莱 特， 卡 丽 娜 乘 以 玛 丽， 卡 丽 娜 娜。 "
+   },
+   "endTs": 6397160,
+   "startTs": 6392030,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "玛 丽 跟 卡 丽 娜 是 哪 一套 啊？ 我 选 择 来 头 吧。 "
+   },
+   "endTs": 6400980,
+   "startTs": 6397160,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "屏 幕 那 边 可 爱 的 玩 家 你 好 呀， 我 是 负 责 了 异 化 制 作 的 策 划 制 作， 以 及 参 与 完 成 了 剧 本 图 像 素 材 解 密 设 计 的 百合 子 哦， 这 位 就 是 总 策 划。 "
+   },
+   "endTs": 6414990,
+   "startTs": 6401870,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "全 包 随 便 上， 全 都 参 与 了 这 个 署 名 只 是 单 纯 觉 得 看 起 来 会 有 趣 一 点。 "
+   },
+   "endTs": 6421050,
+   "startTs": 6414990,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 言 文 字， 是 两个 甜 甜 圈 跟 两个 巧 克 力 的 组 合 体。 "
+   },
+   "endTs": 6424560,
+   "startTs": 6421050,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 行 吧， 这 个 房 间 里 还 有 很 多 东 西 打 算 放 出 来， 但 是 我 刚 好 捣 鼓 完 半 成 品 的 内 容， 比 如 说 扭 蛋 机 啊， 换 装 啊， 小 方 位 还 要 换 装， 不 好 意 思。 "
+   },
+   "endTs": 6437890,
+   "startTs": 6424560,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 近 期 再 完 善 一下。 "
+   },
+   "endTs": 6440570,
+   "startTs": 6437890,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 6445290,
+   "startTs": 6443170,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "又 又 又 没 做 完， 看 到 了 继 续 啊。 "
+   },
+   "endTs": 6455340,
+   "startTs": 6448030,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 6465440,
+   "startTs": 6463320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 个 npc 12还 有 一个 备 案 一没 有 打 出 来， 我 被 抓 住 12次 吗？ "
+   },
+   "endTs": 6491450,
+   "startTs": 6473040,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "又。 "
+   },
+   "endTs": 6498990,
+   "startTs": 6496870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 好， 充 满 了 期 待。 "
+   },
+   "endTs": 6509670,
+   "startTs": 6503950,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 能 力 是 变 成 兔 子， 不 是 变 成 猛 男。 "
+   },
+   "endTs": 6517175,
+   "startTs": 6510590,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 啊 啊 你 你 好。 需 要 来 杯 什 么 口 味 的 圣 诞 呢？ "
+   },
+   "endTs": 6524740,
+   "startTs": 6517368,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 说 您 更 喜 欢 甜 筒 机 器 人？ "
+   },
+   "endTs": 6530700,
+   "startTs": 6524740,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 需 要 进 食？ 不 过 我 很 喜 欢 看 人 类 进 食， 毕 竟 人 类 很 喜 欢 看 其 他 动 物 进 食 的 过 程 呀。 "
+   },
+   "endTs": 6536860,
+   "startTs": 6530700,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 好， 好 久 不 见 这 个 人 是 谁 啊？ "
+   },
+   "endTs": 6543500,
+   "startTs": 6537092,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没。 "
+   },
+   "endTs": 6550690,
+   "startTs": 6548570,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "了 吧。 太 君， 我 看 看 这 个。 这 个 叫 什 么？ "
+   },
+   "endTs": 6562810,
+   "startTs": 6555470,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "成 就 设 计 师 啊。 "
+   },
+   "endTs": 6565070,
+   "startTs": 6562810,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "恶 之 碎 片， 恶 之 异 化， 恶 之 全 貌， 黑 夜 与 绝 意 凑 合 于 驰 骋。 "
+   },
+   "endTs": 6575870,
+   "startTs": 6565720,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 都 是 什 么 啊？ 错 过 的 约 定， 谨 谨 慎 前 行 试 试。 "
+   },
+   "endTs": 6582600,
+   "startTs": 6575870,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 差 三个 成 就， 但 是 不 知 道 这 几 个 成 就 是 啥 意 思 啊。 "
+   },
+   "endTs": 6586930,
+   "startTs": 6582600,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "两边 有 门。 "
+   },
+   "endTs": 6591670,
+   "startTs": 6589130,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 边 的 门 哦。 "
+   },
+   "endTs": 6598370,
+   "startTs": 6593070,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 6609960,
+   "startTs": 6607840,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 这 都 是 角 色 的 资 料， 无 性 别， 外 观 为 个 女 性， 二 十 七 二 十 七 岁。 "
+   },
+   "endTs": 6629150,
+   "startTs": 6617260,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "低。 "
+   },
+   "endTs": 6633290,
+   "startTs": 6631170,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "价 收 购 后 进 行 改 造 的， 有 些 故 障。 "
+   },
+   "endTs": 6640800,
+   "startTs": 6635070,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嚯。 "
+   },
+   "endTs": 6648340,
+   "startTs": 6646220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 这 出 色 好 看 啊。 "
+   },
+   "endTs": 6656800,
+   "startTs": 6653720,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 6660510,
+   "startTs": 6658390,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 泡 泡 是 什 么 呵。 "
+   },
+   "endTs": 6664350,
+   "startTs": 6661510,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 同 人 图。 "
+   },
+   "endTs": 6669690,
+   "startTs": 6667150,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 6674140,
+   "startTs": 6672020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 可 爱 这 对 姐 妹。 "
+   },
+   "endTs": 6680975,
+   "startTs": 6675680,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 张 图 剧 透 了 吧。 "
+   },
+   "endTs": 6685550,
+   "startTs": 6681174,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 嗯。 "
+   },
+   "endTs": 6698840,
+   "startTs": 6692940,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 真 的 好 可 爱。 哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 6710470,
+   "startTs": 6701700,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "勇。 "
+   },
+   "endTs": 6712130,
+   "startTs": 6710510,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 这 张 特 意 标 注， 请 勿 截 图 盗 用。 "
+   },
+   "endTs": 6722950,
+   "startTs": 6715070,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 那 个 怕 冷 的 人。 "
+   },
+   "endTs": 6735500,
+   "startTs": 6732240,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "滑。 "
+   },
+   "endTs": 6739990,
+   "startTs": 6737870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "板 鞋。 "
+   },
+   "endTs": 6744250,
+   "startTs": 6742070,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 有 点 像 拉 姆。 "
+   },
+   "endTs": 6755520,
+   "startTs": 6752500,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀 哎 呀 表 情 包， 哎 呀 哎 呀 哎 呀， 这 个 好 可 爱 啊。 "
+   },
+   "endTs": 6767000,
+   "startTs": 6757180,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大。 "
+   },
+   "endTs": 6776240,
+   "startTs": 6774120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "屏 幕 那 边 的 可 爱 玩 家， 你 好 呀， 你 们 为 什 么 突 然 出 现 在 这 里 呢？ "
+   },
+   "endTs": 6788660,
+   "startTs": 6783360,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呵 呵 呵。 做 游 戏 作 者， 把 自 己 在 另 一个 房 间 里 复 制 一次 不 是 轻 而 易 举 的 事 情 吗？ "
+   },
+   "endTs": 6793860,
+   "startTs": 6788660,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 么 关 于 这 个 游 戏， 有 什 么 想 要 了 解 的 可 以 来 问 我？ "
+   },
+   "endTs": 6796290,
+   "startTs": 6793860,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "虽 然 也 没 有 什 么 可 以 用 的 情 报， 就 是 看 一下 关 于 这 个 故 事 嘛， 我 觉 得 有 很 多 很 多 不 同 种 的 解 读 方 法 了， 大 家 按 照 自 己 的 理 解 去 想 其 实 会 更 好 哦。 "
+   },
+   "endTs": 6809680,
+   "startTs": 6796290,
+   "id": 57,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 只 能 乱 说 一 点， 游 戏 里 可 能 没 展 现 清 楚 的 设 定 之 类 的。 "
+   },
+   "endTs": 6814345,
+   "startTs": 6809680,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "简 单 的 来 讲， 差 不 多 就 是 这 样 的 故 事 啊 哦。 "
+   },
+   "endTs": 6820390,
+   "startTs": 6814370,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 状 是 能 力 者 跟 正 常 人 在 一起， 院 长 是 要 把 正 常 人 跟 能 力 者 隔 开， 外 界 的 目 的 是 要 变 成 全 部 正 常 人， 然 后 卡 丽 娜 的 目 的 是 要 变 成 全 部 能 力 者。 "
+   },
+   "endTs": 6831670,
+   "startTs": 6820516,
+   "id": 56,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "行 吧， 很 简 单 粗 暴 的 那 个 解 释 图 在 异 能 力 者 被 视 为 痛 异 异 能 者 被 视 为 异 类 的 时。 "
+   },
+   "endTs": 6839190,
+   "startTs": 6831670,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 异 能 者 被 群 众 歧 视， 他 们 被 送 去 一家 称 为 能 够 治 愈 这 些 特 殊 疾 病 的 病 症 的 疗 养 院， 通 过 接 受 治 疗 变 回 正 常 人。 "
+   },
+   "endTs": 6846920,
+   "startTs": 6839190,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "实 际 上， 疗 养 院 能 够 治。 能 够 治 疗 好 疗 养 院， 是 因 为 疗 养 院 的 院 长 也 是 异 能 者， 拥 有 人 体 复 制 的 能 力， 院 长 用 自 己 的 能 力 将 异 能 者 复 制 出 无 能 无 能 力 的 复 制 体 之 后 以 已 经 治 愈 的 名 义 投 放 社 会。 "
+   },
+   "endTs": 6861590,
+   "startTs": 6846920,
+   "id": 77,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "从 而 获 取 疗 养 院 运 营 和 计 划 实 施 的 资 金。 "
+   },
+   "endTs": 6864645,
+   "startTs": 6861590,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 他 并 不 治 好 了， 只 是 把 复 制 了 一个 没 能 力 的。 "
+   },
+   "endTs": 6868600,
+   "startTs": 6864645,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "而 之 后 在 b 14中 会 得 知 外 界 已 经 开 始 处 决 没 有 来 疗 养 院 接 受 治 疗 的 异 能 者 们。 "
+   },
+   "endTs": 6875890,
+   "startTs": 6868600,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "异 能 者 只 能 选 择 来 治 疗， 变 成 正 常 人， 或 者 都 被 处 决 掉。 "
+   },
+   "endTs": 6879790,
+   "startTs": 6875890,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "相 对 来 说， 院 长 想 要 建 立 与 外 界 相 隔 的 第 二家 园 的 计 划， 虽 然 手 段 不 恰 当， 但 初 衷 可 以 理 解。 "
+   },
+   "endTs": 6886600,
+   "startTs": 6879790,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "最 后 在 真 结 局 会 得 知 卡 琳 娜 一直 以 来 都 在 利 用 院 长， 他 通 过 意 识 控 制 诱 导 院 长 将 能 够 纯 熟 控 制 自 己 能 力 的 异 能 者 复 制 两次 复 制 体 一号 还 是 归 还 给 归 还 给 家 属。 "
+   },
+   "endTs": 6902990,
+   "startTs": 6886780,
+   "id": 63,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "复 制 体 二号 留 在 疗 养 院 里。 也 就 是 说， 疗 养 院 所 谓 康 复 及 能 力 进 化 完 全 的 异 能 者， 实 际 上 全 都 是 异 能 者 的 复 制 体。 "
+   },
+   "endTs": 6912170,
+   "startTs": 6902990,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 莲 娜 将 全 部 能 够 自 控 能 力 的 异 能 者 的 本 体 关 进 地 下 室， 作 为 工 具 人 做， 工 具 人 用， 实 施 自 己 的 计 划。 "
+   },
+   "endTs": 6920755,
+   "startTs": 6912296,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "事 实 上， 并 没 有 学 习 能 力 的 正 常 人 才 是 有 缺 陷 的 一方 拥 有 能 力 但 是 被 动 发 动 了 自 己 无 法 控 制 的 情 况， 则 可 以 说 是 异 能 觉 醒 的 不 够 完 全。 "
+   },
+   "endTs": 6930015,
+   "startTs": 6920755,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 蒂 娜 血 液 的 治 愈 能 力 不 仅 是 治 疗 肉 体 上 的 病 症， 还 可 以 治 疗 这 些 所 谓 的 缺 陷。 "
+   },
+   "endTs": 6935160,
+   "startTs": 6930015,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 长 期 待 在 疗 养 院 里 的 疗 养 院， 虽 然 病 没 治 好， 但 是 对 能 力 的 控 制 会 更 加 成 熟。 "
+   },
+   "endTs": 6941070,
+   "startTs": 6935160,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "正 常 人 作 为 有 缺 陷 的 一方 掌 控 了 主 权， 批 判 和 歧 视 异 能 者， 甚 至 要 消 除 异 能 者 的 存 在。 "
+   },
+   "endTs": 6947880,
+   "startTs": 6941070,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 丽 娜 的 目 的 则 是 相 对 相 对 应 的 强 化 他 们 的 能 力， 引 导 他 们 进 化 完 全 以 及 某 种 程 度 的 觉 醒 目 前 尚 未 体 现 出 异 能 特 征 的 正 常 人 能 力。 "
+   },
+   "endTs": 6958720,
+   "startTs": 6947880,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "从 而 消 除 世 界 上 的 正 常 人。 "
+   },
+   "endTs": 6961050,
+   "startTs": 6958720,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 丽 娜 为 了 便 于 实 施 计 划， 通 过 这 种 手 段 将 所 有 的 进 化 完 全 的 异 能 者 寄 居 在 自 己 的 可 控 范 围 内， 通 过 意 识 控 制 可 以 将 所 有 的 能 力 据 为 己 有。 "
+   },
+   "endTs": 6971980,
+   "startTs": 6961140,
+   "id": 57,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 大 概 是 一种 自 以 为 是， 自 以 为 善 的 恶 吧。 "
+   },
+   "endTs": 6976500,
+   "startTs": 6972040,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "本 体 和 复 制 体 现 在 留 在 疗 养 院 中 的 疗 养 员 们 都 是 能 力 未 完 全 觉 醒， 需 要 卡 莉 娜 长 期 治 疗 的 异 能 者， 而 剩 下 所 谓 治 疗 好 的 都 是 被 灌 输 了 自 己 是 正 常 的 异 能 者。 "
+   },
+   "endTs": 6989260,
+   "startTs": 6976500,
+   "id": 64,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 已 经 治 疗 好 了 一时 的 复 制 体 这 么 复 杂 外 观 上 的 区 别 的 话， 实 际 上 主 要 打 算 体 现 在 瞳 孔 本 体 有 高 光 复 制 体 没 有 出 吧。 "
+   },
+   "endTs": 6999190,
+   "startTs": 6989260,
+   "id": 48,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 几 个 主 要 角 色 能 力 都 还 没 有 进 化 完 全。 "
+   },
+   "endTs": 7002070,
+   "startTs": 6999190,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 玛 丽 的 能 力 进 化 完 全 后 可 以 自 控 黑 色 液 体 的 流 出 与 回 收。 "
+   },
+   "endTs": 7006860,
+   "startTs": 7002070,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "沃 兹 的 左 伊 能 力， 沃 兹 佐 伊 的 跟 他 们 的 俩 的 能 力 进 化 完 全 后， 双 方 都 可 以 使 用 对 方 的 能 力。 "
+   },
+   "endTs": 7014165,
+   "startTs": 7006860,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "诺 艾 尔 进 化 完 全 后， 可 以 让 身 边 的 人 跟 着 他 一起 冷， 讲 冷 笑 话 是 能 力 正 在 进 化 完 全 的 表 现。 "
+   },
+   "endTs": 7021380,
+   "startTs": 7014165,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈， 我 就 说 这 个 人 太 冷 是 因 为 他 自 己 老 是 讲 冷 笑 话， 目 前 还 是 只 是 听 了。 "
+   },
+   "endTs": 7026970,
+   "startTs": 7021380,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "目 前 还 只 是 听 冷 笑 话 的 人 会 觉 得 冷， 达 到 最 终 状 态 以 后 呢？ "
+   },
+   "endTs": 7031230,
+   "startTs": 7026970,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "甚 至 随 口 哼 点 什 么 歌 听， 发 出 什 么 声 音， 听 到 的 人 都 会 浑 身 发 冷。 "
+   },
+   "endTs": 7035710,
+   "startTs": 7031230,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 这 么 牛 批。 他 们 都 还 需 要 被 卡 丽 娜 姐 姐 治 疗， 因 此 都 还 没 有 被 二次 复 制 过。 "
+   },
+   "endTs": 7041420,
+   "startTs": 7035710,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 你 在 游 戏 前 期 看 到 的 角 色 都 是 瞳 孔 有 高 光 的。 "
+   },
+   "endTs": 7045705,
+   "startTs": 7041420,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "除 了 像 他 们 这 样 未 完 全 觉 醒 能 力 的 疗 养 员， 其 他 人 都 已 经 是 复 制 体 了。 "
+   },
+   "endTs": 7050470,
+   "startTs": 7045800,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 游 戏 不 会 显 示 主 角 之 外 的 角 色 例 会， 所 以 一开 始 你 不 会 发 现 这 一 点 啦。 "
+   },
+   "endTs": 7055425,
+   "startTs": 7050470,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "凯 琳 娜 为 了 维 持 目 前 的 状 态， 利 用 了 能 够 交 换 两个 人 之 间 一半 的 特 征 的 异 能 者 与 自 己 的 父 子 也 交 换 了 一半 的 外 貌 特 征。 "
+   },
+   "endTs": 7063860,
+   "startTs": 7055425,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哦 哦， 难 怪 要 遮 个 眼 罩 他 因 为 那 半 只 眼 睛 是 没 有 高 光 的 啊， 所 以 它 就 自 己 本 体 跟 复 制 体 一人 用 一半 的 外 貌， 这 样 就 让 人 看 不 出 来 它 是 没 有 高 光 的。 "
+   },
+   "endTs": 7083070,
+   "startTs": 7063860,
+   "id": 58,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "因 此 眼 罩 之 下 的 另 一只 眼 睛 是 复 制 体 的 眼 睛， 另 一半 是 本 体， 一半 是 复 制 体 啊。 "
+   },
+   "endTs": 7090560,
+   "startTs": 7083070,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 好 多 这 个 设 定 有 点 严 谨 的 呀。 "
+   },
+   "endTs": 7095850,
+   "startTs": 7090686,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "关 于 这 个 happy 案， 实 际 上 我 觉 得 是 最 随 的 哈。 "
+   },
+   "endTs": 7102530,
+   "startTs": 7096490,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对， 打 通 厨 艺 就 会 发 现 他 是 个 假 的。 "
+   },
+   "endTs": 7107680,
+   "startTs": 7102530,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡。 "
+   },
+   "endTs": 7132870,
+   "startTs": 7130750,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "丽 娜 吗？ 看 到 真 结 局 的 最 后 的 最 后， 有 玩 家 问 我， 我 们 所 控 制 的 卡 丽 娜 之 前 所 说 的 那 些 都 是 在 自 导 自 演 吗？ "
+   },
+   "endTs": 7143840,
+   "startTs": 7136030,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "究 竟 哪 一方 才 是 本 体 呢？ 准 确 来 说 也 不 是 啦， 之 前 的 卡 琳 娜 的 确 是 被 自 己 的 意 识 控 制 了， 也 就 是 说， 担 心 玛 丽 之 类 的 是 发 自 内 心 的。 "
+   },
+   "endTs": 7154010,
+   "startTs": 7143840,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 不 过 建 立 在 被 意 识 控 制 的 前 提 之 下。 "
+   },
+   "endTs": 7156615,
+   "startTs": 7154010,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "而 b e 二之 前 的 卡 丽 娜 则 是 在 虚 假 的 记 忆 中 看 到 了 自 己 潜 意 识 中 最 希 望 的 景 象， 没 通 b 的 话 就 说， 抱 歉 了， 我 们 通 了， 就 是 那 个 蹦 迪 的 那 段 嘛。 "
+   },
+   "endTs": 7167520,
+   "startTs": 7156615,
+   "id": 56,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 说 那 两个 卡 丽 娜 之 间 的 意 识 控 制 关 系 比 较 混 乱， 到 底 谁 才 是 盆 底， 谁 是 复 制 体， 谁 控 制 谁 之 类 的， 其 实 我 不 打 算 设 定 很 详 细。 "
+   },
+   "endTs": 7176575,
+   "startTs": 7167520,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一定 要 对 我 一定 要 说 我 的 想 法 啊， 就 是 给 大 家 留 一个 想 象 的 空 间 嘛。 "
+   },
+   "endTs": 7180980,
+   "startTs": 7176575,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "两个 卡 琳 卡 琳 娜 都 有 一半 本 体， 一半 复 制 体。 "
+   },
+   "endTs": 7185160,
+   "startTs": 7180980,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "姑 且 将 我 们 操 作 的 卡 丽 娜 称 作 本 体， 地 下 室 的 称 作 复 制 体。 "
+   },
+   "endTs": 7189670,
+   "startTs": 7185160,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "本 体 控 制， 复 制 体 控 制 了 自 己， 这 样 可 以 利 用 地 下 室 的 那 卡 丽 娜 控 制 所 有 人， 掩 盖 自 己 的 身 份。 "
+   },
+   "endTs": 7196210,
+   "startTs": 7189670,
+   "id": 37,
+   "type": "TEXT"
+  }
+ ]
+}

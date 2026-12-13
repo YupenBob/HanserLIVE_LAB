@@ -1,0 +1,8637 @@
+{
+ "article": {
+  "createTime": 1797148068000,
+  "product": "apollo",
+  "columnKey": "C_CBED533B29214C5C87FCBA595670BA1D",
+  "articleKey": "A_3BAA375799A5423D8397522056346C26",
+  "articleType": "SYNC",
+  "userId": "urs-phoneyd.7b618617548144eb9@163.com",
+  "title": "2021-12-14.mp3",
+  "syncContent": "",
+  "encryptLrcContent": "",
+  "audioUrl": "https://hardware-yd.nosdn.127.net/98734902b525a61392cdd13e08d96948.mp3",
+  "audioDuration": 12381,
+  "audioSize": 148577003,
+  "audioLang": "en",
+  "status": 1,
+  "publishTime": 1797148068000,
+  "version": "2",
+  "lrcStatus": 1,
+  "isVideo": 1
+ },
+ "subtitleList": [
+  {
+   "data": {
+    "text": "来 到 眉 飞 色 舞 的 场 合， 混 合 他 的 冲 动， 他 的 寂 寞， 不 计 较 后 果， 你 有 100万个 有 劳 动， 快 收 破 胸 破 以 后 最 赤 诺 时 候， 爱 不 爱 我， 理 不 理 我 关 系 这 结 果 哦。 "
+   },
+   "endTs": 80540,
+   "startTs": 55970,
+   "id": 55,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 说 我 要 结 果， 终 点 不 必 停 留， 你 说 我 要 一拳 头 再 来 过。 "
+   },
+   "endTs": 89120,
+   "startTs": 80540,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "男 的 女 的 都 不 要 再 等 候， 自 由。 "
+   },
+   "endTs": 93380,
+   "startTs": 89120,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "自 由。 现 在 就 要 自 由。 "
+   },
+   "endTs": 96460,
+   "startTs": 93380,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "晚 上 好。 感 谢 技 高 一筹 的 搞 偷 袭， 感 谢 生 化 道 的 舰 长。 "
+   },
+   "endTs": 104590,
+   "startTs": 96626,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 今 天 重 划 水， 我 看 看 国 王 排 名， 你 经 常 看 国 王 排 名， 反 正 我 自 己 要 看 嘛， 还 不 如 就 开 开 播， 开 起 来 划 个 水 呗。 "
+   },
+   "endTs": 119410,
+   "startTs": 106570,
+   "id": 43,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 也 申 请 了 那 个， 申 请 了 直 播 看 的 那 个 感 谢 不 是 宅 的， 是 撤 诉 撤 诉 的 sc 对。 "
+   },
+   "endTs": 129480,
+   "startTs": 119410,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "工 会， 队 服， 市 场。 "
+   },
+   "endTs": 133680,
+   "startTs": 130480,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "爱 的。 是 非 对 错 已 太 多， 来 到 眉 飞 色 舞 的 场 合， 混 合 他 的 冲 动， 打 乱 寂 寞 风 之 下 沦 落。 "
+   },
+   "endTs": 148070,
+   "startTs": 135870,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 买 了 假 的 软 件 长， 哎。 "
+   },
+   "endTs": 155460,
+   "startTs": 148720,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 也 有 人 没 看 过 国 王 排 名 吗？ "
+   },
+   "endTs": 160160,
+   "startTs": 156940,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 有 没 看 的 吗？ "
+   },
+   "endTs": 162180,
+   "startTs": 160160,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 说 我 要 结 果 从 前 不 必 停 留。 "
+   },
+   "endTs": 167960,
+   "startTs": 162940,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 说 我 要 一转 头 再 来 过， 男 的 女 的 都 不 要 再 等 候。 "
+   },
+   "endTs": 174790,
+   "startTs": 167960,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "自 由， 自 由。 现 在 就 要 自 由。 "
+   },
+   "endTs": 178750,
+   "startTs": 174790,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 看 过 没 看 过。 那 就 刚 好 一起 看， 刚 好 一起 看。 "
+   },
+   "endTs": 183075,
+   "startTs": 178918,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "正 好。 我 以 为 我 还 以 为 大 家 都 看 过， 因 为 这 个 翻 这 么 火。 "
+   },
+   "endTs": 187740,
+   "startTs": 183120,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 一下 我 把 这 个 告 示 给 写 一下。 "
+   },
+   "endTs": 199390,
+   "startTs": 190790,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hey 在 那 盏 路 灯 的 下 面， 小 姑 娘 在 哭 泣， 也 不 知 道 她 从 哪 里 来。 "
+   },
+   "endTs": 231480,
+   "startTs": 214360,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿， 小 姑 娘 哭 了 多 悲 伤， 不 知 道 是 谁 把 他 抱 紧， 他 现 在 该 往 哪 里 去。 "
+   },
+   "endTs": 247330,
+   "startTs": 232520,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "亲 爱 的 小 妹 妹， 请 你 不 要 不 要 哭 泣。 "
+   },
+   "endTs": 253250,
+   "startTs": 248170,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 的 家 在 哪 里？ 我 会 带 你， 带 你 回 去。 "
+   },
+   "endTs": 257330,
+   "startTs": 253250,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "亲 爱 的 小 妹 妹， 请 你 不 要 不 要 哭 泣， 我 会 用 我 的 爱 温 暖 你 的， 你 的 心 灵 哦。 "
+   },
+   "endTs": 266040,
+   "startTs": 257330,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 不 要 悲 伤 哦。 不 要 不 要 哭 泣 哦。 "
+   },
+   "endTs": 270030,
+   "startTs": 266040,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 这 夜 里， 妈 妈 还 在 还 在 等 你。 "
+   },
+   "endTs": 273600,
+   "startTs": 270030,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 不 要 不 要 悲 伤。 这 不 是 我 的 童 年 回 忆， 我 小 时 候 已 经 不 听 这 些 歌 了， 这 都 是 我 妈 那 个 年 代 的 人。 "
+   },
+   "endTs": 282280,
+   "startTs": 273600,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 孩 子 家 琉 璃 的 心 没 有。 "
+   },
+   "endTs": 289860,
+   "startTs": 285200,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 天 就 是 来 划 个 水 看 看 国 王 排 名 的， 但 是 可 能 刚 进 来 同 学 稍 微 有 点 状 况 外 啊， 我 就 稍 微 等 一下 啊。 "
+   },
+   "endTs": 297280,
+   "startTs": 289860,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 时 候 看？ 8:30 看 吧。 我。 "
+   },
+   "endTs": 308010,
+   "startTs": 299770,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "说 了 很 多 很 多 老 歌 想 学 着 唱 来 着。 "
+   },
+   "endTs": 314390,
+   "startTs": 309670,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 这 些， 给 我 一杯 忘 情 水， 换 我 一生 不 伤 悲。 "
+   },
+   "endTs": 323030,
+   "startTs": 314522,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 1千个 伤 心 的 理 由 还 是 在 奶 粉 的 店 长。 "
+   },
+   "endTs": 328835,
+   "startTs": 323162,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 爱 拼 才 会 赢 啊。 "
+   },
+   "endTs": 332210,
+   "startTs": 328920,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "朋 友 啊 朋 友， 你 可 曾 想 起 了 我？ "
+   },
+   "endTs": 337760,
+   "startTs": 332396,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 说， 风 雨 雨 中， 这 点 痛 算 什 么， 各。 "
+   },
+   "endTs": 344640,
+   "startTs": 337952,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 都 学 一学， 都 学 一学， 你 先 学 下 歌 吧。 "
+   },
+   "endTs": 353180,
+   "startTs": 346120,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 354330,
+   "startTs": 353180,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 他 们 最 新 的 那 集 我 还 不 能 看， 因 为 那 集 有 大 会 员， 大 会 员 都 是 不 能 看 的。 "
+   },
+   "endTs": 363450,
+   "startTs": 357190,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 在 说 什 么 老 歌 好 听 啊， 老 歌 确 实 好 听 啊。 "
+   },
+   "endTs": 376780,
+   "startTs": 363740,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 手 一搏 是 什 么 歌 啊？ "
+   },
+   "endTs": 379520,
+   "startTs": 376820,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "第 一集 开 始 看 吗？ 对。 第 一集 开 始 看。 "
+   },
+   "endTs": 390720,
+   "startTs": 382420,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一心 只 想 往 前 飞， 行 遍 千山 和 万水一路 走 来 不 能 回， 蓦 然 会 受 尽 一缘， 身 不 由 己 在 天 边， 才 明 白 爱 恨 情 仇， 嘴 上 追 痛 是 后 悔。 "
+   },
+   "endTs": 418975,
+   "startTs": 392140,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如 果 你 不 曾 心 碎， 你 也 不 会 懂 得 我 伤 悲。 "
+   },
+   "endTs": 425760,
+   "startTs": 419104,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "当 我 眼 中 有 泪， 别 问 我 是 为 谁， 就 让 我 忘 了 这 一切 啊。 "
+   },
+   "endTs": 432980,
+   "startTs": 425820,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "给 我 一杯 忘 情 水， 换 我 一夜 不 流 泪。 "
+   },
+   "endTs": 439315,
+   "startTs": 432980,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 现 场 版， 还 有 粉 丝， 真 的 啊， 你。 "
+   },
+   "endTs": 443950,
+   "startTs": 439390,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "听 啊。 "
+   },
+   "endTs": 448270,
+   "startTs": 446090,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 打 工 好 特 别， 就 算 我 会 心 碎， 不 会 看 见 我 流 泪， 我 还 想 唱 这 种 歌， 就 是 这 首 歌， 我 必 须 得 学 会 啊。 "
+   },
+   "endTs": 468900,
+   "startTs": 451570,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 来 了 厦 门 这 么 多 年， 我 居 然 都 没 学 会 唱 这 首 歌。 "
+   },
+   "endTs": 472270,
+   "startTs": 468900,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 这 首 歌 我 必 须 得 学 会 啊。 "
+   },
+   "endTs": 474680,
+   "startTs": 472270,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一时 是 今 面， 晚 餐 一时 路 变 明。 淡 黄 喇 叭 新 一棒， 为 你 醉 茫 茫。 "
+   },
+   "endTs": 507740,
+   "startTs": 481640,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拨 魂 舞 台 金 秋 的 草 郎， 真 心 可 比 是 海 上 的 波 浪， 有 时 起， 有 时 落。 "
+   },
+   "endTs": 523970,
+   "startTs": 507740,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "海 云 派 云， 纵 马 就 去 将 来 见， 三分 天 注 定， 七分 可 怕。 "
+   },
+   "endTs": 538990,
+   "startTs": 524770,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拼 爱 拼 才 会 赢。 "
+   },
+   "endTs": 544550,
+   "startTs": 538990,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 发 音 还 可 以 吧？ 基 本 上 90%是 发 准 的， 对 吧？ "
+   },
+   "endTs": 553300,
+   "startTs": 545540,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一时 事 情 免 荒 唐， 一时 落 地 免 通 好， 哪 怕 新 的 一半 白 的 醉， 茫 茫 不 分 舞 天 金 秋 的 潮 郎， 真 心 何 必 是 海 上 的 波 浪， 有 时 起， 有 时 落， 派 云 走 马 叫 蹄 赶 来 呀。 "
+   },
+   "endTs": 598680,
+   "startTs": 553820,
+   "id": 55,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "撒 魂 停 住 了， 经 过 八遍 爱 别 啊 家， 哎 呀， 爱 情 的 骗 子。 "
+   },
+   "endTs": 612530,
+   "startTs": 599680,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 问 你 那 首 歌 我 也 喜 欢 啊。 "
+   },
+   "endTs": 615000,
+   "startTs": 612530,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "听 一下 讲 什 么 讲 什 么。 我 亲 亲 甜 蜜 的 声 音， 讲 什 么 我 在 陕 西， 哥 在 陕 西， 梦 想 你， 你 爱 我， 你 爱 我。 "
+   },
+   "endTs": 650565,
+   "startTs": 616040,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "讲 什 么， 你 永 远 无 法 变 成 原 来。 "
+   },
+   "endTs": 661580,
+   "startTs": 650720,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "欢 迎 欢 迎。 欢 迎 欢 迎。 "
+   },
+   "endTs": 666185,
+   "startTs": 661580,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "翩 翩 起 anty 糖 水 簸 箕， 这 个 我 真， 这 个 我 真 不 会 念。 "
+   },
+   "endTs": 675990,
+   "startTs": 666362,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 679490,
+   "startTs": 677370,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 离。 "
+   },
+   "endTs": 682990,
+   "startTs": 680850,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 离。 "
+   },
+   "endTs": 685090,
+   "startTs": 683122,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 离 啊。 我 忘 了 你， 你 的 流 星 到 底 在 哪 列 流 星 刀 队 在 这 还 我 这 这 些 我 还 真 不 会 念。 "
+   },
+   "endTs": 704910,
+   "startTs": 685222,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 听 好 听。 好 听。 "
+   },
+   "endTs": 710895,
+   "startTs": 708250,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 亲 亲 甜 蜜 的 声 音 空 想 你， 我 心 情 搁 再 细。 "
+   },
+   "endTs": 723820,
+   "startTs": 711080,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "西 风 小 米 你 爱 我， 千 千 万 万 你 好 听。 "
+   },
+   "endTs": 733960,
+   "startTs": 723820,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 些 老 歌 真 的 好 听 啊。 "
+   },
+   "endTs": 736190,
+   "startTs": 733960,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 什 么 字 什 么 什 么 什 么 什 么 字 啊。 "
+   },
+   "endTs": 744255,
+   "startTs": 737170,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "欢 迎 看 到 你 偏 偏 去。 原 来 你 是 风 吹 不 知。 "
+   },
+   "endTs": 753800,
+   "startTs": 744392,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一醉 离 去 啊。 "
+   },
+   "endTs": 761940,
+   "startTs": 755920,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 歌 还 挺 难 的 啊。 "
+   },
+   "endTs": 765660,
+   "startTs": 762700,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 梦 里 到 了 到 到 到。 对 再 来。 "
+   },
+   "endTs": 780140,
+   "startTs": 767820,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "奶 奶 说， 我 听 歌 品 味 高 了。 呵 呵， 你 可 以 跟 爷 爷 奶 奶 有 共 同 话 题 不 挺 好 的 吗？ "
+   },
+   "endTs": 791360,
+   "startTs": 781720,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 歌 确 实 太 早 了。 这 这 真 不 是 我 那 个 年 代 的 歌。 "
+   },
+   "endTs": 796230,
+   "startTs": 791360,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 些 这 些 都 是 我 那 个 年 代 的 歌 啊。 "
+   },
+   "endTs": 800435,
+   "startTs": 796930,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "left left right right go terror go go go。 "
+   },
+   "endTs": 807600,
+   "startTs": 800460,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "left right left left right right go go go go leright right right go go go go 这。 "
+   },
+   "endTs": 843580,
+   "startTs": 818390,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 这 这 是 这 是 我 童 年 的 歌。 "
+   },
+   "endTs": 847860,
+   "startTs": 844760,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 都 是 我 小 时 候 听 的。 还 有 这 个， 这 个 也 是 我 童 年 的 歌 啊。 "
+   },
+   "endTs": 853170,
+   "startTs": 847860,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀 哎 呀， 我 们 大 家 一起 来。 "
+   },
+   "endTs": 858100,
+   "startTs": 853240,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 嘛 干 嘛。 哎 呀 呀 呀 呀 呀， 大 家 一起 来 在 这 里 开 怀， 说 一说 你 理 想， 说 一说 未 来。 "
+   },
+   "endTs": 879430,
+   "startTs": 860790,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 再 徘 徊， 不 要 再 等 待， 美 好 的 前 程 永 远 等 你 来。 "
+   },
+   "endTs": 886705,
+   "startTs": 879430,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀 咿 呀， 我 们 大 家 一起 来， 不 要 把 那 真 心 当 成 游 戏。 "
+   },
+   "endTs": 893290,
+   "startTs": 886705,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "彩。 哎 呀 咿 呀， 我 们 大 家 一起 来 为 我 们 明 天 的 辉 煌 去 喝 彩。 "
+   },
+   "endTs": 900970,
+   "startTs": 893290,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀 呀 哎 呀 哎 呀 哎 呀 呀 大 家 一起 来。 "
+   },
+   "endTs": 907945,
+   "startTs": 900970,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀 呀 呀 哎 呀 哎 呀 呀 大 家 一起 来。 "
+   },
+   "endTs": 914530,
+   "startTs": 907970,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 还 有 还 有 这 个 这 个 也 是 我 童 年， 我 在 家 小 时 候 在 我 爸 的 迪 厅 里 面 老 听 这 首 歌， 哒。 "
+   },
+   "endTs": 924600,
+   "startTs": 914530,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒 哒。 "
+   },
+   "endTs": 937180,
+   "startTs": 927160,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 歌 好 好 听 啊， 好 嗨 啊。 "
+   },
+   "endTs": 939830,
+   "startTs": 937180,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 首 歌 怎 么 怎 么 不 就 是 应 该 拿 一个 那 种 什 么 经 典 奖 啊 之 类 的。 "
+   },
+   "endTs": 949200,
+   "startTs": 940240,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚 咚。 "
+   },
+   "endTs": 963305,
+   "startTs": 950590,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 梅 梅 的 崽 子 的 舰 长。 "
+   },
+   "endTs": 966650,
+   "startTs": 963305,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 歌 你 们 没 听 过 吗？ 这 个 真 的 好 熟 悉 啊。 "
+   },
+   "endTs": 974750,
+   "startTs": 966660,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no no no no no no no no no no no no 别 so limit no no no no no no no no no no no no there so sliving no no 多 好 听 啊。 "
+   },
+   "endTs": 998320,
+   "startTs": 978070,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 歌 村 村 口， 你 没 在 村 口 听 过 吗？ "
+   },
+   "endTs": 1007150,
+   "startTs": 998320,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 你 们 太 年 轻 了， 这 个 歌 都 没 听 过。 "
+   },
+   "endTs": 1021120,
+   "startTs": 1011840,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 可 是 滴 滴 神 曲 啊。 "
+   },
+   "endTs": 1024700,
+   "startTs": 1021120,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 听 过 吗？ "
+   },
+   "endTs": 1031740,
+   "startTs": 1026140,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 作 业 太 新 了， 这 个 歌 好 新 啊。 "
+   },
+   "endTs": 1043740,
+   "startTs": 1034840,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感。 "
+   },
+   "endTs": 1055160,
+   "startTs": 1053040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谢 云 某 的 sc 啊 啦 啦 啦 啦 啦 哒 哒 哒 哒 哒 哒 哒 哒 哒 耶。 "
+   },
+   "endTs": 1080650,
+   "startTs": 1064140,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 在 唱 什 么 什 么 都 觉 得 原 来 原 来 你 是 我 的 猪 大 哥。 "
+   },
+   "endTs": 1090150,
+   "startTs": 1081050,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 在 说 什 么 只 听 一次 也 会 记 得， 听 两次 就 火 热。 "
+   },
+   "endTs": 1097740,
+   "startTs": 1090150,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 在 干 什 么 什 么 都 觉 得 整 个 城 市 不 知 爱 的 主 打 哥 住 的， 可 是 你 打 的 我 好 像 不 受 伤， 然 后 不 断 想 起 你 的。 "
+   },
+   "endTs": 1113880,
+   "startTs": 1097740,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 歌 词 写 的 好 好， 真 的 歌 词 非 常 好， 陪 我 到 那 条 路 又 来 这 个 不 不 是 你 们 的 谁 是 谁 点 的 来 着。 "
+   },
+   "endTs": 1126130,
+   "startTs": 1113880,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1136290,
+   "startTs": 1134170,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "歌 很 好 听 啊， 对 啊， 这 寓 意 也 很 好。 "
+   },
+   "endTs": 1146930,
+   "startTs": 1144070,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 诸 多 情 歌 当 中， 讲 朋 友 的 歌 真 的 是 非 常 非 常 少 了。 "
+   },
+   "endTs": 1152010,
+   "startTs": 1146930,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 天 是 周 二今 天 划 水 中 划 水。 "
+   },
+   "endTs": 1158130,
+   "startTs": 1153970,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 些 年， 一个 人 风 也 过， 雨 也 过， 有 过 泪， 有 过 错， 还 记 得 坚 持 什 么？ "
+   },
+   "endTs": 1176370,
+   "startTs": 1160040,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 爱 过， 才 会 懂， 会 寂 寞。 "
+   },
+   "endTs": 1181620,
+   "startTs": 1176440,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "挥 挥 手， 终 有 梦， 终 有 你， 在 心 中。 "
+   },
+   "endTs": 1189420,
+   "startTs": 1181660,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "朋 友， 一生一起 走， 那 些 日 子， 不 再 有 一句 话， 一辈 子， 一生 情， 一杯 酒。 "
+   },
+   "endTs": 1204290,
+   "startTs": 1189940,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "朋 友 不 曾 孤 单 过， 一声 朋 友， 你 会 懂， 还 有 伤， 还 有 痛， 还 要 走， 还 有 我。 "
+   },
+   "endTs": 1219080,
+   "startTs": 1204360,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 这 首 不 是 那 些 有 人 点 吗？ "
+   },
+   "endTs": 1224680,
+   "startTs": 1220140,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 我 就 都 都 要 学， 就 一起 学。 "
+   },
+   "endTs": 1227780,
+   "startTs": 1224680,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "某 个 确 实 好 听 啊， 确 实 很 好 听， 而 且 很 多 歌 词 写 的 真 的 非 常 好。 "
+   },
+   "endTs": 1248350,
+   "startTs": 1234570,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "苦 涩 的 沙 吹 痛 脸 庞 的 感 觉 像 父 亲 的 责 骂， 母 亲 的 哭 泣， 永 远 难 忘 记。 "
+   },
+   "endTs": 1266600,
+   "startTs": 1252020,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "年 少 的 我， 喜 欢 一个 人 在 海 边， 卷 起 裤 管， 光 着 脚 丫 踩 在 沙 滩 上， 总 是 幻 想 海 一样 的 尽 头 有 你 这 还 没 学 会。 "
+   },
+   "endTs": 1281820,
+   "startTs": 1266600,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "总 是 以 为 勇 敢 的 水 手 是 真 正 的 男 儿， 总 是 一副 弱 不 禁 风 脑 中 的 样 子。 "
+   },
+   "endTs": 1291940,
+   "startTs": 1281820,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 受 人 欺 负 的 时 候， 总 是 听 见 水 手 说， 他 说 风 雨 中 这 点 痛 算 什 么？ "
+   },
+   "endTs": 1301685,
+   "startTs": 1291940,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "擦 干 泪， 不 要 怕， 至 少 我 们 还 有 梦。 "
+   },
+   "endTs": 1306830,
+   "startTs": 1301685,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 说， 风 雨 中 这 点 痛 算 什 么？ "
+   },
+   "endTs": 1311750,
+   "startTs": 1306830,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "擦 干 泪 不 要 问 为 什 么。 "
+   },
+   "endTs": 1315865,
+   "startTs": 1311750,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 歌 词 写 的 非 常 好。 这 首 歌 尤 其 是 后 面 这 句 啊， 这。 "
+   },
+   "endTs": 1320890,
+   "startTs": 1316010,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "句 我 好 喜 欢 啊 这 句 都 市 的 柏 油 路 太 硬， 踩 不 出 足 迹。 "
+   },
+   "endTs": 1334770,
+   "startTs": 1325490,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 特 别 喜 欢 这 句， 就 是 那 种， 因 为 村 村 里 嘛， 是 泥 路 嘛， 你 踩 下 去 就 能 看 到 脚 印 嘛， 然 后 都 市 里 那 个 柏 油， 你 踩 下 去 是 没 有 脚 印 的。 "
+   },
+   "endTs": 1346810,
+   "startTs": 1336730,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 感 觉 在 很 繁 华 很 繁 华 的 这 个 都 市 里 面 找 不 到 自 己 存 在 的 痕 迹， 一样 的 踩 下 去 都 没 有 脚 印 了， 你 走 了 也 不 知 道 有 人， 你 走 了 来 也 不 知 道 有 人。 "
+   },
+   "endTs": 1357390,
+   "startTs": 1346810,
+   "id": 56,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 来 过 了， 就 他 就 写 的 就 特 别 好。 "
+   },
+   "endTs": 1359460,
+   "startTs": 1357390,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 句 寻 寻 觅 觅， 寻 不 到 获 得 的 证 据。 "
+   },
+   "endTs": 1363550,
+   "startTs": 1359460,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "都 市 的 柏 油 路 太 硬， 踩 不 出 足 迹。 "
+   },
+   "endTs": 1365620,
+   "startTs": 1363550,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 年 代 能 写 出 这 样 的 词 真 的 非 常 厉 害 啊。 "
+   },
+   "endTs": 1368590,
+   "startTs": 1365620,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "认 识 的 非 常 好。 "
+   },
+   "endTs": 1370790,
+   "startTs": 1368590,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "擦 干 泪， 不 要 问 为 什 么 对， 我 就 喜 欢 那 种 接 地 气， 比 较 直 白 的 词。 "
+   },
+   "endTs": 1380380,
+   "startTs": 1372840,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 喜 欢 那 种 太 花 哨 就 是 迟 早 太 华 丽 的 那 种 词。 "
+   },
+   "endTs": 1384345,
+   "startTs": 1380380,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 我 们 家 接 地 气 又 真 实 直 白 的 词 词 我 特 别 喜 欢。 "
+   },
+   "endTs": 1388950,
+   "startTs": 1384345,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 看 到 这 句 话 就 直 击 心 灵 是 不 是。 "
+   },
+   "endTs": 1394890,
+   "startTs": 1389410,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 哼 哼 哼， 皇 宫 皇 后， 我 不 会。 "
+   },
+   "endTs": 1406480,
+   "startTs": 1396620,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 但 是 但 是 这 个 词 它 它 唱 的 是 柏 油 路 啊。 "
+   },
+   "endTs": 1419850,
+   "startTs": 1410570,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 字 典 里 面 是 柏 油 路 吧。 "
+   },
+   "endTs": 1422700,
+   "startTs": 1419850,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "糟。 踏 过 的 海 洋 和 天 地 只 有 远 离 人 群 才 能 找。 "
+   },
+   "endTs": 1429750,
+   "startTs": 1422700,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "华 丽 也 听 不 懂， 我 也 听 不 懂。 "
+   },
+   "endTs": 1431970,
+   "startTs": 1429750,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "太 华 丽 了。 "
+   },
+   "endTs": 1433570,
+   "startTs": 1431970,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 嗯 嗯， 起 码 比 这 首 歌 的 年 龄 大 两倍。 "
+   },
+   "endTs": 1441590,
+   "startTs": 1433770,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 没 有 这 个 歌 我 我 小 时 候 都 没 咋 听 过， 主 要 是 我 爸 我 妈 那 个 年 代 人 在 听 好 了， 不 听 我 歌 了， 我 要 看， 我 看 翻 了， 我 开 始 划 水 了。 "
+   },
+   "endTs": 1452820,
+   "startTs": 1441590,
+   "id": 49,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 开 始 划 水 了。 "
+   },
+   "endTs": 1454625,
+   "startTs": 1452820,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 不 不 不， 这 首 歌 听 完 吧。 听 完 吧。 "
+   },
+   "endTs": 1460990,
+   "startTs": 1454764,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 好 听 的 歌 呀。 "
+   },
+   "endTs": 1463100,
+   "startTs": 1460990,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "星 星 点 灯 那 首 歌 我 没 有 特 别 特 别 的 喜 欢， 就 像 这 首 歌 我 是 真 的 特 别 喜 欢。 "
+   },
+   "endTs": 1476210,
+   "startTs": 1466770,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "从 第 一集 开 始 看， 我 一 点 都 没 有 看 过， 从 第 一集 开 始 看。 "
+   },
+   "endTs": 1486550,
+   "startTs": 1479870,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 不 要 怕， 至 少 我 们 还 有 梦， 哪 怕 风 雨 中， 这 点 不 算 什 么。 "
+   },
+   "endTs": 1500655,
+   "startTs": 1491070,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "马 难 飞， 不 要 问 为 什 么。 "
+   },
+   "endTs": 1505080,
+   "startTs": 1500655,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "老 歌 是 好 听 啊。 老 歌 非 常 的 好 听 啊， 我 多 找 点 老 歌 来 学 着 唱 他 的， 那 我 就 看 翻 啦。 "
+   },
+   "endTs": 1524290,
+   "startTs": 1506540,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 我 感 觉 屏 幕 屏 幕 稍 微 有 一 点 点 装 不 下， 是 不 是 我 一 点 都 没 看 过 哈。 "
+   },
+   "endTs": 1535200,
+   "startTs": 1524440,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "国 民 那 小 卡 兹 沃 克 斯 达 尼 克， 国 民 阿 俄 国 克 马 尔 萨 克 卡 索 斯 特， 那 牛 里 奥 萨 玛 吉 星 啊。 "
+   },
+   "endTs": 1546620,
+   "startTs": 1535414,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "又 想 了 我 多 个， 只 要 一个。 "
+   },
+   "endTs": 1548850,
+   "startTs": 1546620,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "can you cook loknow some old drunwith someone of the others 我 连 它 是 什 么 题 材 我 都 不 知 道。 "
+   },
+   "endTs": 1557670,
+   "startTs": 1548990,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 行， 妈 妈 没 她 的 蛋 哦， 这 什 么 手 指。 "
+   },
+   "endTs": 1564460,
+   "startTs": 1557670,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "姑 口 taxson the yana a do not it 乖 they get it susday saga 的 巴 拉 萨 马 尼 拉 拉 那 干 呢？ "
+   },
+   "endTs": 1576160,
+   "startTs": 1565640,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "yeah so good。 "
+   },
+   "endTs": 1578660,
+   "startTs": 1576160,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "听 下 歌， 看 看 有 没 有 歌 可 以 学 的。 "
+   },
+   "endTs": 1596730,
+   "startTs": 1584890,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "歌 挺 好 听 的 呀。 "
+   },
+   "endTs": 1605590,
+   "startTs": 1598970,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 房 申 请 过 了， 不 用 问 版 权 的 事 儿， 只 有 最 新 的 一集 不 能 看， 最 新 那 一集 是 大 会 员 的 不 能 看， 其 他 都 可 以 看。 "
+   },
+   "endTs": 1624740,
+   "startTs": 1609570,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "声 音 大 一 点 好 的 几 个 米 奇， 我 的 你 想 把 几 个 的 你 micco and 卡 卡 米 诺 卡 通 里 子 肯 定 迪， ok 已 经 很 好 听 了 呀。 "
+   },
+   "endTs": 1656860,
+   "startTs": 1629320,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "时 刻 你， 你 来 越 走 我 看 见 的 约 会 你 走 尽 了 许 多 寂 寞 的 努 力 次 给 你 走。 "
+   },
+   "endTs": 1674030,
+   "startTs": 1661170,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "光 溜 溜 的 王 子 还 大 干 了 我 姐。 "
+   },
+   "endTs": 1687730,
+   "startTs": 1675740,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "里 面 可 以 有 翻 译 成 裸 体 王 子 的。 "
+   },
+   "endTs": 1690780,
+   "startTs": 1687730,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "光 屁 股 王 子 也 可 以。 "
+   },
+   "endTs": 1716760,
+   "startTs": 1710800,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 看 饭 比 较 吵 啊 我， 我 会 去 学 人 家 的 台 词 什 么 的 的， 如 果 接 受 不 了 的 同 学 还 是 自 己 看 吧， 我 废 话 比 较 多， 我 的 妈 呀， 这 是 个 啥？ "
+   },
+   "endTs": 1741890,
+   "startTs": 1720390,
+   "id": 49,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 你 可 给 你 扣 的 呢？ 苏 里 尼 索 努 克， 那 你 莫 奴 的 这 个 声 音 听 着 好 像 伤 口 上 面 啊。 "
+   },
+   "endTs": 1750350,
+   "startTs": 1742100,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 好 像 又 不 是 my god 31诺 卡 尼 欧 先 生， 感 谢 新 翼 龙 的 舰 长， 也 有 活 人 给 知 道 了。 "
+   },
+   "endTs": 1764030,
+   "startTs": 1750350,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 看 这 这 个 啊 啊。 "
+   },
+   "endTs": 1772240,
+   "startTs": 1764540,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 哎， 那 你 可 能 我 们 的 那 多 多 多 格 怎 么。 "
+   },
+   "endTs": 1790420,
+   "startTs": 1774560,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "叫 做。 "
+   },
+   "endTs": 1794860,
+   "startTs": 1791480,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 snow 的 哦， 手 里 的 冰 棍 你 弄 了 个 太 可 人。 "
+   },
+   "endTs": 1808090,
+   "startTs": 1800970,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 要 一个 都 standards oh my 米 米 奥 德 拉 送 的 一个 永 久 女 子， 哼， 然 后 那 个 这 个 一灯。 "
+   },
+   "endTs": 1830850,
+   "startTs": 1808090,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 他 要 的 我 带 就 给 给 给 给 给 给 给 给 你 的 麻 烦 吧。 "
+   },
+   "endTs": 1847615,
+   "startTs": 1833190,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 的 啦 苦 你 呢？ "
+   },
+   "endTs": 1865315,
+   "startTs": 1847615,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 115565毫 米 六之 中。 "
+   },
+   "endTs": 1873530,
+   "startTs": 1865486,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎， 但 他 怎 么 不 抢 王 冠 呢？ "
+   },
+   "endTs": 1884320,
+   "startTs": 1877170,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 啊 啊， 哪 里 有 了 空 间 斗 篷？ "
+   },
+   "endTs": 1893860,
+   "startTs": 1884320,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎， 爱 我 的 那 个 那 个。 如 果 他 怎 么 回 来？ "
+   },
+   "endTs": 1906440,
+   "startTs": 1893860,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 so not 托 底 you go a cartoon data a cookinie。 "
+   },
+   "endTs": 1916760,
+   "startTs": 1908340,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎 哎 在 哪 里？ i some of good by multicular collar 火 姑 娘 一直 找 他。 "
+   },
+   "endTs": 1928730,
+   "startTs": 1918720,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "喂。 "
+   },
+   "endTs": 1962000,
+   "startTs": 1959880,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 聋 了。 没 事。 原 来 大 家 都 聋 了。 "
+   },
+   "endTs": 1975135,
+   "startTs": 1970860,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 大 家 都 聋 了。 "
+   },
+   "endTs": 1977300,
+   "startTs": 1975135,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 事 继 续。 哎， 那 我 刷 个 新 刷 新 呀。 "
+   },
+   "endTs": 1985335,
+   "startTs": 1977426,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 吉 高 我， 我 又 要 卡 给 哎 哎 哎 哎， 我 以 为 有 太 多 了， 我 只 能 考 考 你 那 里 的 啊。 "
+   },
+   "endTs": 2009860,
+   "startTs": 1985335,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 代 入 感 是 不 是 很 好？ "
+   },
+   "endTs": 2026670,
+   "startTs": 2015920,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 肉 第 一次 找 体 验， 难 道 我 要 那 其 中 的 物 质？ "
+   },
+   "endTs": 2036110,
+   "startTs": 2026868,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "都 说 了 我 有 什 么 歌， 哎 哎， 兄 弟， 哥 哥 以 及 利 拉 拉， 什 么 尼 纳 纳 特， 哈 哈 哈， 你 不 能 我 怎 么 你 那 个 哪 里 哦？ "
+   },
+   "endTs": 2053070,
+   "startTs": 2036110,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "东 尼 巴 嘎 嘎 嘎 哎 哎 嗯 嗯， 这。 "
+   },
+   "endTs": 2063810,
+   "startTs": 2053070,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 真 货 哎。 支 持 支 持， 让 咸 鱼 也 能 够 躺 平 这 个 世 界。 "
+   },
+   "endTs": 2079500,
+   "startTs": 2067270,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 我 的 天 了， 我 能 懂 那 里 好 的 功 能 里 面 你 们 那 个 个 个 个 没。 "
+   },
+   "endTs": 2119530,
+   "startTs": 2083620,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 拿 到。 哎 呦 哎 一啊 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 应 该 懂 哦 对 哦 啊， 傻 逼 在 那 里。 "
+   },
+   "endTs": 2135130,
+   "startTs": 2120830,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 小 人 呢， 一定 约 呀。 八个 人 呢。 "
+   },
+   "endTs": 2139310,
+   "startTs": 2135130,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鬼 子 鬼 子 鬼 这 个。 这 个 强 盗 也 挺 挺 仗 义 的 呀， 他 每 次 都 会 给 人 家 留 条 底 裤 啊， 如 果 他 真 的 是 一个 大 坏 蛋 的 话， 底 裤 都 不 给 人 家 留 的。 "
+   },
+   "endTs": 2168200,
+   "startTs": 2141570,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "马 乌 嘎 达， 我 也 给 你 的 妈 妈 当 的 下 你， 可 你 的 手？ "
+   },
+   "endTs": 2183050,
+   "startTs": 2173070,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no 马 斯， 好 走， 那 我 问 一下 你 要 干 嘛？ "
+   },
+   "endTs": 2192140,
+   "startTs": 2184840,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 干 了？ 纳 尼， 金 诺 诺 stu丽 得 桑 迪 达 sa 阿 里 ma ananta 他 们 都 能 听 懂 啊。 "
+   },
+   "endTs": 2205300,
+   "startTs": 2192140,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿， 对 哇， 阿 玛 尼 diana 的 scale demo got it the kiss mma 那 过 你 啊。 "
+   },
+   "endTs": 2218980,
+   "startTs": 2205300,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "york ana did you die on the hang a ycubye when you saw you 吧， 小 狗 一个 you。 "
+   },
+   "endTs": 2234110,
+   "startTs": 2220690,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呢？ "
+   },
+   "endTs": 2237530,
+   "startTs": 2235410,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "none gonna day joyou day day day day new new the the you you the sumi not sashow me that that you no no no she is study born baba ba。 "
+   },
+   "endTs": 2255220,
+   "startTs": 2238150,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 行 哦， will 牛 逼 的 是 哦， you get the 四个 给 我 翻 译 哦， 他 会 手 语。 "
+   },
+   "endTs": 2269920,
+   "startTs": 2257720,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 他 们 会 看 字 幕 是 吧？ 男 主 角 应 该 是 看 字 幕 听 懂 的。 "
+   },
+   "endTs": 2279450,
+   "startTs": 2270970,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 2290340,
+   "startTs": 2288220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一直 the door he in a foolish day 国 梦 是 在 怎 么 过？ "
+   },
+   "endTs": 2305225,
+   "startTs": 2297940,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 去 读 贵 州。 为 什 么 这 个 影 子 长 得 一副 不 辣 的 样 子 呢？ "
+   },
+   "endTs": 2311830,
+   "startTs": 2305364,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 眼 罩 眼 罩 我 们 讨 厌 能 一起 做 过 的 呢， 只 要 自 面 自 己 的 都 可 以 得。 "
+   },
+   "endTs": 2328350,
+   "startTs": 2311830,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "到 了。 "
+   },
+   "endTs": 2332970,
+   "startTs": 2329950,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hi day。 "
+   },
+   "endTs": 2340930,
+   "startTs": 2334970,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "karker watch 这 个 翻 译 的 人， 小 孩 跟 大 人 的 人 体 比 例 比 柯 南 还 夸 张。 "
+   },
+   "endTs": 2372340,
+   "startTs": 2359440,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "突 然 发 生 战 争 了。 "
+   },
+   "endTs": 2383690,
+   "startTs": 2379770,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走 路 渡 过。 如 果 看 到 到 过 那 个 高 的 晚 上 走 路， 他 大 概 干 什 么？ "
+   },
+   "endTs": 2402490,
+   "startTs": 2392040,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莫 萨 尼 阿 甘 达。 "
+   },
+   "endTs": 2404900,
+   "startTs": 2402490,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "克 丽 娜 罗 斯， 诺 格 格 鲁 哈 基， 马 里 大 大。 "
+   },
+   "endTs": 2421360,
+   "startTs": 2409940,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "boji when i was hiking how to care how to come out do does she know do you go to the wash that you odoca tomme know your little cold dana tell a another night 嗯， we have 给 你 a danca so it tommmade the ducker some 那 个 door and we so another joke is good to my mm 不 是 boss 王。 "
+   },
+   "endTs": 2453380,
+   "startTs": 2422200,
+   "id": 64,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "老 板 王， oh my god 还 可 以 是 西 罗 纳 提 亚 特 我。 "
+   },
+   "endTs": 2469830,
+   "startTs": 2453380,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "may not tell a njack da day and not tell a docuttn or cutumi dozle or my you are could you do not all must they are the dorasoor she is get todown so you cannot do you working on night normous yordy saw key schools your gentayang a degree turned in the huggy moscow uk。 "
+   },
+   "endTs": 2496590,
+   "startTs": 2469900,
+   "id": 55,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "到 底 我 是 你 给 了。 "
+   },
+   "endTs": 2512640,
+   "startTs": 2503620,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吧。 "
+   },
+   "endTs": 2515660,
+   "startTs": 2513760,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "安 沙 中 卡 里 路， 这 是 中 村 优 一吗？ "
+   },
+   "endTs": 2522380,
+   "startTs": 2515816,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "摩 托 一起 到 熊 你 在 你 你 我 我 给 他 奶 喂 30分 钟。 "
+   },
+   "endTs": 2540900,
+   "startTs": 2522380,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哥 给 你 吗？ 给 丽 大 哥。 "
+   },
+   "endTs": 2551570,
+   "startTs": 2545190,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "here you in the 乌 兰 a 听 起 来 很 像， 非 常 像。 "
+   },
+   "endTs": 2563350,
+   "startTs": 2552270,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿， 嗯 嗯 嗯。 "
+   },
+   "endTs": 2574670,
+   "startTs": 2563350,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "are you doing now 这 个 总 是 卫 浴 柜 吧？ "
+   },
+   "endTs": 2587630,
+   "startTs": 2581640,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no。 "
+   },
+   "endTs": 2588810,
+   "startTs": 2587630,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， so it will seek you this now yeah 多 么 sade distyl what do you do so so now 哎 呀， 算 了， baby 希 登 以 此 般 推 出 吉 诺 米 斯 特。 "
+   },
+   "endTs": 2618040,
+   "startTs": 2596990,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "solo 哈 娜 hit you ddy moscow。 "
+   },
+   "endTs": 2627640,
+   "startTs": 2622400,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "恐 龙 好 哥 哥， 那 你 说 一听 就 知 道 是 谁 配 的， 没 有 坏 处 呀。 "
+   },
+   "endTs": 2639400,
+   "startTs": 2630440,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 嘿， 我 的 戏 看 着 都 难。 嘿 嘿 嘿 嘿 啊 嘿 啊 啊 这 这 啊。 "
+   },
+   "endTs": 2665940,
+   "startTs": 2643520,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 嗯 see about us three kindestone。 "
+   },
+   "endTs": 2684820,
+   "startTs": 2670190,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "偷 袭 恐 龙 格 斗 自 由 可 能 来 考 虑 告 诉 我， 我 肯 德， 我 现 在 我 都 是 坑 了。 "
+   },
+   "endTs": 2700030,
+   "startTs": 2687290,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "逻 辑 什 么 男 的 泰 迪 泰 诺 卡， 我 觉 得 配 音 好 省 事 啊， 才 可 以 可 以 跟 他 一样 的 钱。 "
+   },
+   "endTs": 2723980,
+   "startTs": 2704330,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 这 个 小 哎， 这 个 声 音 不 是 破 解 的。 "
+   },
+   "endTs": 2741240,
+   "startTs": 2728520,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 炮 击 的 声 音 吗？ 有 点 像 我， 你 太 难 了， 那 叫 什 么？ "
+   },
+   "endTs": 2764350,
+   "startTs": 2744370,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 网 络 都 可 以。 "
+   },
+   "endTs": 2771250,
+   "startTs": 2767570,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在。 所 以 说 声 音 很 有 声 优 本 人 的 特 色。 "
+   },
+   "endTs": 2776430,
+   "startTs": 2772310,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 什 么 问 题 呢？ 没 有 问 题 啊。 "
+   },
+   "endTs": 2778655,
+   "startTs": 2776430,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "恐 龙， 西 安 的 人 呢？ 他 是 有 什 么 超 能 力 吗？ "
+   },
+   "endTs": 2785720,
+   "startTs": 2778788,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "normous nodishes on nodida 下 一次 的 错 的。 "
+   },
+   "endTs": 2801100,
+   "startTs": 2794430,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， mok cake a meet you look and know i know it take cook and she noisy i 这 二王 子 穿 的 像 个 像 个 贵 妇， 他 不 说 话， 我 以 为 她 是 个 妹 子。 "
+   },
+   "endTs": 2818430,
+   "startTs": 2801226,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 他 是 闪 闪 避 点 的 歌 啊。 "
+   },
+   "endTs": 2827720,
+   "startTs": 2820140,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇 哟 听 是 傻 逼 点 的 歌。 "
+   },
+   "endTs": 2840050,
+   "startTs": 2830670,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "把 他 发 胶 打 散 了 哦， 等 等 把 他 打 走。 "
+   },
+   "endTs": 2855040,
+   "startTs": 2844290,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 二王 子 穿 的 像 个 贵 妇 烫 卷 发， 金 发， 有 金 发 贵 妇 听。 "
+   },
+   "endTs": 2864200,
+   "startTs": 2855040,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一下 余 地 啊。 他 擅 长 了 你 走 位 走 位。 "
+   },
+   "endTs": 2872360,
+   "startTs": 2865620,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走 位 挺 好 的 呀。 "
+   },
+   "endTs": 2874530,
+   "startTs": 2872360,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 这 次 卡 西 孤 独 啊 啊。 充 满 垃 圾 的 一卡 通 哭 多 困 难， 不 哭 又 干 嘛。 "
+   },
+   "endTs": 2892050,
+   "startTs": 2878490,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 我 听 过 小 学 喵 唱 的。 "
+   },
+   "endTs": 2894700,
+   "startTs": 2892050,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一朵 永 远 爱 的， 有 我 一种 可 能。 "
+   },
+   "endTs": 2924830,
+   "startTs": 2914250,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 也 不 一定 会 学， 我 感 觉 这 个 歌 可 能 不 是 太 不 是 太 适 合 我， 可 能 不 是 太 适 合 我。 "
+   },
+   "endTs": 2944630,
+   "startTs": 2932800,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 稍 微 有 一 点 点 像， 我 的 西 南 的 那 1.1点 哦， 是 有 一 点 点 像， 就 像 那 个 那 个 一朵 你 不 仅 我 的 心 呵， 这 一 点 点 像 一 点 点。 "
+   },
+   "endTs": 2966450,
+   "startTs": 2944630,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "could you mock canna mini moki so so we turn them on a or so you should know buck at the that there there was even to talk if goods to you kill me you motanago and not ski 我 的 个 could the second dictor 那。 "
+   },
+   "endTs": 2993840,
+   "startTs": 2969370,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 女 孩 的 确 的， 我 也 觉 得 他 弟 弟 长 得 有 点 像 黄 渤。 "
+   },
+   "endTs": 3007650,
+   "startTs": 2995320,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "跳 跳 精 准， 跳 火 影 好 准， 卡 壳 还 行。 "
+   },
+   "endTs": 3020840,
+   "startTs": 3007650,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 壳。 这 名 儿 真 厉 害。 "
+   },
+   "endTs": 3023760,
+   "startTs": 3020840,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 我 红 眼 儿 是 妈 吧。 "
+   },
+   "endTs": 3043620,
+   "startTs": 3030940,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 这 里 怎 么 没 有 这 个。 "
+   },
+   "endTs": 3049430,
+   "startTs": 3044190,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一对。 "
+   },
+   "endTs": 3054265,
+   "startTs": 3051930,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 给 家。 他 拿 了 一个 玩 具， 好 可 爱。 "
+   },
+   "endTs": 3059845,
+   "startTs": 3054400,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 将 来 自 的 他 他 他 他 他 他 那 个 咦， 马 嘎 达， 嗯， 他 还 拿 了 一只 猫 给 我。 "
+   },
+   "endTs": 3074340,
+   "startTs": 3059845,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 看 完 一呢， 他 看 完 一 要 西， 你 正 点 猜， 还 有 个 一个 呢。 "
+   },
+   "endTs": 3082360,
+   "startTs": 3074340,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 们 演 奏 家 族 啊。 "
+   },
+   "endTs": 3086920,
+   "startTs": 3083600,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别 太 奶， 别 跟 你 跟 他 走。 喂， 你 刚 才 能 赢。 "
+   },
+   "endTs": 3096005,
+   "startTs": 3088520,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "yeah meu maggidia cyo so a ommedidia cyke who could get it yes or so many nanof i i i i got the 幼 男 友。 "
+   },
+   "endTs": 3110090,
+   "startTs": 3096050,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "go on dear ok 啊， 我 妈 妈 的 睫 毛 好 长。 "
+   },
+   "endTs": 3121080,
+   "startTs": 3113070,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "快 点 那。 "
+   },
+   "endTs": 3134670,
+   "startTs": 3131770,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "么 努 力， 快 给。 "
+   },
+   "endTs": 3144440,
+   "startTs": 3141190,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 问 叶 罗 丽 大 哥 呢？ 可 就 不 到 的。 "
+   },
+   "endTs": 3148350,
+   "startTs": 3144450,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you can 卡 萨 里 卡 希 多 那 个 毛 西。 "
+   },
+   "endTs": 3155160,
+   "startTs": 3148350,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 怜 我 huxaccreator al no point 是 什 么？ 我。 "
+   },
+   "endTs": 3175910,
+   "startTs": 3162340,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 以 为 他 在 抠 鼻 屎， 结 果 发 现 鼻 子 下 面。 "
+   },
+   "endTs": 3181190,
+   "startTs": 3176970,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "新 版 只 是 改 改 德 克 诺 莫 里 诺 后 卫 你 给 答 应 我 的 字， 一睡 就 是。 "
+   },
+   "endTs": 3199380,
+   "startTs": 3187070,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 啊， 这 多 多 么 快。 应 该 是 他。 "
+   },
+   "endTs": 3214585,
+   "startTs": 3205040,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 可 以， 这 就 我 就 什 么 个 活 着 听 我 这 边 死。 "
+   },
+   "endTs": 3219440,
+   "startTs": 3214585,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 姑 娘 演 技 好 不 好。 "
+   },
+   "endTs": 3221790,
+   "startTs": 3219440,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 3229100,
+   "startTs": 3227470,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 姑 娘 说 哭 就 哭， 这 营 营 地 我 的 妈 妈 一看 恐 恐 怖 的 了。 "
+   },
+   "endTs": 3247050,
+   "startTs": 3229110,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "王 老 古 呆 就 不 客 气 了， 就 你 这 一个 小 操， 我 你 妈 笑。 "
+   },
+   "endTs": 3263170,
+   "startTs": 3250990,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 他 后 来 这 马 也 弄 丢 了。 "
+   },
+   "endTs": 3276380,
+   "startTs": 3267840,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 3287090,
+   "startTs": 3284970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 们 还 能 吃 这 个 的， 如 何 吃？ "
+   },
+   "endTs": 3299670,
+   "startTs": 3294810,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 讲 话 的 时 候 不 是 用 手 在 做 嘴 型 吗？ "
+   },
+   "endTs": 3303730,
+   "startTs": 3299670,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 "
+   },
+   "endTs": 3306130,
+   "startTs": 3304010,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘎 嘎 家 看 着 比 布 莱 斯 都 有 耳 朵 一耳 朵 啊。 "
+   },
+   "endTs": 3328070,
+   "startTs": 3316570,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 东 嘎 家 换。 "
+   },
+   "endTs": 3332240,
+   "startTs": 3328070,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 命 运 不 甘 心 的 孤 男 生， 再 换 一个， 太 便 宜 了。 "
+   },
+   "endTs": 3340210,
+   "startTs": 3335160,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 国 民 党 过 来 要 去 交 代 啊。 "
+   },
+   "endTs": 3343910,
+   "startTs": 3340210,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀。 "
+   },
+   "endTs": 3345480,
+   "startTs": 3343910,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 等 等 等， 我 拿 拿， 至。 "
+   },
+   "endTs": 3357190,
+   "startTs": 3351950,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "少 拿 一筐 呀。 "
+   },
+   "endTs": 3363550,
+   "startTs": 3360950,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 3374190,
+   "startTs": 3372070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 是 用 手 吃 的。 嗯。 "
+   },
+   "endTs": 3385210,
+   "startTs": 3381970,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他。 "
+   },
+   "endTs": 3396240,
+   "startTs": 3394120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 送 的？ 他 就 不 能 一定 要 放 臭 了， 你 还 给 人 家。 "
+   },
+   "endTs": 3411840,
+   "startTs": 3404500,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吃 呢？ "
+   },
+   "endTs": 3418860,
+   "startTs": 3416320,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 就 不 能 新 鲜 的 吃 完 就 马 上 给 人 家 食 了， 一定 要 放 到 长 苍 蝇 了 才 给 人 家。 "
+   },
+   "endTs": 3428750,
+   "startTs": 3420090,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "会， 就 得 记 得 哈。 "
+   },
+   "endTs": 3443250,
+   "startTs": 3431070,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 要 等 着 哥 哥 啊 哈 哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 3458570,
+   "startTs": 3447970,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谢 谢 谢 谢 个 月 的。 who are you。 "
+   },
+   "endTs": 3473260,
+   "startTs": 3461070,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 3482540,
+   "startTs": 3480420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 还 对 他 产 生 感 情 了？ "
+   },
+   "endTs": 3493160,
+   "startTs": 3488580,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "that is 是 嗯 嗯 嗯。 "
+   },
+   "endTs": 3499740,
+   "startTs": 3494500,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 开 奖 开 奖 的 情 况 我 们 四个 可 只 要 香 港 女 神 在 等 着 呢。 "
+   },
+   "endTs": 3523900,
+   "startTs": 3505000,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 做 的 咦， 那 么 多 为 他 们 还 睡 正 常 的 床 啊。 "
+   },
+   "endTs": 3536290,
+   "startTs": 3524440,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 么 我 只 有 到 几 个 了 哟。 "
+   },
+   "endTs": 3551370,
+   "startTs": 3540850,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "亚 白 鸭 子 在 卡 卡， 卡 卡 叫 奥 克 sta。 "
+   },
+   "endTs": 3558060,
+   "startTs": 3552220,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 是 这 个 人 是 敷 着 面 膜 就 出 来 了 吗？ "
+   },
+   "endTs": 3573980,
+   "startTs": 3563270,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "白 的 抽 到 你， 你 一大 头 喂 喂。 "
+   },
+   "endTs": 3580190,
+   "startTs": 3574158,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "倒 霉 蛋。 姚 明 你 忙 去 在 哪 儿？ "
+   },
+   "endTs": 3590500,
+   "startTs": 3583920,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 我 们 把 开 疙 瘩 买 完 毛 衣 我 怎 么 样 都 可 以 去 去。 "
+   },
+   "endTs": 3607020,
+   "startTs": 3598940,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼 恐 龙 赛 嘿 嘿 嘿 嘿 嘿 嘿 嘿 哈 哈 哈 哈 哈 哎 呀 救 命 啊 离 开 了 布 斯 克 特 克 三等 员 啊 哦 哎 哎 哎 呀， 以 后 怎 么 对 了。 "
+   },
+   "endTs": 3651670,
+   "startTs": 3607020,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 3656690,
+   "startTs": 3654570,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 单 人 回 忆。 "
+   },
+   "endTs": 3666950,
+   "startTs": 3664050,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 "
+   },
+   "endTs": 3711770,
+   "startTs": 3709650,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 嘿 嘿 了， 太 丢 了 人。 我 给 他 送 一个 特 文 课， 你 看 完 了 没 有？ "
+   },
+   "endTs": 3731050,
+   "startTs": 3723510,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "难 道 妈 耶 你， 你 给 你 扣 扣 呢？ "
+   },
+   "endTs": 3739290,
+   "startTs": 3731050,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 娘 的 困 难 啊。 "
+   },
+   "endTs": 3749460,
+   "startTs": 3739290,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "贵 妇 之 贵， 是。 "
+   },
+   "endTs": 3753060,
+   "startTs": 3749704,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 人 叫 你 一口 不 止。 "
+   },
+   "endTs": 3771640,
+   "startTs": 3763520,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "thanks you for for ah 嘘， 但 是 只 有 羞 辱 性， 没 有 攻 击 性 啊。 "
+   },
+   "endTs": 3794720,
+   "startTs": 3774420,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "死 亡。 我 不 不 仅 今 天 能 够 给 你 口 头 报 怨 我， 我 们 要 弄 要 300油 命 了。 "
+   },
+   "endTs": 3802890,
+   "startTs": 3794870,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "马 克 苏 将 来 克。 "
+   },
+   "endTs": 3812730,
+   "startTs": 3804070,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈。 子 子 子 又 a my data to steno no no no no she no no 难 得 有 个 旧。 "
+   },
+   "endTs": 3832670,
+   "startTs": 3814110,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 扣 死 困 难 傻 逼 也 很 费 力 气， 做 事 很 费 力 气。 "
+   },
+   "endTs": 3849940,
+   "startTs": 3833670,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 还 有 你 弄 懂 得 姆 斯 库 克 纳 克 啊 等 等 等 谁 啊？ "
+   },
+   "endTs": 3876740,
+   "startTs": 3852940,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 打 架 本 来 就 是 要 闪 的 呀。 "
+   },
+   "endTs": 3887720,
+   "startTs": 3879120,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 能 的 都 没 来。 嘿。 "
+   },
+   "endTs": 3901230,
+   "startTs": 3892990,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 所 你 不 得 拿 一张 怎 么 能 处 理？ "
+   },
+   "endTs": 3942265,
+   "startTs": 3931820,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "洗 澡 我 还 要 去 呵。 "
+   },
+   "endTs": 3945350,
+   "startTs": 3942390,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 急， 阿 比 斯 一带 个 我 喜 马 拉 雅 瓦 嘎 特。 "
+   },
+   "endTs": 3958550,
+   "startTs": 3945450,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "a new woman 去 他 那 大 大 街 街 的。 "
+   },
+   "endTs": 3966040,
+   "startTs": 3960910,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼， so thank you no no you stay 喂 喂 喂， 你 哪 里 有 鸡 耳 朵， 失 败 的 爱 只 能 你， 你 是 在 旅 游 的 呢。 "
+   },
+   "endTs": 3985850,
+   "startTs": 3966230,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 爱 你 h i know you do理 你 看 她 是 贵 妇 吧。 "
+   },
+   "endTs": 4000700,
+   "startTs": 3986590,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 魔 镜。 每 天 还 要 问 魔 镜， 魔 镜 告 诉 我 最 美 的 女 人 是 谁？ "
+   },
+   "endTs": 4006320,
+   "startTs": 4000700,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "take you os could do a ononda onono 卡 达 拉。 "
+   },
+   "endTs": 4021860,
+   "startTs": 4011820,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "do we must talk you yet we do not get enjoy moduction you do you know you yeah 他 真 的 有 经 验 吗？ "
+   },
+   "endTs": 4038150,
+   "startTs": 4027580,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 不 是 乱 性。 "
+   },
+   "endTs": 4040230,
+   "startTs": 4038150,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 以 为 都 会 跟 的。 你 真 的 是 倒 霉 政 客。 "
+   },
+   "endTs": 4056900,
+   "startTs": 4048440,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呵 呵 呵 呵。 "
+   },
+   "endTs": 4097580,
+   "startTs": 4094080,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 是 你。 "
+   },
+   "endTs": 4114480,
+   "startTs": 4102840,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "stony anio ua yoga a my my not to the little mosc 哎 哎 哎 呀， oh my god 啊， 那 你 莫 莫 了 我 呢？ "
+   },
+   "endTs": 4135190,
+   "startTs": 4117620,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "无 聊 啊， 我 的 个 天。 oh my no 米 卡 在 你 那 里 答 应 的。 "
+   },
+   "endTs": 4144860,
+   "startTs": 4136740,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "武 连 红 提 的 张 大 姐， 我 连 红 提 大 姐 不 急。 "
+   },
+   "endTs": 4155970,
+   "startTs": 4145870,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "波 力 勃 起 勃 起。 就 是 这 个 多 力 勃 起 了。 "
+   },
+   "endTs": 4171850,
+   "startTs": 4157790,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莫 自 我 莫 自 己 比 你 大 的 demma。 "
+   },
+   "endTs": 4180000,
+   "startTs": 4172720,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "苦 了， 这 头 盔 我 给 你 拿。 i don't tell me my my idea 这 样 的。 "
+   },
+   "endTs": 4198000,
+   "startTs": 4184940,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 4203730,
+   "startTs": 4201610,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 鬼 子 嗯。 "
+   },
+   "endTs": 4212860,
+   "startTs": 4204550,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鬼 子， 猫 小 狗。 "
+   },
+   "endTs": 4219520,
+   "startTs": 4216380,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 嘿 嘿 嘿 嘿 kii kkid as you mother。 "
+   },
+   "endTs": 4242630,
+   "startTs": 4221470,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "傻 傻 你， 你 给 我 给 我 有 个 怎 么 有 有 病。 "
+   },
+   "endTs": 4255530,
+   "startTs": 4246090,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 哼 哼 哼 哼， 精 准 调 皮。 这 里 这 里 啊。 "
+   },
+   "endTs": 4276440,
+   "startTs": 4257390,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 驾 崩 了。 突 然 驾。 "
+   },
+   "endTs": 4280700,
+   "startTs": 4277020,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "崩 了。 "
+   },
+   "endTs": 4285620,
+   "startTs": 4282720,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 jogtsal 巴 克 奥。 "
+   },
+   "endTs": 4295420,
+   "startTs": 4287240,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "利 奥， 嗯 嗯 啊。 "
+   },
+   "endTs": 4304850,
+   "startTs": 4298460,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呃 呃 呃， 怎 么 这 怎 么 配 对 啊。 "
+   },
+   "endTs": 4340500,
+   "startTs": 4327850,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "马 哈 诺 卡 卡 密 爱 你 这 个 大 错， 这 个 声 音 更 大。 "
+   },
+   "endTs": 4358040,
+   "startTs": 4340500,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "孤 独 你 的 心。 "
+   },
+   "endTs": 4369540,
+   "startTs": 4359320,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 能 有 一个 女 友 的 新 哥 哥 和 表 示。 "
+   },
+   "endTs": 4379520,
+   "startTs": 4373620,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "辛 苦 苦 打 一打 他 们。 "
+   },
+   "endTs": 4394270,
+   "startTs": 4382790,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh no you wonto a cockstle or we must 不 起， 他 们 要 问 你 拿 的 裤 子 里 横 拍 下 来 的， 走 啊， 那 就 吧。 "
+   },
+   "endTs": 4414920,
+   "startTs": 4400310,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "16啊， 我 是 我 们 关 系， 你 送 我 个 我 怎 么 的 卡？ "
+   },
+   "endTs": 4424980,
+   "startTs": 4415100,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "coco 你 是 今 年 the catch alally sing coco catasmmmme a milt the dee mine。 "
+   },
+   "endTs": 4436090,
+   "startTs": 4427490,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "moting 啊？ 星 哥 哥 你 在 巴 西 多 么 no no no no you are in the said。 "
+   },
+   "endTs": 4445400,
+   "startTs": 4438900,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 know 没 有 啊。 can assad well body body didie 带 带 你 的 die 带 你 可 以 she must 读 我 们 斯 魔 镜。 "
+   },
+   "endTs": 4464650,
+   "startTs": 4447190,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 当 不 也 挺 好 吗？ 轻 松 快 乐。 "
+   },
+   "endTs": 4483310,
+   "startTs": 4471470,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不？ "
+   },
+   "endTs": 4486860,
+   "startTs": 4484740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 什 么 啊 啊 啊 啊 一只 阿 诺 耶 罗。 "
+   },
+   "endTs": 4508820,
+   "startTs": 4487740,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 好 痛。 "
+   },
+   "endTs": 4514620,
+   "startTs": 4509140,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 是 壁 虎 吗？ "
+   },
+   "endTs": 4517560,
+   "startTs": 4514852,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "even a quthe day on on onon demon come moon day。 "
+   },
+   "endTs": 4534110,
+   "startTs": 4523590,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "that any tannoma did that it will crossing each standard 我 的 不 困 的 咳 嗽。 "
+   },
+   "endTs": 4550730,
+   "startTs": 4535670,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 就 是 我 的 毒。 "
+   },
+   "endTs": 4556800,
+   "startTs": 4553240,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "磨 叽 什 么 哎 哎 咕 噜 咕 噜 我 是 你 的 时 刻。 "
+   },
+   "endTs": 4578580,
+   "startTs": 4559590,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 怎 么 多 啊？ "
+   },
+   "endTs": 4588760,
+   "startTs": 4579860,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 我， 我 就 答 应 你 说 了 对。 "
+   },
+   "endTs": 4597860,
+   "startTs": 4591720,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吧？ "
+   },
+   "endTs": 4606330,
+   "startTs": 4604320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 都 做 爱 了， 痛 痛 苦 头 的 事 啊。 "
+   },
+   "endTs": 4613620,
+   "startTs": 4606508,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "we will be 到 底 是 什 么？ 可 on you so 我 看 a 看 a banana。 "
+   },
+   "endTs": 4632580,
+   "startTs": 4613850,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 连 你 可 你 那 是 他 不 不 不 不 怎 么 哎 啊。 "
+   },
+   "endTs": 4659430,
+   "startTs": 4636190,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 是 西 不 利 的 逻 辑。 什 么 啊 东 西 看 y baby baby 萨 班 啊， 送 no 么？ "
+   },
+   "endTs": 4703060,
+   "startTs": 4691810,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "弄 我 拖 到 马 马 斯 啊。 "
+   },
+   "endTs": 4705920,
+   "startTs": 4703060,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "boris someone go go last last sy baby baby baby and one of this。 "
+   },
+   "endTs": 4718740,
+   "startTs": 4706840,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 不 急 什 么， 说 了 梦 的 话 估 计 得 是， maybe some of a sonoma to polish ki zu nanna a tabi i college ja demo tasgonna a demo 阿 拉 多 斯 拉 德 克。 "
+   },
+   "endTs": 4746150,
+   "startTs": 4719870,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "达 塞， 那 你 得 擦 掉 啊。 你 不 擦 掉， 那 不 地 上 花 着 呢。 "
+   },
+   "endTs": 4762450,
+   "startTs": 4747690,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "带。 "
+   },
+   "endTs": 4776090,
+   "startTs": 4773970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 什 么 呢？ 我 medical 哼。 "
+   },
+   "endTs": 4790610,
+   "startTs": 4787230,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 人 看 着 很 强 呀， 这 就 没 了。 "
+   },
+   "endTs": 4803820,
+   "startTs": 4794340,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 时 候 配 音 看 着 很 强。 "
+   },
+   "endTs": 4808260,
+   "startTs": 4803980,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 果 然 很 强。 "
+   },
+   "endTs": 4819350,
+   "startTs": 4811590,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 的 什 么 啊？ 这 个 就 要 没 了。 "
+   },
+   "endTs": 4825420,
+   "startTs": 4820190,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 么 快。 "
+   },
+   "endTs": 4826500,
+   "startTs": 4825420,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 什 么？ 我 看 看。 "
+   },
+   "endTs": 4832150,
+   "startTs": 4826638,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i'll be stanando you may say this this day 那 是 是 你。 "
+   },
+   "endTs": 4845430,
+   "startTs": 4836480,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "baby y i do 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 loots look the nonial is the key you are queen you are you 那 古 尔 马 德 先 生， 迪 肯 尼 斯 那 个 现 在 读 这 是 a 明 星 没 的 多 么 有。 "
+   },
+   "endTs": 4877610,
+   "startTs": 4845430,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "o you knew new no what i study by in this so 这 是 呢， 说 什 么 事？ "
+   },
+   "endTs": 4890540,
+   "startTs": 4877610,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 天 晚 上 偷 偷 治 疗 他 的 就 是 那 个 后 妈 吧， 而 不 是 后 妈 那 个 王 妃 吧。 "
+   },
+   "endTs": 4906090,
+   "startTs": 4894190,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 左 下 角 有 点 画 风 不 一样？ "
+   },
+   "endTs": 4909490,
+   "startTs": 4906266,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 没 有 啊 啊 啊。 你 比 你 大 大 美 女 你 说 那 那 大 大 大 那 那 那 咪 咪 咪 咕。 "
+   },
+   "endTs": 4930380,
+   "startTs": 4909490,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "爱 西 卡 拉 姆 奈 收。 "
+   },
+   "endTs": 4933210,
+   "startTs": 4930380,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "到 你 的 你 那 个 了。 "
+   },
+   "endTs": 4941000,
+   "startTs": 4936010,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 哦 哦 哦 嗯， 不 听 不 听， 离 家 出 走 啊。 "
+   },
+   "endTs": 4959420,
+   "startTs": 4941198,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "原 来 这 个 是 可 以 摘 的。 我 以 为 是 长 在 脑 壳 里 头 的 问 题。 "
+   },
+   "endTs": 4967190,
+   "startTs": 4959606,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 heading 什 么 卡 拉 苏 东， 你 does not no meet 哎 哎。 "
+   },
+   "endTs": 4974110,
+   "startTs": 4967190,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "诺。 "
+   },
+   "endTs": 4983890,
+   "startTs": 4981770,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吉 i hey was you 拜 拜 您 嘞。 呵 呵， 那 你 这 个 东 东 东 西 跳 啊？ "
+   },
+   "endTs": 5005800,
+   "startTs": 4993170,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎， 这 是 真 的 啊。 不 对 啊。 "
+   },
+   "endTs": 5016440,
+   "startTs": 5005998,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 5020880,
+   "startTs": 5018760,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 后 妈 多 好 呀。 "
+   },
+   "endTs": 5024660,
+   "startTs": 5021760,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "bara 我 觉 得 这 个 翻 的 配 乐 很 有 意 思。 "
+   },
+   "endTs": 5041850,
+   "startTs": 5027080,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "操。 "
+   },
+   "endTs": 5047510,
+   "startTs": 5045390,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 真 的 是 一个 无 敌 奶 妈。 "
+   },
+   "endTs": 5054470,
+   "startTs": 5049950,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 一次 要 报 一套 衣 服 吗？ "
+   },
+   "endTs": 5061370,
+   "startTs": 5055470,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "抱 得 刚 刚 好， 再 下 再 往 下 抱 一 点 就 不 太 妙 了。 "
+   },
+   "endTs": 5093970,
+   "startTs": 5080990,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 啊 啊 啊， 生 气 了， 我 的 妈 妈 不 爱 我 阿 罗 哥 哥 哈 哈 哈。 "
+   },
+   "endTs": 5116690,
+   "startTs": 5094194,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 过 你 久 了， my da dting 又 给 了 安 娜 德 的 妈 妈 哟 哎， 泡 姐 神 线。 "
+   },
+   "endTs": 5143520,
+   "startTs": 5123220,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 你 死 人 了， 好 鸡 巴。 那 那 那 那 那 那 个 是 是 是 是。 "
+   },
+   "endTs": 5157100,
+   "startTs": 5144720,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh z niyou didn't know custudown oh。 "
+   },
+   "endTs": 5165300,
+   "startTs": 5160180,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh g get you 哎 哎 哎 哎， 不 急 一动。 "
+   },
+   "endTs": 5175210,
+   "startTs": 5166720,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 5178940,
+   "startTs": 5176820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎 哎 哎 哎。 "
+   },
+   "endTs": 5228660,
+   "startTs": 5222580,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 是 因 为 年 纪 大 了， 所 以 来 不 动 了 嘛。 "
+   },
+   "endTs": 5236380,
+   "startTs": 5233020,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 前 不 是 说 奶 奶 奶 再 给 亚 达 拉 西 游， 为 什 么 你 别 搭 理 呢？ "
+   },
+   "endTs": 5243930,
+   "startTs": 5236380,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莫 吉 安 纳 德， would agree that is so h嘿 嘿 嘿， s。 "
+   },
+   "endTs": 5258890,
+   "startTs": 5243930,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what did the hekiemas are all you know never discutting a night table donor 大 没 有 大 美， 你 听 妈 嘴 里 的 熊。 "
+   },
+   "endTs": 5277010,
+   "startTs": 5264820,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "安 娜 娜 娜， 他 有 q q 什 么 one of studio tony schedule 的 studio a domastanno domas more studio are not do you hoolah you is the 新 人 they they are at the john joha me know 嘛 哇， 你 a 我 know who 可 了 你 们 csin a say 好 克 拉 日 志 的 意 思。 "
+   },
+   "endTs": 5317640,
+   "startTs": 5283470,
+   "id": 62,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "脸 上 有 好 大 的 字， 所 以 他 就 叫 好 克 拉。 "
+   },
+   "endTs": 5322240,
+   "startTs": 5317640,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 小 的 杰 米 奇 的 事。 哎。 "
+   },
+   "endTs": 5331710,
+   "startTs": 5325570,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "满 意 吗？ 兄。 "
+   },
+   "endTs": 5345790,
+   "startTs": 5336170,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 5356460,
+   "startTs": 5354340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 的， 你 的 什 么？ 那 你 快 死 了。 "
+   },
+   "endTs": 5368690,
+   "startTs": 5364720,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what are you go what are you going what are you can you can susan 对 对 对， 女 儿 只 要 造 反 了， 爸， 洗 头 地 破， 请 你 我 的 norms or i almost come on kenziya ananimiss stage to the soda style。 "
+   },
+   "endTs": 5400900,
+   "startTs": 5368816,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 努 力 可 以。 乐 队 毛 主， 我 对 他 这 个 think 可 以。 "
+   },
+   "endTs": 5418780,
+   "startTs": 5402240,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "巧 了， 我 也 做 不 起 来， 好 了， 我 也 一个 都 撑 不 起 来。 "
+   },
+   "endTs": 5432090,
+   "startTs": 5426380,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "求 你， 求 求 你 的， 给 救 你 了， 你 们 干 了。 "
+   },
+   "endTs": 5440670,
+   "startTs": 5432090,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 句 话 听 得 像 是 周 周 能 做 得 到， 我 可 不 可 哭 的。 "
+   },
+   "endTs": 5446350,
+   "startTs": 5440670,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 周 周 本 来 就 做 得 到 了 俯 卧 撑， 他 是 我 给 我 take ok 一看 看 nokik 你 太 逗 瑟 了 吧。 "
+   },
+   "endTs": 5462410,
+   "startTs": 5447730,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "阿 龙 刚 才 赶 紧 急 忙 颗 心。 那 一轮 的 大 开 头， 周 周 写 成 汉 字 就 是 徐 徐 渐 渐 渐 渐 的。 "
+   },
+   "endTs": 5480260,
+   "startTs": 5466470,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 如 果 你 是 不 是 不 可 以 叫 小 徐。 "
+   },
+   "endTs": 5491570,
+   "startTs": 5483390,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "normous 你 不 喜 欢 我 吗？ 去 哪 里 斯 丹 呢？ "
+   },
+   "endTs": 5504740,
+   "startTs": 5497880,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 找 到 了 歌 才 调 给 他 谁？ "
+   },
+   "endTs": 5510090,
+   "startTs": 5504890,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么？ "
+   },
+   "endTs": 5517100,
+   "startTs": 5513400,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "choose you do the score。 "
+   },
+   "endTs": 5521520,
+   "startTs": 5517280,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "水 鱼 之 枪？ "
+   },
+   "endTs": 5532120,
+   "startTs": 5524720,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 跟 我 第 一次 学 英 语 学 日 语 的 感 觉 一样。 "
+   },
+   "endTs": 5539140,
+   "startTs": 5532770,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 操， 他 听 懂 了， 我 说， 对 了。 "
+   },
+   "endTs": 5542030,
+   "startTs": 5539140,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 你 不 信。 白 103我 也 不 不 死。 "
+   },
+   "endTs": 5562890,
+   "startTs": 5556220,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 西 格 看 到 了 自 我， 要 当 错 误， 摸 摸 你 不 死。 "
+   },
+   "endTs": 5571000,
+   "startTs": 5563016,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "he in guthma or samon kingo oko shsaying about the assaw this both some of the knocadcall day out a tuninking old skiny down the show so i know what your next stommy kids down dance no similar this 一直 到 摩 卡 怎 样 了？ "
+   },
+   "endTs": 5602210,
+   "startTs": 5575470,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 声 音 好 熟。 我 想 想。 "
+   },
+   "endTs": 5610060,
+   "startTs": 5602320,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 谁？ 嗯， 苏 德， 阿 德。 what is someone of to本 精 灵？ "
+   },
+   "endTs": 5622600,
+   "startTs": 5611180,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 不 是？ so so i see see see some oca you can see you again psychononotice 磷 酸 真 灵 啊。 "
+   },
+   "endTs": 5635730,
+   "startTs": 5622600,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 是 是。 本 本 真 对 对 对 没 没 没 错 错。 "
+   },
+   "endTs": 5641690,
+   "startTs": 5637510,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "11的 声 音 哦， 什 么 donony hi 西 卡 西 哦， 那 斯 卡 西 的 是 呢？ "
+   },
+   "endTs": 5652070,
+   "startTs": 5641690,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 什 么， 只 有 收 到 更 多 的 lucky 气 的。 "
+   },
+   "endTs": 5666140,
+   "startTs": 5655990,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "style nankicker armani was okicanna eg in at over coming a homoscocoat a skino o he told to all the dica took er so this dicadi know i you know you tk k a uka human in not go 这 个 弗 雷 特 的 人， 卡 米 卡 拉， 纳 尼 尔。 "
+   },
+   "endTs": 5689710,
+   "startTs": 5666140,
+   "id": 52,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "乔 莱 斯 特， 萨 瓦 里 克 森。 这 个 是 自 来 也 吧。 "
+   },
+   "endTs": 5696610,
+   "startTs": 5689710,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "走， 我 隔 离 梦 森， 这 个 咬 字， 特 殊 的 咬 字 是 自 然 音 啊。 "
+   },
+   "endTs": 5703600,
+   "startTs": 5696610,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 什 么 名 字 叫 什 么， 你 想 我 想 不 想？ "
+   },
+   "endTs": 5706490,
+   "startTs": 5703600,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 多 民 生 用 啊。 这 个 片 儿 里。 "
+   },
+   "endTs": 5714550,
+   "startTs": 5707870,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 是 个 烟 囱 啊。 这 个 包 子 鼻 子 老 冒 气 儿。 "
+   },
+   "endTs": 5735120,
+   "startTs": 5721540,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "connedy is are 什 么 me you you 你， 你 可 以 是 still 怎 么 么 么 什 么 怎 么 啊 啊 摇 摆 我 用 的 是 我 干 嘛 呢？ "
+   },
+   "endTs": 5756970,
+   "startTs": 5735660,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 嘛 妈 咪， 我 去。 我 就 是 个 矮 子 的 哈。 "
+   },
+   "endTs": 5762590,
+   "startTs": 5756970,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 这 这 咳 嗽 哦， 怎 么 做 鬼 啊。 "
+   },
+   "endTs": 5781240,
+   "startTs": 5765170,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 哈 哈 哈 哈。 我 牙 斯 密 切 是 大 嘎 好 的 烤 烤 馍， 脖 子 怎 么 脖 子 怎 么 卡？ "
+   },
+   "endTs": 5799750,
+   "startTs": 5782300,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "巴 恩 瓜 杜 塔 列 马 斯 达， 你。 "
+   },
+   "endTs": 5805560,
+   "startTs": 5799882,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 来 当 我 的 巴 卡 波 罗。 "
+   },
+   "endTs": 5814020,
+   "startTs": 5806560,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 知 道 你 有 没 有。 anna to miss a what i want know seconking in one of this motma 好 一个 纸 上 漫 画。 "
+   },
+   "endTs": 5829930,
+   "startTs": 5816270,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "纸 上 漫 画 the 他 是 是 那 个 罗 苏 里 格 索 尼 亚 迪 达 迪 卡 尼 卡。 "
+   },
+   "endTs": 5845780,
+   "startTs": 5829930,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿， hello 哼， 马 西 卡 丹 埃 格。 "
+   },
+   "endTs": 5854700,
+   "startTs": 5845780,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "算 没 戏， 你 气 吧。 兄， 我 需 要 给 你 归 纳 的 是 啊， 拉 哈 巴 巴， 我， 我 说 了 个 就 有 一个 吉。 "
+   },
+   "endTs": 5875590,
+   "startTs": 5856000,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "米 卡 多， 那 个 多 个 什 么 极 端 的， 比 如 说 我 让 你 吃。 "
+   },
+   "endTs": 5891070,
+   "startTs": 5876890,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "了 so luka a a a a and the one of the one。 "
+   },
+   "endTs": 5907110,
+   "startTs": 5898850,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ah 不 知 道， 我 不 知 道 这 个 表 情 好 好 笑， 神。 "
+   },
+   "endTs": 5924190,
+   "startTs": 5908470,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "秘 莫 斯 特 殊 的 加 餐 方 式， 你 这 就 有 点 不 公 平 了。 "
+   },
+   "endTs": 5933630,
+   "startTs": 5925190,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "人 家 小 智 很 多 小 吃 我 骨 肉 也 要 吃 啊 啊 啊 不， 不 走 怎 么 搞？ "
+   },
+   "endTs": 5946510,
+   "startTs": 5933630,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 走， 可 是 自 己 搞 定 了。 "
+   },
+   "endTs": 5951345,
+   "startTs": 5946510,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 靠， 你 们 不 知 道 你 died all day。 "
+   },
+   "endTs": 5957330,
+   "startTs": 5951490,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 的 名 字 其 实 就 是 小 只 啊。 "
+   },
+   "endTs": 5971510,
+   "startTs": 5962440,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 是 小 只， 就 是 只 在 扫 自 己 的 里 面。 "
+   },
+   "endTs": 5976930,
+   "startTs": 5971510,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 他 长 什 么 病。 "
+   },
+   "endTs": 5980510,
+   "startTs": 5976930,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 5986040,
+   "startTs": 5983920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 子 小， 快 点 给 我 my 糯 米 卡 在 你 那 里 答 应 他。 "
+   },
+   "endTs": 5997290,
+   "startTs": 5988060,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呸， 你 明 白 了 不 是 梦 呢。 "
+   },
+   "endTs": 6017365,
+   "startTs": 6004820,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 你 妈 弄 的。 哎 哎 哎 哎 哎， 无 实 物 表 演 艺 术 家。 "
+   },
+   "endTs": 6028160,
+   "startTs": 6017370,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 看 的 是 我 是 不 是 看 起 来 那 种 你 一定 信 不 行 啊。 "
+   },
+   "endTs": 6042370,
+   "startTs": 6034520,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯。 "
+   },
+   "endTs": 6045420,
+   "startTs": 6042504,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "miro。 "
+   },
+   "endTs": 6058660,
+   "startTs": 6056540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i。 "
+   },
+   "endTs": 6072760,
+   "startTs": 6070640,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "still 了 他 一群 牛。 这 是 孟 婆 婆。 "
+   },
+   "endTs": 6086650,
+   "startTs": 6082040,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "突 然 狂 欢， 无 声 狂 欢， 可 怜 我， 我 可 以 弄。 "
+   },
+   "endTs": 6104640,
+   "startTs": 6089820,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 的， 你 又 有 他 的 工 作， 他 见 了 有 点 羞 愧。 "
+   },
+   "endTs": 6108705,
+   "startTs": 6104640,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "con守 候 泰 路 termino etta i kana on the termini。 "
+   },
+   "endTs": 6118540,
+   "startTs": 6108705,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 他 学 学 跳 舞， 还 挺 快 的， 技 能 点 点 到 别 的 地 方 去 了。 "
+   },
+   "endTs": 6133025,
+   "startTs": 6122320,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 啊， 族 灵 卫， 我 的 天 呐。 这 种 吃 东 西 的 配 法 我 只 在 给 动 物 的 时 候 听 过， 就 给 狗 啊 狼 啊 什 么 的。 "
+   },
+   "endTs": 6152200,
+   "startTs": 6133178,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 认 识 他， 九王 湖 高 的 莫 龙， 克 鲁 西， 曹 贝 一起 听， 不。 "
+   },
+   "endTs": 6161500,
+   "startTs": 6154940,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卖 了， 送 给 了 我 的 心 都 给 你 了。 "
+   },
+   "endTs": 6169770,
+   "startTs": 6165380,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个。 "
+   },
+   "endTs": 6171250,
+   "startTs": 6169770,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 知 道， 我 知 道 了， 果 不 其 实， 这 个 伊 卡 米 萨 达 达 斯 卡 卡 达 拉 多 纳 里 嘎， 阿 丹 德 斯 卡， 阿 诺 嘎 大 王。 "
+   },
+   "endTs": 6198810,
+   "startTs": 6177720,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "人 家 想 想 搞， 你 早 搞 了 动 手。 "
+   },
+   "endTs": 6212850,
+   "startTs": 6201440,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 吃 吗？ 不 吃 吗？ "
+   },
+   "endTs": 6219310,
+   "startTs": 6212850,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "男 妖 们 呢？ "
+   },
+   "endTs": 6224250,
+   "startTs": 6219740,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "都 怪 你 蒙 一拉 黑 扫， 那 怕 干 嘛。 "
+   },
+   "endTs": 6228820,
+   "startTs": 6224400,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 柠 檬 都 带 小 港 宁 家 的， 他 用 的 这 个 东 西， 它 不 是 宁 家 吗？ "
+   },
+   "endTs": 6240940,
+   "startTs": 6233190,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 用 的 是 苦 啊 豆 芽 锅 在 什 么？ "
+   },
+   "endTs": 6250030,
+   "startTs": 6240940,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 好 烦 啊。 到 嘴 的 肉 没 了 两次 了， 可 讨 厌 了 人 不 让 吃。 "
+   },
+   "endTs": 6261460,
+   "startTs": 6251840,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一人 的 路 此 刻 投 无 名 思 路。 "
+   },
+   "endTs": 6267150,
+   "startTs": 6262570,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 一副 你 都 快 干 掉。 "
+   },
+   "endTs": 6276150,
+   "startTs": 6270850,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "波。 "
+   },
+   "endTs": 6310350,
+   "startTs": 6308230,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "斯 大 妈， 我 没 电。 "
+   },
+   "endTs": 6322490,
+   "startTs": 6318850,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "话 给 我 说 啊， i know yoka could i got a told toato stay oco may with two leona zegal colonomd。 "
+   },
+   "endTs": 6343680,
+   "startTs": 6325830,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "demo demo 最 可 爱 的 莫 是 你 没 有 我 牛 牛 哈 哈， 那 我。 "
+   },
+   "endTs": 6358780,
+   "startTs": 6345420,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "沃 克 罗 sarkin亚 的 我 才 刚 刚 to 一degree hi 急 什 么 么？ "
+   },
+   "endTs": 6371720,
+   "startTs": 6360170,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吉 克 的 迷 你 皮 卡 丘。 "
+   },
+   "endTs": 6375030,
+   "startTs": 6371720,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 困 难 梦， 我 受 很 多 道 理， 我 上 几 几 几。 "
+   },
+   "endTs": 6389630,
+   "startTs": 6377640,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "几 不 可 能 用 我 的 good good good good 小 哥 哥 红 豆 泥 面 膜 噻， 他 不 会 把 人 家 推 下 去 吧？ "
+   },
+   "endTs": 6410720,
+   "startTs": 6391230,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 就 是 他 说 的， 我 也 干 了 都 没 得 吗？ "
+   },
+   "endTs": 6450470,
+   "startTs": 6438910,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 6456810,
+   "startTs": 6450470,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 6461670,
+   "startTs": 6458770,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 我 有 点 穷， 不 行。 "
+   },
+   "endTs": 6475220,
+   "startTs": 6464720,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 孤 党 国 宫 pan多 a 哈 耶。 "
+   },
+   "endTs": 6490250,
+   "startTs": 6479790,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 那 里 他 美 女 啊？ "
+   },
+   "endTs": 6499340,
+   "startTs": 6492720,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "两仪 室 跟 炮 姐 在 劝 你， 你 听 谁 的？ "
+   },
+   "endTs": 6509660,
+   "startTs": 6501520,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "她 选 择 了 两仪 室， 看 看 你 要 不 要 让 你 们 回 来 的。 "
+   },
+   "endTs": 6516030,
+   "startTs": 6509816,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 女 人。 "
+   },
+   "endTs": 6525410,
+   "startTs": 6519640,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "sorry 有 a keyboard simon no koda anna s ooookeyball。 "
+   },
+   "endTs": 6531750,
+   "startTs": 6525596,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼， 所 以 吧， 他 为 他 令 你 担 心 了。 "
+   },
+   "endTs": 6546380,
+   "startTs": 6536440,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "could you get a unique holiday holiday。 "
+   },
+   "endTs": 6551460,
+   "startTs": 6546380,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 没 看 看 你？ 嗨。 "
+   },
+   "endTs": 6562500,
+   "startTs": 6555220,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "56阿 姨， 玛 斯， 只 为 了 看 到 我。 天， 你 的 胎。 "
+   },
+   "endTs": 6570610,
+   "startTs": 6564590,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一头 地 破。 请 你 我 撒。 谁 来 对 我 来 自 第 几 集 了？ "
+   },
+   "endTs": 6594280,
+   "startTs": 6578090,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 这 什 么 好 命。 "
+   },
+   "endTs": 6601680,
+   "startTs": 6594448,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "欧。 "
+   },
+   "endTs": 6636020,
+   "startTs": 6633900,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "利 达 狐 狸 啊， 快 来 看 啦。 多 那 咕 噜 嘎 达 姆 乌 玛 诺 米 卡 在 你 那 里 答 应 的。 "
+   },
+   "endTs": 6655000,
+   "startTs": 6643260,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎 哎， 搜 点 可 给 奶 油 嗯。 "
+   },
+   "endTs": 6668450,
+   "startTs": 6658890,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 嗯 嗯， 那 姑 娘 不 紧， 我 都 喝 东 西 了， 谁 该 干 咳 咳。 "
+   },
+   "endTs": 6688260,
+   "startTs": 6670770,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 不 行， 哪 里 打 错 那 么 黑 人 家 高 嘿 嘿 嘿 嘿 嘿 嘿， 索 拉 米 大 哥， 阿 斯 卡 尼 寻 他 到 底 有 多 么 几 个？ "
+   },
+   "endTs": 6716350,
+   "startTs": 6690420,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 跳 早 了 一 点 武 力。 哇 噻， 跳 早 了 一 点 退 回 去 的。 "
+   },
+   "endTs": 6723340,
+   "startTs": 6716564,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 又 太 晚 了。 "
+   },
+   "endTs": 6734420,
+   "startTs": 6726240,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 有 诅 咒。 "
+   },
+   "endTs": 6741650,
+   "startTs": 6736170,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 达 卡 达 米 欧 音 波 我 的。 哇 噻， 这 都 不 只 能 说 话。 "
+   },
+   "endTs": 6760950,
+   "startTs": 6747220,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 当 你 的 不 纠 缠 的。 "
+   },
+   "endTs": 6764650,
+   "startTs": 6760950,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 哇 尔 斯 玛 利 达 多， 提 姆。 "
+   },
+   "endTs": 6772510,
+   "startTs": 6766190,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 哥 尼， 他 为 上。 塞 拉 里 索， 你 那 大 刀 the boy has good data 看， 那 是 一个 多 的 给 你 了， 我 一直 等 等。 "
+   },
+   "endTs": 6797505,
+   "startTs": 6776440,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 有 妈 妈 的 东 西 说 你 的 手。 "
+   },
+   "endTs": 6813590,
+   "startTs": 6797672,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "肯 尼 斯 啊， 谢 谢 你 们 一轮一轮 的 啊， 小 弟 一个 个 regionicity stany exo。 "
+   },
+   "endTs": 6831300,
+   "startTs": 6818640,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 说 金 诺 手 工 农 命 服 你 留 到 新 的 拍 的， 我 有 别 的 舒 克 小 智 能， 这 是 你 的 刀。 "
+   },
+   "endTs": 6861650,
+   "startTs": 6833970,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 啊？ 你 个 俄 莫 斯 科 的 科 多 不 是？ "
+   },
+   "endTs": 6870100,
+   "startTs": 6863440,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "say it's gaga didoes some work oh no h a suga what does sga 萨 拉 西 格， 你， 你 以 为 我 买 了 吗？ "
+   },
+   "endTs": 6889840,
+   "startTs": 6870100,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 来 到 西 安， 又 是 大 闹 夜 的 地 的 大 道。 "
+   },
+   "endTs": 6902490,
+   "startTs": 6895090,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 么 斯 我 知。 尼 克 卡 特， 你 哭 的 历 史 态 度 大 卡 萨 诺， 伊 梅 尔 康 纳 什 么 悖 论？ "
+   },
+   "endTs": 6927040,
+   "startTs": 6906690,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 就 是， 我 就 想 挖 一些 挖 不 动 的 人， 轰 多 尼 西， 新 德 里， 卡 多 卡 多 多， 莫 斯 林。 "
+   },
+   "endTs": 6940520,
+   "startTs": 6927040,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "基 本 都 是 他 搞 到 你 火 锅 的 欧 谋 自 备 的 卡 罗 e 卡 卡 a model。 "
+   },
+   "endTs": 6954510,
+   "startTs": 6942190,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "搜 你 膝 盖 一男一扭 的 高。 "
+   },
+   "endTs": 6959810,
+   "startTs": 6955890,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "端 品 牌。 "
+   },
+   "endTs": 6968630,
+   "startTs": 6966090,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "奶 奶， 嗯 嗯， 麻 将 手 工 你 知 道 的 服 务 的 喂。 "
+   },
+   "endTs": 6978750,
+   "startTs": 6968890,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 能 不 不 是 干 哪 一种 啊？ "
+   },
+   "endTs": 6992700,
+   "startTs": 6981940,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼 嗯， 不 记 得， 恐 知 道 我 们 又 要 去 出 个 那 个 了。 "
+   },
+   "endTs": 7004260,
+   "startTs": 6994240,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "无 敌。 "
+   },
+   "endTs": 7016610,
+   "startTs": 7013290,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "金 谷 之 道， 狐 狸 拿 你 给 我 当 头。 "
+   },
+   "endTs": 7029620,
+   "startTs": 7023670,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "都 少 不 起 你 那 牛 逼 的 毒。 "
+   },
+   "endTs": 7037120,
+   "startTs": 7030620,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哥 斯 达 要 命 一个 点 开 那 个 骷 髅 哥 斯 是 谁 的？ "
+   },
+   "endTs": 7045620,
+   "startTs": 7038740,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "三个 你 送 给 我 给。 嗯 嗯。 "
+   },
+   "endTs": 7049970,
+   "startTs": 7045620,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 能。 "
+   },
+   "endTs": 7058220,
+   "startTs": 7054240,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "西 东 东 几 个 高 空 门 一开 头 卡 卡 米 我 们 还 会 在。 "
+   },
+   "endTs": 7080320,
+   "startTs": 7066840,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 去 and you 都 底 毛 毛 still give a sugar。 "
+   },
+   "endTs": 7087200,
+   "startTs": 7080330,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "纳。 "
+   },
+   "endTs": 7098790,
+   "startTs": 7096670,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "尼 摩 托 车 cut it off both of someone or two is and not kid like this it's got ttended to testout your tecredas。 "
+   },
+   "endTs": 7118480,
+   "startTs": 7108190,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "the nci。 "
+   },
+   "endTs": 7127930,
+   "startTs": 7120890,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "狗 狗， 你 是 什 么？ 彼 岸 双 色， 一红一蓝， 拿 两镰 刀 就 是 彼 岸 双 生 是 吧？ "
+   },
+   "endTs": 7149550,
+   "startTs": 7134320,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 笑 死 我 了， 还 真 是 爱 一红一蓝。 我 的 妈 呀。 "
+   },
+   "endTs": 7157450,
+   "startTs": 7149550,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈， 我 要 你 哥 哥 是。 "
+   },
+   "endTs": 7169020,
+   "startTs": 7159340,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 里 有 四个 这 么 大 绞 肉 机。 "
+   },
+   "endTs": 7186880,
+   "startTs": 7174340,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 是 黑 的 呀？ "
+   },
+   "endTs": 7208260,
+   "startTs": 7198940,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 看 的 命， 那 得 给 我 走。 "
+   },
+   "endTs": 7217830,
+   "startTs": 7211140,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "coca a a a nothis day the summer。 "
+   },
+   "endTs": 7222240,
+   "startTs": 7217996,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 嘿 嘿 嘿 嘿。 "
+   },
+   "endTs": 7237150,
+   "startTs": 7227170,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 7277200,
+   "startTs": 7275080,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吗？ what is someone of you but i but here you are they must。 "
+   },
+   "endTs": 7294780,
+   "startTs": 7288400,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "空 躲 荡 荡。 "
+   },
+   "endTs": 7304670,
+   "startTs": 7297270,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "高。 "
+   },
+   "endTs": 7318340,
+   "startTs": 7316220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "低。 有 个 子 女， yes she must not got the moral hang k assident of this 妈 的 也 太 硬 了， 长 那 么 高 端， 不 就 是 个 电 饭 煲 吗？ "
+   },
+   "endTs": 7340580,
+   "startTs": 7329660,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "举 个 例 子， i must。 "
+   },
+   "endTs": 7375850,
+   "startTs": 7364430,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "c n o g s 卡 啦 啦 啦 啦 啦 啦 啦。 "
+   },
+   "endTs": 7430170,
+   "startTs": 7410490,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "依 然 的 he cannot consider this 怎 么 这 么 复 杂， 咋 带 着 咱 们 肚 子。 "
+   },
+   "endTs": 7447090,
+   "startTs": 7432390,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 怜 那 那 个 撒 那 应 该 怎 么。 "
+   },
+   "endTs": 7465500,
+   "startTs": 7449170,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 米 拉 卡 米 拉 卡 卡 克 里 巴 克 里 姆 奥 特 了 啊。 "
+   },
+   "endTs": 7492820,
+   "startTs": 7468570,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 那 一个 大 没 有。 "
+   },
+   "endTs": 7499520,
+   "startTs": 7492820,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 纯 粹 因 为 看 着 太 恶 心 了。 "
+   },
+   "endTs": 7511390,
+   "startTs": 7505190,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh my god everyday so so good you this die 的 什 么 so so dna anana in a cocoa 谁 给 我 你 那 里 安 娜 哭。 "
+   },
+   "endTs": 7535560,
+   "startTs": 7515930,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哭 了 那 么 很 等 你。 "
+   },
+   "endTs": 7542550,
+   "startTs": 7538420,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 对 对。 "
+   },
+   "endTs": 7548465,
+   "startTs": 7544270,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "古 罗 鸡 跟 可 是 个 二老 头 子。 "
+   },
+   "endTs": 7557100,
+   "startTs": 7548660,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "互 联 网 多 吗？ "
+   },
+   "endTs": 7563370,
+   "startTs": 7558290,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "带 的 什 么 来 嘎 达。 "
+   },
+   "endTs": 7571560,
+   "startTs": 7563550,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "尔 和 和 一起 玩 儿 吧。 "
+   },
+   "endTs": 7578100,
+   "startTs": 7574780,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 这 么 菜 的 吗？ 这 两个 没 人 可 以 卡 告 密。 "
+   },
+   "endTs": 7591340,
+   "startTs": 7579870,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 联 罗 克 特 克 罗 斯 联 我 联 联 我 我 罗 罗 罗 天 宇 只 有 名 单。 "
+   },
+   "endTs": 7597680,
+   "startTs": 7591340,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 智， 我 的 脖 子， 什 么 脖 子 是 多 么 多 么 什 么 罗 马 桑， 我 也 对 ditibeauin it。 "
+   },
+   "endTs": 7639240,
+   "startTs": 7619670,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "托 马 萨 奥 纳 德 马 萨 克， 小 智 一下 子 就 理 解 了， 最 高 是 uh ddy 詹 姆 斯 and in know what what it did not do i got this 新 ani rocket studio scoto about odata killing could you you know communyou know what on a ok odata can ages or good 我。 "
+   },
+   "endTs": 7683020,
+   "startTs": 7646090,
+   "id": 60,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "can noboss to a case so good ha go go go 等 等 呢？ "
+   },
+   "endTs": 7689700,
+   "startTs": 7683020,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 一匹 马， 这 不 是 你 那 里 说 的？ "
+   },
+   "endTs": 7691560,
+   "startTs": 7689700,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吼。 "
+   },
+   "endTs": 7692620,
+   "startTs": 7691560,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼， ok 哦， 我， 我 我。 "
+   },
+   "endTs": 7703920,
+   "startTs": 7693040,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 我。 "
+   },
+   "endTs": 7708800,
+   "startTs": 7706270,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "my bosonommous cocer 多 么 什 么， 我 的 心 中 熄 灭 了 boots some case cold 红 灯 明 骷 髅， 斯 坦 尼 克， 波 斯 坦 堡。 "
+   },
+   "endTs": 7729040,
+   "startTs": 7708870,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "红 酒 kiss my dad 怎 么 妈 妈 的 那 个 大 不 容 易 读 这 个。 "
+   },
+   "endTs": 7746700,
+   "startTs": 7735040,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 这 样 的。 joke 哼。 "
+   },
+   "endTs": 7756550,
+   "startTs": 7748970,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 也 想 被 这 种 热 血 的 打 斗 的 场 景， 但 是 一般 女 角 色 这 种 就 很 少。 "
+   },
+   "endTs": 7777800,
+   "startTs": 7762840,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 谁 站 子 啊。 "
+   },
+   "endTs": 7781940,
+   "startTs": 7778680,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 小 智 没 了 啊。 "
+   },
+   "endTs": 7798490,
+   "startTs": 7787070,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "they boundness can you 几 点 到 这？ "
+   },
+   "endTs": 7803050,
+   "startTs": 7799310,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎 哎 哎 呦 自 己 的。 "
+   },
+   "endTs": 7823040,
+   "startTs": 7811020,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "痛 痛 痛 痛 痛 痛 痛。 看 到 我 的 痛， 看 到 我 的 痛。 "
+   },
+   "endTs": 7831680,
+   "startTs": 7824220,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 对 对 对。 刚 刚 那 个 切 完 应 该 不 可 能 不 可 能。 "
+   },
+   "endTs": 7853360,
+   "startTs": 7837670,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 吃 了 新 的 树 的 呢？ 哦， 你 们 么 呢？ "
+   },
+   "endTs": 7859950,
+   "startTs": 7853360,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 都 住 在 那 一天。 "
+   },
+   "endTs": 7863895,
+   "startTs": 7859950,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no doubtate they cannot make when you mananished stan organ 呃 呃 恐。 "
+   },
+   "endTs": 7875350,
+   "startTs": 7864084,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "on evening can do motiartita whatever bosonomous communicated dinan 我 就 你 你 个 鬼， 你 这 个 天 爱 的 无 聊 过， 很 闹 心 的。 "
+   },
+   "endTs": 7889230,
+   "startTs": 7875350,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈 哈 哈 哈 哈 在 这 里 等 等 等 啊。 "
+   },
+   "endTs": 7893950,
+   "startTs": 7889230,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 感 觉 这 次 没 有 记 录 可 以 了， 看 到 没 有 你， 你 是 我 的。 "
+   },
+   "endTs": 7911000,
+   "startTs": 7893950,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nandocy there there there there there 哎， 怎 么 没 呢？ "
+   },
+   "endTs": 7925900,
+   "startTs": 7914710,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 才 觉 得 我 都 看 你。 嗯， 他 嘴 里 里 了 一个 衣 架， 西 南 咪 尼， 三个 衣 架 没 吃 下 去。 "
+   },
+   "endTs": 7943440,
+   "startTs": 7925900,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "this hall this 号。 "
+   },
+   "endTs": 7950290,
+   "startTs": 7943650,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呸， 我 最 喜 欢 麦 克 诺 this card botonomomous square so so i'm i'm okay 战 人 们 不 就 只 有 个 这 个 人 妈 子 啊。 "
+   },
+   "endTs": 7979720,
+   "startTs": 7954970,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "sad jmb shadow for cinema square oh i know know what you have had it at home age 哎， 我 们 迎 来 了 滴 滴。 "
+   },
+   "endTs": 7998990,
+   "startTs": 7985370,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 那 你 说 说 一个 mevokida notitle 的 mevokida。 "
+   },
+   "endTs": 8012560,
+   "startTs": 8001320,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 个 胡 萝 卜 丝 候 都 能 吃 个， 让 我 们 到 那 里 修 炼 不 改 那 些 牛 头 人 全 是 你 看 看 你 给 的 嘎 嘎 地。 "
+   },
+   "endTs": 8033580,
+   "startTs": 8014140,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "did you think i the japan three accident play the day to so so the the 没 有？ "
+   },
+   "endTs": 8043400,
+   "startTs": 8035140,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "o k eh 看 看 我 的 人。 "
+   },
+   "endTs": 8050090,
+   "startTs": 8043400,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "家 都 被 拿 着 的 刀 给 我 挂 了 一个 晴 天 娃 娃， 这 都 哎。 "
+   },
+   "endTs": 8057830,
+   "startTs": 8051690,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎 哎 哎 哎 哎 嗯 嗯 嗯， 那 你 说 哪 个 哈， 他 妈 的 个 人。 "
+   },
+   "endTs": 8084600,
+   "startTs": 8060210,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 次 给 我 又 get the 迷 了 阿 里 拉 滴， 一概 不 给。 "
+   },
+   "endTs": 8097950,
+   "startTs": 8087190,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拿 不 拿 到。 "
+   },
+   "endTs": 8109780,
+   "startTs": 8100880,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "克 雷 莫 德 姆 是 在 尼 托 克 斯 早 才 知 他 的 路 尼 新 那 个 阿 鲁 诺 克 索 雷 德 姆， 科 威 苏 德 哥， 你 只 看 看 到 这 次 就 给 我 实 力 再 次 落 后 就 到 你 那 里。 "
+   },
+   "endTs": 8132640,
+   "startTs": 8114920,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 8142010,
+   "startTs": 8139890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "马 克 丽 想， 那 有 空， yes yes yes 努 力 的 入 境。 "
+   },
+   "endTs": 8157160,
+   "startTs": 8149010,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 着 蝴 蝶 队 友 呀。 "
+   },
+   "endTs": 8167150,
+   "startTs": 8159390,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 啊 啊， 我 来 他 不 不 可 能 我 们 一起 推 理 这 汉 子 真 的 多。 "
+   },
+   "endTs": 8191370,
+   "startTs": 8171890,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "都 流 到 盔 甲 流 到 流 到 头 套 外 头 来 了。 "
+   },
+   "endTs": 8197050,
+   "startTs": 8191370,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 44爷30个 母 鸡 咯 的 东。 "
+   },
+   "endTs": 8207360,
+   "startTs": 8198340,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 啊 啊 四个 月 的 歌 曲 都 是 有， 各 世 界 各 类 都 有 的。 "
+   },
+   "endTs": 8220970,
+   "startTs": 8209440,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， moody 丹 娜 咦， moudy 我 买 了 塑 料 的 多 都 都 都 是 我 来 等 1+油 murder compound digna saga i architectal let's not each got of a tuxer 不 不 不 救 50万斤 男 人 家 很 早 你 不 那 样 塞 姆 自 由 跟 他 去 打 架 了。 "
+   },
+   "endTs": 8260750,
+   "startTs": 8221108,
+   "id": 57,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 到 没 有 谁 这 么 这 么 多 才 能 啊。 "
+   },
+   "endTs": 8265085,
+   "startTs": 8260750,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no 不 吃 了 design nine nine it motogate 我 说 看 到 了， 这 只 有 个 男 人 这 呆 蛋 大 他 们 带 点 可 怜 啊 啊。 "
+   },
+   "endTs": 8281490,
+   "startTs": 8265238,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "收 到。 呸， 谁 先 救 我 的？ 这 真 甲， 谁 先 救 格 力 大 有 格 力。 "
+   },
+   "endTs": 8289530,
+   "startTs": 8281490,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 不 早 拿。 你 知 道 考 研 这 东 西 有 多 重 要 吗？ "
+   },
+   "endTs": 8298620,
+   "startTs": 8289530,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "喂， 我 们 要 a clear young di 啊 mommy daisy 他 是 把 人 家 王 菲 的 家 书 给 对 男 的 要 情 商 哪 里 是 大 蛋 蛋。 "
+   },
+   "endTs": 8325170,
+   "startTs": 8299570,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 个 个 蛋 啊。 "
+   },
+   "endTs": 8333285,
+   "startTs": 8326590,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咦 啊 啊 哎 呀 呀 呀 oh my god 五 点 钟 我 要 我 要 去 加 油 了。 "
+   },
+   "endTs": 8344180,
+   "startTs": 8333476,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh my god 那 个 都 给 你 送 来。 "
+   },
+   "endTs": 8347580,
+   "startTs": 8344180,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 来 呀 哦 对， 只 有 跟 他 说 这 个。 "
+   },
+   "endTs": 8357200,
+   "startTs": 8349440,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 啊 嗯 嗯 啊。 "
+   },
+   "endTs": 8373240,
+   "startTs": 8362740,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯。 再 说 吧， 我 会 再 舒 服， 再 说 太 久 忽 略 我 喂， 难 道 能 给 又 干 嗯， 你 说 你 有 说 的 吗？ "
+   },
+   "endTs": 8431080,
+   "startTs": 8407690,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 个 我 给。 "
+   },
+   "endTs": 8434770,
+   "startTs": 8431080,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 就 急 问， 你 那 个 克 里 有 我 会 有 个 我 有 啊。 "
+   },
+   "endTs": 8454670,
+   "startTs": 8434870,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "才 知 道 我 多 高 开。 "
+   },
+   "endTs": 8458940,
+   "startTs": 8454670,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 8469290,
+   "startTs": 8467170,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 说 这 个 奶 奶 快 点 不， 不 去 他 妈 的 meet meet 我 my no say joke me 答 应 的 地。 "
+   },
+   "endTs": 8494330,
+   "startTs": 8471370,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "方 my mother does not afghinnana at all。 "
+   },
+   "endTs": 8508010,
+   "startTs": 8496170,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "难。 "
+   },
+   "endTs": 8540570,
+   "startTs": 8538450,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "得 呀 孤 独 do are you i don't know you you you a decade 孤 独？ "
+   },
+   "endTs": 8557215,
+   "startTs": 8547870,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 爱 的 什 么 阿 纳 德 拉， what does you know that in night。 "
+   },
+   "endTs": 8575600,
+   "startTs": 8557320,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "互 联 网 ok 基 本 机 器 都 感 到 非 有 新 时 代。 "
+   },
+   "endTs": 8583940,
+   "startTs": 8577920,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 男 子 呀， 我 要 带 你 大 大 一 点 的 旅 游。 "
+   },
+   "endTs": 8630030,
+   "startTs": 8617630,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 男 子， 看 来 了 子 弹， 那 你 敢 我 告 诉 你， 看 你 我， 我。 "
+   },
+   "endTs": 8639380,
+   "startTs": 8630030,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 能 对 于 狗 头 的 贝 贝 把 原 来 的 怎 么 了？ "
+   },
+   "endTs": 8652740,
+   "startTs": 8644940,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "baby 太 菜 了。 "
+   },
+   "endTs": 8655620,
+   "startTs": 8652948,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "恐 龙 奎 王， 莫 斯 科 米 兰 佐 萨 巴 迪 斯 科 米 兰 酒 haha avoid data absent。 "
+   },
+   "endTs": 8679390,
+   "startTs": 8659840,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what。 "
+   },
+   "endTs": 8692190,
+   "startTs": 8690070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "does you want me down 那 就。 "
+   },
+   "endTs": 8705060,
+   "startTs": 8701770,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 阿。 "
+   },
+   "endTs": 8715990,
+   "startTs": 8707080,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "皮 oh my okid i do。 "
+   },
+   "endTs": 8729220,
+   "startTs": 8724730,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼 哼 哈， 米 兰 做 错 了。 木 兰 的 摩 米 伽 kisses 是 可 谢 索 诺 斯 卡 特 吗？ "
+   },
+   "endTs": 8754190,
+   "startTs": 8737670,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "good no no 我 的 的， 我 愿 意 努 力。 "
+   },
+   "endTs": 8769090,
+   "startTs": 8754190,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "she ss she didoes a mo喂 喂， 但 是 need do that i you know dad as you are you to some。 "
+   },
+   "endTs": 8778120,
+   "startTs": 8770840,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 里 有 哈 纳 斯 特 人。 "
+   },
+   "endTs": 8796120,
+   "startTs": 8784820,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "马 萨 克 桑 娜 卡 诺 的。 "
+   },
+   "endTs": 8806700,
+   "startTs": 8798040,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "答 应 的。 什 么 说 是， 是 啊， 你 是 的 大 一 点 什 么 大 一的 bludocker you can could fy so 看 到 你 心 有 的 严 格 带 的 什 么 多 卡， 大 一 点 什 么 look。 "
+   },
+   "endTs": 8837270,
+   "startTs": 8811680,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 阿 里 嘎 多 国 在 黑 马 斯。 "
+   },
+   "endTs": 8847500,
+   "startTs": 8840040,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 8856140,
+   "startTs": 8854020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 都 那 样 自 黑 了 呢。 "
+   },
+   "endTs": 8876260,
+   "startTs": 8868040,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 今 天 我 给 你 不 能 有 什 么 那 种 可 能。 "
+   },
+   "endTs": 8882800,
+   "startTs": 8876320,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 8886440,
+   "startTs": 8884320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咦， 一次 读 书 男 的， 他 在 这 下 看 了， 请 你 解 开 读 书。 "
+   },
+   "endTs": 8896690,
+   "startTs": 8887800,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 哦 我， 我 不 知 道 呢， 可 能 么？ "
+   },
+   "endTs": 8901090,
+   "startTs": 8896690,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 低 着 看 了， 答 应 一个一个。 "
+   },
+   "endTs": 8904430,
+   "startTs": 8901090,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 就 说 他， 你 从 抹 布 里 面 拧 出 来， 我 的 天。 "
+   },
+   "endTs": 8923570,
+   "startTs": 8910770,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸭 子 能 力 亚 到 萨 姆 马 木 路 都 有 多 西 多 罗 斗 罗 大 陆 给 cgood what does no cgood you no body 等 等。 "
+   },
+   "endTs": 8955400,
+   "startTs": 8925290,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呢？ 等 他 两口 吗？ what i what you got out you good good where i i must say。 "
+   },
+   "endTs": 8969610,
+   "startTs": 8958500,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呜， 俺 在 这 哼， 得 力 的 迪 莫 迪 亚 兹， 努 伊。 "
+   },
+   "endTs": 8990290,
+   "startTs": 8974790,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "都 能 要 智 能 的。 我 看 我 家 的 想 你， 你 走。 "
+   },
+   "endTs": 9010530,
+   "startTs": 8995020,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎 哎 哎。 this 巴 三。 "
+   },
+   "endTs": 9018570,
+   "startTs": 9010590,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no no no not so the schedule 殷 勤 相 和， 考 哥 一米 嫉 妒 奇 高， 还 带 了 还 带 了 假 睫 毛。 "
+   },
+   "endTs": 9041100,
+   "startTs": 9020290,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 操 真 是 个 戴 假 睫 毛 的 男 人。 "
+   },
+   "endTs": 9047380,
+   "startTs": 9041100,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 第 几 节 看 到？ 看 完 第 八就 不 能 看 了。 "
+   },
+   "endTs": 9053150,
+   "startTs": 9047602,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 怜 of ksinha a 快 点 看 到 get on toniight animals 尼 哥 哥 来 到 我 刚 好。 "
+   },
+   "endTs": 9085160,
+   "startTs": 9059730,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 9088340,
+   "startTs": 9086220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 你 你 你 到 底 多 么 奇。 "
+   },
+   "endTs": 9118570,
+   "startTs": 9111770,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "特？ "
+   },
+   "endTs": 9121990,
+   "startTs": 9119870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you 都 是 个 喂。 大 姐 安 当 你 只 有 个。 "
+   },
+   "endTs": 9132050,
+   "startTs": 9125070,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "steer i need that non the econombabget the 十 一 点 钟 完 baby call again in the school money 哦， 要 不 什 么 意 思 是 什 么 意 思 哦。 "
+   },
+   "endTs": 9156620,
+   "startTs": 9132050,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 好 多 有 好 多 多 多。 在 家 休 你 爱 你 加 入 妈， 你 家 都 是 多。 "
+   },
+   "endTs": 9171850,
+   "startTs": 9156782,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 比 他 帅， 但 是 你 比 他。 "
+   },
+   "endTs": 9185560,
+   "startTs": 9174020,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "帅。 "
+   },
+   "endTs": 9188680,
+   "startTs": 9186560,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咦， 男 女 发 嫌 自 己 丑。 "
+   },
+   "endTs": 9199800,
+   "startTs": 9188892,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 都 有 暖 暖 的 事 呢。 我 都 喜 欢 口 感 多 嘟 嘟 带 着 的 熊。 "
+   },
+   "endTs": 9206810,
+   "startTs": 9201220,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嘛 你， 你 怎 么 啦？ 尤 克 卡 卡 的 内 迪 欧 米 伽 罗， 可 可 的 的 爱 他 们 他 妈 妈 的 事 我 没。 "
+   },
+   "endTs": 9230660,
+   "startTs": 9206810,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 人。 "
+   },
+   "endTs": 9235580,
+   "startTs": 9233100,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 尼 尔 塔 斯， can is say no a head on this stand a they must tell you they must tell you 索 莱 瓦 u k u k 麦 尼 是 什 么？ "
+   },
+   "endTs": 9250500,
+   "startTs": 9237410,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "u k 看 到 你， 他 怎 么 看 我？ u k 我。 "
+   },
+   "endTs": 9254810,
+   "startTs": 9250500,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 我 我 自 时 开 路。 "
+   },
+   "endTs": 9261460,
+   "startTs": 9257910,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "u k 伊 次， 诺 曼 尼 卡 卡 里 诺 莫 托 尼 瓦 斯 通， 我 可 可 难 得 知 道， 我 倒 希 望 考 虑 到 自 由 跟 他 的 size no otherwise 我 是 他 的 kiss 姐， 不 知 道 我 只 有 otherwise dedegree the school 啊。 "
+   },
+   "endTs": 9285560,
+   "startTs": 9261530,
+   "id": 55,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 嗯， 靠 你 我， 我 懂 你 妈 的。 "
+   },
+   "endTs": 9297590,
+   "startTs": 9286200,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "事。 "
+   },
+   "endTs": 9300770,
+   "startTs": 9299130,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "讲 度 有 一 点 儿 他 的 40元 口 袋。 "
+   },
+   "endTs": 9307150,
+   "startTs": 9300790,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 哼， 过 来 的 话， 大 狸 猫 死 了 怎 么 过 来 的？ "
+   },
+   "endTs": 9318250,
+   "startTs": 9309840,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "go 这 个 哦， 可 能 不 能 说 good 快 要 宝 熊 的 生 命。 "
+   },
+   "endTs": 9332250,
+   "startTs": 9318250,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 让 你 那 个 我 的 心 里 都 对 我 那 么 好 寂 寞。 "
+   },
+   "endTs": 9337960,
+   "startTs": 9332388,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 你 们 紧 追 上 的 妈， 我 我 我。 "
+   },
+   "endTs": 9351180,
+   "startTs": 9340120,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 妈 说， 烤 鸡 的 豆 子 吃 多 一 点 葡 萄 酸 请 用 你 我 有 优 好 的 狗 狗 什 么 歌 都 有 理， 不 就 只 有 有 什 么 你 能 力 认 出 个 啊。 "
+   },
+   "endTs": 9375190,
+   "startTs": 9351180,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 人 穿 的 像 个 什 么 j k q 间。 "
+   },
+   "endTs": 9378470,
+   "startTs": 9375190,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 猪 马 蒂 卡 塔 尼 呢？ 那 你 帮 忙 来 点 吗？ "
+   },
+   "endTs": 9385390,
+   "startTs": 9379890,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 受 够 你 失 望。 "
+   },
+   "endTs": 9390830,
+   "startTs": 9385390,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我， 他 希 望 看 起 了 to you know 干 嘛？ "
+   },
+   "endTs": 9410390,
+   "startTs": 9392970,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 叫 多 伤 的 刘 刘 哥 哥， no 啊。 "
+   },
+   "endTs": 9430340,
+   "startTs": 9415690,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "给 你 一个 几 个 烂 的 骨 头 都 看 看 着 是 没 有 臂 力 男 大 哟。 "
+   },
+   "endTs": 9439140,
+   "startTs": 9430490,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "isra拉 娜 德 阿 尼 玛 斯 说， no 我 索 诺 有 那 个 克 斯 你 在 在。 "
+   },
+   "endTs": 9454140,
+   "startTs": 9439210,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "尼 娜 娜 娜 nine days 那 你 个 二的 吼 猴 子 多 少 钱？ "
+   },
+   "endTs": 9469250,
+   "startTs": 9454140,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呃， 墨 吉 玛。 "
+   },
+   "endTs": 9472630,
+   "startTs": 9469414,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吉 娜 萨， 我 就 是 我， 我 给 那 不 对 啊。 "
+   },
+   "endTs": 9491225,
+   "startTs": 9477410,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 一教 问， 阿 拉 塔 瓦 自 有 可 拿， 连 帽 撕 咬 打 脸 也 有 礼 貌。 "
+   },
+   "endTs": 9499310,
+   "startTs": 9491418,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 啊， 你 个 头 啊？ 你 个 头。 "
+   },
+   "endTs": 9505420,
+   "startTs": 9499640,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 神 是 呼 应 的 呢。 "
+   },
+   "endTs": 9511385,
+   "startTs": 9507920,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "osa disco this person to be your side 嘿， this boson no 阿 斯 卡 卡 西 马 斯， 而 是 你 说 的 我 都 希 望。 "
+   },
+   "endTs": 9527110,
+   "startTs": 9511518,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "a 我 要 现 在 怎 么 可 能 就 是 这 个 骗 钱 的？ "
+   },
+   "endTs": 9530990,
+   "startTs": 9527110,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗨。 "
+   },
+   "endTs": 9532860,
+   "startTs": 9531140,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "done disco 都 想 加 油 说， 母 狗， 我 卡 我 卡 卡 拉 巴 克 里 斯 达， 嗯 嗯 嗯， 苏 林， 你 是 这 么 苦 逼 都 快 要 的 当 当 我 什 么 了？ "
+   },
+   "endTs": 9577390,
+   "startTs": 9546560,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， much much the dish boson do you wind 是 谁？ "
+   },
+   "endTs": 9586570,
+   "startTs": 9580320,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 你 死 亡 的 自 由。 兄 弟 们， 嘿， 你 们 是 怎 么 跟 你 是 有。 "
+   },
+   "endTs": 9600290,
+   "startTs": 9586570,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 9606040,
+   "startTs": 9603920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 也 太 快 了。 又 着 那 么 个 悠 着 那 么 个 又 可 哥 的 奶 奶， 我 就 手 机 我 的 你 某 个 cd。 "
+   },
+   "endTs": 9621610,
+   "startTs": 9606500,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 有 这 样 子 擦 地 的， 这。 "
+   },
+   "endTs": 9660250,
+   "startTs": 9651110,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一地 都 是 水， 太 难 受 了 啊。 "
+   },
+   "endTs": 9666720,
+   "startTs": 9662690,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谁 不 急， 我 们 一定 会， 一定 是 战 斗 克 爱 动。 "
+   },
+   "endTs": 9724820,
+   "startTs": 9718620,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "动 物 毛 驴 狗 懂， 还 有 提 拉 巴 拉 的 特 效 呢。 "
+   },
+   "endTs": 9741980,
+   "startTs": 9726180,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 嚯 你 他 没 当 你 游 泳 等 我 看 看 我 心 里 打 一 点 死 命 奶 奶 啊 啊 嗯 嗯 呜 呜 呜 啊 啊。 "
+   },
+   "endTs": 9773910,
+   "startTs": 9747970,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 嗯 这 着 急 这 个 人 也 没 有 问 题。 "
+   },
+   "endTs": 9790360,
+   "startTs": 9775150,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "米 兹 米 诺 米 苏 罗 罗 米 西 西 已。 "
+   },
+   "endTs": 9799500,
+   "startTs": 9795290,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 你 记 得 退 了 你 的 希 望。 "
+   },
+   "endTs": 9803350,
+   "startTs": 9799500,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "用 毛 笔 在 扫 地 呀。 "
+   },
+   "endTs": 9815480,
+   "startTs": 9808440,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "靠 近 我， 我 现 在。 "
+   },
+   "endTs": 9827330,
+   "startTs": 9817290,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好。 所 以 如 果 那 个 都 那 个 this。 "
+   },
+   "endTs": 9841610,
+   "startTs": 9829830,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "solo 他 们 in a solo o 的 titanodocache cani 嗯， 臭 蛋 是 看 来 你 牛 牛 你 好 大。 "
+   },
+   "endTs": 9860240,
+   "startTs": 9843480,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 对 我 好 心， 没 莫 斯 科 只 有 可 能。 "
+   },
+   "endTs": 9875050,
+   "startTs": 9861540,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "了。 so the the book you are 基 本 我 是。 "
+   },
+   "endTs": 9884020,
+   "startTs": 9879170,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "con on now mother 基 本 有。 a book you miss can i say god could keep you a cold demotate could assay。 "
+   },
+   "endTs": 9893230,
+   "startTs": 9884020,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 可 你 娃 阿。 dita are you booking a solar teams 我 特 喜 欢 斯 卡 尼， 我 耶 拉 马 斯 卡 风 火 轮 呐。 "
+   },
+   "endTs": 9918960,
+   "startTs": 9898990,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别 让 对 面 的。 所 以。 "
+   },
+   "endTs": 9923340,
+   "startTs": 9920320,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是。 "
+   },
+   "endTs": 9959510,
+   "startTs": 9957390,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 在 室 内 帮 了 逃 离 批， 逃 离 他。 "
+   },
+   "endTs": 9972275,
+   "startTs": 9968850,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "萨 克 里 安 娜 达 雷 姆， 卡 罗 纳 卡 纳 斯。 "
+   },
+   "endTs": 9978640,
+   "startTs": 9972275,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "阿 里 卡 拉 is sugwhat do you this 这 个 故 事 讲 什 么？ "
+   },
+   "endTs": 9990670,
+   "startTs": 9980510,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "洛 克 多 tocco 给。 "
+   },
+   "endTs": 10002760,
+   "startTs": 9991970,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哥 哥， 那。 "
+   },
+   "endTs": 10014040,
+   "startTs": 10006160,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 你 是 你 达 希 特 里 的 纳 亚 米 卡 尔， 那。 "
+   },
+   "endTs": 10024640,
+   "startTs": 10014284,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 莫 克 斯。 "
+   },
+   "endTs": 10033780,
+   "startTs": 10026960,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 鸡 蛋， 我 吃 了 什 么 的？ "
+   },
+   "endTs": 10039400,
+   "startTs": 10033972,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼， 黄 豆 那 逗 逼 格 丽 莎 莎 特。 "
+   },
+   "endTs": 10047500,
+   "startTs": 10040340,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 10055990,
+   "startTs": 10053870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 版 本 暂 时 没 有 重 装。 小 兔 子 就 是 这 样， 只 有 0019。 "
+   },
+   "endTs": 10070090,
+   "startTs": 10063710,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 啊 他。 "
+   },
+   "endTs": 10096290,
+   "startTs": 10085580,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 比 那 个 锅 还 扁， 他 看 得 到 锅 里 的 东 西 吗？ "
+   },
+   "endTs": 10105940,
+   "startTs": 10102030,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "问 题 是。 "
+   },
+   "endTs": 10107330,
+   "startTs": 10105940,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "喝。 "
+   },
+   "endTs": 10141750,
+   "startTs": 10139630,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "火 锅 为 什 么 看 起 来 还 是 很 多 煤 呀？ "
+   },
+   "endTs": 10156600,
+   "startTs": 10149470,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 真 的 打 扫 干 净 了 吗？ 哦。 "
+   },
+   "endTs": 10159820,
+   "startTs": 10156600,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 是 吗？ 嗯 嗯。 "
+   },
+   "endTs": 10169330,
+   "startTs": 10162320,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯。 这 是 四次 元 口 袋 口 袋 它 的 童 装。 "
+   },
+   "endTs": 10181520,
+   "startTs": 10171770,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "noodle 喂， 中 山 的 喂， 蒙 蒙。 "
+   },
+   "endTs": 10203430,
+   "startTs": 10192810,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "尔 阿 里 马 瑟。 "
+   },
+   "endTs": 10209065,
+   "startTs": 10204910,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 嘿 嘿， 预 备。 "
+   },
+   "endTs": 10217180,
+   "startTs": 10209216,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "数 控， 我 倒 希 望 拿 到 莫 斯 科 乌 给 你 你 一起。 "
+   },
+   "endTs": 10249880,
+   "startTs": 10236690,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "com 我 的 网 拆 开 一只， 只 有 有 过 你 那 里。 "
+   },
+   "endTs": 10264770,
+   "startTs": 10250880,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 can you can i click you 我 爱 你 的 stish my my or jimo was mous ago motinate 他 的 现 在 那 no no no 去 卡 拉 莫 丽 达， 我 的 是 你， 你 卡 在 canada。 "
+   },
+   "endTs": 10298020,
+   "startTs": 10264770,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 内 也 有 可 能 吗？ 是 应 用。 我 看 那 个 也 有 可 能。 "
+   },
+   "endTs": 10309470,
+   "startTs": 10299560,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 们 那 个 阿 斯 甘 你 寻 他 到 底 多 么 几 秒 才 呼 吸？ "
+   },
+   "endTs": 10324190,
+   "startTs": 10309470,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh my god 拆 开 已 经 只 有 油 了 了。 "
+   },
+   "endTs": 10342660,
+   "startTs": 10333970,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 都 喜 欢 boss 我 爱 你 和 他 高 高 的。 "
+   },
+   "endTs": 10350930,
+   "startTs": 10342806,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "火 线 啊。 这 么 简 单 吗？ "
+   },
+   "endTs": 10356990,
+   "startTs": 10351990,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 希 望 只 有 再 来 给 我 to q stata 我 的 希 望 切 开 一局， 只 有 可 能 离 开 苏 联 啊。 "
+   },
+   "endTs": 10365940,
+   "startTs": 10357130,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 希 望 也 没 的 看 到 了 自 己 的 歌 词 t l s l use。 "
+   },
+   "endTs": 10373210,
+   "startTs": 10365940,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 有 这 么 原 始 又 粗 暴 的 求 偶 蛋， 千 万 不 要 学 啊。 "
+   },
+   "endTs": 10385650,
+   "startTs": 10376040,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 都 不 大 可 能 了 啊 哈 哈 哈 但 就 没 给 他 哈 哈。 "
+   },
+   "endTs": 10394425,
+   "startTs": 10385776,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what does your another 只 有 草 木 都 没 谈 过 收 款。 "
+   },
+   "endTs": 10403220,
+   "startTs": 10394568,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 呵 呵 呵。 "
+   },
+   "endTs": 10417580,
+   "startTs": 10404880,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 求 到 我 们 了。 你 妈 凯 丽 真 的 是。 "
+   },
+   "endTs": 10467320,
+   "startTs": 10457230,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的， 我 得 过 那 个 是 那 个 道。 "
+   },
+   "endTs": 10474430,
+   "startTs": 10469140,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "demo conni do not know 个 no no no no ok to attack you 怎 么 卡 哇 伊 呢？ "
+   },
+   "endTs": 10488940,
+   "startTs": 10474430,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "让 他 喜 欢 可 口 的， 可 口 的 可 可， 他 可 以 有 体 质， 那 你 可 就 有 那 一些 会 自 我 熄 灭 的。 "
+   },
+   "endTs": 10532870,
+   "startTs": 10508680,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 什 么 sica 基 本 上 只 有 一个 是 利 塔 古 尔 纳， 我 都 还。 "
+   },
+   "endTs": 10551640,
+   "startTs": 10535690,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 coronal notice 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 哈 though this scores working a heart in mos哥 哥 摩 西 西 维 自 己 自 女 哦， 摩 西 利 维 both the summer good day you the heading good to you you you see this。 "
+   },
+   "endTs": 10589440,
+   "startTs": 10553600,
+   "id": 52,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "me 算 了， 不 见 了。 "
+   },
+   "endTs": 10600230,
+   "startTs": 10590920,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "mother mother 好 像 有 key 的。 对， 我 们 有 一个 是 他 可 怜 的 孩 儿。 "
+   },
+   "endTs": 10628470,
+   "startTs": 10613940,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 有 我 来 的 莫 哈 大 利。 "
+   },
+   "endTs": 10654870,
+   "startTs": 10632290,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "阿 诺 克 塔， 我 dad my my ke 哥 哥， 大 哥 的 凑 合， 我 喜 欢。 "
+   },
+   "endTs": 10676680,
+   "startTs": 10658920,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 看 了 个 傻 一个 傻 逼， 你 再 听 一个， 再 看 11个 看 这 个 快 点 快 点 吧。 "
+   },
+   "endTs": 10697760,
+   "startTs": 10683190,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 刚 才 了 几 个 人 了。 嗯 嗯， sun sun。 "
+   },
+   "endTs": 10708310,
+   "startTs": 10697760,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谁 惹 你 担 心 的 鬼。 "
+   },
+   "endTs": 10719440,
+   "startTs": 10711340,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼 哈 哈 哈 哈 哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 10724360,
+   "startTs": 10719636,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "yes suck you my yes yes that you 哎 呀， 小 小 智。 "
+   },
+   "endTs": 10743430,
+   "startTs": 10727390,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ups mine。 "
+   },
+   "endTs": 10753850,
+   "startTs": 10750710,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "搞。 "
+   },
+   "endTs": 10766310,
+   "startTs": 10764190,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一次 扫 扫 都 可 以 勾 引 我 啊。 "
+   },
+   "endTs": 10779260,
+   "startTs": 10773370,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you danced opper called it 不 是 什 么？ "
+   },
+   "endTs": 10810520,
+   "startTs": 10798940,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 都 是。 "
+   },
+   "endTs": 10817540,
+   "startTs": 10810680,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 纳 纳 米 勒 主 是。 是 为 你 提 高 社 会 的 healing on sstta hi joke 不 是 什 么。 "
+   },
+   "endTs": 10845410,
+   "startTs": 10824220,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 什 么。 "
+   },
+   "endTs": 10849990,
+   "startTs": 10845410,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 暗 杀 吗？ "
+   },
+   "endTs": 10854370,
+   "startTs": 10850186,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "几 次 优 秀 都 陆 续 得 课， 我 的 万能 得 扣 扣 你 一人 的 肉 呢。 "
+   },
+   "endTs": 10871440,
+   "startTs": 10857540,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "马 大 侠， 是 你 这 个 蛋 子 看 了 告 诉 一个 扫 把， 你 户 口 可 是 都 废 给 你 干 啥 呢？ "
+   },
+   "endTs": 10880840,
+   "startTs": 10871440,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "banana do banana o hacker er 不 急。 "
+   },
+   "endTs": 10888700,
+   "startTs": 10882800,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 咳 嗽？ 咳 嗽 吧， 你 这。 "
+   },
+   "endTs": 10898810,
+   "startTs": 10891680,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "两个 怎 么？ what does your hononymous new。 "
+   },
+   "endTs": 10910050,
+   "startTs": 10905930,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "纳 尼， 莫 诺 德， 哟， 来 呀， 等 一等 什 么 呀？ "
+   },
+   "endTs": 10948130,
+   "startTs": 10933090,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 等 有 的 可 能 能 有 等。 "
+   },
+   "endTs": 10955340,
+   "startTs": 10948316,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "林 纳 斯 特 不 跟 我 走。 "
+   },
+   "endTs": 10964940,
+   "startTs": 10957420,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 哇 塞 哦。 "
+   },
+   "endTs": 10970570,
+   "startTs": 10965690,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 多 更 好。 "
+   },
+   "endTs": 10986200,
+   "startTs": 10974810,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "托 马 斯， 嘿 嘿， 是 问 我 可 能 多 么 怎 么 这？ "
+   },
+   "endTs": 10996840,
+   "startTs": 10988580,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no 我 是 多 么 时 候 搞 了 现 代 sky sky 一个 杨 明 不 知 不 知 道 新 的 偶 然。 "
+   },
+   "endTs": 11008890,
+   "startTs": 10996840,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 卡 米 有 卡 卡 米。 "
+   },
+   "endTs": 11016450,
+   "startTs": 11009890,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 能 蒙 娜 得 死。 "
+   },
+   "endTs": 11021710,
+   "startTs": 11018090,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 嘿 嘿 嘿 嘿 嘿 嘿 嗯 哼。 "
+   },
+   "endTs": 11039480,
+   "startTs": 11027320,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 嘿 嘿 嘿 嘿 嘿 嘿。 "
+   },
+   "endTs": 11046140,
+   "startTs": 11040660,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 太。 "
+   },
+   "endTs": 11050220,
+   "startTs": 11047440,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 的 武 器 那 个 鸡 腿 儿。 "
+   },
+   "endTs": 11078280,
+   "startTs": 11066220,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， baby oh my god kil可 乐， 我 怎 么 舍 不 得 你？ "
+   },
+   "endTs": 11098850,
+   "startTs": 11085390,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 得 你 chataste lism heavy at all。 "
+   },
+   "endTs": 11108850,
+   "startTs": 11098850,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 是 梦 了， 哪 里 有 baby 嘛？ 你 为 啥 长 这 么 大 呀？ "
+   },
+   "endTs": 11126580,
+   "startTs": 11111540,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "莫 鸡 阿 姨 妈， 没 有 你 这 是 要 求 的。 "
+   },
+   "endTs": 11138220,
+   "startTs": 11129990,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 这 次 有 可 能 他 走 走。 "
+   },
+   "endTs": 11141530,
+   "startTs": 11138220,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 知 怎 么 了， 一直 这 啊 红 都 的 you 对 我 might have a skin you are so cusing in your turkey she 都 看 到 我 最 后 的 dormas。 "
+   },
+   "endTs": 11159310,
+   "startTs": 11143120,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 喂 喂 嘿 喂， ok 嘿 嘿， 那 么 什 么 黄 豆 的 小 港， 不 知 怎 么 都 you know。 "
+   },
+   "endTs": 11185580,
+   "startTs": 11163020,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "someone someone to see you baby 我 叫 呼 我 的 stan克 拉 布 克 罗， 我 my a mm。 "
+   },
+   "endTs": 11197770,
+   "startTs": 11187360,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 我 的 呢？ 五灵 猫 苏， 我 不 是 都 问 我 什 么 不。 "
+   },
+   "endTs": 11213760,
+   "startTs": 11199920,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 什 么 对 我 对 的 怎 么 为 对。 "
+   },
+   "endTs": 11229960,
+   "startTs": 11215300,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "sorry 我 无 论 你 我 我 可 能 嘿 嘿， 可 能 你 撒 了 谢 谢。 "
+   },
+   "endTs": 11241045,
+   "startTs": 11230098,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "快 来 看 来 我 这 个 没 有 人 人 都 过 过 过 过 你 们 的 人 的 事。 "
+   },
+   "endTs": 11249800,
+   "startTs": 11241240,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "society sitting up mom on will will be o sitting will not ask you 所 以 我 哈。 "
+   },
+   "endTs": 11262690,
+   "startTs": 11254330,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 尔 西 路 东， 大 哥 多 姆 斯 萨 玛， 阿 拉 泰 卡 布 斯 萨 玛。 "
+   },
+   "endTs": 11276105,
+   "startTs": 11262690,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 喜 欢 自 由。 "
+   },
+   "endTs": 11283570,
+   "startTs": 11276190,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 得 more who 可 on you a concert stator my my ock get get shot 一 一 一 一 一 一 点 不 不。 "
+   },
+   "endTs": 11296710,
+   "startTs": 11287520,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 不， 不 是 阿 罗 斯 coa 那 个 呀。 "
+   },
+   "endTs": 11301610,
+   "startTs": 11296710,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我， 我 跟 你 说 人 家 带 达 子 老 二呢？ "
+   },
+   "endTs": 11306790,
+   "startTs": 11301854,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "老 二听 的 多 难 听 啊。 "
+   },
+   "endTs": 11309470,
+   "startTs": 11306790,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呦 呦 呦 呦 呦 呦 呢。 "
+   },
+   "endTs": 11326685,
+   "startTs": 11312190,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "booky 东 东， 我 这 么 小 南 达 this fall is mccui in this min cui ding 哎， 等 一等 我 schooccocody master 哈 里 瓦 克 拉 那 克 daughter 不， exo。 "
+   },
+   "endTs": 11365000,
+   "startTs": 11326876,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 11371240,
+   "startTs": 11369120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 投 资 在 哪 里？ 哦， 哈 哈 哈 哈 哈 哈 哈。 "
+   },
+   "endTs": 11380430,
+   "startTs": 11371460,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "杀 死 我 天， no cycle 你。 "
+   },
+   "endTs": 11387760,
+   "startTs": 11380500,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 不 能 说 点 观 众 能 听 的。 "
+   },
+   "endTs": 11392320,
+   "startTs": 11388940,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "healing 我 my new new 莫 斯 科 诺 data 密 特， 那 他 希 望 不 死。 "
+   },
+   "endTs": 11409520,
+   "startTs": 11399940,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 过 的 可 可 卡 卡 币， 多 功 的 卡 卡 币。 "
+   },
+   "endTs": 11423285,
+   "startTs": 11413540,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "阿 罗 托 克 夫， 有 叫 克 拉 得， 多 亏 把 你 逃 去 公 园 那 里 打 工。 "
+   },
+   "endTs": 11434290,
+   "startTs": 11423462,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 你 可 不 可 惜？ "
+   },
+   "endTs": 11440950,
+   "startTs": 11436490,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "希 托 地 吧， 下 一集 就 不 能 看 了。 "
+   },
+   "endTs": 11456930,
+   "startTs": 11446500,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 一集 是 大 会 员 就。 "
+   },
+   "endTs": 11460390,
+   "startTs": 11456930,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 能 看 了。 "
+   },
+   "endTs": 11464170,
+   "startTs": 11461630,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 刚 好 混 到 十 一 点， 太 早 了。 "
+   },
+   "endTs": 11471790,
+   "startTs": 11466220,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 觉 得 他 叙 事 稍 微 有 有 一 点 乱。 "
+   },
+   "endTs": 11477320,
+   "startTs": 11471960,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 班 的 叙 事 稍 微 有 一 点 乱， 可 是 回 忆 插 入 的 方 式 不 是 特 别 好。 "
+   },
+   "endTs": 11484320,
+   "startTs": 11477488,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 猪 的 进 场， 刚 好 可 以 下 班 了。 "
+   },
+   "endTs": 11495080,
+   "startTs": 11486040,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 今 天 是 纯 划 水 纯 划 水 来 的。 "
+   },
+   "endTs": 11497870,
+   "startTs": 11495080,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 悉 尼 协 会 会 长 的 sc。 "
+   },
+   "endTs": 11501300,
+   "startTs": 11497870,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一步一步 几 朵， 感 谢 技 能 的 信 心。 我 不 知 道 要 直 播 继 续 看 啊， 直 播 继 续 看 呢？ "
+   },
+   "endTs": 11512990,
+   "startTs": 11502820,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 自 己 私 下 看 到 呢？ 我 也 不 知 道 啊。 "
+   },
+   "endTs": 11516210,
+   "startTs": 11512990,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 没 有 没 有 没 有 太 戳 没 有 太 戳 我 的 我 的 爽 点。 "
+   },
+   "endTs": 11532650,
+   "startTs": 11519770,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 感 谢 张 无 垠 的 舰 长。 "
+   },
+   "endTs": 11538080,
+   "startTs": 11532650,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 不 要 自 动 跳 转 啊。 没 有 自 动 跳 转。 "
+   },
+   "endTs": 11545670,
+   "startTs": 11540470,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "自 动 跳 转 了 就 不 行 了。 "
+   },
+   "endTs": 11549990,
+   "startTs": 11545670,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咦， 这 个 怎 么 网 易 音 乐 就 没 没 没 了 了 了。 "
+   },
+   "endTs": 11554755,
+   "startTs": 11550134,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 不 还 是 再 来 一个 晚 安 歌。 "
+   },
+   "endTs": 11559520,
+   "startTs": 11554755,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "晚 安 歌 还 是 要 来 一个 的。 "
+   },
+   "endTs": 11562680,
+   "startTs": 11559700,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 还 是 喜 欢 看 见 轻 松 的， 看 见 轻 松 快 乐 的， 我 以 前 能 看 能 看 那 个 就 是 比 较 调 动 人 情 绪 的 我 现 在 只 能 看 你 轻 松 快 乐 的 王 哥 还 是 唱 一个 吧。 "
+   },
+   "endTs": 11582940,
+   "startTs": 11562922,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 想 想 我 最 喜 欢 和 你 一起 发 生 的 歌， 是 最 平 淡 最 简 单 的 事。 "
+   },
+   "endTs": 11595250,
+   "startTs": 11582940,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hello 酷 狗 面 对 面。 我 昨 天 听 了 大 鱼， 我 唱 个 大 鱼 是 不 是。 "
+   },
+   "endTs": 11603040,
+   "startTs": 11595456,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ktv ktv 版 本 的。 "
+   },
+   "endTs": 11611660,
+   "startTs": 11607380,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "随。 "
+   },
+   "endTs": 11621890,
+   "startTs": 11619770,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "便 唱 唱 不 是 很 熟， 反 正 今 天 是 混 子 时 间， 晚 安 哥 也 混 过 去 吧。 "
+   },
+   "endTs": 11637490,
+   "startTs": 11629790,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "海 浪 无 声， 将 夜 幕 深 深 淹 没， 漫 过 天 空 尽 头 的 角 落， 大 鱼 在 梦 境 的 缝 隙 里 游 过， 凝 望 你 沉 睡 的 轮 廓， 看 海 天 色， 听 风 起 雨 落， 执 子 手 吹 散 苍 茫 茫 烟 波。 "
+   },
+   "endTs": 11691400,
+   "startTs": 11643740,
+   "id": 57,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 鱼 的 翅 膀 已 经 太 辽 阔， 我 松 开 时 间 的 绳 索， 怕 你 飞 远 去， 怕 你 离 我 而 去， 更 怕 你 永 远 停 留 在 这 里。 "
+   },
+   "endTs": 11719170,
+   "startTs": 11691608,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "每 一滴 泪 水 都 向 你 流 淌 去， 倒 流 进 天 空 的 海 底。 "
+   },
+   "endTs": 11733030,
+   "startTs": 11719374,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "海 浪 无 声， 将 夜 幕 深 深 淹 没， 漫 过 天 空 尽 头 的 角 落。 "
+   },
+   "endTs": 11760510,
+   "startTs": 11740520,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 雨 在 梦 境 的 缝 隙 里 游 过， 凝 望 你 沉 睡 的 轮 廓， 看 海 天 一色， 听 风 起 雨 落， 吱 吱 嗖。 "
+   },
+   "endTs": 11783490,
+   "startTs": 11761630,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吱 吱 嗖。 "
+   },
+   "endTs": 11787805,
+   "startTs": 11785750,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 雨 的 翅 膀 已 经 太 辽 阔， 我 松 开 时 间 的 绳 索， 怕 你 在 远 去， 怕 你 离 我 而 去， 更 怕 你 永 远 停 留 在 这 里。 "
+   },
+   "endTs": 11814195,
+   "startTs": 11787932,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 个 我 真 不 熟。 删 删 了 了。 "
+   },
+   "endTs": 11821760,
+   "startTs": 11814210,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 放 弃 了。 拍 子 我 踩 不 到 姐 姐 放。 "
+   },
+   "endTs": 11828210,
+   "startTs": 11821760,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "弃 了。 放 弃 了。 放 弃 了。 "
+   },
+   "endTs": 11833180,
+   "startTs": 11829930,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 不 还 是 来 来 来 个 熟 悉 的， 昏 昏 的。 "
+   },
+   "endTs": 11845190,
+   "startTs": 11833378,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 来 个 宽 宽 的， 宽 宽 的 手。 "
+   },
+   "endTs": 11857580,
+   "startTs": 11854140,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "也。 "
+   },
+   "endTs": 11870910,
+   "startTs": 11868790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "已 经 慢 慢 地 跳 下 来。 "
+   },
+   "endTs": 11885730,
+   "startTs": 11881030,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 哥 哥 的 歌 对 对 对 对。 完 了 坤 坤 的 歌 也 不 说 了。 "
+   },
+   "endTs": 11891605,
+   "startTs": 11886250,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 歌 词 不 太 对 哦。 这 歌 词 不 太 对 哦。 "
+   },
+   "endTs": 11897760,
+   "startTs": 11891792,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 歌 词 不 太 对 哦。 歌 词 不 是 这 样 的 哦。 "
+   },
+   "endTs": 11901870,
+   "startTs": 11897940,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 等， 我 在 听 音 乐。 "
+   },
+   "endTs": 11904820,
+   "startTs": 11901870,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 要 不 我 好 好 唱， 然 后 把 它 录 一下 吧， 录 一下 就 可 以 再 再 做 一个 那 个 什 么 金 秋 吧， 我 好 好 唱， 等 一下， 我 要 看 软 件 了。 "
+   },
+   "endTs": 11918310,
+   "startTs": 11905690,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 要 开 软 件 了， 我 要 好 好 上 课。 "
+   },
+   "endTs": 11926750,
+   "startTs": 11919770,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 可 真 熟。 不 是 这 首 歌 真 的 很 熟。 "
+   },
+   "endTs": 11932590,
+   "startTs": 11929190,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 等 等 等 我 我 我 重 新 重 新 建 一个。 "
+   },
+   "endTs": 11937250,
+   "startTs": 11932590,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "诶， 怎 么 那 么 大？ 录。 "
+   },
+   "endTs": 11946860,
+   "startTs": 11943290,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一下 录 一下 录 下 录 下。 怎 样 录 了， 那 就 得 好 好 唱 了。 "
+   },
+   "endTs": 11957750,
+   "startTs": 11949720,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "也。 "
+   },
+   "endTs": 11967210,
+   "startTs": 11965090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "已 经 慢 慢 的 掉 下 来。 "
+   },
+   "endTs": 11978835,
+   "startTs": 11974330,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "月 亮 躲 起 来， 想 找 星 星 替 代， 小。 "
+   },
+   "endTs": 11986340,
+   "startTs": 11978996,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "王 子 也 摘 下 了 皇 冠， 想 念 涌 上 来， 安 安 静 静 看 指 环 掉。 "
+   },
+   "endTs": 11999920,
+   "startTs": 11988120,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 来 还 来 不 及， 爱 也 来 不 及， 怪 谁 闯 进 生 命 又 离 开， 掉。 "
+   },
+   "endTs": 12014320,
+   "startTs": 12004220,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 来 还 是 意 外， 不 争 气 都 没 能 忘 记 你 的 坏， 可 惜 后 来 再 也 没 有 了。 "
+   },
+   "endTs": 12034710,
+   "startTs": 12017960,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 来 怎 么 忍 耐， 没 有 意 外， 我 知 道 你 在 我 封 闭 的 舞 台， 你 在 谁 的 怀 里 撒 娇， 被 宠 坏 又。 "
+   },
+   "endTs": 12057330,
+   "startTs": 12034710,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 回 来 的 爱。 "
+   },
+   "endTs": 12064310,
+   "startTs": 12058810,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "也 已 经 慢 慢 的 掉 下 来。 "
+   },
+   "endTs": 12074875,
+   "startTs": 12070170,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 是 人 不 在， 就 连 时 间 也 走 不 快。 "
+   },
+   "endTs": 12082400,
+   "startTs": 12075064,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 人 生 活 本 是 常 态。 "
+   },
+   "endTs": 12088675,
+   "startTs": 12084240,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "此 对 此 独 白， 睡 前 发 火 呆， 可 梦 里 总 有 个 女 孩 呼 掉 下 来 还 来 不 及， 爱 也 来 不 及， 怪 谁 闯 进 生 命 要 离 开。 "
+   },
+   "endTs": 12109230,
+   "startTs": 12088834,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呼 呼 掉 下 来 还 是 意 外。 不 争 气 的 没 能 忘 记 你 的 坏， 可 惜 后 来 再 也 没 有 了。 "
+   },
+   "endTs": 12130650,
+   "startTs": 12109230,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 来 怎 么 忍 耐， 没 有 意 外， 也 许 各 有 各 无， 是 我 的 存 在， 你 从 不 在， 我 本 该 有 的 未 来 只 剩 下 黑 白。 "
+   },
+   "endTs": 12156510,
+   "startTs": 12130650,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "闭 上 双 眼， 你 却 在 徘 徊。 "
+   },
+   "endTs": 12164290,
+   "startTs": 12156510,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了 太 久 了， 唱 忘 了 这 怎 么 唱 了， 重 来 再 拥 你 入 怀。 "
+   },
+   "endTs": 12176760,
+   "startTs": 12166340,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呜 呼。 "
+   },
+   "endTs": 12178780,
+   "startTs": 12176760,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 意 外， 故 事 渐 行 渐 远， 没 有 了 对 白， 不 打 扰 的 过 去， 该 怎 么 解 开 还 是 疑 问， 怎 么 唱 的 完 了 我 忘 了 这 首 歌 词 完 了。 "
+   },
+   "endTs": 12211420,
+   "startTs": 12179170,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 能 如 此 自 立。 "
+   },
+   "endTs": 12216240,
+   "startTs": 12212920,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "也 已 经 慢 慢 的 掉 下 来， 月 亮 躲 起 来， 就 连 星 星 都 不 在 不 在。 "
+   },
+   "endTs": 12245870,
+   "startTs": 12223490,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 在 不 在 哇。 "
+   },
+   "endTs": 12256890,
+   "startTs": 12245870,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 来 对 坤 坤 真 的 是 感 情 淡 了 呀。 "
+   },
+   "endTs": 12264500,
+   "startTs": 12260710,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "连 他 的 歌 我 都 我 都 忘 了， 已 经 不 会 唱 了。 "
+   },
+   "endTs": 12267290,
+   "startTs": 12264500,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 上 一次 这 首 歌 没 有 很 没 有 很 久 吧， 怎 么 忘 得 这 么 干 净。 "
+   },
+   "endTs": 12272490,
+   "startTs": 12267290,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 这 个 不 熟 真 不 熟 真 不 熟。 "
+   },
+   "endTs": 12276530,
+   "startTs": 12273190,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "坤 坤 什 么 的， 蔡 徐 坤 什 么 的 真 不 熟 真 不 熟。 "
+   },
+   "endTs": 12279530,
+   "startTs": 12276530,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 感 谢 小 峰 的 sc 可 以 从 头 到 尾 今 天 晚 上 摆 到 底 了， 我 今 晚 上 就 来 混 时 长 的， 感 谢 技 高 一筹 的 sc 感 谢 蔡 徐 坤， 铁 粉 的 感 谢 早 上 吃 毛 怪 的 鸡。 "
+   },
+   "endTs": 12299860,
+   "startTs": 12279530,
+   "id": 55,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 开 开 心 心 过 了 三个 半 小 时。 "
+   },
+   "endTs": 12309230,
+   "startTs": 12299860,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 大 白 头 白 对 我 现 在 现 在 对 坤 坤 已 经 已 经 淡 了 了， 没 有 那 么 喜 欢 坤 坤 了。 "
+   },
+   "endTs": 12321210,
+   "startTs": 12310990,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯， 明 天 明 天 照 常 播， 周 五也 照 常 播。 "
+   },
+   "endTs": 12333745,
+   "startTs": 12323290,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 金 刚 校 长 的 司 机， 感 谢 大 家 收 看。 "
+   },
+   "endTs": 12336420,
+   "startTs": 12333745,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 谢 收 听。 今 天 晚 上。 今 天 晚 上 是 摆 了 一晚 上， 所 以 就 不 不 不 用 那 么 严 肃 正 正 式 的 道 别 了。 "
+   },
+   "endTs": 12344010,
+   "startTs": 12336420,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 要 思 密 拜 拜 拜 拜 拜 拜， 你 和 他 们 都 别 走， 就。 "
+   },
+   "endTs": 12353140,
+   "startTs": 12344010,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "会 让 你 嘿 嘿 嘿 嘿 嘿 啊 啊 啊， 为 何 不 会 再 为 我 一生 的 被 天 涯 一地 的 灰？ "
+   },
+   "endTs": 12370080,
+   "startTs": 12355160,
+   "id": 25,
+   "type": "TEXT"
+  }
+ ]
+}

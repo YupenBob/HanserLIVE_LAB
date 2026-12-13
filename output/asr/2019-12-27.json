@@ -1,0 +1,6684 @@
+{
+ "article": {
+  "createTime": 1797162482000,
+  "product": "apollo",
+  "columnKey": "C_CBED533B29214C5C87FCBA595670BA1D",
+  "articleKey": "A_A2108B3E76474CB4A632AFCE4B152978",
+  "articleType": "SYNC",
+  "userId": "urs-phoneyd.7b618617548144eb9@163.com",
+  "title": "2019-12-27.mp3",
+  "syncContent": "",
+  "encryptLrcContent": "",
+  "audioUrl": "https://hardware-yd.nosdn.127.net/28d5f8dccd056bff1e8abdbf8772335b.mp3",
+  "audioDuration": 7135,
+  "audioSize": 85626752,
+  "audioLang": "en",
+  "status": 1,
+  "publishTime": 1797162482000,
+  "version": "2",
+  "lrcStatus": 1,
+  "isVideo": 1
+ },
+ "subtitleList": [
+  {
+   "data": {
+    "text": "嘿 啊 嘿 嘿 一次 嘎 啦 卡 比 咪 吧 啊。 "
+   },
+   "endTs": 15070,
+   "startTs": 6390,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 连 接 点 出 来 是 这 样 的？ "
+   },
+   "endTs": 16930,
+   "startTs": 15070,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 我 的 问 题 吗？ 还 是 要 加 上 前 面 那 个 h p p t 什 么 鬼 的。 "
+   },
+   "endTs": 21470,
+   "startTs": 16930,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 26860,
+   "startTs": 24740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 呃， 平 时 那 个 投 稿 的 那 个 简 介 里 面 那 个 链 接 你 你 们 能 点 吗？ "
+   },
+   "endTs": 35640,
+   "startTs": 28580,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 只 有 我 有 问 题 啊。 "
+   },
+   "endTs": 37900,
+   "startTs": 35640,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 45340,
+   "startTs": 43220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "分 享 复 制 连 接 啊。 原 来 是 这 样。 "
+   },
+   "endTs": 55920,
+   "startTs": 50300,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈， 傻 了， 那 个 链 接 是 不 是 点 不 了？ "
+   },
+   "endTs": 60510,
+   "startTs": 55920,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 能。 哎 呦， 我 操 升 级 一下。 "
+   },
+   "endTs": 64690,
+   "startTs": 60510,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 哦， 这 个 应 该 可 以 吧。 这 么 长 的 吗？ "
+   },
+   "endTs": 75080,
+   "startTs": 65340,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 79690,
+   "startTs": 77570,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 就 可 以 了。 "
+   },
+   "endTs": 84430,
+   "startTs": 81770,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然。 "
+   },
+   "endTs": 88790,
+   "startTs": 86670,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 我 再 去 叫 一下 爸 爸 们。 "
+   },
+   "endTs": 94010,
+   "startTs": 90870,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 97160,
+   "startTs": 95040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "又 改 了 一下 简 介， 求 胜 和 呀 爸 爸。 "
+   },
+   "endTs": 105500,
+   "startTs": 98280,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 了， 恭 喜 恭 喜 恭 喜 爸 妈 妈。 "
+   },
+   "endTs": 117090,
+   "startTs": 106990,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 136010,
+   "startTs": 133890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 首 歌 你 们 听 的 时 候 在 qq 音 乐 听 的 时 候 要 收 费 吗？ "
+   },
+   "endTs": 143110,
+   "startTs": 139110,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 看 到 有 的 同 学 说 还 是 第 一首 qq 音 乐 收 费 的 歌 曲， 不 用 呀， 我 用 游 客 号 登 录 听 也 是 不 要 收 费 的。 "
+   },
+   "endTs": 150390,
+   "startTs": 143110,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 应 该 是 一首 免 费 歌 曲 吧。 "
+   },
+   "endTs": 153160,
+   "startTs": 150390,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好。 "
+   },
+   "endTs": 157540,
+   "startTs": 155420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "色 情 啊。 "
+   },
+   "endTs": 162040,
+   "startTs": 159620,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 载 收 费 啊， 对 吗？ 那 就 现 在 还 有 谁 下 载 歌 呀？ "
+   },
+   "endTs": 169055,
+   "startTs": 163580,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 在 还 有 谁 会 下 载 音 乐 啊？ "
+   },
+   "endTs": 170740,
+   "startTs": 169055,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "应 该 都 是 直 接 在 在 那 个 手 机 上 有 这 种 app 直 接 app 里 面 听， 而 且 你 你 平 常 你 听 听 的 很 多 的 话， 你 在 离 线 的 时 候 也 是 可 以 听 的 啊。 "
+   },
+   "endTs": 187320,
+   "startTs": 170740,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 都 会 下 载 吗？ "
+   },
+   "endTs": 189040,
+   "startTs": 187320,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 你 们 都 会 下 载 啊。 "
+   },
+   "endTs": 194150,
+   "startTs": 189286,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 是 不 是 会 员 就 可 以 下 载？ "
+   },
+   "endTs": 198580,
+   "startTs": 195450,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 会 员 就 不 能 下 载。 "
+   },
+   "endTs": 201025,
+   "startTs": 198580,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "海 外 两应 该 听 不 了 吧， 下 载 之 后 再 传 到 酷 狗 听 人 为 什 么 这 么 麻 烦 呀。 "
+   },
+   "endTs": 209230,
+   "startTs": 201208,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 了 复 习 歌 的 歌 名， 前 天 我 真 的 好 多 的 好 多 道 题 我 都 还 没 出， 你 知 道 吧， 我 前 天 还 有 好 多 题 没 出。 "
+   },
+   "endTs": 221050,
+   "startTs": 209230,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 看 我 唱 过 那 么 多 歌， 我 都 好 多 题 都 没 出 过。 "
+   },
+   "endTs": 225760,
+   "startTs": 221050,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "海。 "
+   },
+   "endTs": 232460,
+   "startTs": 230340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "外， 然 后 有 会 员 也 能 听 吗？ 我 记 得 我 在 海 外 的 时 候， 我 在 海 外 的 时 候， 我 点 网 易 云 什 么 歌 都 不 能 听 就 很 烦， 给 我 音 乐 也 会 这 样 吗？ "
+   },
+   "endTs": 247880,
+   "startTs": 236700,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "预 先 机 还 没 来 得 及 下 载 就 没 了。 "
+   },
+   "endTs": 253600,
+   "startTs": 248340,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 偷 偷 告 诉 你， 预 先 机 在 预 先 机， 预 先 机 在 qq 音 乐， 还 有 我 正 在 走 那 个 下 架 程 序， 因 为 那 个 那 首 歌 不 是 我 自 己 传 的， 所 以 下 架 之 后 下 它。 "
+   },
+   "endTs": 265280,
+   "startTs": 253600,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 架 真 的 很 麻 烦， 他 们 最 近 好 像 就 换 了 弄 管 理 机 制 了， 像 网 易 云 那 些， 我 就 打 声 招 呼 就 直 接 就 能 下 了。 "
+   },
+   "endTs": 272515,
+   "startTs": 265280,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 qq 音 乐 这 边 得 写 邮 件， 得 填 表 格， 得 盖 章， 得 签 字 哦， 可 麻 烦 了， 我 还 得 走 那 个 程 序， 所 以 qq 音 乐 暂 时 还 有。 "
+   },
+   "endTs": 281455,
+   "startTs": 272515,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 你 们 想 听 鱼 玄 机 可 以 去 qq 音 乐 厅。 "
+   },
+   "endTs": 286650,
+   "startTs": 281455,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 留 了 一手， 是 因 为 他 那 个 手 续 确 实 挺 麻 烦 的。 "
+   },
+   "endTs": 301840,
+   "startTs": 297570,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 憨 憨 最 近 很 忙， 你 知 道 吧， 憨 憨 最 近 真 的 是 好 忙 哦。 "
+   },
+   "endTs": 306900,
+   "startTs": 301840,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 忙 的 也 很 开 心。 这 个 我 看 了 我 弄 的 那 些 周 边 啊， 我， 我 其 实 有 点 有 点 那 个 有 有 点 迷， 就 是 我 会 自 己 模 拟 嘛， 就 是 把 自 己 的 心 态 假 装 自 己 是 一个 毛 怪。 "
+   },
+   "endTs": 322015,
+   "startTs": 308200,
+   "id": 59,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 想 象 想 象 自 己 在 在 在 萤 火 虫 的 时 候， 然 后 拿 到 一袋 这 个， 然 后 看 着 这 个 包 装， 就 假 装 自 己 是 以 一个 宝 贵 的 视 角， 然 后 看 审 视 这 个 包 装。 "
+   },
+   "endTs": 334140,
+   "startTs": 322015,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 再 假 装 一个 毛 怪 的 心 态， 拆 开 这 包 周 边， 然 后 一个 毛 怪 的 心 态， 里 面 的 东 西 一个一个 打 开 看， 我 就 是 预 言 在 心 里 面 预 演， 然 后 手 里 拿 的 那 个 东 西 一个 个 看。 "
+   },
+   "endTs": 349530,
+   "startTs": 334140,
+   "id": 57,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 想 象 自 己 是 一个 毛 怪， 然 后 看 看 自 己 拿 的 这 东 西 会 是 什 么 感 觉， 会 会 觉 得 哪 个 东 西 很 可 爱， 哪 个 东 西 会 会 觉 得， 哎 啊， 这 个 东 西 啊。 "
+   },
+   "endTs": 361460,
+   "startTs": 349530,
+   "id": 52,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 好 很 实 用 哎， 我 可 以 用 在 哪 里， 用 在 哪 里， 就 尝 试 找 这 种 感 觉。 "
+   },
+   "endTs": 366770,
+   "startTs": 361460,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 知 道 吗？ "
+   },
+   "endTs": 368130,
+   "startTs": 366770,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不。 "
+   },
+   "endTs": 371640,
+   "startTs": 369520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 戏 精 啊， 就 是 想 体 验 一下 那 种 心 情， 想 体 验 一下， 想 想 知 道， 想 知 道 你 们 拿 到 这 些 东 西 是 什 么 样 的 心 情， 你 们 又 没 办 法 传 达 给 我 是 吧？ "
+   },
+   "endTs": 385110,
+   "startTs": 372940,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就， 就 算 你 们 能 用 语 言 传 达 给 我， 但 是 那 个 不 能 亲 身 体 会 到， 所 以 我 就 预 演 一下 哦， 我， 我 现 在 家 里 哦， 就 搞 得 跟 像 个 自 恋 狂 魔 一样， 家 里 各 个 角 落 都 是 自 己 的 周 边。 "
+   },
+   "endTs": 403700,
+   "startTs": 385110,
+   "id": 62,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 挂 画 啊， 18里 面 的 亚 克 力， 然 后 桌 子 上， 吃 饭 的 桌 子 上 有 散 着 的 徽 章， 然 后 一地 的 笔， 这 搞 得 跟 个 自 恋 狂 魔 似 的。 "
+   },
+   "endTs": 418980,
+   "startTs": 404370,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 425390,
+   "startTs": 423270,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对， 那 个 b 站 还 给 我 寄 了 寄 了。 "
+   },
+   "endTs": 433485,
+   "startTs": 428850,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿 嘿， 给 你 们 晒 一下。 "
+   },
+   "endTs": 437340,
+   "startTs": 433672,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 442660,
+   "startTs": 440540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 还 给 我 寄 了 这 些 梦。 "
+   },
+   "endTs": 450830,
+   "startTs": 445580,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "光 头 的 没 有 了。 光 头 的 没 有 了。 "
+   },
+   "endTs": 453830,
+   "startTs": 451004,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 拿 到 光 头 的 同 学， 你 们 是 真 的 很 幸 运。 "
+   },
+   "endTs": 457260,
+   "startTs": 453830,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 461890,
+   "startTs": 459770,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "相 信 自 己 的 什 么 什 么， 就 是 家 里 会 放 一些 那 种 挂 着 挂 在 外 面 用 过 一次 嘛， 然 后 就 没 有 继 续 背 着 那 包 嘛， 包 包 上 也 都 挂 的 都 是 自 己 的 挂 饰。 "
+   },
+   "endTs": 475860,
+   "startTs": 463790,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 感 觉 就 像 一个 自 恋 狂 魔， 然 后 我 的 枕 头 边 上， 床 头 边 上 就 放 了， 就 是 放 了 两三个 亚 克 力 跟 两三个 徽 章， 然 后 随 时 就 会 伸 手 去 摸 一下 看 一下， 我 也 不 知 道 看 啥。 "
+   },
+   "endTs": 490430,
+   "startTs": 475860,
+   "id": 56,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "反 正 就 是 这 有 毛 病 吧， 咱 就 是 喜 欢 看 一下一下 的 时 候 看 了 就 啊， 好 开 心 啊。 "
+   },
+   "endTs": 497990,
+   "startTs": 490430,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 好 可 爱 呀。 这 是 自 恋 狂 魔。 "
+   },
+   "endTs": 503240,
+   "startTs": 497990,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 很 稀 奇 你 知 道 吗？ 因 为 真 的 稀 奇， 没 住 过 周 边， 第 一次 住 周 边 自 己 都 很 喜 欢 这 次 的 东 西 除 了 鼠 标 垫。 "
+   },
+   "endTs": 513940,
+   "startTs": 503240,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鼠 标 垫 真 的 不 好 看。 "
+   },
+   "endTs": 515650,
+   "startTs": 513940,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鼠 标 垫。 因 为 你 们 应 该 已 经 看 到 图 片 了 吧。 "
+   },
+   "endTs": 519070,
+   "startTs": 515776,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 看 看。 "
+   },
+   "endTs": 520820,
+   "startTs": 519070,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 发 一张 图 在 穿 越 红 尘 的 悲 欢 是 这 样 吗？ "
+   },
+   "endTs": 534185,
+   "startTs": 521460,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 好 暗。 真 的。 实 物 看 起 来 就 是 这 个 颜 色， 真 的 不 是 因 为 我 为 了 配 合 整 张 图 片 的 效 果 所 以 把 颜 色 调 暗。 "
+   },
+   "endTs": 542390,
+   "startTs": 534185,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 就 这 么 暗， 我 好 不 喜 欢 这 个 鼠 标 点。 "
+   },
+   "endTs": 544970,
+   "startTs": 542390,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 这 个 明 信 片 差 不 多 就 两张， 就 照 片 跟 实 物 基 本 上 是 一样 的， 卡 套 的 话 也 差 不 多 照 片 跟 实 物 一样。 "
+   },
+   "endTs": 553350,
+   "startTs": 544970,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 这 个 这 个 徽 章 啊， 实 物 超 级 可 爱。 "
+   },
+   "endTs": 556470,
+   "startTs": 553350,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 张 照 片 拍 不 出 来， 照 片 拍 的 好 难 看 的， 徽 章 超 实 际， 实 物 真 的 超 级 可 爱。 "
+   },
+   "endTs": 561510,
+   "startTs": 556470,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "做 工 非 常 好， 非 常 非 常 的 可 爱 可 爱。 "
+   },
+   "endTs": 567780,
+   "startTs": 561510,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鼠 标 垫 不 好 看。 "
+   },
+   "endTs": 569740,
+   "startTs": 567780,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "想。 "
+   },
+   "endTs": 573710,
+   "startTs": 571590,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "中 个 帆 布 袋。 有 想 中 过 这 个 吗？ "
+   },
+   "endTs": 578470,
+   "startTs": 575070,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 可 太 难 中 了。 这 个 好 像 有 25个 名 额 可 以 中 这 个 有 100份。 "
+   },
+   "endTs": 584075,
+   "startTs": 578470,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 比 较 好 种 啊。 挂 画 比 较 好， 中 挂 画 有 100分。 "
+   },
+   "endTs": 587340,
+   "startTs": 584075,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "挂 画 这 个 照 片 拍 的 也 不 太 对， 实 物 看 起 来 颜 色 没 有 这 么 怪。 "
+   },
+   "endTs": 591750,
+   "startTs": 587340,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "旁 边 就 有 一张 实 物 看 起 来 颜 色 还 蛮 好 看 的。 "
+   },
+   "endTs": 595780,
+   "startTs": 591750,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 跟 食 物 差 不 多， 但 这 个 只 有 五份， 这 个 比 较 难 种 啊。 "
+   },
+   "endTs": 603315,
+   "startTs": 595988,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 这 个 有 很 多， 只 要 你 跟 小 哥 礼 貌 一 点 说 辛 苦 了， 他 就 会 给 你。 "
+   },
+   "endTs": 610690,
+   "startTs": 603450,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然。 "
+   },
+   "endTs": 614040,
+   "startTs": 611920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 这 个 这 个 大 的， 这 个 亚 克 力 啊， 哎， 图 片 怎 么 上 不 去 了， 这 个 东 西， 这 个 造 神， 这 个 造 绳 有 50份， 弄 了 50份， 这 个 小 的 的 话， 一共 有 200份 的 样 子。 "
+   },
+   "endTs": 634490,
+   "startTs": 615100,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "五分 是 太 少， 因 为 这 个 我 是 怎 么 讲， 这 个 是 实 验 性 的， 我 只 是 没 找 人 家 做 过， 我 就 尝 试 着 找 他 们 做 五个 就 看 看 效 果 怎 么 样， 然 后 出 来 之 后 我 觉 得 实 用 性 不 大。 "
+   },
+   "endTs": 650460,
+   "startTs": 635890,
+   "id": 60,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "因 为 它 那 个 形 状 哈， 我 感 觉 不 好 放 东 西， 所 以 这 个 人 是 取 消 的 一个 计 划。 "
+   },
+   "endTs": 656710,
+   "startTs": 650460,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "红 尘 的 悲 欢， 小 的 好 看 吗？ 大 的 亚 克 力 好 看， 大 的 可 以 当 皂 粉， 大 的 多 可 爱 啊。 "
+   },
+   "endTs": 671070,
+   "startTs": 659170,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 的 还 是 星 星 扣。 "
+   },
+   "endTs": 673030,
+   "startTs": 671070,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谁。 "
+   },
+   "endTs": 678040,
+   "startTs": 675920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拥 有 了 会 真 的 拿 来 放 东 西。 "
+   },
+   "endTs": 683100,
+   "startTs": 680540,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别 拿 来 放 东 西 吗？ 那 个 卡 套 我 已 经 拿 来 放 放 放 那 个 身 份 证 啊， 社 保 卡 那 些 东 西 啊， 放 下 去 之 后 它 直 接 蹭 的 蹭 的 有 点 黄 黄 的 了。 "
+   },
+   "endTs": 694030,
+   "startTs": 683100,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 这 是 他 的 记 忆 啊， 他 陪 我 走 过 的 记 忆 啊。 "
+   },
+   "endTs": 699840,
+   "startTs": 694030,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咱 们 玩 游 戏 吧 的 游 戏。 "
+   },
+   "endTs": 704650,
+   "startTs": 699850,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "无 法 见 到 名 字 再 起 一过。 人 生 只 是 过 往， 是 过 往。 "
+   },
+   "endTs": 724490,
+   "startTs": 709090,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 生 因 你 痴 狂 慈 爱， 天 下 无 双 啊。 "
+   },
+   "endTs": 740460,
+   "startTs": 726210,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 747360,
+   "startTs": 745240,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如。 "
+   },
+   "endTs": 750060,
+   "startTs": 747940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "果 还 有 野 生 的 流 浪， 你 手 机 没 坏 啊。 "
+   },
+   "endTs": 761315,
+   "startTs": 752140,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 现 在 不 是 能 看 到 一张 很 帅 的 脸 吗？ "
+   },
+   "endTs": 764600,
+   "startTs": 761315,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "赶 紧 多 看 两眼， 等 会 就 没 了。 "
+   },
+   "endTs": 768030,
+   "startTs": 764798,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 771460,
+   "startTs": 769340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了 我。 我 先 把 直 播 间 的 画 面 同 步 一下。 "
+   },
+   "endTs": 780520,
+   "startTs": 772460,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 784390,
+   "startTs": 782270,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 嗯 嗯 刷 新。 "
+   },
+   "endTs": 794530,
+   "startTs": 786770,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不。 "
+   },
+   "endTs": 796990,
+   "startTs": 794870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 有 那 种 老 实 人 在 说 什 么 没 看 到 帅 的， 只 看 到。 "
+   },
+   "endTs": 807310,
+   "startTs": 802250,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 811090,
+   "startTs": 808970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "张 脸， 不 会 跑 强 看。 哎， 你 们 会 没 事 没 事 的 照 镜 子 看， 自 己 仔 细 的 看 很 久 啊。 "
+   },
+   "endTs": 819310,
+   "startTs": 812450,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 824090,
+   "startTs": 821970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 是 干 嘛？ 我 们 是 夜 跑， 要 出 去， 要 出 去 干 大 事。 "
+   },
+   "endTs": 830890,
+   "startTs": 826530,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 832010,
+   "startTs": 830890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 是 干 嘛 来 着？ 我 给 忘 了 按 哪 按 哪 个 是 呃， 不 按 哪 个 是 跑 来 着？ "
+   },
+   "endTs": 840920,
+   "startTs": 833550,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 操 吓 我 一跳。 "
+   },
+   "endTs": 843810,
+   "startTs": 840920,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "scary punk ghost scary punk us all hey chloe i didn't exactly have the greatest day trying to keep my friend from jumping off the blue i don't think i need you to print me the night oh sorry but you absolutely balls to the walls did save your friend kate save yourself i couldn't even use my power my head fut like it was being crushed then i had no clue what to say to her on that roof don't be so modest rock sr cape is alive because of you you obviously said the right thing and your bad test power is going to save us all we just need to connect the place and find out who almost kill the kate we have to stop this from happening to anybody else oh yeah somehow stop that tornato from wiiting alarcada bay right 哎。 "
+   },
+   "endTs": 896750,
+   "startTs": 845120,
+   "id": 145,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 能 看 到 黄 字 吗？ 黄 字 是 游 戏 名， 我 有 把 黄 字 弄 出 来 吗？ "
+   },
+   "endTs": 900985,
+   "startTs": 896750,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "um。 "
+   },
+   "endTs": 902740,
+   "startTs": 901112,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "shorts i hopes are glowing but how snow and eclipse are bad omen it's whole town is 没 有 吗？ "
+   },
+   "endTs": 914530,
+   "startTs": 904820,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 我 把 这 个 黄 字 弄 出 来， 等 等 等， 憨 憨 一下 哈， 这 样 就 好 了。 "
+   },
+   "endTs": 921460,
+   "startTs": 914530,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "especially step police suspended do do not even torture yourself like that let's focus on looking for clues okay right。 "
+   },
+   "endTs": 933040,
+   "startTs": 921460,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "for one thing there's too much coincidence between the people around kate and rachel like step prick and nathan perscot not just them yeah i just want to beat the shit out of those particular grows and even though i don't know her it feels like rachel is guiding us to the truth fuck the truth i just want to find my friend right now it scares me to think where she could be do you think she's 死 了。 "
+   },
+   "endTs": 965360,
+   "startTs": 934040,
+   "id": 79,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "dad i'm sorry i hate even saying they are glue not as much as i hate thinking it max we have to find rachel soon we have to a promise we will like you said it's time to start the search for clue 你 只 要 有 我 一个 基 友 就 可 以 了。 "
+   },
+   "endTs": 982480,
+   "startTs": 965360,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what's your secret drumal please i present the spare keys to black well thank you set prick you are such a boss glowing i just don't want you to get into any more trouble look at all the trouble dropping in our cati obay at this point who gives a fuck anymore we're in it to win it max by the way i'm so glad your reporter in crime as one as your my partner in time in third grown here 这 游 戏 播 了 不 止 一个 月 了。 "
+   },
+   "endTs": 1015230,
+   "startTs": 982480,
+   "id": 90,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 感 觉 他 能 播 三个 月。 for you i was distracted as you know it's not been a good day for black white i know this has been an awful day you can talk to me anytime mr deferson thank you victories say i say i'm i'm glad it had a relative we happy ending i don't know what i would have done if kitty jumped kitty i had no idea you to wear that clothes did she how does this affect the everyday heroes contest it doesn't the contest is still go and i still have to pick the winner to best represent black well i've got all the photos except one from max i'll give you a one word sneak preview of maxis photo cellphe listen you've see my entry you know it's better than that wouldn't be so cool to hang out together and send for a scomr stick to mr shshfferers and victoria please and i haven't picked the winner to the new wism you already love my work so it's not like you're playing favorite just imagine if you picked my photo though we would have to spend a lot of time together that could be fun don't you think not fnot fubut you didn't say 你 不 是 我 的 菜 otherwise i might have to tell people you offer to choose my photo for favors than something as a favor to your future i also would know that i disguised thread this conversation is officially over my chase i suggest you go back your dawn now great i only are you fucking kidding me。 "
+   },
+   "endTs": 1118480,
+   "startTs": 1015438,
+   "id": 272,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "so stupid 这 都 看 不 到。 tory can get any more evil she is about to get real it black well let's go find out。 "
+   },
+   "endTs": 1138500,
+   "startTs": 1126080,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他。 "
+   },
+   "endTs": 1145340,
+   "startTs": 1143220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "名 字 就 叫 蔡 司， 他 没 有 拿 奖 实 在 过 不 去 啊。 "
+   },
+   "endTs": 1154420,
+   "startTs": 1149940,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "猜 词 可 是 摄 像 大 肠 i don't know about this we are both so much trouble not to mention the way you right into my room i'm serious or not kids anymore or breaking and entering if i have a key how can i be breaking we get charges for entering i'm serious we can go to jail not when black well's exceptive security is at home crying in his basement bunker so we better find out with in the principles office first you can rewind if we get cooperate you have mad powers my 哎 呦。 "
+   },
+   "endTs": 1189650,
+   "startTs": 1154420,
+   "id": 99,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 行 了， 我 的 能 力 已 经 不 能 用 了。 "
+   },
+   "endTs": 1191840,
+   "startTs": 1189650,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "powers didn't save cape 你 没 再 用， 我 要 死 了， 还 要 我 亲 手 做 吗？ "
+   },
+   "endTs": 1204420,
+   "startTs": 1191840,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 他 妈 恐 怖， 让 我 想 起 了 叫 什 么 calling 你 们 知 道 那 个 游 戏 吗？ "
+   },
+   "endTs": 1209880,
+   "startTs": 1204420,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "太 恐 怖 了。 鬼 来 电。 "
+   },
+   "endTs": 1211960,
+   "startTs": 1209880,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "that's it what。 "
+   },
+   "endTs": 1216940,
+   "startTs": 1214520,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "the fuck the security officer should have the key of the principles office he's hiding shit like everybody here well now we definitely have to get the store open believe it or not i know a little about lock picking thanks to frank i'm as will test out my thive skill go for it or already in this deep well you could look for the key just in case why yes i could 不 要 分 开 啊。 "
+   },
+   "endTs": 1246980,
+   "startTs": 1218660,
+   "id": 77,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 分 开， 那 我 不 想 单 独 行 动。 "
+   },
+   "endTs": 1253390,
+   "startTs": 1247790,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 只 是 在 房 间 里 的 话 那 还 好。 "
+   },
+   "endTs": 1259490,
+   "startTs": 1255190,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "that end。 "
+   },
+   "endTs": 1261810,
+   "startTs": 1259490,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 1266610,
+   "startTs": 1264490,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "crap。 "
+   },
+   "endTs": 1270990,
+   "startTs": 1268870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1274610,
+   "startTs": 1272490,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 角 度 我 还 以 为 我 找 到 了 呢。 "
+   },
+   "endTs": 1280610,
+   "startTs": 1276030,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "only a total phony with wear crappy had like the 钥 匙 就 在 帽 子 里， 你 信， 我 肯 定 不 再 要。 "
+   },
+   "endTs": 1292660,
+   "startTs": 1280832,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "serithe keys none for the principles office no key for the we have to find another way in yes i didn't spend enough time with frank but i'll use my diy lock pick tools while you come up with a better plan my plan has a name。 "
+   },
+   "endTs": 1309520,
+   "startTs": 1292660,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hey warn you busy 工 具 人， just bubble her if you be ok listen i need your physics expertise that without naming names if somebody had access to the arten science labs and wanted to construct a device that would say open a locked door would you may be kind of dn't know how hh no i'm just asking for fun thanks science guy no no no say we need you is back up just in the tax instructions now i'm sorry i'm just not sure about a movie night right now don't hate me and thanks for the help。 "
+   },
+   "endTs": 1354810,
+   "startTs": 1311150,
+   "id": 100,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "this success got in door try not to wake up everybody at black well sorry x i got nothing what about your plan i'm gonngo put it together can you stay here and knock at call i might get on the other side of that door before you loopen the race is on see in 我 不 要 单 独 行 动。 "
+   },
+   "endTs": 1380240,
+   "startTs": 1356080,
+   "id": 61,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "憨 憨 怕 鬼 哦。 "
+   },
+   "endTs": 1382830,
+   "startTs": 1380240,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 干 嘛 吗？ 要 干 嘛 吗？ 怎 么 看 短 信 啊？ "
+   },
+   "endTs": 1389600,
+   "startTs": 1385390,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 给 忘 记 了。 怎 么 看 短 信 啊？ "
+   },
+   "endTs": 1392195,
+   "startTs": 1389600,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "憨 憨 跑 过 来， 他 带 我 去 弄 个 啥 东 西 warn is such a classic nerd let's see i can find those items 回 家 了。 "
+   },
+   "endTs": 1410880,
+   "startTs": 1392324,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "操 这 什 么 哦。 "
+   },
+   "endTs": 1412780,
+   "startTs": 1410880,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他。 "
+   },
+   "endTs": 1416240,
+   "startTs": 1414120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 要 我 找 啥？ 他 要 我 找 什 么 东 西 啊？ "
+   },
+   "endTs": 1419980,
+   "startTs": 1417000,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 可 能 是 party days over over type 完 了， 我 操 这 个 键 盘， 上 面 看 不 到 type 键。 "
+   },
+   "endTs": 1427000,
+   "startTs": 1419980,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 type 吗？ 啊 啊 啊。 嗯， 短 信 啊， 这 个 啊， 不 是 你， 不 是 你。 "
+   },
+   "endTs": 1439250,
+   "startTs": 1427000,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 他。 "
+   },
+   "endTs": 1445960,
+   "startTs": 1443780,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 啥 东 西 啊？ 没 写。 "
+   },
+   "endTs": 1452440,
+   "startTs": 1449300,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什。 "
+   },
+   "endTs": 1459010,
+   "startTs": 1456890,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "么 酸 儿 尿 酸。 "
+   },
+   "endTs": 1467890,
+   "startTs": 1463010,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "尿 酸， 一种 制 造 二氧 化 碳 的 粉 末 哦。 "
+   },
+   "endTs": 1478690,
+   "startTs": 1468110,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 这 些 东 西。 "
+   },
+   "endTs": 1480895,
+   "startTs": 1478840,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "糖 汽 水 罐 胶 带 跟 什 么 酸 钠 糖 汽 水 罐 胶 带 跟 酸 钠 糖。 "
+   },
+   "endTs": 1491290,
+   "startTs": 1481054,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "去 厕 所， 咱 们 学 校 一定 有 糖 尿 病 患 者， 然 后 提 取 他 的 尿 液， 一个 晚 上 一定 可 以 在 厕 所 吗？ "
+   },
+   "endTs": 1502370,
+   "startTs": 1491290,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是， 就 是 你 了， 进 不 让 进 过 分 了 哦。 "
+   },
+   "endTs": 1508020,
+   "startTs": 1502370,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "a long time ago in a girls room right here 哎， 你 有 病 吧？ "
+   },
+   "endTs": 1518050,
+   "startTs": 1510270,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "老 子 刚 说 我 怕 怕 鬼， 你 在 这 讲 的 鬼 故 事 能 不 能 进 去 嘛？ "
+   },
+   "endTs": 1524680,
+   "startTs": 1518050,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "进 去。 a long time ago 哈 哈 哈 gross room right here 垃 圾 桶 里 面 应 该 有 那 个 什 么 罐 子 吧？ "
+   },
+   "endTs": 1534550,
+   "startTs": 1524680,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nothing in it 老 子 连 个 这 里 还 有 个 垃 圾 桶。 "
+   },
+   "endTs": 1544210,
+   "startTs": 1534550,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "垃 圾 桶 翻 译 翻， what do you know trash trash 我 想 到 那 个 玩 玩 具 总 动 员， 那 个 fuck you 哈 哈 哈 哈， 这 个 fork is a trad alert this poster has worn and written all over it。 "
+   },
+   "endTs": 1564730,
+   "startTs": 1544210,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 人 好 暴 躁 啊。 嗯。 "
+   },
+   "endTs": 1571350,
+   "startTs": 1565870,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "release the crack king 这 样 我 们 就 有。 这 样 我 们 就 有 罐 子 了 是 吧？ "
+   },
+   "endTs": 1582300,
+   "startTs": 1573400,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "only three more items to go 糖 糖 糖 糖 糖 糖 糖 糖 糖。 "
+   },
+   "endTs": 1592920,
+   "startTs": 1583370,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么？ "
+   },
+   "endTs": 1594115,
+   "startTs": 1592920,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 1595860,
+   "startTs": 1594240,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 吼。 "
+   },
+   "endTs": 1599700,
+   "startTs": 1597520,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no trophy will help blackwards reputation now。 "
+   },
+   "endTs": 1610020,
+   "startTs": 1606040,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 又 不 让 我 们 出 去。 "
+   },
+   "endTs": 1616560,
+   "startTs": 1611090,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 不 让 我 们 进 去。 这 里 不 是 什 么 东 西， 厕 所 也 不 让 我 进， 只 有 厕 所 可 能 会 有 糖 的 呀， 别 的 地 方 怎 么 可 能 还 会 有 糖？ "
+   },
+   "endTs": 1626555,
+   "startTs": 1616686,
+   "id": 45,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "如 果 也 不 让 人 家 出 去， 嗯。 "
+   },
+   "endTs": 1631160,
+   "startTs": 1626555,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 个 房 间 里 面 还 可 以 找 一下 哈。 "
+   },
+   "endTs": 1636290,
+   "startTs": 1632520,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 那 里 有 个 瓶 子， 那 个 瓶 子 可 能 是 校 长 拿 来 接 尿 的， 校 长 可 能 有 糖 尿 病， 不 能 打 开， 马 上 卡 说 算 了， 我 一般 紧 张 的 时 候， 我 都 会 在 旁 边 准 备 一个 比 较 大 的 钢 杯 子。 "
+   },
+   "endTs": 1656580,
+   "startTs": 1636340,
+   "id": 61,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 以 为 校 长 跟 我 有 一样 的 这 样 的 习 惯。 "
+   },
+   "endTs": 1661170,
+   "startTs": 1656580,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "grows like that does that mean stimulus no 上 面 的 柜 子 不 让 翻， 下 面 的 柜 子 不 让 翻。 "
+   },
+   "endTs": 1670775,
+   "startTs": 1661170,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 里 是 什 么？ "
+   },
+   "endTs": 1675790,
+   "startTs": 1670944,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "bathroom 哦， bathroom only the total phone with with crappy had like that bathroom 也 不 让 进。 "
+   },
+   "endTs": 1690770,
+   "startTs": 1675976,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 啊， 这 里 有 糖 是 不 是？ 嗯， sugar 嗯 sugar 那 我 们 还 差 have a home max 还 差 一个 什 么 什 么 东 西 它 它 不 是 这 个 键 盘 哦。 "
+   },
+   "endTs": 1707690,
+   "startTs": 1690908,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 好 烦 啊。 "
+   },
+   "endTs": 1711710,
+   "startTs": 1708930,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "汽。 "
+   },
+   "endTs": 1715360,
+   "startTs": 1713240,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "水 罐 胶 带 跟 什 么 钠 氯 化 钠 胶 带 tap tap tap tap tap tap tap 你 有 没 有 来 的 姨 妈 呀， 把 你 卫 生 巾 撕 下 来， 上 面 那 一段 应 该 可 以 当 胶 带。 "
+   },
+   "endTs": 1736930,
+   "startTs": 1716480,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 哥 儿， 嘿， 妈 的 不 理 我。 "
+   },
+   "endTs": 1741730,
+   "startTs": 1736930,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么 哦， 吼， 有 点。 there's no way david would get a mrs grant face she shut his us down fast um they don't show 这 里 是 什 么？ "
+   },
+   "endTs": 1759580,
+   "startTs": 1741770,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1760640,
+   "startTs": 1759580,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 框 咱 们 看 过 了 吗？ "
+   },
+   "endTs": 1765550,
+   "startTs": 1762540,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "框 不 能 查 看。 "
+   },
+   "endTs": 1768610,
+   "startTs": 1765620,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 办 公 室 里 应 该 有 胶 带 呀。 "
+   },
+   "endTs": 1771520,
+   "startTs": 1768736,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 地 上。 "
+   },
+   "endTs": 1773600,
+   "startTs": 1771520,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hear the keys none for the principles office 抽 屉 也 不 能 看 i probably found 我 再 犯 的， 你 催 催 催 催 个 啥？ "
+   },
+   "endTs": 1793075,
+   "startTs": 1774840,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 什 么 也 没 有 了， 怎 么 出 去？ "
+   },
+   "endTs": 1798880,
+   "startTs": 1793268,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 1801340,
+   "startTs": 1799220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "上 面 贴 着 的 东 西 可 以 把 上 面 的 胶 带 撕 下 来 吗？ "
+   },
+   "endTs": 1806640,
+   "startTs": 1802460,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咱 们 可 以 循 环 利 用 吗？ "
+   },
+   "endTs": 1809500,
+   "startTs": 1806640,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 操， 你 看 那 边 好 恐 怖。 他 妈 没 灯 的 地 方 太 恐 怖 了。 "
+   },
+   "endTs": 1816355,
+   "startTs": 1809748,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "南 瓜 胶 带。 胶 带。 胶 带。 "
+   },
+   "endTs": 1824670,
+   "startTs": 1816542,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 个 不 行， 他 要 报 那 扇 门 的 局。 "
+   },
+   "endTs": 1829270,
+   "startTs": 1824814,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 报 you you know are connected by all this。 "
+   },
+   "endTs": 1834860,
+   "startTs": 1829270,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "maybe kate started a revolution 摄 影 课 的 教 室 圣 客 的 钥 匙 在 哪？ "
+   },
+   "endTs": 1847210,
+   "startTs": 1837270,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 边 吗？ 这 边 我 们 还 没 来 过， 是 不 是 这 柜 子 说 不 定 有。 "
+   },
+   "endTs": 1853690,
+   "startTs": 1847210,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， max if you can't find sodium chlate in the science lab give it up 这 个 是 什 么 教 室 啊？ "
+   },
+   "endTs": 1865730,
+   "startTs": 1853690,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "growth i hate that formula smile。 "
+   },
+   "endTs": 1872090,
+   "startTs": 1867150,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "涂。 "
+   },
+   "endTs": 1879190,
+   "startTs": 1877070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸦 不 看， 我 要 氯 化 钠。 "
+   },
+   "endTs": 1889315,
+   "startTs": 1883670,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "氯 化 钠。 氯 化 钠。 哎， 这 还 有 个 百洁 布。 "
+   },
+   "endTs": 1894420,
+   "startTs": 1889440,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "氯 化 诶， 不 是 氯 化 钠 钠 钠 钠 钠。 "
+   },
+   "endTs": 1901900,
+   "startTs": 1895480,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "eh hey young you everybody's asleep i hate to wake them up but i want a picture ti呀 打 开 good evening fish fish 孩 子， thanks。 "
+   },
+   "endTs": 1923560,
+   "startTs": 1901900,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "fish nice work 呵 呵。 然 后 拍 完 不 给 你 关， 让 你 们 晾 堂 一整 夜， 散 到 根 本 睡 不 着。 "
+   },
+   "endTs": 1933580,
+   "startTs": 1924560,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 氯 化 钠 吗？ 我 妈 的。 "
+   },
+   "endTs": 1945910,
+   "startTs": 1936290,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you're。 "
+   },
+   "endTs": 1957490,
+   "startTs": 1955370,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "an artist and it not a scientist but this is so not so deinclorate。 "
+   },
+   "endTs": 1966580,
+   "startTs": 1960290,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "除 草 剂。 除 草 剂 有 没 有？ here's the third employ box 哎， 就 是 这 个。 "
+   },
+   "endTs": 1975810,
+   "startTs": 1968240,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 呢？ "
+   },
+   "endTs": 1977635,
+   "startTs": 1975820,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you know your clumy max don't waste your rewind power use the damn chair。 "
+   },
+   "endTs": 1986670,
+   "startTs": 1977826,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还。 "
+   },
+   "endTs": 1990460,
+   "startTs": 1988340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有， 还 有 个 什 么 东 西？ only one more ingredient left 还 有。 "
+   },
+   "endTs": 2001490,
+   "startTs": 1992000,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还。 "
+   },
+   "endTs": 2007660,
+   "startTs": 2005540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 个 胶 带， 我 今 天 就 交 代 在 这 了。 "
+   },
+   "endTs": 2019490,
+   "startTs": 2011360,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么 教 室？ "
+   },
+   "endTs": 2021680,
+   "startTs": 2019530,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "先 进 草， 外 面 有 声 音， 音 像 他 妈 像。 "
+   },
+   "endTs": 2029360,
+   "startTs": 2021866,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 吧， 还 以 为 是 外 面 是 个 眼 睛 呢， 照 待 着 呢。 "
+   },
+   "endTs": 2034535,
+   "startTs": 2029360,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 讲 了 这 句 话， 是 不 是 待 会 儿 我 要 吓 你 一跳 干 嘛 的？ "
+   },
+   "endTs": 2041090,
+   "startTs": 2034535,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ok even when you said you try to see the good in the world shit shit 这 是 什 么？ "
+   },
+   "endTs": 2052180,
+   "startTs": 2041090,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "victorious cigarettes i'm sure mr. jefferson is impressed 嗨， 你 们 吓 我 也 没 用， 我 根 本 就 没 看 在 看 弹 幕， 进 去 一下 啊。 "
+   },
+   "endTs": 2064360,
+   "startTs": 2052354,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 这 里 这 里 拿 走 拿 走。 "
+   },
+   "endTs": 2072530,
+   "startTs": 2066800,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "阿 周 这 个 出 口 的 单 词 为 什 么 是 红 的 不 是 绿 的 呢？ "
+   },
+   "endTs": 2079700,
+   "startTs": 2072708,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 2085210,
+   "startTs": 2083090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 身 后 也 也 没 用 啊。 我 现 在 可 以 人 转 过 来， 视 角 转 过 来， 你 看 操， 我 觉 得 我 们 好 恐 怖。 "
+   },
+   "endTs": 2096340,
+   "startTs": 2088250,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 我 们 这 浓 重 的 黑 眼 圈。 "
+   },
+   "endTs": 2100890,
+   "startTs": 2096510,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "闺。 "
+   },
+   "endTs": 2104840,
+   "startTs": 2102720,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "蜜， 你 在 哪 儿？ 完 了， 我 把 闺 蜜 弄 丢 了 啊。 "
+   },
+   "endTs": 2113020,
+   "startTs": 2106320,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "闺 蜜 呢？ 闺 蜜 在 这 里 走 过 了。 "
+   },
+   "endTs": 2115210,
+   "startTs": 2113020,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ 不 对 哦， 路 痴。 闺 蜜 去 哪 了？ "
+   },
+   "endTs": 2120770,
+   "startTs": 2115210,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "闺 蜜 的 房 间 在 哪？ 不 对， 那 个 校 长 办 公 室 在 哪 儿 啊 啊 啊。 "
+   },
+   "endTs": 2129355,
+   "startTs": 2120770,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 儿 都 没 了。 "
+   },
+   "endTs": 2132760,
+   "startTs": 2129355,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 见 了 在 哪？ 哦。 "
+   },
+   "endTs": 2139240,
+   "startTs": 2135080,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吓 死 我 了。 在 这 儿。 "
+   },
+   "endTs": 2143510,
+   "startTs": 2140300,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "take。 "
+   },
+   "endTs": 2145460,
+   "startTs": 2143676,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "it easy on the door worry let's try try this stead ad literally yes blue shit up 大 门 不 就 弄 坏 了 吗？ "
+   },
+   "endTs": 2156820,
+   "startTs": 2146940,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "每 天 一看 就 照 片 it's so cool get ready to hold us。 "
+   },
+   "endTs": 2165000,
+   "startTs": 2156820,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "结 果 那 个 男 人， 那 个 工 具 人 教 他 的， 教 他 做 的 事。 "
+   },
+   "endTs": 2173245,
+   "startTs": 2168220,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "核 弹。 核 弹 威 力 we are toast here comes a whole arcadia bbed fire in police department so what should we do。 "
+   },
+   "endTs": 2185590,
+   "startTs": 2173390,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 2190060,
+   "startTs": 2187940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 哪 啊？ 妈 妈， 东 西 在 想 shit do something max 我 能 读 啥 嘛？ "
+   },
+   "endTs": 2200960,
+   "startTs": 2191720,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "进 去 躲 起 来 找 个 衣 柜 啊。 "
+   },
+   "endTs": 2206960,
+   "startTs": 2201146,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "think max rewind and find find something。 "
+   },
+   "endTs": 2214460,
+   "startTs": 2208200,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 2218240,
+   "startTs": 2216120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 在 炸 炸 之 前 先 要 把 报 警 器 给 灭 了 是 吧？ "
+   },
+   "endTs": 2224470,
+   "startTs": 2220380,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 不 是 怎 样？ 快 快 速 回 溯 来 着。 "
+   },
+   "endTs": 2231370,
+   "startTs": 2224470,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 2237860,
+   "startTs": 2235740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "this ananing door is no match for maximagician the breath ser open should cheap with her wwh shcyou down 这 样 门 也 不 会 坏 的 哈。 "
+   },
+   "endTs": 2258020,
+   "startTs": 2242340,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "welcome to my omain you are magic i have no clue how the hell you got in there but you did it sister the company i keep now let's find what we want and beat it my powers only go so far man i can see what the principal loxes room up fancy fower crap he must want everybody to know his money but no taste。 "
+   },
+   "endTs": 2282780,
+   "startTs": 2258020,
+   "id": 65,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "how can you try somebody who has a fucking bronze bird in his office i'm glad i was 操， 我 差 点 在 我 家 里 买 个 童 鸟 the principal had a more nair or acso you you still be a black wheat i'm going to pill for the papers on this ugly as desk。 "
+   },
+   "endTs": 2302840,
+   "startTs": 2287170,
+   "id": 56,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 2306890,
+   "startTs": 2304770,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "将 会 留 下 批 文。 你。 "
+   },
+   "endTs": 2311810,
+   "startTs": 2308790,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "将 会 留 下 批 文。 或 者 找 出 来 是 你， 你 就 坐 在 那 里 吵 着 让 我 看 看 the kate shine sweet and in the wrong place 阅 读 平。 "
+   },
+   "endTs": 2332440,
+   "startTs": 2312810,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "均 分 3:4 满 分 四分 哦， 高 材 生 啊， 最 顶 尖 学 生 的 代 表， 平 均 成 绩 一直 名 列 前 茅， 而 且 还 非 常 积 极 乐 观 态 度 和 安 静 的 工 作 态 度。 "
+   },
+   "endTs": 2344990,
+   "startTs": 2333500,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "课 外 活 动 例 如 他 的 上 门 送 餐 项 目 啊， 你 是 个 美 团 跑 腿 已 经 被 卡 万期 间 新 闻 认 可 并 报 道， 而 且 还 有 非 常 受 欢 迎 的 多 宗 教 学 学 习 小 组 一为 布 莱 克 威 尔 一系 列 的 精 神 文 明 创 为 精 神 文 明 项 目 增 添 光 彩。 "
+   },
+   "endTs": 2362480,
+   "startTs": 2344990,
+   "id": 77,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "并 且 还 有 在 学 校 史 上 最 好 的 出 行 记 录 之 一。 "
+   },
+   "endTs": 2366630,
+   "startTs": 2362480,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 好 像 有 一些 精 神 上 或 身 体 上 的 创 伤， 也 跟 他 简 短 聊 一聊， 看 起 来 很 伤 心， 但 他 含 糊 其 辞， 拒 绝 跟 我 继 续 交 谈。 "
+   },
+   "endTs": 2377150,
+   "startTs": 2366858,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 认 为 我 们 应 该 多 留 意 他， 并 且 确 保 他 有 没 有 受 到 其 他 同 学 的 一些 胁 迫， 本 人 非 常 怀 疑 这 一 点 就 好。 "
+   },
+   "endTs": 2384010,
+   "startTs": 2377150,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "关 于 凯 特 马 什 在 漩 涡 俱 乐 部 的 一段 有 争 议 的 视 频 现 在 正 在 进 行 安 全 调 查， 这 段 视 频 未 经 他 的 知 晓 和 同 意 就 被 上 传 到 互 联 网 上。 "
+   },
+   "endTs": 2394180,
+   "startTs": 2384050,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 还 声 称 自 己 在 派 对 之 后 被 带 到 了 医 院。 "
+   },
+   "endTs": 2397000,
+   "startTs": 2394180,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "详 情 见 附 件。 附 件 让 我 看 看 only two more files to go i certainly can't use that i certainly can't use this。 "
+   },
+   "endTs": 2413130,
+   "startTs": 2397000,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "looks like an oil paintings bill awful。 "
+   },
+   "endTs": 2420340,
+   "startTs": 2414380,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "look at this paril。 "
+   },
+   "endTs": 2424180,
+   "startTs": 2421400,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "tom weids 风 滚 草 是 啥 东 西 啊？ "
+   },
+   "endTs": 2431090,
+   "startTs": 2425620,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "weird this astle has a spotless record 3.7就 牛 批 了 吗？ "
+   },
+   "endTs": 2439875,
+   "startTs": 2431100,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "延 续 了 他 家 族 的 历 史 遗 产， 就 是 有 钱 嘛。 "
+   },
+   "endTs": 2445260,
+   "startTs": 2440064,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 在 结 束 的 成 绩 记 录 跟 各 种 各 样 的 课 外 活 动， 包 括 关 于 阿 卡 迪 亚 班 流 浪 汉 基 金 会 的 工 作。 "
+   },
+   "endTs": 2451680,
+   "startTs": 2445260,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "内 生 在 同 学 跟 教 职 工 中 非 常 受 欢 迎， 是 这 个 学 校 骄 傲 的 代 表。 "
+   },
+   "endTs": 2456900,
+   "startTs": 2451680,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "like i'm not going to read my own personal file 我， 我 要 读 一下 这 么 菜 的 吗？ "
+   },
+   "endTs": 2463470,
+   "startTs": 2456900,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 2:8。 这 个 女 孩 喜 欢 别 人 叫 她 麦 克 斯， 是 一个 安 静 而 专 注 的 学 生， 并 且 在 摄 影 方 面 有 很 大 的 潜 力。 "
+   },
+   "endTs": 2472090,
+   "startTs": 2463470,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "她 的 平 均 成 绩 经 常 上 下 波 动， 而 且 还 承 认 应 该 能 够 做 得 更 好。 "
+   },
+   "endTs": 2476400,
+   "startTs": 2472090,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 的 老 师 很 支 持 他 安 静 而 而 聪 明 的 特 点， 但 是 一些 老 师 抱 怨 他 过 于 紧 张， 而 且 经 常 爱 多 管 闲 事。 "
+   },
+   "endTs": 2483410,
+   "startTs": 2476400,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一些 教 员 希 望 麦 克 斯 在 课 堂 中 多 发 言， 并 且 观 念 更 明 确 一点， 而 其 他 的 教 员 只 希 望 他 在 课 上 少 发 言。 "
+   },
+   "endTs": 2490050,
+   "startTs": 2483410,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 一个 对 所 有 学 生 而 不 是 对 麦 克 斯 个 人 的 建 议。 "
+   },
+   "endTs": 2493890,
+   "startTs": 2490050,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "虽 然 他 最 近 与 布 莱 克 威 尔 的 保 安 发 生 一些 冲 突， 但 是 麦 克 斯 今 天 成 功 阻 止 他 的 同 学 凯 特 从 屋 顶 跳 楼 自 杀， 这 种 行 为 展 示 出 他 作 为 学 生 的 优 秀 品 格。 "
+   },
+   "endTs": 2505240,
+   "startTs": 2493890,
+   "id": 59,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 在 警 察 跟 教 职 工 的 调 查 仍 在 进 行， 但 是 他 的 勇 敢 是 无 可 置 疑 的。 "
+   },
+   "endTs": 2510370,
+   "startTs": 2505240,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 都 是 going to be 我 操， 他 也 很 厉 害 啊。 "
+   },
+   "endTs": 2517940,
+   "startTs": 2510370,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i i have to make sure warand doesn't have a criminal background 哦， 这 个 工 具 人 满 分 啊。 "
+   },
+   "endTs": 2528450,
+   "startTs": 2518540,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 工 具 人 是 超 级 高 材 生。 "
+   },
+   "endTs": 2531060,
+   "startTs": 2528450,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "牛 屁 啊。 "
+   },
+   "endTs": 2533380,
+   "startTs": 2531240,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 了。 "
+   },
+   "endTs": 2537060,
+   "startTs": 2534760,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "let's nab this last file sherlock always wanted to say nab。 "
+   },
+   "endTs": 2545820,
+   "startTs": 2539440,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "rittle doesn't seem so troubled based on all this but there's not much here about the police investigation 寸 子 都 没 有 成 绩。 "
+   },
+   "endTs": 2560185,
+   "startTs": 2548270,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "瑞 秋 安 帕 安 博 是 这 个 学 院 的 典 型 学 生 代 表， 他 在 他 的 所 有 学 科 和 许 多 课 外 活 动 中 都 很 突 出， 在 学 生 跟 教 职 工 中 很 受 欢 迎， 并 且 学 识 丰 富。 "
+   },
+   "endTs": 2571040,
+   "startTs": 2560185,
+   "id": 55,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 领 导 能 力， 这 些 都 是 他 这 个 学 校 优 秀 历 史 遗 产 的 证 明。 "
+   },
+   "endTs": 2575540,
+   "startTs": 2571040,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "它 的 未 来 目 标 也 非 常 多 样， 包 括 在 国 际 法 领 域 任 职 跟 成 为 一名 时 尚 的 model 当 然 也 有 这 个 学 校 作 为 他 的 支 柱， 他 将 会 实 现 他 所 有 的 梦 想。 "
+   },
+   "endTs": 2587640,
+   "startTs": 2575540,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好， 嗯， 这 个 是 一个 警 官 发 给 消 费 长 说， 我 想 告 诉 你， 瑞 秋 的 调 查 在 我 这 边 已 经 结 束 了。 "
+   },
+   "endTs": 2595610,
+   "startTs": 2587866,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 一直 希 望 能 找 到 一个 神 奇 的 线 索， 但 是 这 个。 "
+   },
+   "endTs": 2598980,
+   "startTs": 2595610,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 阿 卡 迪 亚 万又一次 掩 盖 住 了 一个 秘 密， 我 们 会 一直 留 心 这 件 事 的， 这 是 我 们 现 在 全 部 能 做 的 了， 谢 谢 你 的 帮 助。 "
+   },
+   "endTs": 2607010,
+   "startTs": 2598980,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "更 新。 不 幸 的 是， 瑞 秋 安 博 从 上 个 月 开 始 一直 没 有 来 上 学， 而 且 他 没 有 与 任 何 学 生 或 者 教 职 工 取 得 联 系， 家 长 如 今 也 不 知 道 他 的 去 向。 "
+   },
+   "endTs": 2617080,
+   "startTs": 2607010,
+   "id": 52,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 学 校 希 望 他 能 够 尽 快 回 归， 并 给 予 他 优 秀 的 学 业。 "
+   },
+   "endTs": 2621930,
+   "startTs": 2617080,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "人 都 没 了 还 读 书 读 读 读 man 我 人 都 读 没 了 bad ad glory 啊。 "
+   },
+   "endTs": 2630770,
+   "startTs": 2621930,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 克 洛 伊 啊。 就 我 们 只 有 啊 伊 丽 莎 白， 不 要 跟 着 我 玩 在 一起。 "
+   },
+   "endTs": 2639225,
+   "startTs": 2630896,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "问 题 学 生 几 乎 不 作 罪 啊。 这 不 就 是 我 吗？ "
+   },
+   "endTs": 2645035,
+   "startTs": 2639398,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 经 常 与 他 的 老 师 发 生 冲 突？ "
+   },
+   "endTs": 2647670,
+   "startTs": 2645035,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 我 倒 没 有， 我 跟 老 师 关 系 都 还 挺 好 的， 经 常 对 于 同 学 言 出 不 逊， 甚 至 摆 出 粗 鲁 的 姿 势。 "
+   },
+   "endTs": 2653700,
+   "startTs": 2647670,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 是 什 么 呀？ 比 中 指 吗？ "
+   },
+   "endTs": 2655920,
+   "startTs": 2653700,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 还 是 按 目 直 腿 啊 哎， 女 生 女 生 把 m 字 腿 甚 至 冲。 "
+   },
+   "endTs": 2662430,
+   "startTs": 2656052,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "因 此 造 成 了 许 多 课 堂 混 乱 的 什 么 哦， 造 成 课 堂 混 乱， 那 可 能 真 是 m 字 腿 啊。 "
+   },
+   "endTs": 2668280,
+   "startTs": 2662470,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "她 最 近 因 为 在 停 车 场 喷 涂 鸦 被 开 除 啊。 "
+   },
+   "endTs": 2672680,
+   "startTs": 2668280,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "画 个 涂 鸦 就 被 开 除。 虽 然 非 常 聪 明 且 有 很 大 的 潜 力， 他 却 选 择 自 己 的 时 间 与 精 力 浪 费 在 反 抗 我 们 自 由 民 族 的 学 校 上， 已 经 不 是 这 个 学 生 强 奸。 "
+   },
+   "endTs": 2683710,
+   "startTs": 2672824,
+   "id": 57,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 被 警 察 警 告 了， 跟 瑞 秋 放 在 一起。 "
+   },
+   "endTs": 2688690,
+   "startTs": 2683710,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i think we found everything in here i should go drain cloue now max you but have come check out these files nathan accuses rachel of bring drugs on campus and my step troll went along because he thinks rachel was a bad influence on me as if david is teaming up with nathan press card that's a bad sign nathan press up the third who is so money and you know the press card struck major bank to bury nather's real file look it reads like a rap sheet bad grades teacher complaint secret probation but i was expelled the press cots always get their ey's worth check out that no opening it's just some crazy drawing it's not a drawing look rachel in the darkroom rachel in the darkroom over and over that's it that's yes 监 禁。 "
+   },
+   "endTs": 2747020,
+   "startTs": 2688690,
+   "id": 139,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what does this even mean nathan is truly psychotic i know he has something to do with rachel missing wow listen to this david m always asks what's going on in my head david m always helpes me follow those he follows it's pretty cyptic no it sounds like they form some sort of weird team the superhebro se david was stocking kate hassling me and now we know he was all of a rachel too we are so going into his garage files because i'm getting a little paranoid in here we got our influst bail but maybe we shouldn't leave out a gift no davian not taking in the cold chair maked your powers include mind reading or did you just rewind because i try to steal the chair shit unconfused it's the powers of best friendship i know how you roll we should definitely get out of you 你 不 是 留 点 东 西 吗？ "
+   },
+   "endTs": 2806650,
+   "startTs": 2747020,
+   "id": 158,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 来 坐 上 来 说 大 便。 holy shit jacackboard teaching wiler that's a lot for the handichap there's $5000 i could pay fering back tonight this will chill out after you almost you know shot him are you going to make a big issue on this or just be wide and if the greenbacks for yourself i hope you do that instead lecturing me。 "
+   },
+   "endTs": 2834890,
+   "startTs": 2806650,
+   "id": 65,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "so frank knows things about rachel and he might talk if he's been paid right you are supermax and with the left overdo i'll take you on a road trip department for the day will stuck up on tax beer reed donuts and books from wwand and strip clock 在 我 手 上 自 己 能 做 好 事。 "
+   },
+   "endTs": 2859600,
+   "startTs": 2838920,
+   "id": 58,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "but you never know。 "
+   },
+   "endTs": 2861890,
+   "startTs": 2859600,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i feel like shit for taking that money。 "
+   },
+   "endTs": 2869560,
+   "startTs": 2863240,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 2873690,
+   "startTs": 2871570,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 恐 怖 啊， 这 什 么 东 西？ "
+   },
+   "endTs": 2878690,
+   "startTs": 2875590,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 2880650,
+   "startTs": 2878858,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 "
+   },
+   "endTs": 2885310,
+   "startTs": 2883190,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 女 人 好 过 分， 就 这 样 把 我 丢 了。 "
+   },
+   "endTs": 2890730,
+   "startTs": 2887750,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 2891790,
+   "startTs": 2890730,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ambish book scares me care for a midnight swim the black wall pool is our swimming you want to take that risk now it's been a cray week we deserve a little mindless fun in the water you anyway we're rich and nobody bust it so splash lash you're right we had to deserve it split splash did you actually just say hello i think i'm a good bed influence on you 我 操。 "
+   },
+   "endTs": 2926080,
+   "startTs": 2895670,
+   "id": 73,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 你 们 天 天 听 我 说 话 会 不 会 也 满 嘴 脏 话？ "
+   },
+   "endTs": 2929360,
+   "startTs": 2926080,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "we're。 "
+   },
+   "endTs": 2945470,
+   "startTs": 2943350,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "in the others there big fuck and deal i want that heated water we still have to play it cool kay i has still go to school here you can own this helhole once you figure out your reone power。 "
+   },
+   "endTs": 2961740,
+   "startTs": 2948810,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "clothes is so sacked for girls might out so and better follow her evil plan boys are girls。 "
+   },
+   "endTs": 2971750,
+   "startTs": 2962910,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 我 要 是 男 的 boys of good fifigures per 因 为 我 没 去 过， 不 是 我 变 态 哇。 "
+   },
+   "endTs": 2982560,
+   "startTs": 2973310,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 这 个 人 口 吐 芬 芳， 那 我 只 是 男 更 衣 室 啊， 不 让 进 啊。 "
+   },
+   "endTs": 2992090,
+   "startTs": 2982560,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 2993110,
+   "startTs": 2992090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 女 的， 对 不 起。 "
+   },
+   "endTs": 2995970,
+   "startTs": 2993290,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "而 且 而 且。 因 为 那 个 女 更 衣 室 比 较 容 易 出 轨， 我 们 为 什 么 不 能 一起 洗 澡 呢？ "
+   },
+   "endTs": 3006050,
+   "startTs": 2996270,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "black spirit 女 人， 你 回 答 我 这 个 问 题， 为 什 么 我 们 不 能 一起 洗 澡？ "
+   },
+   "endTs": 3011360,
+   "startTs": 3006050,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 没 有 到 那 层 关 系 吗？ 他 为 什 么 要 跟 我 分 开 洗 澡？ "
+   },
+   "endTs": 3014960,
+   "startTs": 3011360,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i sider the evolution 看 看 不 懂， 太 潦 草 了。 "
+   },
+   "endTs": 3022370,
+   "startTs": 3014960,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "先 确 认 一下 这 里 有 没 有 危 险。 "
+   },
+   "endTs": 3026275,
+   "startTs": 3022950,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 是 什 么？ some poor hipter lost the rape i i q always it's okay for nathan to be hooked on these drugs right this drugs。 "
+   },
+   "endTs": 3042130,
+   "startTs": 3026428,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "betty developed in jerson's class why 因 为 人 家 喜 欢 你 啊。 "
+   },
+   "endTs": 3054270,
+   "startTs": 3045980,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "人 家 喜 欢 你。 "
+   },
+   "endTs": 3056500,
+   "startTs": 3054270,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "that is really careless doesn't you know what happens when i'm around。 "
+   },
+   "endTs": 3062020,
+   "startTs": 3056720,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "this。 "
+   },
+   "endTs": 3065660,
+   "startTs": 3063540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "must be for training kids 啊， 这 还 有 板 板， 我 们 拿 一个 板 板 吗？ "
+   },
+   "endTs": 3075060,
+   "startTs": 3067320,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈 哈。 虽 然 会 潜 水， 但 是 憨 憨 游 泳 也 不 是 很 厉 害。 "
+   },
+   "endTs": 3080610,
+   "startTs": 3075060,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no way am i touch that jersey 不 拿 一个 板 板 吗？ "
+   },
+   "endTs": 3088410,
+   "startTs": 3080610,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 3093290,
+   "startTs": 3091170,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "sex me up 性 格 上 什 么 鬼 啊？ "
+   },
+   "endTs": 3103565,
+   "startTs": 3095790,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "sex me up 到 底 是 啥 说 什 么 意 思 啊？ "
+   },
+   "endTs": 3107365,
+   "startTs": 3103756,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哟， 这 个 厉 害 了， 为 什 么 还 有 蓝 色 的 这 什 么 东 西 啊？ "
+   },
+   "endTs": 3114320,
+   "startTs": 3107365,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "蚊 香 片 吗？ 这 是 那 种 电 热 蚊 香 片 吗？ "
+   },
+   "endTs": 3119360,
+   "startTs": 3114518,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 用 来 赶 裤 裆 里 的 蚊 子 吗？ "
+   },
+   "endTs": 3124450,
+   "startTs": 3119558,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 你 们 裤 裆 里 还 有 包 蚊 子 啊？ "
+   },
+   "endTs": 3126730,
+   "startTs": 3124450,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "厉 害 不 好 冒 坏。 "
+   },
+   "endTs": 3130670,
+   "startTs": 3126730,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 我 突 然 不 着 这 样 什 么 鬼 啊 啊。 "
+   },
+   "endTs": 3139560,
+   "startTs": 3130840,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 在 画 的 这 个 钉 钉 是 不 是 啊？ "
+   },
+   "endTs": 3144950,
+   "startTs": 3140560,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 着 有 点 不 像， 但 我 猜 应 该 是 画 在 这 种 地 方。 "
+   },
+   "endTs": 3149580,
+   "startTs": 3144950,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什。 "
+   },
+   "endTs": 3153690,
+   "startTs": 3151570,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "么 welcome the 1950 max is a femin奶 子 什 么 鬼 啊？ "
+   },
+   "endTs": 3166490,
+   "startTs": 3155470,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 不 懂。 "
+   },
+   "endTs": 3168150,
+   "startTs": 3166490,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "操。 "
+   },
+   "endTs": 3172160,
+   "startTs": 3170040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 声 音 啊 什 么 声 音 啊？ "
+   },
+   "endTs": 3179410,
+   "startTs": 3175080,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， i wonder 这 个 游 戏 没 有 吓 人 的 东 西 吧？ "
+   },
+   "endTs": 3186220,
+   "startTs": 3179420,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 他 妈 精 神 一直 紧 张 着， 没 听 我 好 像 语 气 很 轻 松， 就 是 我 他 妈 一直 在 警 戒， 没 有 吓 人 的 东 西 吧。 "
+   },
+   "endTs": 3196810,
+   "startTs": 3186220,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "this is fancy progresses 掉 在 这 种 地 方 还 是 不 要 捡 柴 用 嘛。 "
+   },
+   "endTs": 3203700,
+   "startTs": 3196880,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "脏 脏 的 没 有 啊。 嗯。 "
+   },
+   "endTs": 3207220,
+   "startTs": 3203700,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "娜。 "
+   },
+   "endTs": 3212990,
+   "startTs": 3210870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "娜， 你 baby daddy 什 么 鬼？ 这 旁 边 画 了 一个 爆 漫。 "
+   },
+   "endTs": 3223120,
+   "startTs": 3216630,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "操。 "
+   },
+   "endTs": 3228660,
+   "startTs": 3226540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "妈 的 傻 子 脏。 "
+   },
+   "endTs": 3234360,
+   "startTs": 3231820,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "差 点 被 张 卫 先 呛 死。 "
+   },
+   "endTs": 3239040,
+   "startTs": 3235660,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "maxcow field moral avenger or software es ciprocate。 "
+   },
+   "endTs": 3246600,
+   "startTs": 3239500,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 3249890,
+   "startTs": 3247770,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 什 么？ 肥 皂。 肥 皂。 肥 皂。 肥 皂。 "
+   },
+   "endTs": 3257650,
+   "startTs": 3250950,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "捡 肥 皂。 那。 那 咱 们 要 怎 么 洗 澡 啊？ "
+   },
+   "endTs": 3261520,
+   "startTs": 3257650,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 这 里 洗 吗？ "
+   },
+   "endTs": 3262695,
+   "startTs": 3261520,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "69resons to banger 看 不 懂。 天 哪， 我 操。 吓 死 我 了。 "
+   },
+   "endTs": 3275280,
+   "startTs": 3262740,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "妈 的， 原 来 自 己 是 通 着 的 吗？ "
+   },
+   "endTs": 3277350,
+   "startTs": 3275280,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 就 说， 你 怎 么 来 到 我 这 里 来 了？ "
+   },
+   "endTs": 3280090,
+   "startTs": 3277350,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "max try to find the light for the pool i want to see the sharks oters don't like sharks they pipe so do why hit that right 你 自 己 去 开， 不 要 让 我 去 看， 妈 的 吓 人 在。 "
+   },
+   "endTs": 3299930,
+   "startTs": 3284670,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 里 嘛。 开 灯。 开 灯。 开 灯 开 灯。 "
+   },
+   "endTs": 3305755,
+   "startTs": 3301410,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "整 天 就 知 道 叫 我 做 这 个， 叫 我 做 那 个。 "
+   },
+   "endTs": 3312440,
+   "startTs": 3305840,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 那 什 么 亮 亮 的。 "
+   },
+   "endTs": 3317000,
+   "startTs": 3313740,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "推 他 下 去 最 好， 我 怎 么 可 以 一脚 把 他 踹 下 去？ "
+   },
+   "endTs": 3325510,
+   "startTs": 3318090,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 一边 喊 着 沙 克， 然 后 一边 狠 狠 的 把 他 踹 下 去。 "
+   },
+   "endTs": 3330625,
+   "startTs": 3325654,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 是 什 么？ 我 操。 上 面 是 有 个 人 吗？ "
+   },
+   "endTs": 3334940,
+   "startTs": 3330625,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么？ "
+   },
+   "endTs": 3338060,
+   "startTs": 3335640,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "looks like i'm the four tax club bouncer decisions decision 是 这 个 吗？ "
+   },
+   "endTs": 3349110,
+   "startTs": 3342560,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 灯 吧？ 这 个 是 灯。 但 是 这 咋 开 啊？ "
+   },
+   "endTs": 3352705,
+   "startTs": 3349110,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 咋 开 呀？ 这 咋 开 呀？ 嗯， 这 有 个 小 房 间， 也 不 是 这 儿。 "
+   },
+   "endTs": 3362070,
+   "startTs": 3352705,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 在 这 一圈 圈 没 有 灯， 不 要 开 灯， 恐 怖， 你 开 灯 了， 我 就 我 自 己 就 猜 到 这 下 发 展 了， 然 后 一开 灯， 然 后 那 个 没 有 鲨 鱼， 然 后 那 个 那 个 里 面 浮 出 来 一具 尸 体。 "
+   },
+   "endTs": 3375670,
+   "startTs": 3363130,
+   "id": 56,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 都 已 经 知 道 了。 when i was safe to go back and water 啊， 是 这 里 吗？ "
+   },
+   "endTs": 3383520,
+   "startTs": 3375670,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 啊， 在 哪 里 开 灯 啊？ i don't think anybody is ever drown here i hope 这 什 么 氧 气 工 具 盒？ "
+   },
+   "endTs": 3398930,
+   "startTs": 3383520,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "there has to be a control panel for the light around here 哦， 在 这 个 对 吧？ "
+   },
+   "endTs": 3404430,
+   "startTs": 3398930,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 是 这 个 了。 "
+   },
+   "endTs": 3407530,
+   "startTs": 3404430,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "尸。 "
+   },
+   "endTs": 3411910,
+   "startTs": 3409790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "体 come on 尸 体 我 知 道。 "
+   },
+   "endTs": 3417970,
+   "startTs": 3413930,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 哟， 这 人 家 奶 奶 早 都 没 穿 哦。 "
+   },
+   "endTs": 3428640,
+   "startTs": 3419030,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "穿 了 对 不 起。 "
+   },
+   "endTs": 3430420,
+   "startTs": 3428640,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "time。 "
+   },
+   "endTs": 3434860,
+   "startTs": 3432740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "to do a dive max 不 要 跳 啊。 我 不 想。 "
+   },
+   "endTs": 3442980,
+   "startTs": 3436700,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 想 换 泳 衣 啊。 "
+   },
+   "endTs": 3444940,
+   "startTs": 3442980,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh yeah baby feels like hot up with my cash dash i'm queen of the world bow me you're not going to stand there watching me like zombie。 "
+   },
+   "endTs": 3458430,
+   "startTs": 3446290,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "don't you there come stop me happy okay you ask for it 而。 "
+   },
+   "endTs": 3469140,
+   "startTs": 3459440,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 女 人 居 然 还 是 花 臂。 你 是？ "
+   },
+   "endTs": 3473540,
+   "startTs": 3470200,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 是 穿 着 内 衣 就 下 来 了 吗？ "
+   },
+   "endTs": 3476325,
+   "startTs": 3473540,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 评 啊。 我 的 妈。 等 等 等 等 等 等 等。 "
+   },
+   "endTs": 3482920,
+   "startTs": 3476390,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you are so obvious i can't you watch the structure 哈 哈 哈 哈， 你。 "
+   },
+   "endTs": 3493510,
+   "startTs": 3482920,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 是 老 年 人 吗？ 排 水 都 这 么 缓 慢 的。 "
+   },
+   "endTs": 3498150,
+   "startTs": 3494810,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "out just rewind and yeah you would know about that 嗯， 我 也 会 睡 着， 我 躺 着， 我 会 浮 在 水 面 上。 "
+   },
+   "endTs": 3512590,
+   "startTs": 3498150,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i wish rage i was here she would totally love being in here at night 妈 的， 这 个 女 人 是 个 ky。 "
+   },
+   "endTs": 3521620,
+   "startTs": 3512590,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "跟 我 在 一起 就 提 别 的 女 人。 "
+   },
+   "endTs": 3527355,
+   "startTs": 3524240,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "she almost die today your power is changing everything knocks especially you i going to retell you're not some chicken shit anymore thanks girl for him you know what i need you're becoming like this force of nature or like luck of nature come on my power failed trying to rescue k maybe i'm just stumbling back and forth in time for what reason you don't stumble when you save me max 妈 的。 "
+   },
+   "endTs": 3561730,
+   "startTs": 3527538,
+   "id": 73,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 考 虑 后 果 不？ "
+   },
+   "endTs": 3562990,
+   "startTs": 3561730,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what if i had what if he didn't jump but you would be to head so it's time to start ving forward ard time and we're obviously connected since without me discover your power 不 不， 没 有 你， 我 不 会 尽 尽 力 而 死 去。 "
+   },
+   "endTs": 3580830,
+   "startTs": 3563030,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还， 还 是 捧 捧 一下 吧， 吹 个 彩 虹 屁。 "
+   },
+   "endTs": 3584280,
+   "startTs": 3580830,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "absolutely you make me feel like i know what i'm doing and you make me feel like i have a reason for still being an arcade obay i hope so stopping so god i'm humble you're like the smartest most talented person have ever known more than rachel amber。 "
+   },
+   "endTs": 3599760,
+   "startTs": 3584280,
+   "id": 48,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "dude i'm not her group y ok i'm sure you have black elbow is all over you like warrn 哼， 那 我 跟 你 的 前 女 友 作 比 较 什 么？ "
+   },
+   "endTs": 3613880,
+   "startTs": 3600390,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 是 处 男 终 结 者？ 而 我 说 这 个 好 了。 "
+   },
+   "endTs": 3616520,
+   "startTs": 3613880,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you're the broadkiller taps into you did not just say that plus i am not done with these arkidia a hillbilies i don't and you anyway we have bigger fish to fry right no is once you get over yourself you're going to make the world bow as long as you're there with me they don't look so sad i'm never leaving you。 "
+   },
+   "endTs": 3639470,
+   "startTs": 3616520,
+   "id": 62,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "now being called in here because。 "
+   },
+   "endTs": 3643820,
+   "startTs": 3640620,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "we're ypping instead of attacking each other ottaversua shark style i think i've had my pool experience for the year let's let's call a draw i'm going to freeze my asked off when i get out。 "
+   },
+   "endTs": 3659190,
+   "startTs": 3644940,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多。 "
+   },
+   "endTs": 3665760,
+   "startTs": 3663640,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "难 受 啊。 直 接 就 把 万一 然 后 就 套 在 这 个 里 面 吗？ "
+   },
+   "endTs": 3675345,
+   "startTs": 3670240,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "growth i feel like we just went swimming in ploring bay you would kill with your hair soft and chemicals you you know um。 "
+   },
+   "endTs": 3685280,
+   "startTs": 3675542,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hi 躲。 "
+   },
+   "endTs": 3692360,
+   "startTs": 3687420,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 这 里。 "
+   },
+   "endTs": 3699010,
+   "startTs": 3697020,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， we have to go now 好 吧， 离 开。 那 就 当 初 是 你 要 也 用 也 用， 久 也 用， 把 我 关 在 这 里 面， 我 找 不 到 出 口， 还 在 这 里， 是 这 里 吧？ "
+   },
+   "endTs": 3719520,
+   "startTs": 3699136,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "所 以 呢， 你 在 这 里 不 要 颠 颠 了， 我 也 不 知 道 去 哪 呀。 "
+   },
+   "endTs": 3725110,
+   "startTs": 3719660,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 莫 问 我 呀， 我 也 没 有 办 法 呀。 "
+   },
+   "endTs": 3728600,
+   "startTs": 3725110,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "dude。 "
+   },
+   "endTs": 3739310,
+   "startTs": 3737190,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hide like when we were kids i could use my power or just look for a hiding spride or both where are they 这 咋 这 咋 读 呀？ "
+   },
+   "endTs": 3756860,
+   "startTs": 3740970,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "骂。 "
+   },
+   "endTs": 3760710,
+   "startTs": 3758590,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 好 吓 人。 "
+   },
+   "endTs": 3766830,
+   "startTs": 3764230,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hello way there nobody nobody but you 啊， 跑 啊， 他 进 来 了。 "
+   },
+   "endTs": 3776710,
+   "startTs": 3768600,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "better now and hhalloween franks after today serious i。 "
+   },
+   "endTs": 3784590,
+   "startTs": 3776710,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "heard something over here 对 不 起。 "
+   },
+   "endTs": 3793080,
+   "startTs": 3785710,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i got flash line line stick 对 对 不 起。 对 不 起， 对 不 起。 "
+   },
+   "endTs": 3798960,
+   "startTs": 3793180,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿， 对 哈 哈 啊。 no 把 你。 no 把 你 把 这 我 都 说 了， 你 这 个 人 好 恐 怖。 "
+   },
+   "endTs": 3805910,
+   "startTs": 3798960,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 妈 是 这 人 比 鬼 还 恐 怖。 "
+   },
+   "endTs": 3810090,
+   "startTs": 3805910,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "撒 多 吗？ where are they 这 边 还 能 回 吗？ "
+   },
+   "endTs": 3822120,
+   "startTs": 3811120,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "妈 的， 这 里 回 不 了 啊。 "
+   },
+   "endTs": 3825000,
+   "startTs": 3822120,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 还 可 以 回。 "
+   },
+   "endTs": 3827200,
+   "startTs": 3825132,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 3833040,
+   "startTs": 3830920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 还 是 在 这 啊。 这 躲 个 锤 子， 我 只 能 跟 他 绕 了 呀。 "
+   },
+   "endTs": 3845810,
+   "startTs": 3836380,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来。 "
+   },
+   "endTs": 3846930,
+   "startTs": 3845810,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 我 神 奇 走 位。 "
+   },
+   "endTs": 3851910,
+   "startTs": 3849070,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "hello you were there nobody nobody but you。 "
+   },
+   "endTs": 3860680,
+   "startTs": 3855380,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 那 个 女 人， 她 躲 在 哪 里 啊？ "
+   },
+   "endTs": 3867030,
+   "startTs": 3861740,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 3868300,
+   "startTs": 3867030,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "闺 蜜 呢？ "
+   },
+   "endTs": 3873700,
+   "startTs": 3871280,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "出 去 i 看 i got flash line stick。 "
+   },
+   "endTs": 3882110,
+   "startTs": 3874890,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "抱 抱。 哎 哎。 "
+   },
+   "endTs": 3907700,
+   "startTs": 3902820,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 不 让 我 出 去？ 妈 的， 这 道 门 有 结 界， 拉 倒 门 有 结 界。 "
+   },
+   "endTs": 3919550,
+   "startTs": 3908880,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 3923340,
+   "startTs": 3921220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "正 好 在 这 盯 着 他， 那 他 没 有 结 界。 "
+   },
+   "endTs": 3929120,
+   "startTs": 3924520,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 要 去 哪 呀？ "
+   },
+   "endTs": 3930765,
+   "startTs": 3929120,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 要 去 哪 呀？ 啊。 "
+   },
+   "endTs": 3934690,
+   "startTs": 3930950,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "快 告 诉 我。 我 要 去 哪 里。 我 要 去 哪？ "
+   },
+   "endTs": 3940635,
+   "startTs": 3934846,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对。 "
+   },
+   "endTs": 3942540,
+   "startTs": 3940792,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 我 被 封 了。 "
+   },
+   "endTs": 3948540,
+   "startTs": 3945700,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 3953440,
+   "startTs": 3951320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 去 哪 里。 我 要 去 哪 里。 我 要 去 哪 里。 "
+   },
+   "endTs": 3959680,
+   "startTs": 3954680,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "恐 怖。 "
+   },
+   "endTs": 3969440,
+   "startTs": 3967140,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 跟 上 去 暗 杀 他。 "
+   },
+   "endTs": 3976100,
+   "startTs": 3971520,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 要 这 样 子 吗？ 我 们 要 杀 人 吗？ "
+   },
+   "endTs": 3983630,
+   "startTs": 3977770,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 吧， 你 们 在 骗 我。 "
+   },
+   "endTs": 3990180,
+   "startTs": 3983630,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真。 "
+   },
+   "endTs": 3995040,
+   "startTs": 3992920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 吗？ "
+   },
+   "endTs": 3999420,
+   "startTs": 3997120,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "神。 "
+   },
+   "endTs": 4004290,
+   "startTs": 4002170,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 妈 nx 按 上 他， 你 们 不 要 逗 我。 "
+   },
+   "endTs": 4010400,
+   "startTs": 4006670,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你， 你 不 要 逗 我。 呵。 "
+   },
+   "endTs": 4012825,
+   "startTs": 4010400,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 到 底 要 怎 么 办？ 怎 么 请 你 的 杀 他？ "
+   },
+   "endTs": 4017890,
+   "startTs": 4013004,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 要 不 要。 哦， 那 个 女 人 在 门 后 面。 "
+   },
+   "endTs": 4022840,
+   "startTs": 4017890,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 我 要。 我 要 叫 上 门 后 面 的 那 个 女 人， 然 后 跟 她 一起 走 是 吧？ "
+   },
+   "endTs": 4028100,
+   "startTs": 4022840,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 4032110,
+   "startTs": 4029990,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 在 门 后 面 吗？ 哦， 咋 出 去 啊？ "
+   },
+   "endTs": 4042520,
+   "startTs": 4035030,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "tom。 "
+   },
+   "endTs": 4052540,
+   "startTs": 4050420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you're so invisible 哼， 我 太 屌 了。 "
+   },
+   "endTs": 4059280,
+   "startTs": 4053840,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "wait。 "
+   },
+   "endTs": 4068610,
+   "startTs": 4066490,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "turn around we're coming we have to find another way out this is full shit you can go back to your door now you're black hole fusidence crash at my place and i you want me to crash through the black will security officer i just bust it live so i'll be safe okay into the 啊。 "
+   },
+   "endTs": 4089940,
+   "startTs": 4069910,
+   "id": 56,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "快 上 车。 "
+   },
+   "endTs": 4093550,
+   "startTs": 4089940,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "haha later bkers makes you rock we are so fucking awesome 哈 哈 yes yes 哈 哈 哈。 "
+   },
+   "endTs": 4107920,
+   "startTs": 4099140,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 完 了 完 了。 完 了。 哎， 我 心 脏 跳 的 好 快。 "
+   },
+   "endTs": 4113680,
+   "startTs": 4108420,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 4115160,
+   "startTs": 4113680,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 我 可 怕 这 种 躲 避 战 了。 我 之 前 玩 那 个 cos party 实 体 派 对 的 时 候， 那 个 躲 避 啊， 这 个 追 逐 啊， 每 次 玩 心 脏 都 要 掉 几 派， 感 觉 减 瘦 啊。 "
+   },
+   "endTs": 4129840,
+   "startTs": 4117260,
+   "id": 49,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为。 "
+   },
+   "endTs": 4134910,
+   "startTs": 4132790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 不 怕 呀？ 那 怕 有 什 么 办 法， 就 是 怕 害 怕。 "
+   },
+   "endTs": 4141530,
+   "startTs": 4137290,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "胆 子 小 呀。 "
+   },
+   "endTs": 4144870,
+   "startTs": 4141530,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 件 事 情 就 能 把 我 吓 到。 "
+   },
+   "endTs": 4148850,
+   "startTs": 4145410,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 这 女 人 好 奇 怪， 你 都 跟 我 一起 睡 觉 了， 昨 天 还 不 跟 我 一起 洗 澡。 "
+   },
+   "endTs": 4156830,
+   "startTs": 4149370,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "游。 "
+   },
+   "endTs": 4161840,
+   "startTs": 4159720,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "戏 也 怕 呀。 游 戏 也 是 很 怕 很 吓 人 的。 "
+   },
+   "endTs": 4169280,
+   "startTs": 4164700,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "胆 小 好 胜 说 的 就 是 我。 "
+   },
+   "endTs": 4176260,
+   "startTs": 4170120,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 不 盖 被 子 的 吗？ 这 是 他 那 个 床 头 写 了 一个 i can sleep 睡 不 着 自 拍 自 拍 all his remember this moment got。 "
+   },
+   "endTs": 4191660,
+   "startTs": 4179440,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "a bombottog。 "
+   },
+   "endTs": 4196880,
+   "startTs": 4193920,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 4201290,
+   "startTs": 4199170,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "人 拍 照 完 全 不 够 图 的 好 狠 狠。 "
+   },
+   "endTs": 4205990,
+   "startTs": 4202650,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i feel like a different world yesterday we like to skid mark on black well last night like it needs another one。 "
+   },
+   "endTs": 4214160,
+   "startTs": 4205990,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i like to do something good for my school and arkadi obay i can even submit my photo to represent i just don't want to be rejected every great artist gets rejected before they get accepted so you have to enter a photo even though i'm pimping the school and town you want to torch come on i don't want to see arcadia bay burned to the shore and just say shit like that because i'm then trying to get out here since 那 当 然 是 不 还 钱 直 接 跑 了。 "
+   },
+   "endTs": 4245220,
+   "startTs": 4216330,
+   "id": 93,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i could find rachel and pay frank off and still living to start a home in life wish we could just paying out all morning would be used to maybe we should get up i have to get back of a black house soon oh does the school girl have a test today i'm starting to feel like going to blackground everyday is a test i just seem to get on a regular school sculdule again。 "
+   },
+   "endTs": 4271350,
+   "startTs": 4245220,
+   "id": 75,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "起。 "
+   },
+   "endTs": 4275540,
+   "startTs": 4273420,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来， 别 睡 了。 "
+   },
+   "endTs": 4281240,
+   "startTs": 4277500,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "is they keep turn and their laokki i take address now。 "
+   },
+   "endTs": 4289750,
+   "startTs": 4282770,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "joy knows a part wow remember this old phone we decorated it together 要 看 她 俩 是 从 小 的 闺 蜜 啊。 "
+   },
+   "endTs": 4303760,
+   "startTs": 4290750,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 么 幼 稚 的 装， 肯 定 是 很 小 很 小 的 时 候 就 认 识 了。 "
+   },
+   "endTs": 4308270,
+   "startTs": 4303770,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "frank might think twice about messing with chloe now but if david finds out shit storm。 "
+   },
+   "endTs": 4316850,
+   "startTs": 4308514,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "still reaks like chloring backteration see if you can find a suitable after my fashion able 你 的 fashion 后 怎 么 这 么 色 气 呢？ "
+   },
+   "endTs": 4331180,
+   "startTs": 4318210,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 时 尚 的 洞， 让 我 看 看 你 的 fashion 后 好 吧。 "
+   },
+   "endTs": 4337900,
+   "startTs": 4331180,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "time for some cloudy costly hey there you go rgil loved a bunch of clothes me she's your size but not quite my style next you don't have a styliet at least give it a try you can always rewind back to your core and brand t shirt engineer genes he suck i like more certain genes but it would be called a trial and rache's closed just to see if they fit stop second guessing yourself max put this on and let your inner punk rock girl come out you can afford to take chances whenever whatever you want to try um e.g. "
+   },
+   "endTs": 4374900,
+   "startTs": 4337900,
+   "id": 103,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i tell you to kiss me why i double there you kiss me me me 啊。 "
+   },
+   "endTs": 4381150,
+   "startTs": 4374900,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "天 呐。 "
+   },
+   "endTs": 4387040,
+   "startTs": 4382820,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "damn your hard corn acks now i can text war and tell them me doesn't stand a chance unmust season a girl and irl action is such a dark i mean that was priceless when i kiss chloe she didn't think i worse。 "
+   },
+   "endTs": 4410310,
+   "startTs": 4390670,
+   "id": 42,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 4414660,
+   "startTs": 4412540,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "个 女 孩 表 面 上 很 酷， 但 是 她 内 心 已 经 在 疯 狂 的 乱 跳 了， 她 很 激 动。 "
+   },
+   "endTs": 4424900,
+   "startTs": 4416740,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "look at sick max a couple tax and peer things that will make a thresh out of you yet ready for the mosh pit shocker a bra 完 了， 穿 的 衣 服 动 作 都 变 坏 了。 "
+   },
+   "endTs": 4437260,
+   "startTs": 4425084,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i have to make first i promise not the though what's not rewide and find okay。 "
+   },
+   "endTs": 4445350,
+   "startTs": 4437404,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "oh my god let's not so amazing i believe the cats here 凯 特 疯 狂 给 我 发 消 息。 "
+   },
+   "endTs": 4465900,
+   "startTs": 4451500,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啦 啦 啦 啦。 "
+   },
+   "endTs": 4473840,
+   "startTs": 4469740,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "做 饭。 good morning jorrachel i mean max who would you startled me when you fit those closed well and god you not a whole reason of hura chloe can tell me exactly what you want to try on 我 很 够 要， 嗯 嗯。 "
+   },
+   "endTs": 4494390,
+   "startTs": 4475500,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎， 你 这 学 校 有 点 怪 啊。 一般 是 薄 饼 煎 饼 里 面 加 了 鸡 蛋 和 培 根， 让 两个 拆 开， 让 我 选 一个， 是 不 是 有 点 过 分？ "
+   },
+   "endTs": 4507405,
+   "startTs": 4497660,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 碳 水 化 合 物？ 这 个 是 蛋 白 质， 那 还 是 蛋 白 质 质。 "
+   },
+   "endTs": 4514380,
+   "startTs": 4507405,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "acing backing all the way remember when you guys would sleep in until i felt wicky icky eggs and bakky totally wicy and and so fast so this time you can help me with ingredients i need you to grab me the actual eggs and the bacon 啊， i can hand with 只。 "
+   },
+   "endTs": 4534290,
+   "startTs": 4514380,
+   "id": 52,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 是 在 冰 箱 里 拿 呀。 那 还 好 还 好。 "
+   },
+   "endTs": 4539890,
+   "startTs": 4536790,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 还 以 为 让 我 去。 "
+   },
+   "endTs": 4542210,
+   "startTs": 4539890,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 还 以 为 你 让 我 去 抓 个 the same frigator 鸡 蛋 在 哪？ "
+   },
+   "endTs": 4551460,
+   "startTs": 4544820,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 蛋 不 放 冰 箱 的 吗？ "
+   },
+   "endTs": 4553720,
+   "startTs": 4551460,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 什 么 东 西 啊？ the eggs always come first as joys used to say thanks i have all these years and everything has happened it's great to see you and clothes together again she hasn't had a good friend since you are racl ah those clothes remind me so much of her such a sweet girl one does hope she's live in love in early i'd love to think that too joice but where are the same page max markey open that rachel will show up or even send a message to chloe from hollywood or wherever she is 嗯。 "
+   },
+   "endTs": 4596860,
+   "startTs": 4553930,
+   "id": 101,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "问 他 们 的 两个 any reason that rachel might be not a close and left without her cloe could pass everybody off but her they were almost joined at the head reminded me of you in chloe rachel wasn't as grounded as you i'm grounded since when maybe that's why chloe x rachel so much 为 什 么 我 要 帮 他 找 前 女 友 呢？ "
+   },
+   "endTs": 4623820,
+   "startTs": 4598880,
+   "id": 67,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you actually jealous of rachel 有 一 点。 "
+   },
+   "endTs": 4627390,
+   "startTs": 4623820,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 一 点。 maybe rachel was so much calmore than me ha you think then why has chloe e been telling me she wishes she could be more lucky over the past five years doubted did she really five years ago feels like a thousand now and that makes me what a century old you were only 18 max oh h you only i could go back it's not all that choice well up a breakfast bit for us queens and a king go set at the table。 "
+   },
+   "endTs": 4664980,
+   "startTs": 4627588,
+   "id": 87,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "麦。 "
+   },
+   "endTs": 4669440,
+   "startTs": 4667320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "片 粥 啊， 我 要 吃 这 个。 这 个 好 吃。 "
+   },
+   "endTs": 4674560,
+   "startTs": 4671580,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "how do you don't eat the same cereal 这 个 燕 麦， 然 后 玉 米 片， 然 后 葡 萄 干， 然 后 一 点 瓜 子， 然 后 泡 冰 的 牛 奶。 "
+   },
+   "endTs": 4686720,
+   "startTs": 4674560,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 吃 好 吃。 "
+   },
+   "endTs": 4688710,
+   "startTs": 4686720,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i。 "
+   },
+   "endTs": 4698740,
+   "startTs": 4696620,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "guess nobody waters the plant here 花 生 酱。 这 是 什 么？ "
+   },
+   "endTs": 4706300,
+   "startTs": 4699800,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i don't wanna be famous this 突。 "
+   },
+   "endTs": 4710820,
+   "startTs": 4706320,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "突 然 降 雪 更 反 常。 世 界 末 日 要 来 了 吗？ "
+   },
+   "endTs": 4716460,
+   "startTs": 4711820,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "thank you so much joice i'm never leaving this table good you can clean。 "
+   },
+   "endTs": 4723760,
+   "startTs": 4716960,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "培 根 不 好 吃， 我 不 喜 欢 吃 培 根。 "
+   },
+   "endTs": 4736410,
+   "startTs": 4732610,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "火 腿 倒 是 挺 好 吃 的。 "
+   },
+   "endTs": 4740730,
+   "startTs": 4737650,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "bring those eggs and fake into my belly 你 他 妈 还 有 剩 都 没 吃 完 ing those eggs and fake into my belly 现 在 开 起 来 了 吗？ "
+   },
+   "endTs": 4758560,
+   "startTs": 4742030,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i'm。 "
+   },
+   "endTs": 4759620,
+   "startTs": 4758560,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "glad that's creamy and not cruchy seeing you again ah made me remember so much i know these photos don't measure up to your work met my favorite photographers probably take pictures similar to yours you make david happy choice he wants us all to be happy max it was not great to show in it i don't think you can rock this output like rachel you have your own cool style。 "
+   },
+   "endTs": 4796120,
+   "startTs": 4761460,
+   "id": 71,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "wilder i totally remember that day i'm glad william took this picpicture with this instant camera oh the last picture he have a talk he had his car out right after this and 我 感 觉 游 戏 的 作 者 也 是 个 喜 欢 摄 影 的 人。 "
+   },
+   "endTs": 4821450,
+   "startTs": 4798540,
+   "id": 49,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i know joyce i'm sorry i didn't show you this to be more bid in fact i want you to have this this was when my baby was so full of life and that she was hopeful positive everything she's not today and this was the last time i have a solve e truly happy did。 "
+   },
+   "endTs": 4847840,
+   "startTs": 4821450,
+   "id": 55,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you guys have a bonding session about how fucked up i'm it's not always about you chloe please it's too early to stop pick in a fat it instead keep the word and busy what you go pick in the garage now stop whispering or all know you're talking about me stop being so noisy mother jez i can't do anything around here without everybody getting up in my shit no one can even joke with you chloe you fly off the handle like that excuse me i have to use the bathroom sure one off and p when you should back me up now who's being in paranoid just listen to yourself nobody else does i do need to get into davids computer he's gotta be hiding shit。 "
+   },
+   "endTs": 4896490,
+   "startTs": 4849080,
+   "id": 128,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no shit needs a password how about step dush drag on i need more clues。 "
+   },
+   "endTs": 4907590,
+   "startTs": 4898210,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nothing。 "
+   },
+   "endTs": 4913140,
+   "startTs": 4911020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "to see here。 "
+   },
+   "endTs": 4916740,
+   "startTs": 4914260,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一定 是 他 最 喜 欢 的 女 主 播 的 生 日。 "
+   },
+   "endTs": 4923580,
+   "startTs": 4918460,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "maybe i could try stepped head for the password。 "
+   },
+   "endTs": 4928460,
+   "startTs": 4924180,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 4946740,
+   "startTs": 4944620,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 房 间 里 找 密 码， 这 墙 上 不 是 有 个 记 号 吗？ "
+   },
+   "endTs": 4957600,
+   "startTs": 4951880,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "naturally david would buy a heavy duty military padlock i can even see the combination that might be useful passwords。 "
+   },
+   "endTs": 4968510,
+   "startTs": 4958270,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "dragon 那 肯 定。 max you totally throws a laptop。 "
+   },
+   "endTs": 4984960,
+   "startTs": 4978640,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 4990140,
+   "startTs": 4988020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 是 组 合 喽。 "
+   },
+   "endTs": 4996080,
+   "startTs": 4993180,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 操 这 人 好 可 怕。 这 么 多 枪。 "
+   },
+   "endTs": 5001610,
+   "startTs": 4996370,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "there's no way click but that gone back now。 "
+   },
+   "endTs": 5007490,
+   "startTs": 5003390,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "um maybe this i d number might work。 "
+   },
+   "endTs": 5015220,
+   "startTs": 5010040,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i。 "
+   },
+   "endTs": 5018790,
+   "startTs": 5016670,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "could try the license number for the password 这 么 多。 "
+   },
+   "endTs": 5027270,
+   "startTs": 5020150,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 觉 得 那 些 都 不 是。 david read this alive what do you learn。 "
+   },
+   "endTs": 5034180,
+   "startTs": 5027270,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "david has been dragging his head round since 2001。 "
+   },
+   "endTs": 5042620,
+   "startTs": 5036780,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 5045760,
+   "startTs": 5043640,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 2001。 "
+   },
+   "endTs": 5049840,
+   "startTs": 5047000,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "joys maritis well of wrote let's get married that might be a useful password 这 么 多 要 试 吗？ "
+   },
+   "endTs": 5060865,
+   "startTs": 5052280,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "now the colleagues ready to roll this is a better hobby for david than surveillance even david matson might be an angel to somebody else 给 我 凡 间 的 天 使 不 断 整 治 咖 啡。 "
+   },
+   "endTs": 5081160,
+   "startTs": 5061026,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "let's you could be a passport here 给 一位 现 实 中 的 英 雄 607勘 测 公 司， 这 线 索 也 太 多 了 呀。 "
+   },
+   "endTs": 5096150,
+   "startTs": 5081404,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "cude can't picture david driving joys around with this on the guard。 "
+   },
+   "endTs": 5108200,
+   "startTs": 5102180,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "obviously david parents care about him that day might be a good password 是， 咱 们 已 经 有 一大 堆 的 密 码 了。 "
+   },
+   "endTs": 5123070,
+   "startTs": 5110810,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 军 队 个 人 还 是 家 呢？ 跟 军 队 有 关。 "
+   },
+   "endTs": 5131040,
+   "startTs": 5123300,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "magic aball says no no way max you totally frost the laptop。 "
+   },
+   "endTs": 5140030,
+   "startTs": 5133170,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 5143640,
+   "startTs": 5141520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 就 个 人 这 个 啊。 "
+   },
+   "endTs": 5152580,
+   "startTs": 5145960,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nuke 嗯。 "
+   },
+   "endTs": 5155700,
+   "startTs": 5152812,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "四川 我 人 也 没 了。 "
+   },
+   "endTs": 5163290,
+   "startTs": 5157570,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "潇 潇， 不 是 刚 刚 试 过 了， 试 过 了， 刚 试 过 了。 "
+   },
+   "endTs": 5171930,
+   "startTs": 5163570,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 5177140,
+   "startTs": 5175020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "应 该 不 可 能 是 假。 我 觉 得 这 个 人 很 自 我 呀。 "
+   },
+   "endTs": 5185380,
+   "startTs": 5181020,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 试 试 这 个 worst hacker ever no。 "
+   },
+   "endTs": 5190900,
+   "startTs": 5185380,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "保。 "
+   },
+   "endTs": 5196440,
+   "startTs": 5194320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "持 张 开 双 子 啊。 "
+   },
+   "endTs": 5202500,
+   "startTs": 5199240,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 5211440,
+   "startTs": 5209320,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "就 只 能 一个 个 试 angle angle。 "
+   },
+   "endTs": 5219000,
+   "startTs": 5214060,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "家。 "
+   },
+   "endTs": 5226160,
+   "startTs": 5224040,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吗？ "
+   },
+   "endTs": 5230330,
+   "startTs": 5228300,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 日 期 还 是 这 个 日 期 呢？ "
+   },
+   "endTs": 5234960,
+   "startTs": 5230512,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "先 试 试 右 边 这 个 magic able says no 这 个 我 试 过 了。 "
+   },
+   "endTs": 5241000,
+   "startTs": 5234960,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对， 咱 们 快 吃 完 了。 "
+   },
+   "endTs": 5251380,
+   "startTs": 5248680,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "school max the hacker strikes again wow poilerer rachel definitely hooked up with frank 瑞 秋 的 资 料 整 周 没 有 上 课， 弗 兰 克 跟 瑞 秋 再 次 见 面， 瑞 秋 不 回 他 的 宿 舍， 跟 踪 瑞 秋 到 了 灯 塔。 "
+   },
+   "endTs": 5270810,
+   "startTs": 5251516,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "案 情 报 告， 18岁 于 下 午 2:35 在 学 园 因 涉 因 因 涉 私 藏 管 制 物 品 被 逮 捕。 "
+   },
+   "endTs": 5281970,
+   "startTs": 5270942,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "举 报 者 是 大 卫 学 校 保 安 的 队 长， 曾 目 睹 他 试 图 藏 匿 一个 可 疑 的 医 药 包。 "
+   },
+   "endTs": 5287090,
+   "startTs": 5281970,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 名 警 官 回 应 了 该 举 报 并 审 问 了 安 博 小 姐， 而 他 否 认 藏 匿 物 品 并 威 胁 了 这 名 警 官。 "
+   },
+   "endTs": 5293540,
+   "startTs": 5287090,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "经 搜 查， 他 包 内 装 有 各 种 违 法 药 品 详 见 附 件 instead of stocking cake david could have helped her 凯 特 每 次 上 课 都 走 一样 的 路， 偷 听 到 凯 特 和 丹 娜 讨 论 漩 涡 俱 乐 部 派 对 物 资 哦。 "
+   },
+   "endTs": 5310400,
+   "startTs": 5293540,
+   "id": 57,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "男 厕 所 里 面 经 常 出 现 这 个 名 字 是 丹 娜 呀。 "
+   },
+   "endTs": 5313880,
+   "startTs": 5310400,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 来 这 个 人 很 在 男 生 里 面 很 很 厉 害 哦。 "
+   },
+   "endTs": 5318040,
+   "startTs": 5313880,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 到 凯 凯， 他 跟 他 的 朋 友 在 一起， 他 懂 得 他 的 圣 经。 "
+   },
+   "endTs": 5322330,
+   "startTs": 5318040,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "凯 特 在 洗 手 间 呆 的 时 间 比 其 他 人 长， 吸 毒 看 到 凯 特 在 课 后 帮 助 老 师 不 要 相 信 有 山 阳 湖 的 成 年 人。 "
+   },
+   "endTs": 5330970,
+   "startTs": 5322330,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "凯 特 自 从 那 次 漩 涡 俱 乐 部 的 派 对 就 闭 门 不 出， 甚 至 不 去 教 室 吸 毒， 尝 试 与 凯 特 谈 论 关 于 那 次 派 对 的 事 情， 变 得 很 不 安， 还 逃 走 了。 "
+   },
+   "endTs": 5342210,
+   "startTs": 5330970,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "心 里 有 鬼。 "
+   },
+   "endTs": 5343900,
+   "startTs": 5342210,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "creepy buster 麦 克 斯 的 网 络 昵 称 查 到 我 们 身 上 了。 "
+   },
+   "endTs": 5353860,
+   "startTs": 5345750,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "疯 狂 的 麦 克 斯， 蜜 丝 佛 陀。 "
+   },
+   "endTs": 5357610,
+   "startTs": 5353860,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "蜜 丝 佛 陀 是 想 说 什 么？ 黑 暗 天 使。 "
+   },
+   "endTs": 5363350,
+   "startTs": 5357802,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 还 在 调 查 我 们。 "
+   },
+   "endTs": 5367370,
+   "startTs": 5364350,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i better talcry about this now just one more thing to make her sad and mad。 "
+   },
+   "endTs": 5376800,
+   "startTs": 5368490,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ice。 "
+   },
+   "endTs": 5384240,
+   "startTs": 5382120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "breakfast david yet you back already that's what happens when you lose your job is head of black whalsecurity what happened what you would expect to happen in this pc college bultiage prince will take the words of line stones students over a veteran and law professional ah again this isn't the first time you've gotten in trouble there now it's the last time i get a lawyer to sue there as。 "
+   },
+   "endTs": 5419050,
+   "startTs": 5389260,
+   "id": 71,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "figures you'd be here that's your racial amber halloween costume you know more better than me no you in che think you know more than any book like all teenagers leave max alone david 啊， i believe you got fired no of course i can believe you got fired did you threaten some paul student with a stocks he threats them with surveillance cameras so we can spy on everybody like he splies on all of us here don't start chloe not now yeah i'm just always starting ship right you a total paranoid day not not now chloe you used to call me a loser for getting kicked out of black well so who's the loser now david who haven't you accused your harrest between your investigations in the rachel and kate what if you ve done besides getting trouble 那 肯 定 要 支 持 克 洛 伊 啊。 "
+   },
+   "endTs": 5476400,
+   "startTs": 5421930,
+   "id": 150,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you're a bully david i saw you haraskate mars when she was going through hell you could have totally helped her everybody at blackle as a suspect to you accept nation press card that's why the students and bckling don't like you you even threatened me i do respect your service but you don't respect anybody you're smoking pot in chloes room that's illegal so it's fying on people in your family at your work why do you have photos of kate martin rachel eboring your files anyway what is this true max yes david what do you have these files at all i find this very disturbing i do not have to take this kind of interrogation not from you punks maybe you should calm down oh you're turn it on me now hh course women always stick together will screw you date it you better go to a hotel until we figure this out you kick me out of my own home it's my home did it paid for and in my name you know the law right i thought i knew a lot of things like what i'm about flag have a nice day chloe for once just please shut up i hope joice doesn't hate me for tearing into david 当 然 不 会 啊。 "
+   },
+   "endTs": 5565630,
+   "startTs": 5476400,
+   "id": 218,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 快 走。 i don't want see or hear you again max you've hurt me and my family enough 明 天 叫 你 出 去 哟， 你 们 三个 人 站 成 这 样， 我 很 尴 尬 呀。 "
+   },
+   "endTs": 5581510,
+   "startTs": 5565854,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "max don't be yourself up david turn this。 "
+   },
+   "endTs": 5586380,
+   "startTs": 5581510,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "max that give me chills and you better not remind this one 对 不 起。 "
+   },
+   "endTs": 5602160,
+   "startTs": 5591490,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谢。 "
+   },
+   "endTs": 5612140,
+   "startTs": 5610020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谢 你 给 我 提 示。 "
+   },
+   "endTs": 5622640,
+   "startTs": 5619800,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 回 到 了 哪 一步 啊？ "
+   },
+   "endTs": 5629950,
+   "startTs": 5623870,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "a game。 "
+   },
+   "endTs": 5637830,
+   "startTs": 5634990,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "leave mac start。 "
+   },
+   "endTs": 5644430,
+   "startTs": 5639790,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "listen we don't know that david anything and nobody has any proof against him as far as we know it's nathan press got who's the real threat so far i would cut david flag here how would you how generous king max so suddenly doesn't matter how shadie david is connecting or that he keeps all those weird files on your classmates you're always going off on how creepy enough i don't want anybody being accused of anything there's been too much of that crap going on around here lately and i don't want it in my home well i agree with that now if you all don't mind i'd like to forget about work and sit down and eat some of this incredible group i have to take a dump you coming max 好 吧。 "
+   },
+   "endTs": 5694710,
+   "startTs": 5646570,
+   "id": 135,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一起 拉 屎。 "
+   },
+   "endTs": 5696280,
+   "startTs": 5694710,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "maybe i would do easy on david for joics sake。 "
+   },
+   "endTs": 5701620,
+   "startTs": 5697220,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "thanks for letting me down again max why can't you just rewise why don't have to see you defending that ask all 这 是 为 你 好。 "
+   },
+   "endTs": 5712770,
+   "startTs": 5703760,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 个 人 真 的 是。 "
+   },
+   "endTs": 5716020,
+   "startTs": 5712770,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "thanks again for defending me match but this is my family now max i appreciate you sticking up for david and our family even if chloe doesn't。 "
+   },
+   "endTs": 5732790,
+   "startTs": 5718170,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 为 你 好。 "
+   },
+   "endTs": 5738140,
+   "startTs": 5735480,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 还 不 跟 我 说 话 了？ 哇， 你 这 个 女 人 真 的 是 妈 的， 亲 都 亲 过 了， 现 在 要 我 干 嘛 呢？ "
+   },
+   "endTs": 5752600,
+   "startTs": 5738920,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现。 "
+   },
+   "endTs": 5753780,
+   "startTs": 5752600,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "在 我 要 干 嘛 呢？ 我 要 去 上 学 了。 "
+   },
+   "endTs": 5763250,
+   "startTs": 5760120,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "再 见， 我 要 离 开 你 们 这 个 家 庭 了。 "
+   },
+   "endTs": 5766260,
+   "startTs": 5763250,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "wasn't i i went their david laptop i found pictures of rachel and ank being more than friends right no way max she was disposing to tease frank if you're not going to believe me why only check out the frantass's r v what that had approve frank has rache's bracelet what else does he have in there mother fucker better not have anything for his sick。 "
+   },
+   "endTs": 5804310,
+   "startTs": 5777820,
+   "id": 66,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "let's check the door think it's so wasted he sometimes forgets to log in 这 人 在 吃 个 寂 寞 吗？ "
+   },
+   "endTs": 5817950,
+   "startTs": 5806510,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i can't believe you hang out with him not anymore we have to be casual angers here shipples okay here's the plan i'll go to the diner and distract frank by telling him i have this money but he needs to come with me then come in and wine so frank isn't see me then you can tell frank he needs to check out his rv and then you were wind after you get the key and and 好 复 杂。 "
+   },
+   "endTs": 5843340,
+   "startTs": 5818082,
+   "id": 80,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "记 不 住。 i got this i'll be right back don't let my epic plan get the way of yours i'll try to scround up a schoobie snack at district as majing mud now to find a quick and easy way to snack frank keys。 "
+   },
+   "endTs": 5859320,
+   "startTs": 5843340,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 记 住。 "
+   },
+   "endTs": 5864600,
+   "startTs": 5862240,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "爸 爸 哦， 原 来 我 还 有 爸 爸。 "
+   },
+   "endTs": 5871980,
+   "startTs": 5865840,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "good ward bacon i'm ready it a nosh sh again ah but i need to get those keys from frying nathan and frank together that's a bad combo。 "
+   },
+   "endTs": 5894020,
+   "startTs": 5879030,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you。 "
+   },
+   "endTs": 5903340,
+   "startTs": 5901220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "show up after almost shooting me you have serious balls little girl but hanging out with chloe blame with guns and dress and night rachel doesn't make you cool or tough the fuck do you want how do you know these are rachel clothes because she looks beautiful in them and you look like ash and a gun doesn't make you any sex year grab your keys and let's check out your rv let's not you fuck and creep me out in other words max nokeys maybe i could chat up the officer or even anything and then go all ground hog day on them until get the enfo i need this sh is supermagazine that's your new nickname around the day sorry which you didn't on it a real proud of to help and gate down thanks officer berry i was just lucky and write on time kate is you counts i'm glad you representing black for academy 嗯。 "
+   },
+   "endTs": 5976180,
+   "startTs": 5910520,
+   "id": 159,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i。 "
+   },
+   "endTs": 5978140,
+   "startTs": 5976348,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "thought nathan press got represents black well don't make me back wash this book and you know what the press cots represent taking over arcade ebay you not far wrong max i heard the press cots are working on some new big land deals this depress god helped up my family once while ago so i made a deal with them 警 察 叔 叔。 "
+   },
+   "endTs": 6009550,
+   "startTs": 5986220,
+   "id": 64,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "帮 我 去， 帮 我 去 打 一架， 从 那 个 人 身 上 抢 个 钥 匙 帮。 "
+   },
+   "endTs": 6015290,
+   "startTs": 6009550,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 揍 他。 "
+   },
+   "endTs": 6020445,
+   "startTs": 6017850,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 不 给 我， 我 就 fuck 让 警 察 打 你。 "
+   },
+   "endTs": 6026810,
+   "startTs": 6020644,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "could i get you to drop clothes debt or you supposed to be a smart student you'll find out if you do me this favor thanks god mother but i don't need your favors and chloe doesn't get any for me。 "
+   },
+   "endTs": 6041680,
+   "startTs": 6026820,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "rachel whatever the fuck uh look maxammber nice outfit looks like a ass on you sure hope you're not following me you're an enough trouble after you got david fired considering we're in a public dinner with a police officer right over there you should advertise your ge prescocot no worries because you're the one trying to make it tell you make it at least you were smart enouto keep a big mouth shut in the principles office 你 爸 your sugar daddy will always protect you and threaten me you don't know shit about my father or me nobody here does then tell me what i should know why so you can pretend to care um spoiler alert isn't ask all maybe i could help you i don't need you for anything except to stay out of my fucking business understand now get out of my face。 "
+   },
+   "endTs": 6110420,
+   "startTs": 6051260,
+   "id": 147,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "whole ship what do you want now。 "
+   },
+   "endTs": 6115880,
+   "startTs": 6112080,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "um i bet frank hoped you in rachel amber up with party supplies nice try rachel party like a feed on her own more than me i doubt that like you would know virgin even that pig over there knows raco hung out more with frank i mean don't talk to the cup about that domas try interrogating somebody else with in a copyld。 "
+   },
+   "endTs": 6141810,
+   "startTs": 6116970,
+   "id": 63,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "will chat later max i shoulhave said that i need a rewind you dight like a pay transfer of some those beans are you fucking insane i was eating those beans hh 还 有 这 种 操 作。 "
+   },
+   "endTs": 6168080,
+   "startTs": 6145420,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈。 "
+   },
+   "endTs": 6169140,
+   "startTs": 6168080,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哈， 为 什 么 嘛？ "
+   },
+   "endTs": 6173630,
+   "startTs": 6170980,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 不 能 啊？ 我 为 什 么 不 能 跑 嘛？ "
+   },
+   "endTs": 6180920,
+   "startTs": 6173828,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "讨 厌。 "
+   },
+   "endTs": 6182880,
+   "startTs": 6181064,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 6188360,
+   "startTs": 6186240,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 把 他 这 个 倒 掉 啊。 "
+   },
+   "endTs": 6197360,
+   "startTs": 6193140,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i just wanted to see what would happen if i did this i'm gonna kill you 哎。 "
+   },
+   "endTs": 6207540,
+   "startTs": 6199460,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 要 给 我 这 两个 选 项 嘛？ "
+   },
+   "endTs": 6211430,
+   "startTs": 6208540,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ 只 让 我 爽 下 而 已 吗？ what。 "
+   },
+   "endTs": 6214560,
+   "startTs": 6211430,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "the fuck now 好。 "
+   },
+   "endTs": 6221040,
+   "startTs": 6215980,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 这 个 又 不 跟 我 聊 天， 警 官 也 不 跟 我 聊 天。 "
+   },
+   "endTs": 6227400,
+   "startTs": 6221320,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 只 能 找 你 逼 逼 了。 "
+   },
+   "endTs": 6231540,
+   "startTs": 6228400,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i bet you hope that kate marsh would stay quiet it it says what did you drug her you are so stupid max you think you're so god d i'm smart too don't push the girl you don't want me for enemy understand do you calm down you're in a diner right plus you're in a doll now i can sue your damass for libel thanks now fuck off dike holy shit listen nathan i'll take back everything i said about you if you hook me up with frank know what i mean you look like you've never even taken to hit a baby aspon how do you think i stay wired on night studying so is it a deal or not come down hard up deal you'll get your school supplies just go over frank and whisper higher education you'll grass up holy shit will。 "
+   },
+   "endTs": 6296870,
+   "startTs": 6233490,
+   "id": 145,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "chat later max 啊， 好 想 再 倒 一次 啊。 反 正 你 一直 吃 一直 吃。 "
+   },
+   "endTs": 6310120,
+   "startTs": 6302610,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一直 吃 也 没 吃。 what the fuck now by the way frank i was wondering if you had any higher education oh yeah yes sure do you want the after school special to go with that look i don't sell anything but bottles to feed me in my i worked for living not like you spoil black whale punks with too much time on your hands but but nothing don't ever ask me for anything ever again ever no back off get a new outfit and leave me alone i really pissed him off will chat later max 不 要 不 想 回。 "
+   },
+   "endTs": 6367070,
+   "startTs": 6310120,
+   "id": 103,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了， 这 得 这 得 咋 选 呀？ shit 这 两个 都 不 能 学。 "
+   },
+   "endTs": 6397580,
+   "startTs": 6388810,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "holy。 "
+   },
+   "endTs": 6407640,
+   "startTs": 6405520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "shit what do you want now。 "
+   },
+   "endTs": 6412440,
+   "startTs": 6409180,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 几 个 都 我 刚 开 始 说 哪 句 话 惹 恼 了 他？ "
+   },
+   "endTs": 6421400,
+   "startTs": 6414960,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "rachel。 "
+   },
+   "endTs": 6436200,
+   "startTs": 6434080,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 能 说 你 爸， 不 过 我 已 经 知 道 这 些 信 息 了， 我 可 以 不 用 打 他。 "
+   },
+   "endTs": 6447930,
+   "startTs": 6438490,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "will chat later max。 "
+   },
+   "endTs": 6453230,
+   "startTs": 6450030,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 跟 警 察 聊 天。 "
+   },
+   "endTs": 6459050,
+   "startTs": 6456090,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "will。 "
+   },
+   "endTs": 6470810,
+   "startTs": 6468690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "chat later man but。 "
+   },
+   "endTs": 6480440,
+   "startTs": 6477510,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "but but i i see you will。 "
+   },
+   "endTs": 6487290,
+   "startTs": 6482340,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "chat later 哎， 你 不 跟 我 说 话？ "
+   },
+   "endTs": 6496170,
+   "startTs": 6492070,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "thanks。 "
+   },
+   "endTs": 6498810,
+   "startTs": 6496690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "officer berry i'm glad you representing black walking 谁。 "
+   },
+   "endTs": 6506370,
+   "startTs": 6500350,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 代 表 呢？ "
+   },
+   "endTs": 6510210,
+   "startTs": 6507670,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 两个 用 过 了 哦。 "
+   },
+   "endTs": 6515120,
+   "startTs": 6510540,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nathan said that that rachel el amber represents black well with frank bowers powers say no student anymore sadly he does represent one side of orcadia bay want you start of his orbit okay he man that rabid mum i heard something about frank bowers and this puppy my boy does love his dog especially when the dog is your personal drilling body guard you can he trained that poor thing on blood cross i wouldn't at where did he get the pop frank used to bed on dog fights that he's credit he had a revelation he saved a bunch of dogs kept one for himself he's still creep you when that clothes stay away right。 "
+   },
+   "endTs": 6565850,
+   "startTs": 6518820,
+   "id": 116,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "what can i do for you max 你。 "
+   },
+   "endTs": 6571300,
+   "startTs": 6568340,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "帮 我 well i heard everywhere you were working for the press got family on the side jesus doesn't this town ever shot up i don't blame you for getting extra work look sometimes i check up on the press cot family and make sure they're do it all right nathan included keep just quiet medics okay i do for you next。 "
+   },
+   "endTs": 6600240,
+   "startTs": 6573500,
+   "id": 61,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i guess kate marshall be the face of black well for a while and you for helper that's the kind of school spirit we need more of。 "
+   },
+   "endTs": 6610790,
+   "startTs": 6602020,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you。 "
+   },
+   "endTs": 6619490,
+   "startTs": 6617370,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "act so scary but you did save all those dogs one i'm not acting to who told you about the dogs it's actually a great story hear an animal lover could i pet the doggy i could go grab in from your rv right now hh i won't even let you pick up the dog shit 我 要 pick beside 不 简 单 you don't want to leave you want these kids right here look at your eyes dilate your worse in a junky max but no fix for you。 "
+   },
+   "endTs": 6664810,
+   "startTs": 6625950,
+   "id": 89,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i'm afraid to have to take the keys now ashall you did not just do that give me back my keys bitch give me my keys now。 "
+   },
+   "endTs": 6681930,
+   "startTs": 6668750,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不。 "
+   },
+   "endTs": 6686960,
+   "startTs": 6684840,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 拿 走 吗？ 小 气 鬼。 哦， 这 样 就 算 拿 到 了， 这 是 个 傻 子 吗？ "
+   },
+   "endTs": 6699440,
+   "startTs": 6689160,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 为 什 么 要 拿 出 来 给 我 秀 呢？ "
+   },
+   "endTs": 6705270,
+   "startTs": 6701770,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你。 "
+   },
+   "endTs": 6713260,
+   "startTs": 6711140,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "打 开 看 一下， the amazing spider max i couldn't done without friend now let's get in and out you all need this max all pockle。 "
+   },
+   "endTs": 6731960,
+   "startTs": 6718880,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "on your mark get set through 奔。 "
+   },
+   "endTs": 6740460,
+   "startTs": 6733200,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "向 道 路。 he's a tree tree boy the meat is in the street oh please please do know that that poor dog be hit i bet is fine i'm sure he is come on we definitely don't have time to wa能 不 能 回 溯 啊？ "
+   },
+   "endTs": 6760120,
+   "startTs": 6742120,
+   "id": 46,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "or please don't don't don't be be heard worse 推 一下 推 一下 我。 "
+   },
+   "endTs": 6774020,
+   "startTs": 6762540,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 想 着 说 那 边 更 远。 "
+   },
+   "endTs": 6777180,
+   "startTs": 6774212,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "停 车 场。 停 车 场。 i。 "
+   },
+   "endTs": 6783820,
+   "startTs": 6779840,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "think we just made that dog are bitch get now i can snow in peace but let's not waste e time。 "
+   },
+   "endTs": 6794440,
+   "startTs": 6785840,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "the doggy is busy now but he might come back。 "
+   },
+   "endTs": 6800550,
+   "startTs": 6795730,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "damn i thought my room was a shittle you're not a creepy drug dealer frank has issues but it's not 不 是， 是。 "
+   },
+   "endTs": 6817480,
+   "startTs": 6809040,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 要 是 生 了， 肯 定 会 有， 肯 定 会 遭 报 应 的。 "
+   },
+   "endTs": 6820720,
+   "startTs": 6817480,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 面 we could cruise everywhere in this bad boy can you see us heading down the coast a big sir and beyond yes we'be tearing up the highway and you'd probably want me to kiss you again chloe were in a schedule we need clues about racl raco i know daydreaming。 "
+   },
+   "endTs": 6846220,
+   "startTs": 6820720,
+   "id": 51,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "you。 "
+   },
+   "endTs": 6851810,
+   "startTs": 6849690,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "scold the area while i hack his computer for info what is a made for tv order this place is nasty competite for real that's a poodles name i think the dog he likes his phone more can't quite picture frank in chloe drinking beer and hanging out。 "
+   },
+   "endTs": 6885390,
+   "startTs": 6854670,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i doubt frank is trying out for the araradia babbrewers the archetypal filththy guy issues 什 么？ "
+   },
+   "endTs": 6896890,
+   "startTs": 6886500,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 也 经 常 把 水 池 里 堆 成 这 个 样 子， 我 是 肮 脏 的 男 人。 "
+   },
+   "endTs": 6900550,
+   "startTs": 6896890,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "good to know frank a knife ying around nice rig glad frank tweets of course frank gets some montrees 哇， 这 个 车 挺 全 面 的 嘛， 啥 都 有。 "
+   },
+   "endTs": 6918600,
+   "startTs": 6900550,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "are these her friend girl is he selling now oh that's a pretty extreme writer 它 这 个 抽 烟 吗？ "
+   },
+   "endTs": 6930570,
+   "startTs": 6918600,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 好 酷。 "
+   },
+   "endTs": 6931920,
+   "startTs": 6930570,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "is frank going to deal online now。 "
+   },
+   "endTs": 6935440,
+   "startTs": 6932064,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "i。 "
+   },
+   "endTs": 6939940,
+   "startTs": 6937820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "could pride his wind open with the right tall i almost cute to see frank posing with his dog。 "
+   },
+   "endTs": 6952230,
+   "startTs": 6942140,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "no。 "
+   },
+   "endTs": 6956240,
+   "startTs": 6954120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "more secrets。 "
+   },
+   "endTs": 6960560,
+   "startTs": 6958080,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 要 下 班 了。 "
+   },
+   "endTs": 6968810,
+   "startTs": 6964470,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "okay this thing is loose i need something to pride open 为 什 么 要 把 它 敲 开 呢？ "
+   },
+   "endTs": 6977050,
+   "startTs": 6970230,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "um frank stash。 "
+   },
+   "endTs": 6981950,
+   "startTs": 6977218,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 6987640,
+   "startTs": 6985520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呀， 好， 下 班 了。 下 班 了。 "
+   },
+   "endTs": 6993750,
+   "startTs": 6990680,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "how can somebody live like this 我 曾 经 大 学 有 段 时 间 就 是 这 样 过 日 子。 "
+   },
+   "endTs": 7002390,
+   "startTs": 6993888,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "frank must spend all his drug money on baggies were cycle do chloe isn't scared she's loving us i cannot believe he would wear a color and a flumb you're dumb。 "
+   },
+   "endTs": 7020370,
+   "startTs": 7002390,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "应 该 盛 过 了 吧， 我 们 进 车 的 时 候 冲 过 了 一次 哈。 "
+   },
+   "endTs": 7032255,
+   "startTs": 7021850,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 人 一个 人 过 日 子 是 会 变 成 这 样 子 的， 没 办 法 退。 "
+   },
+   "endTs": 7038580,
+   "startTs": 7032340,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "出。 咱。 "
+   },
+   "endTs": 7045210,
+   "startTs": 7042100,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "们 晚 安 歌 唱 啥？ 怎 么 晚 安 歌 唱？ "
+   },
+   "endTs": 7053185,
+   "startTs": 7049630,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "渣 渣， 做 你 安 静 的 渣。 "
+   },
+   "endTs": 7056320,
+   "startTs": 7053185,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "渣。 "
+   },
+   "endTs": 7059330,
+   "startTs": 7057500,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 家 在 家 呢。 "
+   },
+   "endTs": 7063740,
+   "startTs": 7059472,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 的 猫 咪 唱 过 了。 "
+   },
+   "endTs": 7066920,
+   "startTs": 7063960,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那。 "
+   },
+   "endTs": 7072240,
+   "startTs": 7070120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "杆 枪 吗？ "
+   },
+   "endTs": 7077880,
+   "startTs": 7075280,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 能 唱 预 先 机。 "
+   },
+   "endTs": 7082320,
+   "startTs": 7079600,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 7086490,
+   "startTs": 7084370,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "金 色 原 野 确 实 比 较 安 静 啊。 "
+   },
+   "endTs": 7091515,
+   "startTs": 7088690,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 就 唱 下 金 色 原 野 吧。 "
+   },
+   "endTs": 7093980,
+   "startTs": 7091515,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 7106560,
+   "startTs": 7104440,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "纳 达 纳 宫 卫 嘎 斯 度， 卡 瓦 拉 诺 亚 萨 西 一个 位。 "
+   },
+   "endTs": 7128305,
+   "startTs": 7117790,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 那 你 哈 那 来 demo。 "
+   },
+   "endTs": 7133380,
+   "startTs": 7128432,
+   "id": 6,
+   "type": "TEXT"
+  }
+ ]
+}

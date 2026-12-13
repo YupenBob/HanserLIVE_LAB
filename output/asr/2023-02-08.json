@@ -1,0 +1,23 @@
+{
+ "article": {
+  "createTime": 1797163800000,
+  "product": "apollo",
+  "columnKey": "C_CBED533B29214C5C87FCBA595670BA1D",
+  "articleKey": "A_5BDBF0112CB447D8A946D474EB23E3F5",
+  "articleType": "SYNC",
+  "userId": "urs-phoneyd.7b618617548144eb9@163.com",
+  "title": "2023-02-08.mp3",
+  "syncContent": "",
+  "encryptLrcContent": "",
+  "audioUrl": "https://hardware-yd.nosdn.127.net/9d5bf79661e2030ac5fcec37c9381796.mp3",
+  "audioDuration": 11563,
+  "audioSize": 138763568,
+  "audioLang": "en",
+  "status": 1,
+  "publishTime": 1797163800000,
+  "version": "2",
+  "lrcStatus": 1,
+  "isVideo": 1
+ },
+ "subtitleList": []
+}

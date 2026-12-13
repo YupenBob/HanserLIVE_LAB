@@ -1,0 +1,7117 @@
+{
+ "article": {
+  "articleKey": "A_BE440850B87840ECABFF2CA6809CF880"
+ },
+ "subtitleList": [
+  {
+   "data": {
+    "text": "八嘎 加 入 一个 洋 葱 他 妈 那 个 这 里 啊。 "
+   },
+   "endTs": 8610,
+   "startTs": 0,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 要 做 番 茄 浓 汤。 这 道 菜 我 一定 要 做 到 百 分 之 百 完 美。 "
+   },
+   "endTs": 14310,
+   "startTs": 8710,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一定 要 让 在 标 记 区 域 放 下 物 品， 好 加 快 脚 步。 "
+   },
+   "endTs": 19200,
+   "startTs": 14310,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "加 快 脚 步。 "
+   },
+   "endTs": 20910,
+   "startTs": 19200,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 22620,
+   "startTs": 21066,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "水 煮 汤 慢 一首 我 不 是 在 煮 吗？ "
+   },
+   "endTs": 32590,
+   "startTs": 22782,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 在 煮 了。 在 煮 了。 呀 滴 噜 呀 滴 噜 哦。 "
+   },
+   "endTs": 41300,
+   "startTs": 34250,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 还 可 以 再 买 是 吧？ "
+   },
+   "endTs": 44340,
+   "startTs": 41492,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 怎 么 还 要。 还 要 四 四 四 百。 "
+   },
+   "endTs": 48980,
+   "startTs": 44572,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "四 百 多 少？ "
+   },
+   "endTs": 50700,
+   "startTs": 48980,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 天 我 们 还 要 四 百 四。 "
+   },
+   "endTs": 57280,
+   "startTs": 51320,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "百 四。 "
+   },
+   "endTs": 62020,
+   "startTs": 59840,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "梦 完 美， 它 每 样 东 西 熟 的 那 个 数 字 都 不 一样， 这 样 11锅 煮 其 实 很 不 科 学。 "
+   },
+   "endTs": 91350,
+   "startTs": 80450,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 不 是 混 合 所 有 成 分 好？ 是 不 是 可 以 关 火 了？ "
+   },
+   "endTs": 105930,
+   "startTs": 91350,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 啊， 咋 混 合 啊？ "
+   },
+   "endTs": 108960,
+   "startTs": 105930,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "用 这 个 吗？ "
+   },
+   "endTs": 110920,
+   "startTs": 109000,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "搅 拌 锅 内 的 食 材 怎 么 搅 拌？ "
+   },
+   "endTs": 116380,
+   "startTs": 111152,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 会 搅 拌 啊。 "
+   },
+   "endTs": 118340,
+   "startTs": 116380,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 搅 拌？ 按 哪 个 键 按 哪 个 键。 "
+   },
+   "endTs": 126700,
+   "startTs": 121020,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "手 手 伸 进 去 搅 拌 吗？ "
+   },
+   "endTs": 130300,
+   "startTs": 126700,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 搅 拌 器 啊。 "
+   },
+   "endTs": 133210,
+   "startTs": 130432,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "天 哪 天 哪 天 哪。 这 倒 计 时 操 操 操。 "
+   },
+   "endTs": 137660,
+   "startTs": 133336,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "秋。 "
+   },
+   "endTs": 142190,
+   "startTs": 140070,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "酸 奶 油 还 要 个。 还 要 个。 还 要 个。 "
+   },
+   "endTs": 163020,
+   "startTs": 152570,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 我 的 客 人 要 饿 死 了。 酸 奶 油 有 多 少？ "
+   },
+   "endTs": 166500,
+   "startTs": 163020,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一 百 一 百 一。 "
+   },
+   "endTs": 168520,
+   "startTs": 166500,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "拿 起 检 视 身 盘 是 身 盘。 哟。 "
+   },
+   "endTs": 182860,
+   "startTs": 172040,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "浇 上 混 合 物 好 啊。 "
+   },
+   "endTs": 191830,
+   "startTs": 184190,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 207640,
+   "startTs": 205520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 把 这 个 交 上 去 了 解 了 解 了 解。 "
+   },
+   "endTs": 215740,
+   "startTs": 211280,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "第 一 点。 第 一 点。 第 一 点。 第 一点。 "
+   },
+   "endTs": 225160,
+   "startTs": 216740,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 可 以 可 以 可 以。 "
+   },
+   "endTs": 233290,
+   "startTs": 226790,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "再 过 来 一 点。 再 过 来 一 点。 对。 "
+   },
+   "endTs": 244130,
+   "startTs": 236220,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 可 以。 "
+   },
+   "endTs": 249460,
+   "startTs": 244288,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 成 了。 哇。 "
+   },
+   "endTs": 261100,
+   "startTs": 256520,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "味 道 居 然 还 有 哎。 这 道 菜 比 前 比 昨 天 做 那 道 菜 还 要 好。 "
+   },
+   "endTs": 270000,
+   "startTs": 265580,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 271045,
+   "startTs": 270000,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 他 干 嘛 投 诉 啊。 "
+   },
+   "endTs": 275865,
+   "startTs": 271230,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 不 够， 胡 椒 太 多 了。 "
+   },
+   "endTs": 281320,
+   "startTs": 276056,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 不 起， 客 人 付 款 那 么 多。 哎， 今 天 有 小 费 啊。 "
+   },
+   "endTs": 287340,
+   "startTs": 281360,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 里 有 小 费 啊。 "
+   },
+   "endTs": 290810,
+   "startTs": 287500,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 你 这 样 做 味 道 都 还 不 错。 "
+   },
+   "endTs": 293780,
+   "startTs": 290984,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 看 来 那 个 客 人 有 点 随 便。 "
+   },
+   "endTs": 297060,
+   "startTs": 293780,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 因 为 没 加 玻 璃， 少 一颗 心， 真 的 我 可 以 独 当 一面。 "
+   },
+   "endTs": 307390,
+   "startTs": 298440,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 我 可 以 自 己 吃 了 吗？ "
+   },
+   "endTs": 309500,
+   "startTs": 307390,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 能 不 能 给 丢 出 去 啊？ "
+   },
+   "endTs": 314570,
+   "startTs": 310590,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊 快 啊， 原 来 这 个 这 边 不 是 有 块 玻 璃 吗？ "
+   },
+   "endTs": 329580,
+   "startTs": 314790,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "烘 烤。 哎， 这 个 单 不 是 已 经 下 完 了 吗？ "
+   },
+   "endTs": 337480,
+   "startTs": 330840,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 还 要 我 上 菜 啊？ "
+   },
+   "endTs": 340920,
+   "startTs": 337480,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 蛋。 我 要 捡 回 来， 我 要 上 菜。 "
+   },
+   "endTs": 344610,
+   "startTs": 341076,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 能 出 去 吗？ 天 哪， 这 是 一个 密 闭 的 空 间， 我 要 开 门 放 我 出 去 啊。 "
+   },
+   "endTs": 354390,
+   "startTs": 344620,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "别 啊， 我 要 上 菜 的。 "
+   },
+   "endTs": 358890,
+   "startTs": 355510,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 只 能 重 新 考 一遍。 行 吧， 重 新 考 一遍， 反 正 材 料 还 有 嘛， 对 吧？ "
+   },
+   "endTs": 370290,
+   "startTs": 360070,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 要 同 时 做 好 好 几 手 准 备 啊。 "
+   },
+   "endTs": 388480,
+   "startTs": 374070,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 这 样 子 拿 开 方 便 喽。 "
+   },
+   "endTs": 391970,
+   "startTs": 388654,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "方 便 喽。 "
+   },
+   "endTs": 397890,
+   "startTs": 393190,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘟 嘟 嘟 嘟 嘟 嘟 嘟 嘟 变 得 熟 练 了 起 来 呢。 "
+   },
+   "endTs": 431500,
+   "startTs": 419620,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 盐 盐 盐 要 加 盐。 干 辣 根 是 什 么？ "
+   },
+   "endTs": 437730,
+   "startTs": 431620,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 可 以 制 作 点 东 西 进 去。 "
+   },
+   "endTs": 442720,
+   "startTs": 437928,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 什 么？ 那 我 的 盐 去 哪 了？ "
+   },
+   "endTs": 452720,
+   "startTs": 444640,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 盐 吗？ "
+   },
+   "endTs": 454500,
+   "startTs": 452720,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "辣 椒 粉？ 我 盐 呢？ 这 个 是 黑 胡 椒。 "
+   },
+   "endTs": 462240,
+   "startTs": 455390,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 冰 箱 要 关 起 来 不 很 浪 费 电。 "
+   },
+   "endTs": 467730,
+   "startTs": 462240,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 盐 吗？ "
+   },
+   "endTs": 470225,
+   "startTs": 467730,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 等。 我， 谁 知 道 我 严 峻 呢。 "
+   },
+   "endTs": 474440,
+   "startTs": 470240,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 刚 好 啊， 没 有。 "
+   },
+   "endTs": 490825,
+   "startTs": 480370,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "主 要 是 我 眼 找 不 到 了。 那 就 不 要 眼。 "
+   },
+   "endTs": 495060,
+   "startTs": 490988,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 了， 那 就 不 要 眼 了。 不 要 眼。 "
+   },
+   "endTs": 499120,
+   "startTs": 495060,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 我 这 个 鱼 都 没 腌 过， 这 个 是 盐 吗？ "
+   },
+   "endTs": 507185,
+   "startTs": 499890,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "总 罐 给 你， 你 自 己 撒。 "
+   },
+   "endTs": 511660,
+   "startTs": 507352,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 不 是。 哎， 嗯。 "
+   },
+   "endTs": 530310,
+   "startTs": 517890,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "妈 的， 这 个 不 能 放 进 去。 为 什 么 那 个 不 能 放 进 去？ "
+   },
+   "endTs": 544580,
+   "startTs": 536620,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 可 以 放 进 去 啊。 这 土 豆 也 煮 好 了。 "
+   },
+   "endTs": 549480,
+   "startTs": 544580,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 旋 转 向 旋 转 向 前。 "
+   },
+   "endTs": 564120,
+   "startTs": 554320,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 566290,
+   "startTs": 564330,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 sw。 "
+   },
+   "endTs": 573190,
+   "startTs": 566534,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 586890,
+   "startTs": 584770,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "做 菜 这 么 贵 的 哎， 烹 调 烹 饪 时 间 啊， 虽 然 我 做 的 很 快 是 吧？ "
+   },
+   "endTs": 608880,
+   "startTs": 598170,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 忘 记 放 柠 檬 还 有 那 个 香 叶 了， 我 可 不 可 以 返 个 工 啊？ "
+   },
+   "endTs": 613360,
+   "startTs": 608880,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 喜 欢 吗？ 还 不 够。 还 行。 我 根 本 一滴 都 没 放 土 豆。 "
+   },
+   "endTs": 623730,
+   "startTs": 613870,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 极 了。 还 行。 这 这 这 个 是 哪 个 怕 的？ "
+   },
+   "endTs": 629840,
+   "startTs": 623962,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 极 了。 什 么 东 西 好 极 了 味 道 吗？ "
+   },
+   "endTs": 633450,
+   "startTs": 629840,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 啊。 好 累 啊。 当 厨 师 真 辛 苦 呀。 "
+   },
+   "endTs": 648530,
+   "startTs": 636690,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "烦 躁 起 来 哈。 "
+   },
+   "endTs": 654095,
+   "startTs": 649020,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "白 给 一个一贯 语 言， 好 像 觉 得 声 誉 至 少 达 到 30啊。 "
+   },
+   "endTs": 661350,
+   "startTs": 654190,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "疯 了。 "
+   },
+   "endTs": 663910,
+   "startTs": 661350,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 我 现 在 是 可 以 自 由 做 菜， 自 由 上 菜 吗？ "
+   },
+   "endTs": 671340,
+   "startTs": 664540,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 想 买 食 谱 啊， 可 以 买 吗？ "
+   },
+   "endTs": 682020,
+   "startTs": 674020,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "买 不 起， 那 就 还 是 只 能 做 这 几 个 东 西。 "
+   },
+   "endTs": 689280,
+   "startTs": 682264,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 为 什 么 咱 们 餐 厅 都 没 有 人 来 打 扫 的？ "
+   },
+   "endTs": 698570,
+   "startTs": 690970,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 我 自 己 一个一个 的 打 扫 吗？ 怎 么 样 接 订 单 呀？ "
+   },
+   "endTs": 703710,
+   "startTs": 698570,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 样 接 订 单 啊？ "
+   },
+   "endTs": 711670,
+   "startTs": 705470,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 跳 过 准 备 阶 段。 然 后 呢？ "
+   },
+   "endTs": 719135,
+   "startTs": 713810,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 来 了， 哼 哼， 呵 呵 呵， 邯 郸 大 姐， 这 个 我 已 经 做 过 了， 我 已 经 会 做 了。 "
+   },
+   "endTs": 730820,
+   "startTs": 719316,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯 叽 叽 叽 叽 叽 叽 叽 看， 我 给 你 一个 快 手 法。 "
+   },
+   "endTs": 746580,
+   "startTs": 732440,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 吧， 要 用 看 都 不 用 看， 我 知 道 用 什 么 干 百里 香 对 不 对 是 不 是 嘛？ "
+   },
+   "endTs": 766610,
+   "startTs": 746580,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "安 百里 香 黑 胡 椒 会 干 什 么 罗？ "
+   },
+   "endTs": 771330,
+   "startTs": 766610,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯， 干 百里 香， 黑 胡 椒 就 是 它 还 差 黑 胡 椒。 "
+   },
+   "endTs": 794460,
+   "startTs": 778040,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 黑 胡 椒。 这 是 你 吗？ 不 是。 "
+   },
+   "endTs": 806615,
+   "startTs": 797870,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 黑 胡 椒， 我 黑 胡 椒 呢？ 这 样 效 率 有 点 低 啊。 "
+   },
+   "endTs": 813160,
+   "startTs": 806760,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 什 么 东 西？ 这 个 是 什 么 啊？ "
+   },
+   "endTs": 815200,
+   "startTs": 813160,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 个 呢？ 眼 镜 哎， 多 大 了， 在。 "
+   },
+   "endTs": 822050,
+   "startTs": 815200,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 吐 了 一滩。 "
+   },
+   "endTs": 826250,
+   "startTs": 823410,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 是 觉 得 我 做 的 太 难 吃 了， 所 以 就。 "
+   },
+   "endTs": 834040,
+   "startTs": 827240,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "从 从 餐 厅 跑 来 后 厨 在 我 的 操 作 台 上 吐 一波 吗？ "
+   },
+   "endTs": 844420,
+   "startTs": 836340,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "太 恶 心 了， 这 种 客 人 啊， 放 多 一个 问 题 不 大， 然 后 把 它 放 进 去 烤。 "
+   },
+   "endTs": 852000,
+   "startTs": 844420,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 设 个 闹 钟， 这 个 可 以 设 闹 钟 的 设 置 定 时 器。 "
+   },
+   "endTs": 867290,
+   "startTs": 855870,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 嗯 嗯 嗯 q a 哦 q a 好 大 不 了 哦， 一分 半 ok。 "
+   },
+   "endTs": 891940,
+   "startTs": 868690,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "开 始 烤， 然 后 我 要 弄 土 豆， 土 豆 要 两个。 "
+   },
+   "endTs": 910050,
+   "startTs": 895640,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "轻 车 熟 路， 然 后 水 要 一毫 升。 "
+   },
+   "endTs": 923730,
+   "startTs": 911290,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 一 点 也 没 关 系， 相 对 的 加 多 一 点 盐 就 可 以 了。 "
+   },
+   "endTs": 938710,
+   "startTs": 927540,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 慌 盐 呢？ "
+   },
+   "endTs": 941870,
+   "startTs": 938720,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 辣 椒 干 什 么 螺？ "
+   },
+   "endTs": 946180,
+   "startTs": 942004,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 样 是 不 是 就 可 以 把 我 昨 天 烤 那 条 捡 回 来 了 啊？ "
+   },
+   "endTs": 966810,
+   "startTs": 952190,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "柠 檬 啊， 柠 檬 柠 檬 柠 檬 柠 檬 柠 檬。 "
+   },
+   "endTs": 971650,
+   "startTs": 966990,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 个 是 刀？ 我， 我 也 看 不 出 来 了， 就 是 刀 哦。 "
+   },
+   "endTs": 987360,
+   "startTs": 975090,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 盐 给 客 人 了， 那 就 没 办 法 了。 "
+   },
+   "endTs": 992940,
+   "startTs": 988660,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好， 然 后 呢， 还 没 考 好， 鱼 没 糊， 我 有 设 闹 钟 哦。 "
+   },
+   "endTs": 1016760,
+   "startTs": 998270,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 糊 了 都 气 哭 了。 要 放 什 么 来 着？ "
+   },
+   "endTs": 1032575,
+   "startTs": 1019320,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 辣 椒。 然 后 柠 檬 跟 叶 子 好 的 干 辣 椒。 "
+   },
+   "endTs": 1039990,
+   "startTs": 1032744,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 辣 椒 这 个 要 多 少 来 着？ 20克 是 不 是 20克 哦。 "
+   },
+   "endTs": 1048380,
+   "startTs": 1039990,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "五克五克五克。 "
+   },
+   "endTs": 1050190,
+   "startTs": 1048380,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 一直 少 于 0.1啊？ "
+   },
+   "endTs": 1054630,
+   "startTs": 1051370,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吃 辣 也 没 有 关 系。 "
+   },
+   "endTs": 1063700,
+   "startTs": 1056720,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "破 费。 "
+   },
+   "endTs": 1082120,
+   "startTs": 1070940,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 达 到 30了 没 啊？ 还 没 有。 才 12继 续 继 续。 "
+   },
+   "endTs": 1094110,
+   "startTs": 1083270,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "继 续。 快 了 快 了。 这 个 轻 车 熟 路 鸡 汤 七张700盐12黑 胡 椒。 "
+   },
+   "endTs": 1103980,
+   "startTs": 1094110,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 记 不 住 这 里 还 有 土 豆 咋 办 啊？ "
+   },
+   "endTs": 1109070,
+   "startTs": 1103980,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 倒 比 较 快 一点。 "
+   },
+   "endTs": 1116010,
+   "startTs": 1109070,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 不 用 水 哈。 用 鸡 汤 煮 奢 侈。 "
+   },
+   "endTs": 1122480,
+   "startTs": 1116212,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 鸡 汤 里 面 还 有 吗？ "
+   },
+   "endTs": 1126060,
+   "startTs": 1122480,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "700毫 升 不 够 了， 再 买 一个。 "
+   },
+   "endTs": 1140400,
+   "startTs": 1127840,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 这 里 面 本 来 有 多 少 有 500， 那 就 加 个 200。 "
+   },
+   "endTs": 1150590,
+   "startTs": 1142090,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 "
+   },
+   "endTs": 1161060,
+   "startTs": 1158940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 鸡 汤 盐 12克， 胡 椒 12克， 辣 椒 粉。 "
+   },
+   "endTs": 1176330,
+   "startTs": 1169560,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "番 茄 要 四个。 "
+   },
+   "endTs": 1179840,
+   "startTs": 1176330,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "番 茄 要 四个。 "
+   },
+   "endTs": 1182340,
+   "startTs": 1179996,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吓 死 人 了。 吓 死 人 了。 还 我 没 翻 不 是 番 茄 要 八个345678 洋 葱 要 一个。 "
+   },
+   "endTs": 1199050,
+   "startTs": 1183320,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 然 后。 "
+   },
+   "endTs": 1204070,
+   "startTs": 1199050,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 没 有 啊。 "
+   },
+   "endTs": 1210910,
+   "startTs": 1205620,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 盐 盐 盐 盐。 香 料 盐， 卡 克 西 亚 鸡 也 可 以 有 啊。 "
+   },
+   "endTs": 1217830,
+   "startTs": 1211048,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "感 觉 可 以 来 点 卡 克 西 亚 鸡 加 点 糖 吧。 "
+   },
+   "endTs": 1223485,
+   "startTs": 1217830,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 是 12克 哈。 "
+   },
+   "endTs": 1228730,
+   "startTs": 1223570,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "精 准 操 作， 盐 12克， 胡 椒 粉 12克， 辣 椒 粉 六克。 "
+   },
+   "endTs": 1247960,
+   "startTs": 1231440,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "胡 椒 粉 12克。 "
+   },
+   "endTs": 1252200,
+   "startTs": 1247960,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯。 "
+   },
+   "endTs": 1256240,
+   "startTs": 1254120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 他 左 边 一直 进 不 去 啊。 "
+   },
+   "endTs": 1272780,
+   "startTs": 1263940,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "辣 椒 粉 是 这 个 吧， 六克， 我 要 看 左 边。 "
+   },
+   "endTs": 1280890,
+   "startTs": 1273420,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 靠， 他 砸 到 番 茄 上 去 了。 我 就 说， 怎 么 这 么 怪？ "
+   },
+   "endTs": 1291980,
+   "startTs": 1282720,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 了 吧， 水 煮， 搅 拌， 然 后 150克 酸 奶 油。 "
+   },
+   "endTs": 1300070,
+   "startTs": 1293340,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ok 重 口 味 也 没 关 系， 说 不 定 点 这 个 的 客 人 是 四川 人。 "
+   },
+   "endTs": 1308570,
+   "startTs": 1300070,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 哈 哈 哈 哈 哈 哈 哈 哈 哈， 没。 "
+   },
+   "endTs": 1323230,
+   "startTs": 1311910,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 啊， 感 觉 也 就 只 只 是 只 是 胡 椒 粉 加 多 一 点 胡 椒 粉， 你 们 吃 牛 排 的 时 候 也 要 加 很 多 呢。 "
+   },
+   "endTs": 1336080,
+   "startTs": 1327050,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "搅 拌 是 最 后 才 搅 拌。 现 在 还 没 有 搅 拌 吗？ "
+   },
+   "endTs": 1344740,
+   "startTs": 1337590,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 在 要 搅 拌 吗？ "
+   },
+   "endTs": 1347270,
+   "startTs": 1344740,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 往 下 向 下 移 动？ 是 q q 哎。 "
+   },
+   "endTs": 1358220,
+   "startTs": 1347820,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 没 煮 烂。 搅 拌 个 锤 子 把 我 番 茄 都 搅 拌 出 来 了。 "
+   },
+   "endTs": 1369790,
+   "startTs": 1360590,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 煮 要 煮 一会 它 才 能 搅 拌 得 动， 但 刚 硬 搅 是 不 行 的。 "
+   },
+   "endTs": 1378450,
+   "startTs": 1369930,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "其 他 的 风 景 应 该 都 在 里 面 吧， 就 只 出 去 了 一个 是 不 是 好 了， 酱 汁 还 没 好， 那 就 这 个 再 搅 一会， 上 下 移 动 东 西 你 看 煮 烂 了 之 后， 它 搅 拌 起 来 就 会 顺 滑 很 多。 "
+   },
+   "endTs": 1411290,
+   "startTs": 1382090,
+   "id": 58,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "酱 汁 还 没 煮 好， 我 先 去 准 备 一个 盘 子 盘 子 盘 子 盘 子 盘 子 盘 子 盘。 "
+   },
+   "endTs": 1428380,
+   "startTs": 1414240,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 在 这 边 感 觉 宽 敞 一 点 更 好 操 作 差 不 多 可 以 了 吧。 "
+   },
+   "endTs": 1438250,
+   "startTs": 1428572,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "篝 火。 "
+   },
+   "endTs": 1440360,
+   "startTs": 1438436,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice。 "
+   },
+   "endTs": 1450140,
+   "startTs": 1448020,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "简 直 颇 费 啊。 "
+   },
+   "endTs": 1468790,
+   "startTs": 1462170,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "酸 奶 油 啊。 但 是 没 问 题， 你 看 我 生 命 里 加 了 这 么 多 投 诉 啥 嘛？ "
+   },
+   "endTs": 1478540,
+   "startTs": 1469070,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 极 了。 "
+   },
+   "endTs": 1480280,
+   "startTs": 1478690,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 辣 根 还 不 够， 辣 椒 粉 还 不 够 是 吗？ "
+   },
+   "endTs": 1485030,
+   "startTs": 1480406,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 1489460,
+   "startTs": 1487340,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "原 来 要 土 豆 的 是 这 个 啊。 "
+   },
+   "endTs": 1496290,
+   "startTs": 1492560,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "三碗 鱼 柳， 要 盐 跟 黑 胡 椒 各 五克。 "
+   },
+   "endTs": 1500465,
+   "startTs": 1496416,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 个 好 难 啊。 煎 锅 是 哪 样？ "
+   },
+   "endTs": 1505090,
+   "startTs": 1500570,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "煎 锅 在 这 里 要 用 到 这 个 了。 "
+   },
+   "endTs": 1508970,
+   "startTs": 1505130,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "油 要 加 多 少 来 着？ "
+   },
+   "endTs": 1512990,
+   "startTs": 1510030,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "葵 花 酒 十毫 升 行。 "
+   },
+   "endTs": 1518700,
+   "startTs": 1513236,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 好 特 别 精 准 的 事， 好 像。 "
+   },
+   "endTs": 1535920,
+   "startTs": 1525940,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "三文 鱼 这 个。 "
+   },
+   "endTs": 1543400,
+   "startTs": 1536970,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 盐 跟 黑 胡 椒 不 是 不 是 他， 不 是 他。 "
+   },
+   "endTs": 1552530,
+   "startTs": 1543598,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 辣 根 盐 盐 料 是 多 少？ 盐。 "
+   },
+   "endTs": 1559860,
+   "startTs": 1552940,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "五克， 黑 胡 椒 五克。 "
+   },
+   "endTs": 1564180,
+   "startTs": 1561040,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 黑 狐 高 五克。 "
+   },
+   "endTs": 1580060,
+   "startTs": 1566320,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 我 感 觉 这 次 做 出 来 会 很 完 美 的。 "
+   },
+   "endTs": 1588290,
+   "startTs": 1581370,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 外 面 这 个 应 该 是， 左 边 这 个 是。 "
+   },
+   "endTs": 1595650,
+   "startTs": 1589090,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 铲 子 怎 么 用 我 有 点 不 是 很 很 懂 啊。 "
+   },
+   "endTs": 1600625,
+   "startTs": 1596170,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 过 我 们 有 技 能， 所 以 我 们 可 以 徒 手 拿 起 来 翻 面。 "
+   },
+   "endTs": 1607660,
+   "startTs": 1600764,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 见 到 煎 到 中 间 一半 的 时 候， 我 就 要 徒 手 拿 起 来 翻 面。 "
+   },
+   "endTs": 1616420,
+   "startTs": 1608720,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "高 级 控 制 旋 转。 咦。 "
+   },
+   "endTs": 1626530,
+   "startTs": 1618890,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 nice 然 后 我 们 可 以 去 煮 土 豆， 这 土 豆 都 煮 好 的。 "
+   },
+   "endTs": 1640790,
+   "startTs": 1628550,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 土 豆 是 煮 好 的 吗？ 我 忘 了 哎 哎 哎 哎 哦。 "
+   },
+   "endTs": 1649170,
+   "startTs": 1640790,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 没 煮 好 的 还 是 煮 好 的 啊？ "
+   },
+   "endTs": 1655020,
+   "startTs": 1650390,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "再 煮 一遍 吗？ 生 的 能 吃 死 人， 熟 的 熟 不 死 人。 "
+   },
+   "endTs": 1660610,
+   "startTs": 1655020,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "变 得 熟 练 了 起 来 的， 很 大 胆。 "
+   },
+   "endTs": 1676385,
+   "startTs": 1665820,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 鱼 可 以 了 吧， 还 没 好 盐 我 记 得 这 个 是 加 多 少 克 来 着？ "
+   },
+   "endTs": 1688650,
+   "startTs": 1676522,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "五克 啊？ "
+   },
+   "endTs": 1690690,
+   "startTs": 1688650,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "20克。 "
+   },
+   "endTs": 1692650,
+   "startTs": 1690790,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 样 来 着？ 你 20克 土 豆 300克。 水 煮 120秒， 放 到 盘 子 上 热 菜。 "
+   },
+   "endTs": 1710940,
+   "startTs": 1695520,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 放 到 盘 子 上 热 菜 是 吗？ "
+   },
+   "endTs": 1715360,
+   "startTs": 1710940,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 们 可 不 可 以 可 可 不 可 以 做 土 豆 泥 呀？ "
+   },
+   "endTs": 1726205,
+   "startTs": 1717570,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 感 觉 这 道 菜 破 费 啊。 这 个 要 不 要 加 什 么 东 西 来 着？ "
+   },
+   "endTs": 1731380,
+   "startTs": 1726205,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 像 不 用 加 什 么 东 西， 就 一块 这 个 鱼， 然 后 两个 土 豆 就 可 以 了。 "
+   },
+   "endTs": 1738455,
+   "startTs": 1731420,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 啊， 这 波 不 给 满 分 就 过 分 了 哈， 他 不 给 满 分 我 得 去 反 投 诉 他 一好， 这 立 马 吗？ "
+   },
+   "endTs": 1755690,
+   "startTs": 1738622,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "土 豆 要 煮 这 么 久 的 吗？ "
+   },
+   "endTs": 1780370,
+   "startTs": 1773150,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 对， 我 们 之 前 鱼 为 什 么 是 绿 色 的？ "
+   },
+   "endTs": 1786150,
+   "startTs": 1782630,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 次 鱼 感 觉 不 是 绿 的， 还 挺 好 的。 "
+   },
+   "endTs": 1788650,
+   "startTs": 1786150,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 要 不 要 再 加 工 一下？ 就 是 加 点 叫 什 么 卡 卡 西 亚 基 给 你 们 看 看 我 的 卡 克 西 亚 姐， 就 是 它。 "
+   },
+   "endTs": 1800080,
+   "startTs": 1788650,
+   "id": 35,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 两样 食 材 完 全 就 是 煮 了 粥 混 在 一起， 我 要 让 两种 食 材 的 味 道 比 较 更 好 的 融 合， 只 能 这 样 子 了， 土 豆 也 好 了， 约 好 了， 土 豆 也 好 了， 可 以 完 美 破 费。 "
+   },
+   "endTs": 1817610,
+   "startTs": 1800080,
+   "id": 54,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 不 懂 吃， 那 我 没 办 法， 真 的 干 嘛 呢？ "
+   },
+   "endTs": 1832860,
+   "startTs": 1821390,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 我 煎 个 鱼 给 你 吃， 你 还 能 吃 出 来。 "
+   },
+   "endTs": 1845410,
+   "startTs": 1836490,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "葵 花 籽 油 太 多 了， 你 是 什 么 呀？ "
+   },
+   "endTs": 1848200,
+   "startTs": 1845410,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 不 不， 不 骂 他， 不 骂 他。 他 给 了 我 四块 钱 小 费， 我 快 要 到 达 那 个 30的 生 日 了 哈， 我 感 觉 我 今 天 要 完 成 任 务 了， 跳 过 肯 定 不 少 了。 "
+   },
+   "endTs": 1857770,
+   "startTs": 1848200,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 厨 房 如 此 的 完 美 诶。 "
+   },
+   "endTs": 1861275,
+   "startTs": 1857770,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "又 加 了 热 技 能 升 级 升 级 升 级 升 级 升 级 啊。 "
+   },
+   "endTs": 1878330,
+   "startTs": 1861370,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "选 择 一个 技 能 升 级， 那 就 这 个。 "
+   },
+   "endTs": 1882360,
+   "startTs": 1878330,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "选 哪 个。 我 自 己 比 较 喜 欢 吃 这 个， 还 我 觉 得 这 个 好 吃， 那 就 这 个 吧。 "
+   },
+   "endTs": 1899655,
+   "startTs": 1886870,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 的 好 的 好 的 哦， 要 用 甜 菜， 好 的 好 的。 "
+   },
+   "endTs": 1907940,
+   "startTs": 1899828,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "快 来 订 单 操。 "
+   },
+   "endTs": 1918520,
+   "startTs": 1911120,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "老 子 想 做 新 菜， 又 是 烤 这 个。 "
+   },
+   "endTs": 1924400,
+   "startTs": 1919880,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 冰 箱 门 怎 么 了？ "
+   },
+   "endTs": 1929420,
+   "startTs": 1924604,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他， 哦， 他 刚 刚 明 显 是 bug 了， 被 我 发 现 了。 "
+   },
+   "endTs": 1939400,
+   "startTs": 1929584,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 个 我 一直 没 关 的 吗？ "
+   },
+   "endTs": 1946600,
+   "startTs": 1940340,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 可 以 加 点 东 西 给 他， 再 给 他 加 个 番 茄 吧。 "
+   },
+   "endTs": 1962420,
+   "startTs": 1950220,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 要 做 创 意 菜， 每 位 客 人 定 制 一道 不 要 一成 不 变。 "
+   },
+   "endTs": 1973000,
+   "startTs": 1963870,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一成 不 变 的 厨 房 是 一个 很 boring 的 厨 房， 我 们 要 逃 离 boring nice。 "
+   },
+   "endTs": 1980590,
+   "startTs": 1973000,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 这 个 什 么 啊？ 这 个 汤 还 在 煮 着。 "
+   },
+   "endTs": 1993500,
+   "startTs": 1988670,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 这 煮 了 隔 夜 的 汤， 鲜 美 无 比。 "
+   },
+   "endTs": 1996860,
+   "startTs": 1993500,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "高 汤 全 部 进 来 操。 不 是 这 样 子 好 险， 差 一 点 国 有 烦 恼， 还 好 我 技 术 妥 当。 "
+   },
+   "endTs": 2007840,
+   "startTs": 1996860,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 知 不 知 道 做 红 烧 肉 的 时 候， 先 把 红 烧 肉 炸 一遍， 然 后 再 去 煮 会 比 较 好 吃 啊。 "
+   },
+   "endTs": 2022215,
+   "startTs": 2011520,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 道 菜 呢， 就 是 运 用 了 这 个 原 理。 "
+   },
+   "endTs": 2025070,
+   "startTs": 2022215,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 里 还 有 个 番 茄 以 及 罗 马 尼， 不。 "
+   },
+   "endTs": 2029010,
+   "startTs": 2025070,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 浪 费 可 以 了 吗？ "
+   },
+   "endTs": 2039080,
+   "startTs": 2030730,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 刚 好， 天 才 估 算 时 间。 "
+   },
+   "endTs": 2042840,
+   "startTs": 2039236,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "煮 着 吃 吧， 但 不 能 煮 满 了， 煮 到 五分 的 时 候 差 不 多 可 以 了。 "
+   },
+   "endTs": 2059520,
+   "startTs": 2043920,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 没 有 觉 得 我 做 的 比 他 菜 谱 上 的 颜 色 还 要 好 看， 但 能 这 是 就 有 点 放 的 太 危 险 了， 甚 至 有 一整 颗 番 茄 在 里 面， 我 可 以 来 点 点 汁。 "
+   },
+   "endTs": 2102560,
+   "startTs": 2081670,
+   "id": 49,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "a 跟 b s 跟 w 太。 "
+   },
+   "endTs": 2115310,
+   "startTs": 2102560,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 了 太 多 了， 长 得 不 好 不 好 看 了， 你 们 问 问 高 级 控 制 旋 转 可 以 可 以 可 以 可 以 可 以 可 以 可 以。 "
+   },
+   "endTs": 2134220,
+   "startTs": 2117870,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 度 是 刚 刚 好。 "
+   },
+   "endTs": 2141285,
+   "startTs": 2134920,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对， 就 这 样， 有 一 点 点 汁， 然 后 可 以 粘 着 吃， 然 后 又 可 以 所 有 的 材 料 都 能 看 得 到， 这 样 客 人 会 比 较 安 心。 "
+   },
+   "endTs": 2153170,
+   "startTs": 2141482,
+   "id": 39,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谁 他 妈 冰 箱 门 不 关？ "
+   },
+   "endTs": 2159010,
+   "startTs": 2153770,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我， 我 他 妈 煮 了 一夜 的 高 汤 啊。 "
+   },
+   "endTs": 2164570,
+   "startTs": 2159218,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 做 了 一个 老 大 妈。 "
+   },
+   "endTs": 2171960,
+   "startTs": 2164570,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "的 老 子 煮 了 一夜 的 高 汤。 雪。 "
+   },
+   "endTs": 2177240,
+   "startTs": 2173260,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "崩。 "
+   },
+   "endTs": 2183865,
+   "startTs": 2181840,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呦， 鱼 呢？ 鱼 都 不 知 道 掉 不 是 这 样 子。 "
+   },
+   "endTs": 2189060,
+   "startTs": 2184046,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 鱼 都 不 知 道 掉 哪 里 去 了。 "
+   },
+   "endTs": 2192430,
+   "startTs": 2189060,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "操。 "
+   },
+   "endTs": 2196240,
+   "startTs": 2194120,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一个 华 丽 转 身， 瞬 间 回 到 解 放 军， 在 这 儿， 回 到 解 放 前。 "
+   },
+   "endTs": 2206820,
+   "startTs": 2197420,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 那 个 碗 怎 么 就 不 捡 了？ "
+   },
+   "endTs": 2210760,
+   "startTs": 2206820,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 这 咋 办 呢？ 哎 呀， 真 的 能 差 点。 "
+   },
+   "endTs": 2215960,
+   "startTs": 2210942,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 危 险 好 危 险， 但 没 有 汤 了 呀。 "
+   },
+   "endTs": 2221330,
+   "startTs": 2215960,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咱 们 有 点 什 么 汤 呢？ 酸 奶 油 有 没 有？ "
+   },
+   "endTs": 2224150,
+   "startTs": 2221330,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 鸡 汤。 "
+   },
+   "endTs": 2225470,
+   "startTs": 2224150,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 为 什 么 这 么 酸 奶 油？ 还 有 吧？ "
+   },
+   "endTs": 2229650,
+   "startTs": 2225602,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 有 吧。 哇， 这 绝 对 好 吃 草。 "
+   },
+   "endTs": 2236560,
+   "startTs": 2229650,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一滴 都 没 有 了。 那 就 鸡 汤 吧。 "
+   },
+   "endTs": 2241370,
+   "startTs": 2236630,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， nice 破 费。 这 道 菜 看 着 就 好 吃 对 不 对？ "
+   },
+   "endTs": 2259200,
+   "startTs": 2245140,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "期 待 客 人 夸 我。 "
+   },
+   "endTs": 2265780,
+   "startTs": 2259200,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 2270060,
+   "startTs": 2267940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "到 底 哪 不 对 吗？ 钱 都 不 给， 甚 至 他 都 没 有 付 钱， 可 以 这 样 吗？ "
+   },
+   "endTs": 2280400,
+   "startTs": 2271600,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 不 付 钱 的。 "
+   },
+   "endTs": 2282240,
+   "startTs": 2280400,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 番 茄 不 好 吗？ "
+   },
+   "endTs": 2286560,
+   "startTs": 2283720,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 番 茄 有 什 么 问 题 吗？ "
+   },
+   "endTs": 2292100,
+   "startTs": 2286920,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "番 茄 不 可 以 吗？ "
+   },
+   "endTs": 2295160,
+   "startTs": 2292380,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来 来 来， 新 菜 新 菜。 "
+   },
+   "endTs": 2298880,
+   "startTs": 2295800,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 1千毫 升。 "
+   },
+   "endTs": 2304420,
+   "startTs": 2299092,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 那 这 里 的 东 西 不 要 了 了。 "
+   },
+   "endTs": 2310290,
+   "startTs": 2304690,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "倒 干 净。 "
+   },
+   "endTs": 2313830,
+   "startTs": 2311410,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 1千毫 升。 这 么 多 鸡 汤 啊。 "
+   },
+   "endTs": 2328790,
+   "startTs": 2314670,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯， 只 有 500毫 升。 再 买 一瓶， 这 瓶 还 有 吗？ "
+   },
+   "endTs": 2340890,
+   "startTs": 2329034,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 瓶 没 有 了。 "
+   },
+   "endTs": 2343090,
+   "startTs": 2340930,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤。 鸡 汤。 鸡 汤。 "
+   },
+   "endTs": 2348085,
+   "startTs": 2344690,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 天 为 什 么 不 能 自 己 煮 呢？ "
+   },
+   "endTs": 2351320,
+   "startTs": 2348120,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 花 钱 去 买 别 人 做 的 哦， 我 们 没 有 机。 "
+   },
+   "endTs": 2356830,
+   "startTs": 2351320,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "关 键 性 的 问 题。 "
+   },
+   "endTs": 2359360,
+   "startTs": 2356992,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "450是 吧？ 450我 应 该 没 算 错。 "
+   },
+   "endTs": 2374060,
+   "startTs": 2363720,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 鸡 汤 已 身， 盐 20克， 黑 胡 椒 20克。 "
+   },
+   "endTs": 2388650,
+   "startTs": 2376870,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 跟 黑 胡 椒 都 在 这 里 等 着 我。 "
+   },
+   "endTs": 2394000,
+   "startTs": 2388650,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 "
+   },
+   "endTs": 2398940,
+   "startTs": 2396820,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黑 胡 椒 20克。 嘿 嘿， 没。 "
+   },
+   "endTs": 2414140,
+   "startTs": 2403370,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "关 系， 多 一 点 点。 "
+   },
+   "endTs": 2422120,
+   "startTs": 2419160,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿。 "
+   },
+   "endTs": 2424230,
+   "startTs": 2422344,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "胡 椒 20克。 甜 菜 600克， 洋 葱 120克。 甜 菜， 甜 菜。 "
+   },
+   "endTs": 2430740,
+   "startTs": 2424404,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "甜 菜。 哪 个 是 甜 菜？ 哦， 那 个 是 甜 菜。 "
+   },
+   "endTs": 2434770,
+   "startTs": 2430740,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "甜 菜 多 少 来 着？ "
+   },
+   "endTs": 2437440,
+   "startTs": 2434944,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "甜 菜 600洋 葱， 洋 葱 120洋 葱 一个 就 120甜 菜 600那 就 是 五个 甜 菜。 "
+   },
+   "endTs": 2450010,
+   "startTs": 2437620,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "甜 菜。 甜 菜。 "
+   },
+   "endTs": 2452415,
+   "startTs": 2450148,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 刚 好 煮 成 了 一个 花 甜 菜。 哦， 天 啊。 "
+   },
+   "endTs": 2460520,
+   "startTs": 2452566,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "胡 萝 卜 70克。 胡 萝 卜。 这 个 是 胡 萝 卜 一个。 "
+   },
+   "endTs": 2466740,
+   "startTs": 2460706,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "欧 芹 欧 芹 欧 芹。 欧 芹 要 多 少 来 着？ "
+   },
+   "endTs": 2470310,
+   "startTs": 2466750,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "欧 青 也 要 一个。 "
+   },
+   "endTs": 2474310,
+   "startTs": 2470310,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 然 后 呢？ 哦， 这 个 菜 好 简 单 啊， 水 煮 120秒 哦 就 可 以 了。 "
+   },
+   "endTs": 2485540,
+   "startTs": 2474590,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 么 简 单 不 过 是 我 选 的 菜 单。 "
+   },
+   "endTs": 2490340,
+   "startTs": 2485540,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 用 搅 拌 吗？ 不 用 搅 拌 吗？ "
+   },
+   "endTs": 2497595,
+   "startTs": 2490340,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 就 倒 的 时 候 只 要 倒 液 体 是 吧？ "
+   },
+   "endTs": 2502690,
+   "startTs": 2497774,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 是 我 怎 么 感 觉 它 这 个 是 搅 拌 过 的 呢？ "
+   },
+   "endTs": 2509330,
+   "startTs": 2502690,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 啊， 这 菜 都 不 用 洗， 不 用 切 的， 不 用 加 水 吧？ "
+   },
+   "endTs": 2519880,
+   "startTs": 2509518,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 加 水。 你 看 看 这 写 的 是 直 接 用 鸡 汤 完 美。 "
+   },
+   "endTs": 2525550,
+   "startTs": 2519880,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 道 菜 到 300毫 升 还 不 能 给 多， 给 多 了 还 不 好。 "
+   },
+   "endTs": 2533320,
+   "startTs": 2525550,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 觉 得 我 要 我 预 感 到 我 要 拿 到 一次 一次。 "
+   },
+   "endTs": 2536540,
+   "startTs": 2533320,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 叫 什 么 满 分。 "
+   },
+   "endTs": 2538500,
+   "startTs": 2536540,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呼 呼 呼 呼 呼 呼 呼 吧。 要 搅 拌 那 行 吧。 "
+   },
+   "endTs": 2553830,
+   "startTs": 2544070,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 搅 拌 机 刚 好 就 在 脚 边， 什 么 东 西 吓 老 子 一跳， 我 刚 怼 了 一个 什 么 东 西 下 来 啊？ "
+   },
+   "endTs": 2565440,
+   "startTs": 2553830,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "音 箱 没 有 关 起 来。 "
+   },
+   "endTs": 2568235,
+   "startTs": 2565632,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 的 搅 拌 机 呢？ "
+   },
+   "endTs": 2573050,
+   "startTs": 2568422,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 在 差 不 多 可 以 搅 拌 了 上。 "
+   },
+   "endTs": 2583690,
+   "startTs": 2575870,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下。 "
+   },
+   "endTs": 2586530,
+   "startTs": 2584870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 这 个 裙 子 好 硬 啊。 "
+   },
+   "endTs": 2593650,
+   "startTs": 2586570,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 天 他 掉 了 一颗 出 去。 这 样 他 又 会 说， 我 偷 工 减 料 什 么 东 西？ "
+   },
+   "endTs": 2610600,
+   "startTs": 2597120,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 应 该 可 以 吧。 汤 还 差 一 点 点。 "
+   },
+   "endTs": 2622570,
+   "startTs": 2614490,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 胡 萝 卜 没 胡 萝 卜， 生 胡 萝 卜 居 然 没 有 打 碎 啊。 "
+   },
+   "endTs": 2633060,
+   "startTs": 2622570,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 了， 有 血 的 颜 色 了。 但 是 这 种 汤 不 是 有 点 渣 才 好 喝 吗？ "
+   },
+   "endTs": 2638560,
+   "startTs": 2633060,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 s 要 多 少？ 300毫 升 可 以 活 费。 "
+   },
+   "endTs": 2650035,
+   "startTs": 2638960,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "精 准 控 量 来 了 啊。 "
+   },
+   "endTs": 2654130,
+   "startTs": 2650186,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "烦。 "
+   },
+   "endTs": 2665590,
+   "startTs": 2663470,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "了 多 了 那 么 多， 那 就 还 我 一 点 嘛。 "
+   },
+   "endTs": 2682840,
+   "startTs": 2674570,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 我 一 点。 "
+   },
+   "endTs": 2687450,
+   "startTs": 2683120,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 这 个 操 作 有 点 惊 险。 "
+   },
+   "endTs": 2690460,
+   "startTs": 2687588,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "真 的 这 个 操 作 有 点 惊 险。 我 要 要 那 种。 "
+   },
+   "endTs": 2699130,
+   "startTs": 2692220,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 已 经 撒 了 十毫 升 了， 那 你 们 还 有 多 少 吗？ "
+   },
+   "endTs": 2702430,
+   "startTs": 2699130,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 420我 拿 个 锅 接 着 吧， 不 然 到 时 候 万一 倒 多 了， 那 我 还 可 以 还 可 以 搞 回 来。 "
+   },
+   "endTs": 2710440,
+   "startTs": 2702430,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 没 时 间 了。 没 时 间 了。 没 时 间 了。 "
+   },
+   "endTs": 2720420,
+   "startTs": 2712520,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 不 起， 只 能 上 了。 只 能 上 了。 "
+   },
+   "endTs": 2724180,
+   "startTs": 2720576,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 可 以。 至 少 加 了。 四， 这 个 是 什 么 啊？ "
+   },
+   "endTs": 2735910,
+   "startTs": 2725570,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "又 是 鸡 汤。 鸡 汤。 "
+   },
+   "endTs": 2738040,
+   "startTs": 2735920,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 要 不 要 留 着 一 点 啊？ 我 感 觉 这 个 留 着 他 肯 定 会 不 喜 欢。 "
+   },
+   "endTs": 2743480,
+   "startTs": 2738080,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 倒 干 净 了， 锅 都 不 用 洗， 真 好。 "
+   },
+   "endTs": 2752130,
+   "startTs": 2745090,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "高 级 控 制。 "
+   },
+   "endTs": 2760000,
+   "startTs": 2755070,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "往 下 往 前 丢 鸡 汤， 你 把 火 给 鸡 汤 700克。 "
+   },
+   "endTs": 2769250,
+   "startTs": 2760186,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 鸡 汤 有 多 少？ 这 个 怎 么 又 只 剩 500了？ "
+   },
+   "endTs": 2773990,
+   "startTs": 2769250,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 好 废 哦。 "
+   },
+   "endTs": 2776310,
+   "startTs": 2773990,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "全 到。 "
+   },
+   "endTs": 2779070,
+   "startTs": 2776890,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 2781210,
+   "startTs": 2779274,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 有 点 分 不 清 啊。 这 是 哪 个 是 用 过 的， 哪 个 是 没 用 过 的。 "
+   },
+   "endTs": 2788585,
+   "startTs": 2783830,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "最 后 一定 要 加 上 酸 奶 油， 一定 不 能 忘 记。 "
+   },
+   "endTs": 2793640,
+   "startTs": 2788585,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘿， 可 以 是 比 较 完 美， 把 这 些 丢 进 去， 不 然 我 都 分 不 清 哪 些 是 用 过 的， 哪 些 是 没 用 过 的。 "
+   },
+   "endTs": 2813850,
+   "startTs": 2798240,
+   "id": 33,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 也 是 用 过 的。 "
+   },
+   "endTs": 2820250,
+   "startTs": 2813850,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 盐 12克， 黑 胡 椒 12克。 "
+   },
+   "endTs": 2828140,
+   "startTs": 2820620,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 是 干 辣 椒， 糖 再 给 点 糖 吧 算 了， 盐， 黑。 "
+   },
+   "endTs": 2841680,
+   "startTs": 2829560,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "胡 椒 12克。 "
+   },
+   "endTs": 2846420,
+   "startTs": 2843640,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "因 为 汤 倒 多 了， 这 个 可 以 多 加 一 点 都 没 事。 "
+   },
+   "endTs": 2855380,
+   "startTs": 2847740,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 盐 加 个 14克 啊。 "
+   },
+   "endTs": 2864860,
+   "startTs": 2855960,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 煤 气 怎 么 一直 没 关 啊。 "
+   },
+   "endTs": 2869625,
+   "startTs": 2866640,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黑 胡 椒 跟 盐， 番 茄 四个， 洋 葱 一个， 然 后 最 后 加 酸 奶 油。 "
+   },
+   "endTs": 2877160,
+   "startTs": 2869758,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "ok 番 茄 四个 不 对， 番 茄 八个， 5678是 吧？ "
+   },
+   "endTs": 2890000,
+   "startTs": 2877160,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "12345677个， 那 还 差 一个 对。 "
+   },
+   "endTs": 2898940,
+   "startTs": 2890000,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 我 觉 得 多 那 么 一 点 点 不 影 响 了， 也 没 有 多 很 多。 "
+   },
+   "endTs": 2907400,
+   "startTs": 2901860,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 完 美 酸 奶 油。 先 准 备 好。 "
+   },
+   "endTs": 2926210,
+   "startTs": 2910770,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呕 吐 物 自 己 越 来 越 多 了， 这 个 汤 也 没 有 了， 酸 奶 油 没 有， 那 就 再 买 一盒， 反 正 我 们 有 钱。 "
+   },
+   "endTs": 2944940,
+   "startTs": 2929420,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "酸 奶 油 是 最 后 家 先 放 着 破 费。 "
+   },
+   "endTs": 2955080,
+   "startTs": 2946480,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "差 不 多 可 以 搅 拌 了。 "
+   },
+   "endTs": 2966870,
+   "startTs": 2958990,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 美 啊。 要 辣 椒 粉 吗？ 要 辣 椒 粉 吗？ "
+   },
+   "endTs": 2993050,
+   "startTs": 2976840,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ 五克 辣 椒 粉 是 这 个 吧。 干 辣 根 是 不 是 就 是 辣 椒 粉 是 不 是 这 个？ "
+   },
+   "endTs": 3008155,
+   "startTs": 2993050,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 的 话 我 就 换 一个。 "
+   },
+   "endTs": 3012930,
+   "startTs": 3008348,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 还 有 个 地 板 上 的 番 茄 放 台 上， 下 次 记 得 用 啊。 "
+   },
+   "endTs": 3021450,
+   "startTs": 3013116,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 啊， 那 是 哪 个 没 买 什 么 香 香 料 哦。 "
+   },
+   "endTs": 3033380,
+   "startTs": 3021450,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 喝 辣 椒 粉， 然。 "
+   },
+   "endTs": 3040910,
+   "startTs": 3033380,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 要 多 少？ 要 给 他 多 少 来 着？ "
+   },
+   "endTs": 3048615,
+   "startTs": 3045030,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "300毫 升。 "
+   },
+   "endTs": 3050820,
+   "startTs": 3048615,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "300毫 升。 "
+   },
+   "endTs": 3064570,
+   "startTs": 3055070,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "s w a n d s。 "
+   },
+   "endTs": 3069430,
+   "startTs": 3064814,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 一 点 点， 等 到 回 来 你。 "
+   },
+   "endTs": 3088200,
+   "startTs": 3073390,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 青 菜 啊 嘿。 "
+   },
+   "endTs": 3125130,
+   "startTs": 3110050,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多。 "
+   },
+   "endTs": 3139760,
+   "startTs": 3137640,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一点 好 吧， 不 怕 你 不 怕 自 己 吃 亏， 差 一 点 满 心 ice 你 到 底 还 有 啥 不 满 跟 我 说 生 育 只 是 哦， 一天 结 束 了， 又 忘 记 放 酸 奶 油 了， 又 忘 记 放 酸 奶 油 了。 "
+   },
+   "endTs": 3173800,
+   "startTs": 3151020,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "给 自 己 一些 容 错 空 间 可 以。 "
+   },
+   "endTs": 3180920,
+   "startTs": 3173800,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 今 天 只 亏 了 九块 钱。 "
+   },
+   "endTs": 3191370,
+   "startTs": 3183770,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 今 天 只 亏 了 九块 钱 啊。 不 绿 不 不 灵 啊。 "
+   },
+   "endTs": 3195500,
+   "startTs": 3191410,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 啊， 如 果 我 加 酸 奶 油 绝 对 是 满 星 啊。 "
+   },
+   "endTs": 3200500,
+   "startTs": 3195654,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "美 食 家 点 的 菜 至 少 获 得 四星。 "
+   },
+   "endTs": 3204100,
+   "startTs": 3200638,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "获 得 了 呀。 我 真 获 得 四星 了。 我 今 天 居 然 只 亏 了 九块 钱。 "
+   },
+   "endTs": 3209350,
+   "startTs": 3204100,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "其 他 普 分 明 天 会 接 接 我 操。 "
+   },
+   "endTs": 3214270,
+   "startTs": 3209350,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "明 天 会 接 待 一位 美 食 家。 有 点 紧 张 啊。 "
+   },
+   "endTs": 3217930,
+   "startTs": 3214270,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 瓶 子 不 会 打 碎。 哎， 瓶 子 好 看， 那 个 那 个， 那 个 叫 什 么 油 啊？ "
+   },
+   "endTs": 3225460,
+   "startTs": 3218098,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "特 别 难， 特 别 特 别 的 难 难 搞。 "
+   },
+   "endTs": 3228470,
+   "startTs": 3225460,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 油 叫 什 么 葵 花 籽 油 还 是 什 么 东 西 的 那 个 高 超 厨 艺 的 好 机 会。 "
+   },
+   "endTs": 3238300,
+   "startTs": 3228470,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "希 望 你 一小 时 就 要 停 课 了， 别 浪 费 时 间。 "
+   },
+   "endTs": 3242030,
+   "startTs": 3238300,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 哪 知 道 哪 个 东 西 是 他， 我 哪 知 道 哪 个 东 西 是 他 点 的？ "
+   },
+   "endTs": 3249605,
+   "startTs": 3242140,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 要 不 要 准 备 一下？ 这 是 什 么 呀？ "
+   },
+   "endTs": 3254810,
+   "startTs": 3249798,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 东 西 怎 么 了？ 这 个 什 么 东 西 啊？ "
+   },
+   "endTs": 3259550,
+   "startTs": 3255750,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 东 西 什 么 东 西 啊？ "
+   },
+   "endTs": 3263850,
+   "startTs": 3261030,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "where are you come from 怎 么 变 得 虚 黑 啊？ "
+   },
+   "endTs": 3270330,
+   "startTs": 3264034,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 知 道 吗？ 这 是 谁？ "
+   },
+   "endTs": 3287020,
+   "startTs": 3276540,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "而 且 为 什 么 我 靠 跟 犯 案 现 场 一样 没 有 写 呢？ "
+   },
+   "endTs": 3291715,
+   "startTs": 3287060,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要 做 准 备， 我 想 让 他 嗯， 我 猜， 我 猜 他 会 点 哪 个 菜， 我 猜 他 会 点 最 为 难 我 的 那 个 菜 烤 那 个 鱼， 我 先 把 鱼 给 准 备 好， 这 样 就 可 以 巨 快 的 上 菜。 "
+   },
+   "endTs": 3310810,
+   "startTs": 3291850,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 3314740,
+   "startTs": 3312620,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "难 怪 我 电 费 很 浪 费， 就 一直 在 哦。 "
+   },
+   "endTs": 3322640,
+   "startTs": 3316580,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鱼 还 没 腌 呢， 要 腌 了 才 能 烤。 "
+   },
+   "endTs": 3327200,
+   "startTs": 3322796,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "能 能 不 能 别 烤。 吓 死 我 了。 "
+   },
+   "endTs": 3331645,
+   "startTs": 3327200,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吓 死 我 了。 哎 呀， 我 被 吓 到 了。 "
+   },
+   "endTs": 3337860,
+   "startTs": 3331690,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 真 的 被 吓 到 了。 "
+   },
+   "endTs": 3340390,
+   "startTs": 3337860,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "腌 鱼 的 时 候。 "
+   },
+   "endTs": 3347540,
+   "startTs": 3341640,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "腌 鱼 的 时 候 要 用 什 么 东 西 来 着？ "
+   },
+   "endTs": 3351625,
+   "startTs": 3348240,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黑 胡 椒， 干， 白 里 羹， 干 什 么 螺？ "
+   },
+   "endTs": 3355870,
+   "startTs": 3351778,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 的 黑 胡 椒 为 什 么 撒 不 到 鱼 身 上 去 啊？ "
+   },
+   "endTs": 3371150,
+   "startTs": 3355870,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 能 卡 到 烤 箱 上 层。 怎 么 回 事？ "
+   },
+   "endTs": 3374850,
+   "startTs": 3371150,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 立 克， 没 关 系， 干。 "
+   },
+   "endTs": 3387220,
+   "startTs": 3378620,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么。 罗 根， 干 百里 英 语 居 然 不 需 要 研， 对 这 个 也 是 无 课。 "
+   },
+   "endTs": 3401710,
+   "startTs": 3389120,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 刚 刚 干 百里。 干 百里。 干 百里。 干 百里。 "
+   },
+   "endTs": 3414880,
+   "startTs": 3404520,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 时 间。 那 他 我 刚 看 到 有 人 影 走 过， 想 偷 学 我 的 技 术 吗？ "
+   },
+   "endTs": 3423145,
+   "startTs": 3414880,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哼， 所 以 我 就 躲 着 这 种。 我 操 那 个 是 增 加 点 的 吗？ "
+   },
+   "endTs": 3429540,
+   "startTs": 3423344,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 怎 么 给 了 一个 这 样 的 东 西 啊？ "
+   },
+   "endTs": 3431620,
+   "startTs": 3429540,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 就 先 不 管 你 了， 先 去 处 理 订 单。 "
+   },
+   "endTs": 3437040,
+   "startTs": 3431784,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好， 他 点 的 是 最 简 单 的 鸡 汤 鸡 汤。 "
+   },
+   "endTs": 3441590,
+   "startTs": 3437620,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤。 鸡 汤。 "
+   },
+   "endTs": 3442880,
+   "startTs": 3441590,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 大 锅 呢， 在 这 这 样， 这 包 还 没 用 完， 不 要 浪 费， 还 有 791咱 们 再 再 买 再 买 200， 他 这 里 怎 么 还 有 东 西 呢？ "
+   },
+   "endTs": 3457260,
+   "startTs": 3443012,
+   "id": 37,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 这 样 丢 他 都 能 刚 好 站 起 来。 "
+   },
+   "endTs": 3469770,
+   "startTs": 3460820,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 愧 是 我 倒 空 791还 差 200， 可 你 看 我 的 速 度 越 来 越 快 了， 越 来 越 成 熟 了。 "
+   },
+   "endTs": 3486330,
+   "startTs": 3469770,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯 嗯 嗯， 可 以 基 本 等 于 零失 误。 "
+   },
+   "endTs": 3500990,
+   "startTs": 3490270,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 盐 20克 黑 胡 椒 20克。 "
+   },
+   "endTs": 3507390,
+   "startTs": 3501370,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "20克 黑 胡 椒 椒 椒 椒 椒 椒。 "
+   },
+   "endTs": 3530760,
+   "startTs": 3510020,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 不 知 道 去 哪 在 这 儿。 "
+   },
+   "endTs": 3534790,
+   "startTs": 3531290,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 就 是 以 前 吃 吃 吃 过 我 制 作 的 什 么 雪 花 酥 啊， 小 饼 干 啊， 月 饼 的 那 些 同 学， 你 看 了 今 天 的 直 播， 一定一定 一定 不 要 感 到 恐 慌， 因。 "
+   },
+   "endTs": 3562560,
+   "startTs": 3538090,
+   "id": 47,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 这 个 人 的 手 有 点 太 残 疾 了， 你 知 道 吧， 就 是 正 常 的 话， 日 常 中 不 会 这 么 惨 烈 的。 "
+   },
+   "endTs": 3570555,
+   "startTs": 3564040,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 手 太 难 操 控 了。 甜 菜 600洋 葱 100个， 其 他 都 是 一个， 就 甜 菜 五个 好 的。 "
+   },
+   "endTs": 3578990,
+   "startTs": 3570555,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 一个 我 靠 放 的 位 置 也 太 这 咋 办？ "
+   },
+   "endTs": 3593050,
+   "startTs": 3583020,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 搞 都 搞 不 下 来 了， 除 了 天 啊， 可 以 掉 下 来 了。 "
+   },
+   "endTs": 3598980,
+   "startTs": 3593120,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "甜 菜 洋 葱， 还 有 他 一个 洋 葱。 "
+   },
+   "endTs": 3604060,
+   "startTs": 3600600,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 样 可 以 了 吧？ 哎， 不 是 放。 "
+   },
+   "endTs": 3619280,
+   "startTs": 3605360,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "稳 一点 没 什 么 东 西 缺 的 吧？ 然 后 要 300毫 升。 "
+   },
+   "endTs": 3632340,
+   "startTs": 3622080,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "其 实 最 后 的 这 个 量 无 所 谓 啊。 "
+   },
+   "endTs": 3635500,
+   "startTs": 3632340,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "专 家 会 不 会 比 较 挑 剔， 就 说 我 这 个 盘 子 底 下 沾 到 了 汁 什 么 的， 他 就 不 喜 欢 吃 的。 "
+   },
+   "endTs": 3650050,
+   "startTs": 3637670,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "搅 拌， 等 等 熟 点 再 搅 拌， 这 是 什 么 东 西 啊？ "
+   },
+   "endTs": 3662000,
+   "startTs": 3652420,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "辣 椒 粉 等， 至 少 每 样 东 西 都 八分 熟 了， 咱 们 再 搅 拌。 "
+   },
+   "endTs": 3669270,
+   "startTs": 3662000,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 就 来 早 饭 可 以 了。 "
+   },
+   "endTs": 3679390,
+   "startTs": 3671270,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 直 接 穿 过 那 个 隔 壁 出 去 了。 "
+   },
+   "endTs": 3695390,
+   "startTs": 3683190,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "找 不 到。 找 不 到。 "
+   },
+   "endTs": 3704780,
+   "startTs": 3697840,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 再 等 一会 儿。 "
+   },
+   "endTs": 3707400,
+   "startTs": 3704912,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 甜 菜 不 是 很 好 熟 甜 菜 还 有 这 现 在 应 该 可 以 搅 拌 了 吧。 "
+   },
+   "endTs": 3719210,
+   "startTs": 3708120,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 地 上 的 甜 菜 是 这 次 的 吗？ "
+   },
+   "endTs": 3721370,
+   "startTs": 3719210,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 是 之 前 的？ 我 要 不 要 放 进 去 啊？ "
+   },
+   "endTs": 3724350,
+   "startTs": 3721370,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 可 以 了， 可 以 胡 搅 蛮 缠 了。 "
+   },
+   "endTs": 3736600,
+   "startTs": 3727820,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 之 前 的 哈， 地 上 这 个 不 要 了， 好 的 一锅 可 以 坐 三排， 哦， 对 了， 我 没 必 要， 没 必 要 浪 费 哈。 "
+   },
+   "endTs": 3760650,
+   "startTs": 3740220,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 们 一锅 煮 了 一锅， 其 实 可 以 弄 三盘， 有 道 理， 那 就 来 精 准 倒 汤 要 300毫 升 是 吧？ "
+   },
+   "endTs": 3771860,
+   "startTs": 3760650,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 他 这 个 有 点 太 太 难 精 准 了。 "
+   },
+   "endTs": 3780900,
+   "startTs": 3772840,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 觉 得 这 盘 还 可 以 啊。 要 不 再 弄 一 点 点 回 去。 "
+   },
+   "endTs": 3793740,
+   "startTs": 3783290,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可。 "
+   },
+   "endTs": 3803610,
+   "startTs": 3801490,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "以 了。 "
+   },
+   "endTs": 3813065,
+   "startTs": 3811030,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 觉 得 已 经 完 美 了。 "
+   },
+   "endTs": 3816950,
+   "startTs": 3813236,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 够 了 吧。 "
+   },
+   "endTs": 3819060,
+   "startTs": 3817076,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 四星 干 嘛 嘛？ 客 人 很 高 兴 你 还 要 投 诉， 很 高 兴 才 给。 "
+   },
+   "endTs": 3835970,
+   "startTs": 3821940,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "洋 葱 太 多 了 有 吗？ 胡 萝 卜 太 多 了， 怎 么 多？ "
+   },
+   "endTs": 3840380,
+   "startTs": 3835980,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "太 多 了。 哪 有 太 多 啊。 "
+   },
+   "endTs": 3842340,
+   "startTs": 3840380,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嘴 出 问 题 了。 还 有 一个 小 时 到 美 食 到 他 他 他 已 经。 "
+   },
+   "endTs": 3848530,
+   "startTs": 3842420,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 他 点 了 草 不 是 我 准 备 的 那 个 东 西， 它 干 嘛 调 味， 盐 跟 黑 胡 椒 好， 要 煎 的 我 知 道 我 煎 锅 呢， 在 这 里 先。 "
+   },
+   "endTs": 3865440,
+   "startTs": 3848530,
+   "id": 40,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "把 煎 锅 放 过 去。 "
+   },
+   "endTs": 3871920,
+   "startTs": 3868240,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， nice 葵 花 籽 油 十克。 现 在 这 个 瓶 子 是 异 次 元 瓶 子 啊， 是 不 会 不 会 摔 坏 的。 "
+   },
+   "endTs": 3889980,
+   "startTs": 3872640,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 美 控 油。 看 来 丝 要 什 么 东 西 调 味 来 着？ "
+   },
+   "endTs": 3903960,
+   "startTs": 3892120,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 跟 黑 胡 椒 各 五克。 "
+   },
+   "endTs": 3908600,
+   "startTs": 3904112,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 了 好 了， 不 要 吹 了， 吹 个 屁 呀。 "
+   },
+   "endTs": 3912250,
+   "startTs": 3908880,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "去 盐 跟 黑 胡 椒 吗？ 操 操 操 操。 "
+   },
+   "endTs": 3915640,
+   "startTs": 3912250,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 跟 黑 胡 椒 去 哪 了？ "
+   },
+   "endTs": 3918585,
+   "startTs": 3915640,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 所 以 逮 着 呢？ 你 我 管 他 了。 "
+   },
+   "endTs": 3922460,
+   "startTs": 3918742,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "再 买 两个 为 了 搬 家 要 大 气。 "
+   },
+   "endTs": 3928780,
+   "startTs": 3922460,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 可 以 煎 了 吧。 "
+   },
+   "endTs": 3958530,
+   "startTs": 3948370,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "每 一面 各 煎 好 的， 然 后 水 水 水 那 么 多 毫 升， 我 大 锅 呢。 "
+   },
+   "endTs": 3974740,
+   "startTs": 3960920,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "操， 我 缺 一个 大 锅， 我 还 有 一个 啊。 "
+   },
+   "endTs": 3980800,
+   "startTs": 3975090,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 这 里 面 是 什 么 呀？ "
+   },
+   "endTs": 3984350,
+   "startTs": 3980800,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 看 鱼 鱼 鱼 鱼。 每 面 各 煎 60秒， 单 面 还 没 到 装。 "
+   },
+   "endTs": 4001290,
+   "startTs": 3988340,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一升 的 水。 "
+   },
+   "endTs": 4004890,
+   "startTs": 4002290,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 基 本 定 义 完 美。 然 后 两颗 土 豆。 "
+   },
+   "endTs": 4014890,
+   "startTs": 4006890,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 都 看 不 到 水， 这。 "
+   },
+   "endTs": 4025610,
+   "startTs": 4016320,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "面 可 以 了 哈。 然 后 再 翻 一个 面 就 可 以 了。 "
+   },
+   "endTs": 4030400,
+   "startTs": 4026730,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 完 美。 "
+   },
+   "endTs": 4038390,
+   "startTs": 4030400,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 就 没 了。 甚 至 装 饰 物 都 不 需 要。 "
+   },
+   "endTs": 4054580,
+   "startTs": 4043520,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有。 "
+   },
+   "endTs": 4063860,
+   "startTs": 4061740,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "水， 只 是 你 们 看 不 到 而 已。 "
+   },
+   "endTs": 4075340,
+   "startTs": 4071100,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 妈 的 美 食 家 接 受 我 的 挑 战 吧。 "
+   },
+   "endTs": 4090270,
+   "startTs": 4075496,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊， 我 操 这 个 也 太 过 分 了。 这 个 生 命 值 为 什 么 这 么 过 分 啊？ "
+   },
+   "endTs": 4098860,
+   "startTs": 4091440,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 知 道 他 哪 里 没 做 好 吗？ 哪 里 要 盐？ "
+   },
+   "endTs": 4103650,
+   "startTs": 4098860,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "行。 "
+   },
+   "endTs": 4105080,
+   "startTs": 4103804,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "土 豆 煮 久 了 我 承 认， 但 是。 "
+   },
+   "endTs": 4108660,
+   "startTs": 4105120,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 里 到 底 哪 里 不 对， 刚 刚 哪 里 要 盐 啊？ "
+   },
+   "endTs": 4119520,
+   "startTs": 4110540,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 土 豆 里 面 没 放 盐 啊。 操 操 操 操 操 好。 "
+   },
+   "endTs": 4126190,
+   "startTs": 4119620,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 我 已 经 处 理 到 一半 了， 就 直 接 拿 给 你 了。 "
+   },
+   "endTs": 4133050,
+   "startTs": 4128330,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "该 放 的 东 西 都 放 过 了， 简 直。 "
+   },
+   "endTs": 4136630,
+   "startTs": 4133050,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "柠 檬。 "
+   },
+   "endTs": 4145510,
+   "startTs": 4139070,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 差 一点 哦。 "
+   },
+   "endTs": 4188960,
+   "startTs": 4175350,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "柠 檬 呢， 这 还 沾 了 鸡 汤 呢。 "
+   },
+   "endTs": 4193820,
+   "startTs": 4189540,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "最 后 鱼 还 要 撒 一 点 点 东 西。 "
+   },
+   "endTs": 4200690,
+   "startTs": 4194920,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "最 后 鱼 要 撒 什 么 来 着？ 辣 椒 粉 是 不 是 干 辣 根 五克。 "
+   },
+   "endTs": 4206300,
+   "startTs": 4200690,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "先 找 到 干 辣 根。 "
+   },
+   "endTs": 4209100,
+   "startTs": 4206300,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 这 不 是。 这 两个 肯 定 不 是。 "
+   },
+   "endTs": 4222550,
+   "startTs": 4213470,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 辣 根 去 哪 了？ 干 辣 根。 干 辣 根 你 吗？ "
+   },
+   "endTs": 4227010,
+   "startTs": 4222830,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 哦， 人 在 那 里 啊。 这 下 应 该 好 了 吧。 "
+   },
+   "endTs": 4236000,
+   "startTs": 4227010,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "美 干 啦 干 啦。 "
+   },
+   "endTs": 4242610,
+   "startTs": 4236590,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 吧？ 是 这 个 吧？ 怎 么 又 有 一个 口 罩？ "
+   },
+   "endTs": 4253345,
+   "startTs": 4244070,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 不 是 这 个 是 辣 椒 粉。 "
+   },
+   "endTs": 4259680,
+   "startTs": 4253524,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 再 买 一罐 好 烦 干 辣 根。 干 辣 根 没 有 了 哦 在 这 里。 "
+   },
+   "endTs": 4268880,
+   "startTs": 4262000,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 然。 "
+   },
+   "endTs": 4277340,
+   "startTs": 4269124,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "后 再 弄 上 这 个 叶 子。 "
+   },
+   "endTs": 4287120,
+   "startTs": 4283560,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 还 差 一片。 "
+   },
+   "endTs": 4292210,
+   "startTs": 4289370,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 等， 旁 边 那 个 东 西 是 什 么 呀？ "
+   },
+   "endTs": 4296910,
+   "startTs": 4293330,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 了 这 这 个 肯 定 要 五星 了。 我 已 经 预 料 到 了， 五星 破 费。 "
+   },
+   "endTs": 4305360,
+   "startTs": 4296910,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 美。 你 还 能。 你 还 能 有 什 么 投 诉 了。 "
+   },
+   "endTs": 4309280,
+   "startTs": 4305592,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 极 了， 好 极 了。 "
+   },
+   "endTs": 4310870,
+   "startTs": 4309280,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "完 美 真 的 是 完 美。 这 什 么 东 西 啊？ "
+   },
+   "endTs": 4314300,
+   "startTs": 4311044,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 喷 头 吗 啊？ "
+   },
+   "endTs": 4318810,
+   "startTs": 4314640,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 玩 意 儿 可 以 干 嘛 打 扫 卫 生。 "
+   },
+   "endTs": 4326740,
+   "startTs": 4318960,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 4329855,
+   "startTs": 4327800,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 "
+   },
+   "endTs": 4331910,
+   "startTs": 4330042,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 霸 气 好 潇 洒 的 东 西。 "
+   },
+   "endTs": 4337070,
+   "startTs": 4332490,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇 哇 哈 哈， 无 敌 了。 有 这 个 还 怕 什 么 脏？ "
+   },
+   "endTs": 4350150,
+   "startTs": 4338730,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 不 是 少 桌 子 的 垂 直 移 动 旋 转 不 能 扫 桌 子 啊。 "
+   },
+   "endTs": 4368790,
+   "startTs": 4352490,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 就 不 要。 "
+   },
+   "endTs": 4373835,
+   "startTs": 4368790,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 发 现 我 对 这 个 厨 房 一无 所 知。 "
+   },
+   "endTs": 4383620,
+   "startTs": 4374022,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 天 没 有 亏 钱。 今 天。 今 天 没 有 亏 钱 哇。 "
+   },
+   "endTs": 4388960,
+   "startTs": 4383690,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "今 天 一分 钱 都 没 有 亏， 只 是 信 誉 低 而 已， 好 牛 逼。 "
+   },
+   "endTs": 4394460,
+   "startTs": 4388960,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 哎。 这 个 这 个， 这 个 省 钱， 这 个 好。 "
+   },
+   "endTs": 4399600,
+   "startTs": 4394460,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 啊， 赚 钱 啊。 "
+   },
+   "endTs": 4408420,
+   "startTs": 4401620,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好。 "
+   },
+   "endTs": 4414090,
+   "startTs": 4411970,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 美 食 家 他 今 天 又 要 来 是 吗？ "
+   },
+   "endTs": 4421110,
+   "startTs": 4417490,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 发 现 这 个， 我 对 这 个 厨 房 可 能 一无 所 知， 我 也 要 研 究 一下 这 些 都 什 么 东 西， 这 个 是 什 么 呀？ "
+   },
+   "endTs": 4432415,
+   "startTs": 4421690,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 什 么 烤 箱？ 好 像 就 没 关 过， 关 一下 有 点 浪 费 电。 "
+   },
+   "endTs": 4440160,
+   "startTs": 4432560,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 干 嘛 的 哦？ "
+   },
+   "endTs": 4444680,
+   "startTs": 4440160,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 炸 东 西 的。 "
+   },
+   "endTs": 4447590,
+   "startTs": 4444854,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 呢？ "
+   },
+   "endTs": 4449730,
+   "startTs": 4447758,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 什 么 煎 盘， 做 手 抓 饼 的 那 个。 "
+   },
+   "endTs": 4457720,
+   "startTs": 4450550,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 哦， 还 有 这 种 搅 拌 机。 "
+   },
+   "endTs": 4465320,
+   "startTs": 4457720,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 我 想 看 一下 他 上 去 的 样 子。 "
+   },
+   "endTs": 4474040,
+   "startTs": 4467120,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 怎 么 放 回 去。 嗯。 "
+   },
+   "endTs": 4483150,
+   "startTs": 4476170,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 个 螺 旋 桨， 感 觉 它 会 飞 出 去。 "
+   },
+   "endTs": 4492240,
+   "startTs": 4485090,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 不 微 波 炉 吗？ "
+   },
+   "endTs": 4494950,
+   "startTs": 4492390,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 我 还 有 个 盘 子 啊 啊？ "
+   },
+   "endTs": 4499010,
+   "startTs": 4495114,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 可 以 玩 飞 镖 打 败 我 的 记 录 吧。 "
+   },
+   "endTs": 4502820,
+   "startTs": 4499166,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 有 嘛 子 记 录？ please 是 干 嘛 的？ "
+   },
+   "endTs": 4507510,
+   "startTs": 4502820,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 没 有 反 应， 什 么 店 什 么 店。 "
+   },
+   "endTs": 4514830,
+   "startTs": 4507890,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 个 不 能 拿 起 来 吗？ "
+   },
+   "endTs": 4526530,
+   "startTs": 4514830,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 他 说 了 好 多 垃 圾 桶 啊， 你 逼 逼 啊。 "
+   },
+   "endTs": 4535360,
+   "startTs": 4526692,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 不 说 逼 逼， 反 正 现 在 还 没 开 店 嘛， 是 不 是 玩 一会 儿。 "
+   },
+   "endTs": 4544930,
+   "startTs": 4535360,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ "
+   },
+   "endTs": 4561700,
+   "startTs": 4559950,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "弹 到 我 自 己 身 上 好 痛。 "
+   },
+   "endTs": 4564010,
+   "startTs": 4561826,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 什 么 东 西。 "
+   },
+   "endTs": 4566210,
+   "startTs": 4564110,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 了， 准 备 完 了， 铅 笔， 白 丹。 "
+   },
+   "endTs": 4578130,
+   "startTs": 4567790,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "简 单 鸡 汤。 鸡 汤。 这 个 这 次 我 一定 要 放 酸 奶 油 啊， 我 昨 天 做 好 的， 我 可 以 给 它 热 一热， 直 接 上 菜 添 菜。 "
+   },
+   "endTs": 4594930,
+   "startTs": 4579220,
+   "id": 36,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 了。 "
+   },
+   "endTs": 4606920,
+   "startTs": 4599340,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 就 是 所 谓 的 隔 夜 菜。 嘻 嘻 嘻 哇， 出 去 了 我 也 会 做 隔 夜 菜。 "
+   },
+   "endTs": 4616400,
+   "startTs": 4607130,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "酸 奶 油， 酸 奶 油 我 们 先 倒 个 300毫 升 啊。 "
+   },
+   "endTs": 4624790,
+   "startTs": 4616400,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 刚 好 299≈300 酸 奶 油 要 150毫 升。 这 个 是 酸 奶 油 没 啦， 一滴 都 没 有 了。 "
+   },
+   "endTs": 4650340,
+   "startTs": 4628040,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 了 你 躺 地 上 干 啥 流 酸。 "
+   },
+   "endTs": 4653560,
+   "startTs": 4650340,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "奶 油 吃 了。 "
+   },
+   "endTs": 4659805,
+   "startTs": 4655760,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 啊。 "
+   },
+   "endTs": 4664630,
+   "startTs": 4659958,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "最 晚 到 底 是 什 么 呀？ "
+   },
+   "endTs": 4681540,
+   "startTs": 4670890,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 碗 是 什 么 东 西 啊？ 这 碗。 是。 "
+   },
+   "endTs": 4686190,
+   "startTs": 4681570,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 这 是 胡 萝 卜 甜 菜 汤 重 组 嘛。 "
+   },
+   "endTs": 4697260,
+   "startTs": 4689050,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "大 不 了 真 的 是。 哼。 "
+   },
+   "endTs": 4698790,
+   "startTs": 4697260,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 又 不 是 没 有 锅， 你 看 里 面 是 不 是 还 有 水 啊。 "
+   },
+   "endTs": 4703775,
+   "startTs": 4698800,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "空 的。 "
+   },
+   "endTs": 4707510,
+   "startTs": 4703938,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 鸡 汤。 鸡 汤。 鸡 汤。 鸡 汤。 鸡 汤。 "
+   },
+   "endTs": 4716230,
+   "startTs": 4709470,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤。 鸡 汤。 怎 么 都 没 有 了。 怎 么 什 么 都 没 有。 "
+   },
+   "endTs": 4722210,
+   "startTs": 4716230,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鸡 汤 700毫 升， 盐 12黑 胡 椒 12辣 椒 粉。 "
+   },
+   "endTs": 4732320,
+   "startTs": 4722940,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "710还 行。 "
+   },
+   "endTs": 4758760,
+   "startTs": 4753700,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐， 这 个 是 盐 吗？ "
+   },
+   "endTs": 4764850,
+   "startTs": 4760180,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 12哎， 不 对， 嗯， 我 盐 呢？ "
+   },
+   "endTs": 4775160,
+   "startTs": 4764984,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黑 胡 椒 要 不 要 的？ "
+   },
+   "endTs": 4780540,
+   "startTs": 4775540,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黑 胡 椒 12辣 椒 六 好 的。 "
+   },
+   "endTs": 4798980,
+   "startTs": 4786970,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "六克 大 战 多 一 点 点， 辣 椒 无 所 谓。 "
+   },
+   "endTs": 4819285,
+   "startTs": 4803740,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "番 茄 要 960洋 葱 一 百 二 九 百 六 十 八 是 八个 吧。 "
+   },
+   "endTs": 4834140,
+   "startTs": 4819482,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "234567再 次 打 住 八这 个 番 茄 的 状 态 好 像 还 跟 其 他 的 有 点 不 一样， 它 是 怎 么 了 呢？ "
+   },
+   "endTs": 4856270,
+   "startTs": 4834140,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 番 茄 你 哎， 我 找 一下 是 哪 颗 啊？ "
+   },
+   "endTs": 4861330,
+   "startTs": 4856270,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊？ 对， 你 看 这 个 都 已 经 煮 过 两遍 了， 它 怎 么 回 事？ "
+   },
+   "endTs": 4866470,
+   "startTs": 4861474,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 搅 拌 之 后 再 加 酸 奶 油， 加 完 酸 奶 油 再 装 盘 好 的。 "
+   },
+   "endTs": 4883590,
+   "startTs": 4868920,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "地 上。 这 个 是 什 么？ "
+   },
+   "endTs": 4890560,
+   "startTs": 4884720,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "记 住 番 茄 汤 是 这 个 颜 色， 怎 么 感 觉 有 点 淡 呢？ "
+   },
+   "endTs": 4912000,
+   "startTs": 4896540,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "比 之 前 做 的 要 淡 哦。 深 了 深 了。 "
+   },
+   "endTs": 4914700,
+   "startTs": 4912000,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "深 了。 "
+   },
+   "endTs": 4915940,
+   "startTs": 4914700,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "加 酸 奶 油 关 火。 加 吗？ 还 是 关 火？ "
+   },
+   "endTs": 4931450,
+   "startTs": 4919440,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "粥 在 家 这 锅 又 可 以 卖 个 隔 夜 菜 了， 真 开 心。 "
+   },
+   "endTs": 4938450,
+   "startTs": 4931450,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "专 家， 你 来 试 试 看 呀。 "
+   },
+   "endTs": 4944595,
+   "startTs": 4939140,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 今 天 的 作 品 非 常 的 颇 费。 "
+   },
+   "endTs": 4949750,
+   "startTs": 4944790,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 一 点 也 无 所 谓。 "
+   },
+   "endTs": 4965430,
+   "startTs": 4955270,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "300毫 升， 300毫 升。 "
+   },
+   "endTs": 4977380,
+   "startTs": 4967640,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "颇 费 草。 "
+   },
+   "endTs": 4990560,
+   "startTs": 4981840,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 会 这 样？ 多 一 点 就 多 一 点， 大 不 了 有 一份 卖 少， 少 一 点 就 可 以 了， 破 费 绝 对 无 心， 还 给 你 加 了 量。 "
+   },
+   "endTs": 5009690,
+   "startTs": 4992490,
+   "id": 38,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "客 人 很 高 兴。 哎 哎， 你 看 你 看， 你 看 你 看 你 看。 "
+   },
+   "endTs": 5020970,
+   "startTs": 5011990,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "多 倒 一 点， 客 人 小 费 会 给 多 啊。 "
+   },
+   "endTs": 5024550,
+   "startTs": 5020970,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "投 诉 什 么 啊？ 有 这 个 鱼 的 味 道 吗？ "
+   },
+   "endTs": 5032370,
+   "startTs": 5025940,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "没 有 啊， 有 水， 我 没 有 掺 水 啊。 "
+   },
+   "endTs": 5036475,
+   "startTs": 5032370,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看， 多 给 他 倒 一 点， 他 那 个 客 人 会 会 开 心。 "
+   },
+   "endTs": 5041970,
+   "startTs": 5036475,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 美 食 家 点 的 单 吗？ "
+   },
+   "endTs": 5048930,
+   "startTs": 5045130,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 想 学 新 菜 谱 啊， 这 几 个 菜 都 做 腻 了， 不 好 玩， 哎， 卡 住 了， 你 再 做 完 我 再。 "
+   },
+   "endTs": 5063480,
+   "startTs": 5049720,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 你 怎 么 弹 到 这 里 来 了？ 怎 么 回 事 呢？ "
+   },
+   "endTs": 5072930,
+   "startTs": 5064090,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 用 煎 锅， 这 个 是 十哦， 这 个 火 一直 没 关， 不 好 意 思， 有 点 多 没 关 系， 问 题 不 大。 "
+   },
+   "endTs": 5096480,
+   "startTs": 5075040,
+   "id": 28,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "盐 跟 黑 胡 椒 各 五克。 "
+   },
+   "endTs": 5103430,
+   "startTs": 5096790,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 嘞， 盐 呢， 我 知 道 在 这 里 这 里 这 里 有 个 盐。 "
+   },
+   "endTs": 5109230,
+   "startTs": 5103562,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "黑 胡 椒 各 五克。 没 了 吧。 "
+   },
+   "endTs": 5128600,
+   "startTs": 5111790,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 煎， 然 后 土 豆 是 水 100毫 升， 盐 20克。 "
+   },
+   "endTs": 5135280,
+   "startTs": 5128940,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 的 好， 完 蛋 了。 我 两个 锅 都。 我 两个 锅 都 有 水 都 有 汤 了， 我 要 重 新 买 个 锅， 拿 个 小 锅。 "
+   },
+   "endTs": 5148500,
+   "startTs": 5135280,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 靠， 这 不 是 煮 咖 喱 的 吗？ 要 两个 土 豆。 "
+   },
+   "endTs": 5154360,
+   "startTs": 5148500,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "水， 一生 完 美。 然 后 盐 20克， 加 完 盐 再 上。 "
+   },
+   "endTs": 5178120,
+   "startTs": 5155440,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 等 等 你 不 对 对。 "
+   },
+   "endTs": 5192020,
+   "startTs": 5178120,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对 对， 这 样 就 对 了。 "
+   },
+   "endTs": 5197600,
+   "startTs": 5193080,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 为 什 么 上 次 就 看 不 到 水， 这 次 就 能 看 到 水 啊？ "
+   },
+   "endTs": 5251130,
+   "startTs": 5242390,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "难 道 上 次 我 真 的 是 干 瘪？ 那 水 我 水 水 去 哪 里 了？ "
+   },
+   "endTs": 5255550,
+   "startTs": 5251130,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 厨 房 为 什 么 那 么 脏 切？ 你 看 看 你 平 时 点 外 卖 的 店 的 后 厨， 肯 定 比 我 这 个 还 要 脏。 "
+   },
+   "endTs": 5272550,
+   "startTs": 5259370,
+   "id": 32,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "肯 定 的， 我 上 次 真 的 是 干 瘪 啊。 "
+   },
+   "endTs": 5276890,
+   "startTs": 5272550,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 怎 么 我 居 然 让 专 家 吃 了 这 样 的 东 西 吗？ "
+   },
+   "endTs": 5284080,
+   "startTs": 5276990,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 个 水 到 锅 外 去 了。 嘿， 知 道 吧， 以 后 再 也 不 要 吃 外 卖 了。 "
+   },
+   "endTs": 5304060,
+   "startTs": 5289120,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我， 我 这 是 在 鼓 励 大 家 自 己 做 饭， 你 看， 自 己 动 手， 想 吃 什 么 就 吃 什 么 做 什 么， 对 吧？ "
+   },
+   "endTs": 5311795,
+   "startTs": 5304060,
+   "id": 31,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 只 要 坚 持 每 天 自 己 做 饭， 你 就 可 以 不 用 吃 糟 糕 的 外 卖 了， 然 后 你 就 可 以 不 用 吃 后 厨 这 么 脏 乱 的 外 卖 了， 对 吧？ "
+   },
+   "endTs": 5323600,
+   "startTs": 5311795,
+   "id": 44,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "但 是 你， 你 家 会 变 成 这 个 样 子。 "
+   },
+   "endTs": 5326880,
+   "startTs": 5323600,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 5332340,
+   "startTs": 5330220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 火 没 关 自 己 选 择 嘛， 权 衡 一下 看 哪 个 更 致 命。 "
+   },
+   "endTs": 5347750,
+   "startTs": 5334660,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "破 费。 这 道 菜 真 是 破 费 还 热 腾 呢。 "
+   },
+   "endTs": 5365090,
+   "startTs": 5350570,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "五心 到 底 哪 里 不 满 意 嘛？ 很。 "
+   },
+   "endTs": 5369420,
+   "startTs": 5365090,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "高 兴 又 给 了 小 费 干 嘛 了 吗？ "
+   },
+   "endTs": 5374390,
+   "startTs": 5371020,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "温 度 叔 说， 哦， 葵 花 籽 的 太 多 了， 吧 吧 吧 吧 吧 吧 吧 吧， 给 我 七块 钱 就 行。 "
+   },
+   "endTs": 5382080,
+   "startTs": 5374390,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来 了。 "
+   },
+   "endTs": 5390170,
+   "startTs": 5384290,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 了 好 久， 终 于 等 到 今 天。 盼 了 好 久， 终 于 把 梦 实 现。 "
+   },
+   "endTs": 5398950,
+   "startTs": 5390354,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哪 国 来 着？ "
+   },
+   "endTs": 5402110,
+   "startTs": 5398950,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "明 显 是 这 个。 "
+   },
+   "endTs": 5404945,
+   "startTs": 5402450,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 能 隔 了 两夜 吧。 这 菜 多 倒 点 没 事 儿 哈。 "
+   },
+   "endTs": 5413310,
+   "startTs": 5405124,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "客 人 会 给 多 点 小 费， 我 就 盯 着 那 小 费 来 了， 草 全 倒 空 了， 亏 包 做 不 了， 下 一顿 了 都 小 费 给 老 子 多 一 点 哈， 20块 钱 至 少 给 老 子 20美 金 小 费。 "
+   },
+   "endTs": 5430260,
+   "startTs": 5413310,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 毛 病 啊， 谁 跟 你 说 太 多 了， 太 冷 了， 罗 宋 汤 就 是 冷 的 没 有 品 味。 "
+   },
+   "endTs": 5453700,
+   "startTs": 5432820,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "让 他 给 我 三块 钱， 亏 了 亏 了 都 给 他 300毫 升， 我 给 他 两份 的 量 又 来 了 又 来 了。 "
+   },
+   "endTs": 5461830,
+   "startTs": 5453700,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "请 问 快 吃 大 走 轻 车 熟 路， 感 觉 今 天 要 赚 爆 了。 "
+   },
+   "endTs": 5468720,
+   "startTs": 5461830,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 今 天 今 天 这 票 干 完 可 以 上 市 了。 "
+   },
+   "endTs": 5473730,
+   "startTs": 5468720,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "直 接 啊 啊， 忘 记 调 味 了。 嗯， 它 调 味 什 么 来 着？ "
+   },
+   "endTs": 5486960,
+   "startTs": 5473730,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "应 该 就 两个 吧。 "
+   },
+   "endTs": 5488995,
+   "startTs": 5486960,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 三个 黑 胡 椒 干 白 里 干 什 么？ "
+   },
+   "endTs": 5494030,
+   "startTs": 5489090,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "螺 黑 胡 椒 干 白 里 干 什 么？ 这 个 是 黑 胡 椒 哦， 不 能 这 样 子 调。 "
+   },
+   "endTs": 5503600,
+   "startTs": 5494030,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 鱼 不 能 放 在 烤 箱 里 调， 放 地 上 调。 "
+   },
+   "endTs": 5508540,
+   "startTs": 5504360,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "刚 300里。 "
+   },
+   "endTs": 5510780,
+   "startTs": 5508696,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇， 这 个 视 角 有 点 厉 害 啊。 我 这 是 怎 么 办？ "
+   },
+   "endTs": 5521110,
+   "startTs": 5510912,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 想 出 来 了。 哎， 好 气 还 要 出 来 的 啊。 "
+   },
+   "endTs": 5524570,
+   "startTs": 5521110,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "靠， 刚 才 是 真 的 是 烤 箱 视 角。 "
+   },
+   "endTs": 5529090,
+   "startTs": 5526410,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 这 个 是 干 白。 还 有 干 什 么 螺 的 呢？ "
+   },
+   "endTs": 5539810,
+   "startTs": 5529090,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 吗？ "
+   },
+   "endTs": 5541280,
+   "startTs": 5539810,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 一嗯 it's you 嗯， 又 能 进 去 子。 "
+   },
+   "endTs": 5552260,
+   "startTs": 5541472,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好。 "
+   },
+   "endTs": 5563990,
+   "startTs": 5561870,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "吧。 然 后 烤 好 之 后 要 干 嘛？ 烤 好 之 后 撒 辣 椒 粉 我 记 得 哦， 要 加 干 辣 跟 五克。 "
+   },
+   "endTs": 5583380,
+   "startTs": 5573570,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 辣 跟 五克， 然 后 要 柠 檬， 切 完 柠 檬 就 刚 好 烤 好。 "
+   },
+   "endTs": 5592100,
+   "startTs": 5583450,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "丢 个 柠 檬 都 不 会 丢。 "
+   },
+   "endTs": 5600960,
+   "startTs": 5593920,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "现 在 提 前 把 干 辣 根 找 到 干 辣 根 根 辣 根 辣 根 干 辣 根 干 辣 根 辣 根 辣 根 这 里 吗？ "
+   },
+   "endTs": 5629210,
+   "startTs": 5607640,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 辣 椒 粉， 没 有 就 再 买 一罐 这 个 吧。 "
+   },
+   "endTs": 5640560,
+   "startTs": 5630640,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 就 是 你 it's you。 "
+   },
+   "endTs": 5646570,
+   "startTs": 5641690,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "差 一 点 继 续 刀 插 在 哪 了 没 有 啊， 刀 在 地 上。 "
+   },
+   "endTs": 5661380,
+   "startTs": 5648890,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一么 打， 然 后 再 用 余 热 这 样 焖 的 会 更 香 一 点。 "
+   },
+   "endTs": 5673250,
+   "startTs": 5663520,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 用 这 个 盘 子 站 远 一 点， 他 妈 这 个 盖 子 会 敲 到 板 子 很 恐 怖 哇 香 喷 喷 嘎 嘎 嘎 啊 撒 啊 嘎 嘎 都 冒 热 气 的。 "
+   },
+   "endTs": 5693240,
+   "startTs": 5673448,
+   "id": 41,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 再 33撮 草 啊， 放。 "
+   },
+   "endTs": 5701310,
+   "startTs": 5693396,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "了 干 辣 根 不 要 慌 啊。 "
+   },
+   "endTs": 5707490,
+   "startTs": 5703510,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 鱼 呢？ "
+   },
+   "endTs": 5711270,
+   "startTs": 5708130,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "鱼 呢？ 我 的 鱼 呢？ 我 鱼 呢？ 这 个 小 草 都 不 浪 费。 "
+   },
+   "endTs": 5722390,
+   "startTs": 5713020,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 鱼 呢？ 不 是 我 鱼 还 挺 麻 烦 的， 不 要 再 让 我 重 新 搞 一条。 "
+   },
+   "endTs": 5729770,
+   "startTs": 5722390,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "谁 告 诉 我 我 鱼 去 哪 了？ "
+   },
+   "endTs": 5734460,
+   "startTs": 5729944,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 我 的 鱼 吗？ 不 是 啊。 蹲 下 我 看 一下 啊。 "
+   },
+   "endTs": 5751420,
+   "startTs": 5739290,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 晕 到 门 上 哪 啊？ 啊？ "
+   },
+   "endTs": 5756050,
+   "startTs": 5751430,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "冰 箱 门 上 没 有 啊。 "
+   },
+   "endTs": 5765620,
+   "startTs": 5760140,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 嘞 好 嘞， 这 位 你 真 不 错。 "
+   },
+   "endTs": 5782040,
+   "startTs": 5768520,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呵 呵。 "
+   },
+   "endTs": 5786880,
+   "startTs": 5782790,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是， 这 真 的 消 失 了。 "
+   },
+   "endTs": 5789710,
+   "startTs": 5786950,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "卡 进 去 了。 不 要 啊。 "
+   },
+   "endTs": 5797510,
+   "startTs": 5790770,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 咋 办 啊 啊。 在 这 里。 哎 呀， 找 到 了。 "
+   },
+   "endTs": 5807870,
+   "startTs": 5799170,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "找 到 了。 我 本 来 都 想 都 想 自 暴 自 弃， 拿 一个 长 得 比 较 相 似 的 东 西 代 替 了。 "
+   },
+   "endTs": 5813870,
+   "startTs": 5807870,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 看 到 那 把 刀 摆 一个 刀 在 盘 上， 这 个 也 是 五克 对 吧？ "
+   },
+   "endTs": 5820580,
+   "startTs": 5813870,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇。 "
+   },
+   "endTs": 5826640,
+   "startTs": 5824520,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "瞎 子， 如 果 居 然 能 找 到， 真 是 太 nice 了。 "
+   },
+   "endTs": 5839430,
+   "startTs": 5830580,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 差 一 点 就 满 心 了。 哇。 天 呐， 我 的 生 意 都 50多 了。 "
+   },
+   "endTs": 5844350,
+   "startTs": 5839430,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "目 前 最 高 纪 录 的 小 费， 看 你 有 什 么 不 满 意。 "
+   },
+   "endTs": 5852230,
+   "startTs": 5844350,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "食 材 量 出 错？ 哪 里 出 错 啦。 嗯， 就 是 一颗 柠 檬 吗？ "
+   },
+   "endTs": 5856550,
+   "startTs": 5852368,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "十块 钱 小 费 物 啊。 这 是 疯 了 呀。 "
+   },
+   "endTs": 5859100,
+   "startTs": 5856550,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "15%的 小 费， 这 已 经 超 标 了。 "
+   },
+   "endTs": 5862320,
+   "startTs": 5859100,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "最 后 一单。 最 后 一单。 好。 玩 完 这 单 我 们 就 下 班 了。 "
+   },
+   "endTs": 5868905,
+   "startTs": 5862540,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "清 洁 时 间 啊。 要 不 要 清 洁 一下 呢？ "
+   },
+   "endTs": 5873310,
+   "startTs": 5868970,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "它 是 只 有 拖 把 没 有 扫 把， 很 焦 灼 啊。 "
+   },
+   "endTs": 5876280,
+   "startTs": 5873454,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 要 怎 么 样 把 这 些 东 西 全 都 弄 到 一起 去 啊？ "
+   },
+   "endTs": 5879400,
+   "startTs": 5876280,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎， 不 要 这 样 子 弄 的 话， 会 把 那 个 调 味 料 都 都 弄 到 不 是 原 来 的 位 置。 "
+   },
+   "endTs": 5888910,
+   "startTs": 5879538,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "调 味 料 不 是 原 来 的 位 置 的 话， 我 可 能 会 找 不 到， 就 嗯。 "
+   },
+   "endTs": 5896160,
+   "startTs": 5888910,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 把 这 些 调 味 料 放 在 一起 吧， 不 然 感 觉 有 点 不 知 道 去 哪 里 哇。 "
+   },
+   "endTs": 5907240,
+   "startTs": 5897520,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 爸 爸 学 会 了 轻 拿 轻 放 是 一件 多 么 恐 怖 的 事 情。 "
+   },
+   "endTs": 5912640,
+   "startTs": 5907820,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦。 "
+   },
+   "endTs": 5916510,
+   "startTs": 5914390,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "原 来 这 个 在 桌 上 有 记 号 的 时 候 直 接 就 能 放 在 桌 上， 不 用 那 么 暴 力 放。 "
+   },
+   "endTs": 5924670,
+   "startTs": 5918470,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 大 家 收 拾 东 西 的 时 候 啊。 "
+   },
+   "endTs": 5937030,
+   "startTs": 5930390,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "有 一个 最 好 的 学 校， 其 实 是 你 原 本 它 东 西 乱 在 那 里， 你 就 放 在 它 附 近 摆 放 整 齐 就 好， 你 放 的 太 远 了， 你 要 找 它 的 时 候 才 会 找 不 到。 "
+   },
+   "endTs": 5950550,
+   "startTs": 5937030,
+   "id": 50,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 子 其 实 会 比 较 好 找。 "
+   },
+   "endTs": 5957740,
+   "startTs": 5951120,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 里 是 什 么 东 西 啊？ 为 什 么 这 么 多 残 渣 呀？ "
+   },
+   "endTs": 5963100,
+   "startTs": 5957880,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 了， 可 以 跳 过 那 个 什 么 时 间 了。 "
+   },
+   "endTs": 5966930,
+   "startTs": 5963380,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 已 经。 i'm ready guy 哎， 已 经 完 了。 "
+   },
+   "endTs": 5974240,
+   "startTs": 5966930,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 今 天 今 天 赚 了 44块 钱 啊。 不 理 我 不 理 呀。 "
+   },
+   "endTs": 5983920,
+   "startTs": 5974490,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 要 不 要 保 个 存 啊？ 这 自 动 存 档 吗？ "
+   },
+   "endTs": 5989180,
+   "startTs": 5983920,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呀， 我 手 都 玩 累 了， 你 不 知 道 这 个 好， 要 体 力 的。 "
+   },
+   "endTs": 5995010,
+   "startTs": 5989338,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎 呦， 四个 来 呀。 "
+   },
+   "endTs": 5997810,
+   "startTs": 5995110,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 那 个 美 食 家， 我 能 不 能 再 买 再 买 别 的 菜 啊？ "
+   },
+   "endTs": 6010170,
+   "startTs": 5998340,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 看 这 个 是 什 么？ 这 个 可 以 买 买 一个。 "
+   },
+   "endTs": 6017150,
+   "startTs": 6010170,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 是 美 食 家 的 吗？ 不 是。 "
+   },
+   "endTs": 6026780,
+   "startTs": 6019020,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 美 食 家 的。 那 就。 "
+   },
+   "endTs": 6032000,
+   "startTs": 6028920,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 今 天 主 要 来 应 付 美 食 家 的。 "
+   },
+   "endTs": 6039340,
+   "startTs": 6033140,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "洋。 "
+   },
+   "endTs": 6071370,
+   "startTs": 6069250,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "葱， 我 们 有 一颗 在 哪 来 的？ 在 这 里， 但 是 在 弯 到 地 上 去 捡 碗 里 的 东 西 很 容 易 撒 盐。 "
+   },
+   "endTs": 6086910,
+   "startTs": 6078610,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "跟 黑 胡。 "
+   },
+   "endTs": 6094470,
+   "startTs": 6091690,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我。 "
+   },
+   "endTs": 6108040,
+   "startTs": 6105920,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 为 了 快 进， 我 在 等 那 个 美 食 家 来。 "
+   },
+   "endTs": 6124690,
+   "startTs": 6118640,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呵， 太 冷 了。 "
+   },
+   "endTs": 6128600,
+   "startTs": 6124888,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "呵 呵， 对 啊 对 啊， 美 食 家 呢？ 这 个 汤 我 还 有 我 只 要 再 给 它 热 下 就 好 了。 "
+   },
+   "endTs": 6142340,
+   "startTs": 6131270,
+   "id": 26,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 他 甚 至 不 付 钱 白 嫖， 我 还 给 了 他 一碗， 他 们 谁 谁 是 不 还 可 以 了， 我 觉 得 现 在 应 该 可 以 了 吧， 你 看 可 以 了， 起 起 起 那 个 什 么 了， 起 烟 了。 "
+   },
+   "endTs": 6174200,
+   "startTs": 6148120,
+   "id": 52,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "反 正 他 也 吃 不 出 来， 是 昨 天 的。 "
+   },
+   "endTs": 6180240,
+   "startTs": 6174200,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "血 亏， 只 剩 下 一 点 点， 都 不 太 好 弄， 还 是 倒 回 来 一 点 点， 倒 回 来 一 点 点， 下 次 还 可 以 再 卖 哦。 "
+   },
+   "endTs": 6195240,
+   "startTs": 6182620,
+   "id": 34,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "400多 那 还 行， 那 就 这 样 吧。 "
+   },
+   "endTs": 6199360,
+   "startTs": 6195240,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "满 分。 你 看 你 看 看 看， 你 看 看 看 看 刚 才 的 损 失 是 吧。 "
+   },
+   "endTs": 6212240,
+   "startTs": 6204020,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "用 一道 隔 夜 菜， 而 且 这 还 是 前 天 的 菜， 直 接 补 回 了 两倍 损 失， 还 给 了 我 七块 钱 小 费。 "
+   },
+   "endTs": 6220470,
+   "startTs": 6212240,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "美 食 家， come on 我 接 受 你 的 挑 战。 "
+   },
+   "endTs": 6227250,
+   "startTs": 6221830,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 不 是 美 食 家 是 吧？ "
+   },
+   "endTs": 6234330,
+   "startTs": 6228370,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 有 点 危 险。 "
+   },
+   "endTs": 6245720,
+   "startTs": 6237720,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 个 宇 宙 哪 什 么？ "
+   },
+   "endTs": 6255120,
+   "startTs": 6248020,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哎。 "
+   },
+   "endTs": 6267260,
+   "startTs": 6265140,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "换 一个 没 有 玩 过 的 东 西， 这 个 没 有 玩 过 啊。 "
+   },
+   "endTs": 6284410,
+   "startTs": 6277500,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "难 得 难 得 是 是 奶 农， 为 什 么 嘛？ "
+   },
+   "endTs": 6289360,
+   "startTs": 6284410,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 这 样 就 可 以 了。 "
+   },
+   "endTs": 6292640,
+   "startTs": 6289360,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "他 真 的 有 东 西 吗？ 怎 么 感 觉 什 么 都 没 有 啊？ "
+   },
+   "endTs": 6322310,
+   "startTs": 6312270,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 盘 子 比 较 大， 比 较 贵， 不 能 打 了， 打 了 就 亏 了。 "
+   },
+   "endTs": 6330220,
+   "startTs": 6322516,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 视 角 看 不 到。 "
+   },
+   "endTs": 6333520,
+   "startTs": 6330680,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这。 "
+   },
+   "endTs": 6339060,
+   "startTs": 6336940,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "总 有 了 吧？ "
+   },
+   "endTs": 6348540,
+   "startTs": 6346060,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咦， 长 多 的 有。 哎， 有 有 进 去 吗？ "
+   },
+   "endTs": 6360250,
+   "startTs": 6350020,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "怎 么 出 来？ 哈 哈， 这 蛋 蛋 蛋。 这 这 这 当 然 有 了 吧。 "
+   },
+   "endTs": 6373960,
+   "startTs": 6360250,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 有 啥 好 投 诉 的 吗？ 好 极 了。 "
+   },
+   "endTs": 6390700,
+   "startTs": 6380100,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 东 西？ 好 极 了。 你 给 我 解 释 一下 到 底 什 么 歌 是 什 么？ "
+   },
+   "endTs": 6394240,
+   "startTs": 6390700,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 极 了。 "
+   },
+   "endTs": 6395600,
+   "startTs": 6394240,
+   "id": 2,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "只 是 看 不 见 而 已。 实 在 是 有 了， 我 也 惊 了。 "
+   },
+   "endTs": 6404730,
+   "startTs": 6397370,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "儿 子， 好 极 了， 还 两个 好 吃 的 美 食 家， 你 快 出 现 吧。 "
+   },
+   "endTs": 6409130,
+   "startTs": 6404730,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看， 为 了 你， 为 了 卯 足 精 力 给 你 做 菜， 我 残 害 了 多 少 普 通 旅 客 了。 "
+   },
+   "endTs": 6415220,
+   "startTs": 6409130,
+   "id": 25,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 小 盘 你 不 要 再 浪 费 了。 "
+   },
+   "endTs": 6419430,
+   "startTs": 6415220,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "还 挺 好 看 的 有 吗？ "
+   },
+   "endTs": 6452350,
+   "startTs": 6444290,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 看 好 极 了 好 极 了。 "
+   },
+   "endTs": 6463570,
+   "startTs": 6455090,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "来 了。 "
+   },
+   "endTs": 6466390,
+   "startTs": 6464210,
+   "id": 1,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 是 他 点 的 菜。 "
+   },
+   "endTs": 6470780,
+   "startTs": 6466620,
+   "id": 5,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 终 于 来 了， 我 就 知 道 你 会 点 新 菜。 "
+   },
+   "endTs": 6473930,
+   "startTs": 6470880,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "取 出 猪 排 好， 哪 个 是 猪 排？ "
+   },
+   "endTs": 6480710,
+   "startTs": 6474068,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "调 味 料， 盐 四克， 胡 椒 四克百里， 这 次 一定 要 非 常 的 精 准。 "
+   },
+   "endTs": 6498360,
+   "startTs": 6483720,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "干 百里 香 六克。 你 看 我 知 道 它 在 哪 里， 它 在 这 里 是 吧？ "
+   },
+   "endTs": 6518200,
+   "startTs": 6505070,
+   "id": 18,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 看 了 跟 你 们 说 的 这 个 整 理 方 法 是 不 是 很 有 用， 这 样 我 就 会 记 得 住。 "
+   },
+   "endTs": 6524060,
+   "startTs": 6518200,
+   "id": 27,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 我 的 牌 呢？ "
+   },
+   "endTs": 6526960,
+   "startTs": 6524340,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "六颗 你 在 开 玩 笑 呢。 老 子 才 刚 开 始 做 着， 时 间 快 没 了。 "
+   },
+   "endTs": 6536190,
+   "startTs": 6527000,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "加 入 煎 锅 中， 葵 花 籽 油 30毫 升。 "
+   },
+   "endTs": 6539380,
+   "startTs": 6536190,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 的， 为 什 么 会 变 成 混 合 物 啊？ "
+   },
+   "endTs": 6555690,
+   "startTs": 6539380,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 煎 锅 里 有 什 么 东 西 吗？ "
+   },
+   "endTs": 6561210,
+   "startTs": 6555970,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "要。 "
+   },
+   "endTs": 6571340,
+   "startTs": 6569220,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "冒 险 在 这 一刻 吗？ 牛 批， 我 简 直 是 神 一样 的 金 刚 手， 麒 麟 臂 太 牛 皮 了。 "
+   },
+   "endTs": 6590420,
+   "startTs": 6579060,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "然 后 呢， 这 次 绝 对 完 美。 每。 "
+   },
+   "endTs": 6594930,
+   "startTs": 6590420,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "一面 各 煎 90秒。 "
+   },
+   "endTs": 6599015,
+   "startTs": 6595930,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 又 数 了 123456789， 十 十 一， 十 二， 十 三， 十 四， 十 五， 十 六， 十 七 啊。 "
+   },
+   "endTs": 6623840,
+   "startTs": 6599180,
+   "id": 20,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 烦 啊。 不 看 了， 看 看 下 一步。 "
+   },
+   "endTs": 6628080,
+   "startTs": 6623840,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "土 豆 300克， 土 豆 跟 盐 五克 啊， 这 个 是 你。 "
+   },
+   "endTs": 6638355,
+   "startTs": 6628940,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "嗯， 土 豆 有 两个， 饮 料 六克。 先 看 看 这 个 怎 么 样。 "
+   },
+   "endTs": 6652520,
+   "startTs": 6638355,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 就 是 一个三个。 "
+   },
+   "endTs": 6679750,
+   "startTs": 6674990,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "切 厚 片 啊。 "
+   },
+   "endTs": 6697940,
+   "startTs": 6686820,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "什 么 叫 做 厚 片？ 嗯， 单 片 50克， 那 就 切 成 六份， 然 后 放 到 烘 烤 托 盘 上。 "
+   },
+   "endTs": 6708230,
+   "startTs": 6700990,
+   "id": 23,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "中 考 托 盘 是 什 么 东 西？ "
+   },
+   "endTs": 6711690,
+   "startTs": 6708270,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 的 鸡 排 是 不 是 好 了， 还 没 好 切 成 六份 厚 片。 "
+   },
+   "endTs": 6742970,
+   "startTs": 6718320,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 的， 他 们 这 里 不 让 切， 那 还 是 放 桌 上 吧。 "
+   },
+   "endTs": 6754960,
+   "startTs": 6742970,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice。 "
+   },
+   "endTs": 6775080,
+   "startTs": 6772960,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 "
+   },
+   "endTs": 6784210,
+   "startTs": 6782090,
+   "id": 0,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "对， 那 么 先 把 这 个 搞 定。 "
+   },
+   "endTs": 6793810,
+   "startTs": 6788810,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 把 怎 么 还 差 一点？ "
+   },
+   "endTs": 6806965,
+   "startTs": 6798070,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 就 见 反 面 吧， 他 正 面 我 妈 耶。 "
+   },
+   "endTs": 6813420,
+   "startTs": 6807040,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 他 那 个， 他 那 个 时 间 其 实 是 单 面 单 面 算 的， 我 这 有 点 过 了， 我 这 单 面 有 点 太， 但 是 要 好 吃， 这 样 口 感 丰 富， 就 有 一面 是 有 点 糊 的， 然 后 有 一面 是 有 点 生 的。 "
+   },
+   "endTs": 6828460,
+   "startTs": 6813612,
+   "id": 58,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 样 子 的 猪 排 比 较 有， 有 那 个 什 么 层 次 感。 "
+   },
+   "endTs": 6836970,
+   "startTs": 6828790,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "烤 80秒。 好 的， 然 后 放 盘 子 就 可 以 了 是 吧。 "
+   },
+   "endTs": 6844870,
+   "startTs": 6837570,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 的， 拿 个 精 致 大 碟 给 你， 我 觉 得 这 个 可 以 再 再 稍 微 煮 一下。 "
+   },
+   "endTs": 6858570,
+   "startTs": 6844870,
+   "id": 22,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "你 们 的 香 的 一批， 那 个 油 亮 的 感 觉 是 最 棒 的。 "
+   },
+   "endTs": 6867220,
+   "startTs": 6859810,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "80秒， 那 就 是 一分一分 半， 将 近 一分 半 一分 半。 "
+   },
+   "endTs": 6872660,
+   "startTs": 6867220,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "好 了 没？ 哎， 爸。 "
+   },
+   "endTs": 6879800,
+   "startTs": 6874320,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "看 着 都 想 看 的 我 都 饿 了。 "
+   },
+   "endTs": 6907710,
+   "startTs": 6899950,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "猪 肉 老 了 不 好 吃， 不 是 牛 肉 老 了 才 不 好 吃， 猪 肉 就 是 要 煎 的 有 点 焦 的 才 好 吃。 "
+   },
+   "endTs": 6918010,
+   "startTs": 6908770,
+   "id": 30,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "猪 肉 有 点 焦 了 就 有 点 原 理， 类 似 于 我 们 小 时 候 那 种， 就 是 猪 油 拌 饭， 炸 猪 油。 "
+   },
+   "endTs": 6924730,
+   "startTs": 6918010,
+   "id": 29,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "可 以 了 吧， 是 不 是 感 觉 还 差 一 点 点？ "
+   },
+   "endTs": 6936110,
+   "startTs": 6927790,
+   "id": 13,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "那 就 再 烤 一 点 点。 "
+   },
+   "endTs": 6938430,
+   "startTs": 6936110,
+   "id": 6,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "调 料 撒 意 面 不 好 吗？ "
+   },
+   "endTs": 6945650,
+   "startTs": 6939570,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "为 什 么 有 七块 啊？ 咋 回 事 呢？ "
+   },
+   "endTs": 6953730,
+   "startTs": 6947090,
+   "id": 9,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "是 不 是 掉 了 一块？ 容 我 后 退 看 看 真 的 是 不 是 就 没 了？ "
+   },
+   "endTs": 6965480,
+   "startTs": 6953874,
+   "id": 19,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦 哦 哦 哦。 "
+   },
+   "endTs": 6968550,
+   "startTs": 6965480,
+   "id": 3,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "妈 的， 真 不 愧 是 专 家， 上 个 菜 都 这 么 艰 难。 "
+   },
+   "endTs": 6972820,
+   "startTs": 6968744,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "四心 求 求 你 了。 拜 托 拜 托。 四星四星 nice。 "
+   },
+   "endTs": 6978740,
+   "startTs": 6972820,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "啊。 我 的 声 誉 什 么 时 候 降 到 十了？ "
+   },
+   "endTs": 6989100,
+   "startTs": 6983090,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "发 生 了 什 么？ 客 人 很 高 兴， 刀 工 不 好 啊。 "
+   },
+   "endTs": 6997100,
+   "startTs": 6989100,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "小 事 情， 小 事 情。 小 事 情。 小 事 情。 "
+   },
+   "endTs": 6999950,
+   "startTs": 6997100,
+   "id": 11,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "nice 还 奖 励 我 六块 钱 小 费。 它 这 个 生 育 值 为 什 么 会 降 成 这 样 子 啊？ "
+   },
+   "endTs": 7009070,
+   "startTs": 6999950,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哦， 我 升 了 一级 是 吧。 哦， 升 了。 升 了 一颗 星 了。 "
+   },
+   "endTs": 7014830,
+   "startTs": 7009070,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "下 蹲 下。 现 在 居 然 可 以 蹲 下。 "
+   },
+   "endTs": 7019120,
+   "startTs": 7014992,
+   "id": 10,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "不 是 不 可 以 啊。 扣 卸 一下。 我 还 想 叩 卸 一下 呢。 "
+   },
+   "endTs": 7024380,
+   "startTs": 7019120,
+   "id": 15,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 这 什 么 米 其 林 一星， 这 什 么 哇 塞， 米 其 林 一星 放 在 哪 里 啊？ "
+   },
+   "endTs": 7040190,
+   "startTs": 7025470,
+   "id": 21,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 在 最 好 看 的 地 方， 要 放 到 时 刻 能 够 让 我 们 警 醒 自 己 的 地 方。 "
+   },
+   "endTs": 7049950,
+   "startTs": 7040190,
+   "id": 24,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "皮 卡 皮 卡 的 好 闪 哦。 米 其 林 一星 了。 "
+   },
+   "endTs": 7062550,
+   "startTs": 7052390,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "开 心 王 哥 唱 的 王 哥 也 要 点 一首 原 唱 曲。 "
+   },
+   "endTs": 7073940,
+   "startTs": 7064920,
+   "id": 14,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "这 个 可 以 融 为 换 钱 啊。 "
+   },
+   "endTs": 7083290,
+   "startTs": 7076370,
+   "id": 8,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "放 烤 箱 里 最 好 我 们 有 两个 烤 箱， 这 个 太 闪 了， 就 是 万一 被 那 种 叫 什 么 心 怀 不 轨 的 人 看 到 了， 他 可 能 要 偷 走 放 里 面 藏 起 来， 不 能 给 人 家 看 到。 "
+   },
+   "endTs": 7104340,
+   "startTs": 7085220,
+   "id": 53,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "上 面 这 个 烤 箱 不 是 还 没 关 呢， 怎 么 这 么 热？ "
+   },
+   "endTs": 7108160,
+   "startTs": 7104340,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "哇 塞， 这 是 属 于 我 烤 箱 的 荣 誉 哇。 "
+   },
+   "endTs": 7118630,
+   "startTs": 7111270,
+   "id": 12,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "我 还 放 了 巨 正 中 间 比 比 直 直 的 在 正 中 间。 "
+   },
+   "endTs": 7122930,
+   "startTs": 7118630,
+   "id": 16,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "米 奇 运 一新， 厨 神 小 天 使， 呵 呵 呵 呵， 我 就 是 厨 神。 "
+   },
+   "endTs": 7136850,
+   "startTs": 7125070,
+   "id": 17,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "等 等 等 等 等 等 等 等。 "
+   },
+   "endTs": 7149020,
+   "startTs": 7139820,
+   "id": 7,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "咱 们 唱 啥 呢？ "
+   },
+   "endTs": 7161480,
+   "startTs": 7153120,
+   "id": 4,
+   "type": "TEXT"
+  },
+  {
+   "data": {
+    "text": "跟 吃 的 有 关 吗？ "
+   },
+   "endTs": 7171810,
+   "startTs": 7164990,
+   "id": 5,
+   "type": "TEXT"
+  }
+ ]
+}

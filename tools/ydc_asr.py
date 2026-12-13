@@ -81,6 +81,11 @@ def cmd_status(args):
 def cmd_submit(args):
     c = cloud()
     arts = [a for a in articles(c) if a["lrc"] == 0]
+    if args.max_duration:
+        arts = [a for a in arts if (a.get("duration") or 0) <= args.max_duration]
+    want = set(d.strip() for d in (args.dates or "").split(",") if d.strip())
+    if want:
+        arts = [a for a in arts if a["title"].replace(".mp3", "") in want]
     tasks = load_tasks()
     n = 0
     for a in arts:
@@ -184,6 +189,8 @@ def main(argv=None):
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--lang", default="zh-CHS")
     p.add_argument("--sleep", type=float, default=3)
+    p.add_argument("--dates", default="")
+    p.add_argument("--max-duration", type=int, default=0)
     p.set_defaults(func=cmd_submit)
     p = sub.add_parser("poll")
     p.set_defaults(func=cmd_poll)
