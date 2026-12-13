@@ -1,0 +1,4252 @@
+[
+ {
+  "date": "2017-07-18",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 124.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-07-25",
+  "bvid": null,
+  "author": "hyatt77",
+  "candidate_min": 0.0,
+  "ref_min": 111.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-08-01",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 80.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-08-02",
+  "bvid": null,
+  "author": "hyatt77",
+  "candidate_min": 0.0,
+  "ref_min": 91.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-08-03",
+  "bvid": "BV1PY4y1k7o1",
+  "author": "被窝的爆米花",
+  "candidate_min": 40.6,
+  "ref_min": 32.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.268,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-08-08",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 136.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-08-10",
+  "bvid": "BV12x411n7Be",
+  "author": "小笼包包子铺",
+  "candidate_min": 91.0,
+  "ref_min": 116.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.785,
+  "verdict": "partial"
+ },
+ {
+  "date": "2017-08-12",
+  "bvid": null,
+  "author": "hyatt77",
+  "candidate_min": 0.0,
+  "ref_min": 665.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-08-14",
+  "bvid": "BV19x411E7GF",
+  "author": "小笼包包子铺",
+  "candidate_min": 72.0,
+  "ref_min": 104.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.693,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-08-16",
+  "bvid": "BV1Ex411J7P2",
+  "author": "小笼包包子铺",
+  "candidate_min": 40.3,
+  "ref_min": 110.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.367,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-08-18",
+  "bvid": "BV1ig411R7xs",
+  "author": "-芙蘭醬-",
+  "candidate_min": 4.7,
+  "ref_min": 95.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.049,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-08-21",
+  "bvid": "BV1Gx411b7dJ",
+  "author": "小笼包包子铺",
+  "candidate_min": 125.4,
+  "ref_min": 118.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.063,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-08-23",
+  "bvid": "BV1Ux411b7GE",
+  "author": "小笼包包子铺",
+  "candidate_min": 24.6,
+  "ref_min": 107.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.23,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-08-30",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 89.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-09-02",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 107.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-09-04",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 883.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-09-06",
+  "bvid": "BV1Qx411x7UN",
+  "author": "小笼包包子铺",
+  "candidate_min": 133.1,
+  "ref_min": 96.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.387,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-09-08",
+  "bvid": "BV15x41147kJ",
+  "author": "小笼包包子铺",
+  "candidate_min": 120.8,
+  "ref_min": 113.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.069,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-09-12",
+  "bvid": "BV11x41147R2",
+  "author": "小笼包包子铺 (mid 39713106)",
+  "candidate_min": 119.2,
+  "ref_min": 108.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.104,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-09-14",
+  "bvid": "BV1TA4y1o7Vh",
+  "author": "-芙蘭醬-",
+  "candidate_min": 4.5,
+  "ref_min": 122.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.036,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-09-15",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-09-16",
+  "bvid": "BV1PY4y147nm",
+  "author": "-芙蘭醬-",
+  "candidate_min": 4.3,
+  "ref_min": 127.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.034,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-09-18",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 87.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-09-20",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 116.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-09-22",
+  "bvid": "BV1sx411G7y2",
+  "author": "小笼包包子铺",
+  "candidate_min": 133.9,
+  "ref_min": 102.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.313,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-10-03",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 174.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-10-06",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 224.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-10-07",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 114.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2017-10-08",
+  "bvid": "BV1WZ4y1y7jL",
+  "author": "宇佐见莲子-Official",
+  "candidate_min": 3.5,
+  "ref_min": 54.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.066,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-10-24",
+  "bvid": "BV1Dx411775J",
+  "author": "Rayzggz",
+  "candidate_min": 120.0,
+  "ref_min": 82.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.464,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-10-25",
+  "bvid": "BV1Dx41177Mv",
+  "author": "Rayzggz",
+  "candidate_min": 120.0,
+  "ref_min": 124.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.968,
+  "verdict": "partial"
+ },
+ {
+  "date": "2017-10-27",
+  "bvid": "BV14x411E7qH",
+  "author": "Rayzggz",
+  "candidate_min": 239.3,
+  "ref_min": 234.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.023,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-10-30",
+  "bvid": "BV14x411E7km",
+  "author": "Rayzggz",
+  "candidate_min": 186.3,
+  "ref_min": 187.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.996,
+  "verdict": "partial"
+ },
+ {
+  "date": "2017-11-01",
+  "bvid": "BV1Wx411j7qW",
+  "author": "Rayzggz",
+  "candidate_min": 120.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2017-11-06",
+  "bvid": "BV1Rx411j7Cw",
+  "author": "Rayzggz",
+  "candidate_min": 120.0,
+  "ref_min": 54.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.223,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-11-10",
+  "bvid": "BV1Sx41157Md",
+  "author": "Rayzggz",
+  "candidate_min": 119.9,
+  "ref_min": 121.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.991,
+  "verdict": "partial"
+ },
+ {
+  "date": "2017-11-13",
+  "bvid": "BV1Tx411L73E",
+  "author": "Rayzggz",
+  "candidate_min": 189.6,
+  "ref_min": 182.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.042,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-11-17",
+  "bvid": "BV1Kx411j73F",
+  "author": "Rayzggz",
+  "candidate_min": 120.0,
+  "ref_min": 109.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.101,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-11-20",
+  "bvid": "BV1Sx411V7E8",
+  "author": "Rayzggz",
+  "candidate_min": 167.3,
+  "ref_min": 156.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.072,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-11-22",
+  "bvid": "BV11x411V7dq",
+  "author": "Rayzggz",
+  "candidate_min": 120.0,
+  "ref_min": 237.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.506,
+  "verdict": "clip"
+ },
+ {
+  "date": "2017-11-24",
+  "bvid": "BV11x41157Sq",
+  "author": "Rayzggz",
+  "candidate_min": 46.2,
+  "ref_min": 15.0,
+  "ref_source": "song_span+10m",
+  "ratio": 3.079,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-11-29",
+  "bvid": "BV1WW411a7Ms",
+  "author": "Rayzggz",
+  "candidate_min": 119.2,
+  "ref_min": 27.0,
+  "ref_source": "song_span+10m",
+  "ratio": 4.415,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-12-04",
+  "bvid": "BV1tW411Y7iC",
+  "author": "Rayzggz",
+  "candidate_min": 188.0,
+  "ref_min": 183.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.027,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-12-06",
+  "bvid": "BV1KW411h71p",
+  "author": "Rayzggz",
+  "candidate_min": 239.6,
+  "ref_min": 186.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.288,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-12-12",
+  "bvid": "BV1KW411a7yy",
+  "author": "Rayzggz",
+  "candidate_min": 254.4,
+  "ref_min": 130.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.957,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-12-13",
+  "bvid": "BV1jW411a7Kn",
+  "author": "Rayzggz",
+  "candidate_min": 240.2,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2017-12-14",
+  "bvid": "BV1nW411a7eG",
+  "author": "Rayzggz",
+  "candidate_min": 120.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2017-12-18",
+  "bvid": "BV1GW41187zp",
+  "author": "Rayzggz",
+  "candidate_min": 125.7,
+  "ref_min": 59.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.131,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-12-20",
+  "bvid": "BV1aW41187p3",
+  "author": "Rayzggz",
+  "candidate_min": 180.7,
+  "ref_min": 77.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.347,
+  "verdict": "complete"
+ },
+ {
+  "date": "2017-12-29",
+  "bvid": "BV1qW411b7si",
+  "author": "Rayzggz",
+  "candidate_min": 181.5,
+  "ref_min": 120.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.512,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-01",
+  "bvid": "BV1PW411B7ZY",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0.5,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-01-03",
+  "bvid": "BV1YW411B7Fj",
+  "author": "",
+  "candidate_min": 239.7,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-05",
+  "bvid": "BV1cW411z7mi",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-08",
+  "bvid": "BV1iW411i7AR",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0.5,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-01-09",
+  "bvid": "BV11W411i7ki",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-17",
+  "bvid": "BV1qW411v7Qz",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-18",
+  "bvid": "BV12W411v77p",
+  "author": "",
+  "candidate_min": 240.3,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-22",
+  "bvid": "BV1QW411Y7BS",
+  "author": "",
+  "candidate_min": 344.8,
+  "ref_min": 345.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-24",
+  "bvid": "BV1KW411e7QA",
+  "author": "",
+  "candidate_min": 213.8,
+  "ref_min": 214.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-01-29",
+  "bvid": "BV1KW411H7sp",
+  "author": "",
+  "candidate_min": 234.9,
+  "ref_min": 235.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-02-05",
+  "bvid": "BV1mW411J7go",
+  "author": "",
+  "candidate_min": 240.1,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-02-07",
+  "bvid": "BV1MW411n7eq",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-02-12",
+  "bvid": "BV1qW411E7dr",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0.5,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-02-14",
+  "bvid": "BV1NW411J7zD",
+  "author": "",
+  "candidate_min": 308.4,
+  "ref_min": 308.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-02-19",
+  "bvid": "BV1EW41177NB",
+  "author": "",
+  "candidate_min": 273.5,
+  "ref_min": 274.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-02-21",
+  "bvid": "BV1TW41147K7",
+  "author": "",
+  "candidate_min": 239.7,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-02-26",
+  "bvid": "BV1wW411t7pP",
+  "author": "",
+  "candidate_min": 262.7,
+  "ref_min": 263.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-02-28",
+  "bvid": "BV1QW411s7Yf",
+  "author": "",
+  "candidate_min": 273.2,
+  "ref_min": 210.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.301,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-03-05",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 162.4,
+  "ref_min": 15.0,
+  "ref_source": "song_span+10m",
+  "ratio": 10.83,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-03-06",
+  "bvid": null,
+  "author": "Rayzggz",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2018-03-07",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 301.7,
+  "ref_min": 1381.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.218,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-03-17",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.2,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2018-03-19",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 43.4,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2018-03-20",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 307.0,
+  "ref_min": 1442.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.213,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-03-27",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 259.1,
+  "ref_min": 202.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.283,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-03-28",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 1382.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.174,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-03-30",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 264.9,
+  "ref_min": 207.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.28,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-02",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 255.3,
+  "ref_min": 207.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.233,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-04",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 255.0,
+  "ref_min": 197.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.294,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-09",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 254.5,
+  "ref_min": 55.0,
+  "ref_source": "song_span+10m",
+  "ratio": 4.627,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-11",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 253.4,
+  "ref_min": 230.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.102,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-16",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 237.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.014,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-18",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.2,
+  "ref_min": 106.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.134,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-20",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2018-04-23",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 81.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2018-04-25",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 267.5,
+  "ref_min": 158.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.693,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-04-26",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 236.2,
+  "ref_min": 1359.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.174,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-04-27",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 267.1,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2018-04-30",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 206.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2018-05-01",
+  "bvid": "BV1qW41137f5",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 180.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-05-14",
+  "bvid": "BV1Jp411Z7hR",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-05-16",
+  "bvid": "BV12p411Z74v",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 198.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-05-21",
+  "bvid": "BV1sp411o78K",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 239.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-05-23",
+  "bvid": "BV1Np411R7uU",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-06-01",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 193.1,
+  "ref_min": 178.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.085,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-04",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 227.6,
+  "ref_min": 185.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.23,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-06",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.0,
+  "ref_min": 148.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.622,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-11",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 219.7,
+  "ref_min": 160.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.373,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-14",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 143.9,
+  "ref_min": 131.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.099,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-15",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 200.9,
+  "ref_min": 165.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.217,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-16",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 126.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2018-06-18",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 206.4,
+  "ref_min": 136.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.518,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-20",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 233.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.031,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-22",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 251.0,
+  "ref_min": 200.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.255,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-25",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 231.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.039,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-06-27",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 247.4,
+  "ref_min": 134.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.847,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-07-02",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 185.5,
+  "ref_min": 219.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.847,
+  "verdict": "partial"
+ },
+ {
+  "date": "2018-07-04",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2018-07-06",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 234.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.026,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-07-09",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 196.4,
+  "ref_min": 207.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.949,
+  "verdict": "partial"
+ },
+ {
+  "date": "2018-07-11",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 193.2,
+  "ref_min": 172.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.123,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-07-13",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2018-07-16",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.0,
+  "ref_min": 218.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.101,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-07-18",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 201.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.194,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-07-23",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 218.6,
+  "ref_min": 224.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.976,
+  "verdict": "partial"
+ },
+ {
+  "date": "2018-07-25",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 250.9,
+  "ref_min": 112.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.24,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-07-30",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 244.7,
+  "ref_min": 72.0,
+  "ref_source": "song_span+10m",
+  "ratio": 3.399,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-08-01",
+  "bvid": "BV1bs41137JY",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 252.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-03",
+  "bvid": "BV1cs411G7Ht",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 251.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-06",
+  "bvid": "BV1zs411g7dp",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 248.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-08",
+  "bvid": "BV1Qs411M7v9",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 241.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-10",
+  "bvid": "BV1hs411u7GZ",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 219.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-13",
+  "bvid": "BV1Vs411M7Ua",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-15",
+  "bvid": "BV1mW411R7Eg",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 188.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-20",
+  "bvid": "BV1DW411Q7vu",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 239.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-22",
+  "bvid": "BV1pW411X7e9",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-08-24",
+  "bvid": "BV16W411D7N3",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 265.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-03",
+  "bvid": "BV1hW411Z7o4",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 125.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-05",
+  "bvid": "BV13W411d7vC",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-07",
+  "bvid": "BV1DW411d74h",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 246.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-10",
+  "bvid": "BV1EW411C7sY",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-12",
+  "bvid": "BV1PW411y79h",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-14",
+  "bvid": "BV1NW411k73J",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-19",
+  "bvid": "BV1AW411r7Zg",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-21",
+  "bvid": "BV1CW411r7VC",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 249.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-24",
+  "bvid": "BV1uW41167KT",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 239.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-09-25",
+  "bvid": "BV1CW411U7VZ",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-10-01",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 226.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.062,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-03",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 261.2,
+  "ref_min": 192.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.36,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-08",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 245.0,
+  "ref_min": 196.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.25,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-10",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 245.5,
+  "ref_min": 235.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.045,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-15",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 230.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.044,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-17",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 245.8,
+  "ref_min": 194.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.267,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-19",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 247.0,
+  "ref_min": 241.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.025,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-22",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 246.5,
+  "ref_min": 212.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.163,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-10-24",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 126.1,
+  "ref_min": 231.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.546,
+  "verdict": "clip"
+ },
+ {
+  "date": "2018-10-26",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.0,
+  "ref_min": 243.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.988,
+  "verdict": "partial"
+ },
+ {
+  "date": "2018-10-31",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 247.9,
+  "ref_min": 199.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.246,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-11-05",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 246.4,
+  "ref_min": 215.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.146,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-11-07",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 247.0,
+  "ref_min": 214.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.154,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-11-12",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 215.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.117,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-11-14",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 174.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.38,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-11-20",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2018-11-23",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 255.4,
+  "ref_min": 23.0,
+  "ref_source": "song_span+10m",
+  "ratio": 11.105,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-11-26",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 247.0,
+  "ref_min": 188.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.314,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-11-28",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 239.9,
+  "ref_min": 217.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.106,
+  "verdict": "complete"
+ },
+ {
+  "date": "2018-12-03",
+  "bvid": "BV13t411Q7Uj",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-12-04",
+  "bvid": "BV1at411Q7JX",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-12-07",
+  "bvid": "BV1Pt411D79e",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 246.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-12-10",
+  "bvid": "BV1mt411q7R2",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 239.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-12-14",
+  "bvid": "BV11t411i7ib",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 144.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2018-12-31",
+  "bvid": "BV1Ht411B7uu",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 259.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-01-02",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 251.4,
+  "ref_min": 215.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.169,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-04",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 246.6,
+  "ref_min": 59.0,
+  "ref_source": "song_span+10m",
+  "ratio": 4.179,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-07",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 239.9,
+  "ref_min": 230.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.043,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-08",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 239.9,
+  "ref_min": 228.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.052,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-09",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 253.2,
+  "ref_min": 60.0,
+  "ref_source": "song_span+10m",
+  "ratio": 4.219,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-16",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 234.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.026,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-17",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 239.8,
+  "ref_min": 240.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.999,
+  "verdict": "partial"
+ },
+ {
+  "date": "2019-01-18",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 216.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.112,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-21",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 246.6,
+  "ref_min": 236.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.045,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-23",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 230.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.044,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-27",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 224.1,
+  "ref_min": 123.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.822,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-28",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 190.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.264,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-01-30",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 229.7,
+  "ref_min": 25.0,
+  "ref_source": "song_span+10m",
+  "ratio": 9.187,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-02-05",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 251.0,
+  "ref_min": 145.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.731,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-02-11",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 182.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.32,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-02-13",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 214.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.122,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-02-14",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 248.8,
+  "ref_min": 199.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.25,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-02-18",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 251.0,
+  "ref_min": 154.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.63,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-02-19",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 239.2,
+  "ref_min": 1427.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.168,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-02-26",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.0,
+  "ref_min": 215.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.558,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-02-27",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 252.7,
+  "ref_min": 141.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.792,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-03-04",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.0,
+  "ref_min": 58.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.069,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-03-06",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 233.5,
+  "ref_min": 234.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.998,
+  "verdict": "partial"
+ },
+ {
+  "date": "2019-03-11",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 119.5,
+  "ref_min": 209.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.572,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-03-13",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.1,
+  "ref_min": 195.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.616,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-03-18",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.1,
+  "ref_min": 246.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.488,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-03-20",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.1,
+  "ref_min": 244.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.984,
+  "verdict": "partial"
+ },
+ {
+  "date": "2019-03-21",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-03-24",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-03-25",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.1,
+  "ref_min": 142.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.846,
+  "verdict": "partial"
+ },
+ {
+  "date": "2019-03-26",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 185.4,
+  "ref_min": 1386.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.134,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-03-27",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 239.8,
+  "ref_min": 232.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.034,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-04-08",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-04-09",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.3,
+  "ref_min": 1412.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.17,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-04-10",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 236.7,
+  "ref_min": 202.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.172,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-04-11",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.2,
+  "ref_min": 216.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.112,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-04-12",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 247.1,
+  "ref_min": 209.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.182,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-04-16",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 219.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-04-17",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 227.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-04-18",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-04-22",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 239.7,
+  "ref_min": 162.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.48,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-04-24",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.0,
+  "ref_min": 192.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.625,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-04-26",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 246.7,
+  "ref_min": 225.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.096,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-04-29",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 230.4,
+  "ref_min": 104.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.216,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-05-01",
+  "bvid": "BV184411i74z",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-05-03",
+  "bvid": "BV1k4411E7VH",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 239.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-05-06",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 202.7,
+  "ref_min": 178.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.139,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-05-08",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 64.9,
+  "ref_min": 67.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.969,
+  "verdict": "partial"
+ },
+ {
+  "date": "2019-05-11",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-05-13",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 238.7,
+  "ref_min": 242.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.986,
+  "verdict": "partial"
+ },
+ {
+  "date": "2019-05-15",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 126.9,
+  "ref_min": 112.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.133,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-05-20",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 241.6,
+  "ref_min": 199.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.214,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-05-22",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.1,
+  "ref_min": 37.0,
+  "ref_source": "song_span+10m",
+  "ratio": 3.245,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-06-06",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-06-07",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 250.7,
+  "ref_min": 226.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.109,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-06-10",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 254.0,
+  "ref_min": 239.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.063,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-06-12",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 240.0,
+  "ref_min": 56.0,
+  "ref_source": "song_span+10m",
+  "ratio": 4.285,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-06-17",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 255.6,
+  "ref_min": 137.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.866,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-06-19",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 226.8,
+  "ref_min": 189.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.2,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-06-24",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.1,
+  "ref_min": 210.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.572,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-06-26",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 184.8,
+  "ref_min": 77.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.4,
+  "verdict": "complete"
+ },
+ {
+  "date": "2019-06-28",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 72.2,
+  "ref_min": 118.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0.612,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-07-01",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 232.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-07-03",
+  "bvid": "BV1q4411A7sj",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 201.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-05",
+  "bvid": "BV1N4411w7au",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 259.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-08",
+  "bvid": "BV1kx411Z75a",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 83.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-10",
+  "bvid": "BV18t411L7wG",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 56.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-13",
+  "bvid": "BV1ot411V7WE",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 219.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-15",
+  "bvid": "BV1yt411G7ot",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 237.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-17",
+  "bvid": "BV17t411n7GA",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 231.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-22",
+  "bvid": "BV1yt411L7G1",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-24",
+  "bvid": "BV1Ut411j7Ku",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 503.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-26",
+  "bvid": "BV1St411c7pC",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 172.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-07-31",
+  "bvid": "BV1Ut411M7vM",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 81.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-08-04",
+  "bvid": "BV1mt411M7ov",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 217.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-08-19",
+  "bvid": "BV14441167G3",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 220.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-08-21",
+  "bvid": "BV1b4411673k",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 96.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-08-26",
+  "bvid": "BV174411z7xf",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 187.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-08-28",
+  "bvid": "BV1g4411B7pQ",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 204.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-08-30",
+  "bvid": "BV1b441127LM",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 172.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-03",
+  "bvid": "BV1hJ411N7JR",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-06",
+  "bvid": "BV1u4411C7yf",
+  "author": "牛肉双层吉士",
+  "candidate_min": 60.9,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2019-09-09",
+  "bvid": "BV1YJ411K7LZ",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-11",
+  "bvid": "BV1AJ411A7yt",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-13",
+  "bvid": "BV1KJ411A7yH",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-16",
+  "bvid": "BV1SJ411g7oj",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-18",
+  "bvid": "BV1YJ41137Lt",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-20",
+  "bvid": "BV11J411g7b1",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 257.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-23",
+  "bvid": "BV11J411K7ss",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-25",
+  "bvid": "BV1hJ411T7MR",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-27",
+  "bvid": "BV1WE411R76o",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 249.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-09-30",
+  "bvid": null,
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 204.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2019-10-02",
+  "bvid": "BV1RE411Z7fN",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 221.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-10-04",
+  "bvid": "BV1oE411Z7tU",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-10-07",
+  "bvid": "BV1fE411Z7FX",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 249.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-10-09",
+  "bvid": "BV1HE411Z7od",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 249.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-10-11",
+  "bvid": "BV1HE411Z7Aq",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 248.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-10-16",
+  "bvid": "BV18E411k7Rz",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-10-21",
+  "bvid": "BV1UE41127cX",
+  "author": "",
+  "candidate_min": 135.2,
+  "ref_min": 238.0,
+  "ref_source": "site",
+  "ratio": 0.568,
+  "verdict": "clip"
+ },
+ {
+  "date": "2019-10-23",
+  "bvid": "BV1sE41117HD",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-10-30",
+  "bvid": "BV1YE411873h",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 224.0,
+  "ref_source": "song_span+10m",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-11-11",
+  "bvid": "BV1xJ411D7ck",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 241.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-11-15",
+  "bvid": "BV1QJ41197Ud",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 247.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-11-18",
+  "bvid": "BV19J41197Ph",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 245.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-11-22",
+  "bvid": "BV1AJ411R72q",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 251.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-02",
+  "bvid": "BV18J411C7Ff",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 253.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-03",
+  "bvid": "BV1Gb4y1k7MX",
+  "author": "東方延續·HANSER直播合集",
+  "candidate_min": 120.1,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "unverifiable"
+ },
+ {
+  "date": "2019-12-04",
+  "bvid": "BV1YJ411C7QT",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 250.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-06",
+  "bvid": "BV1YJ411C7AP",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 247.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-09",
+  "bvid": "BV1YJ411C7Vf",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-11",
+  "bvid": "BV16J411x763",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-13",
+  "bvid": "BV1rJ411x7fq",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-23",
+  "bvid": "BV1VJ411e7w4",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 124.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-25",
+  "bvid": "BV1nJ411e7u5",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 244.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2019-12-30",
+  "bvid": "BV1JJ41157y5",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 123.0,
+  "ref_source": "site",
+  "ratio": 0.976,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-01-03",
+  "bvid": "BV1HJ41157Kq",
+  "author": "",
+  "candidate_min": 240.1,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-01-06",
+  "bvid": "BV1nJ41157Qj",
+  "author": "",
+  "candidate_min": 240.1,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-01-08",
+  "bvid": "BV1DJ411G7zk",
+  "author": "",
+  "candidate_min": 141.7,
+  "ref_min": 244.0,
+  "ref_source": "site",
+  "ratio": 0.581,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-01-13",
+  "bvid": "BV1m7411Y7Tw",
+  "author": "",
+  "candidate_min": 239.8,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-01-17",
+  "bvid": "BV1Z7411Y7Q1",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 214.0,
+  "ref_source": "site",
+  "ratio": 0.561,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-01-31",
+  "bvid": "BV127411b71u",
+  "author": "",
+  "candidate_min": 245.7,
+  "ref_min": 1686.0,
+  "ref_source": "site",
+  "ratio": 0.146,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-02-03",
+  "bvid": "BV127411b7PA",
+  "author": "",
+  "candidate_min": 248.1,
+  "ref_min": 248.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-02-05",
+  "bvid": "BV1m7411b7V2",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 245.0,
+  "ref_source": "site",
+  "ratio": 0.981,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-02-12",
+  "bvid": "BV177411F7z3",
+  "author": "",
+  "candidate_min": 481.9,
+  "ref_min": 244.0,
+  "ref_source": "site",
+  "ratio": 1.975,
+  "verdict": "suspect"
+ },
+ {
+  "date": "2020-02-14",
+  "bvid": "BV1M7411F7cN",
+  "author": "",
+  "candidate_min": 246.5,
+  "ref_min": 247.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-02-19",
+  "bvid": "BV1G7411F7bS",
+  "author": "",
+  "candidate_min": 240.3,
+  "ref_min": 243.0,
+  "ref_source": "site",
+  "ratio": 0.989,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-02-26",
+  "bvid": "BV1uE411g7EU",
+  "author": "",
+  "candidate_min": 240.1,
+  "ref_min": 241.0,
+  "ref_source": "site",
+  "ratio": 0.996,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-03-02",
+  "bvid": "BV1tE411g7yb",
+  "author": "",
+  "candidate_min": 240.3,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-03-09",
+  "bvid": "BV1FE411w79p",
+  "author": "",
+  "candidate_min": 201.1,
+  "ref_min": 193.0,
+  "ref_source": "site",
+  "ratio": 1.042,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-03-11",
+  "bvid": "BV1wE411w7Hc",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-03-16",
+  "bvid": "BV1qZ4y1j7d3",
+  "author": "",
+  "candidate_min": 240.3,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-03-18",
+  "bvid": "BV1tt4y1m7DA",
+  "author": "",
+  "candidate_min": 240.1,
+  "ref_min": 241.0,
+  "ref_source": "site",
+  "ratio": 0.996,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-03-23",
+  "bvid": "BV1XA41187Fi",
+  "author": "",
+  "candidate_min": 239.2,
+  "ref_min": 238.0,
+  "ref_source": "site",
+  "ratio": 1.005,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-04-06",
+  "bvid": "BV1Wp4y1C7mb",
+  "author": "",
+  "candidate_min": 247.6,
+  "ref_min": 245.0,
+  "ref_source": "site",
+  "ratio": 1.011,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-04-08",
+  "bvid": "BV1b5411x7fe",
+  "author": "",
+  "candidate_min": 120.2,
+  "ref_min": 238.0,
+  "ref_source": "site",
+  "ratio": 0.505,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-04-13",
+  "bvid": "BV1vk4y1R766",
+  "author": "",
+  "candidate_min": 246.2,
+  "ref_min": 245.0,
+  "ref_source": "site",
+  "ratio": 1.005,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-04-20",
+  "bvid": "BV1464y1M7hv",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 726.0,
+  "ref_source": "site",
+  "ratio": 0.331,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-04-22",
+  "bvid": "BV1mV411R7si",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 244.0,
+  "ref_source": "site",
+  "ratio": 0.985,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-04-24",
+  "bvid": "BV1za4y1v7nm",
+  "author": "",
+  "candidate_min": 240.1,
+  "ref_min": 242.0,
+  "ref_source": "site",
+  "ratio": 0.992,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-04-27",
+  "bvid": "BV19z411B7fU",
+  "author": "",
+  "candidate_min": 245.6,
+  "ref_min": 244.0,
+  "ref_source": "site",
+  "ratio": 1.006,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-04-29",
+  "bvid": "BV1G541147g2",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 238.0,
+  "ref_source": "site",
+  "ratio": 1.009,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-05-04",
+  "bvid": "BV1oe411s7Pj",
+  "author": "",
+  "candidate_min": 240.3,
+  "ref_min": 241.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-05-06",
+  "bvid": "BV1Ek4y1k7mk",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-05-08",
+  "bvid": "BV1QA41147h7",
+  "author": "",
+  "candidate_min": 110.2,
+  "ref_min": 229.0,
+  "ref_source": "site",
+  "ratio": 0.481,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-05-25",
+  "bvid": "BV1bf4y127YC",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 241.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-05-29",
+  "bvid": "BV1qi4y1s7Co",
+  "author": "Hanser直播高能精剪",
+  "candidate_min": 124.8,
+  "ref_min": 122.0,
+  "ref_source": "site",
+  "ratio": 1.023,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-06-01",
+  "bvid": "BV1zD4y1D7aZ",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 238.0,
+  "ref_source": "site",
+  "ratio": 1.009,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-06-03",
+  "bvid": "BV1Kp4y1D7n1",
+  "author": "",
+  "candidate_min": 240.2,
+  "ref_min": 240.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-06-12",
+  "bvid": "BV1sz411e7Yo",
+  "author": "",
+  "candidate_min": 189.1,
+  "ref_min": 186.0,
+  "ref_source": "site",
+  "ratio": 1.016,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-06-15",
+  "bvid": "BV1JK4y147c8",
+  "author": "",
+  "candidate_min": 192.5,
+  "ref_min": 191.0,
+  "ref_source": "site",
+  "ratio": 1.008,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-06-17",
+  "bvid": "BV19Z4y1H73K",
+  "author": "",
+  "candidate_min": 120.1,
+  "ref_min": 181.0,
+  "ref_source": "site",
+  "ratio": 0.663,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-06-22",
+  "bvid": "BV1M5411Y743",
+  "author": "",
+  "candidate_min": 185.8,
+  "ref_min": 310.0,
+  "ref_source": "site",
+  "ratio": 0.599,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-06-24",
+  "bvid": "BV1Zz411e76Z",
+  "author": "",
+  "candidate_min": 181.8,
+  "ref_min": 181.0,
+  "ref_source": "site",
+  "ratio": 1.005,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-06-29",
+  "bvid": "BV1Kv411z7mP",
+  "author": "",
+  "candidate_min": 181.0,
+  "ref_min": 179.0,
+  "ref_source": "site",
+  "ratio": 1.011,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-01",
+  "bvid": "BV1xh411o7eQ",
+  "author": "",
+  "candidate_min": 181.8,
+  "ref_min": 179.0,
+  "ref_source": "site",
+  "ratio": 1.015,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-06",
+  "bvid": "BV1BD4y1S7ho",
+  "author": "",
+  "candidate_min": 184.2,
+  "ref_min": 182.0,
+  "ref_source": "site",
+  "ratio": 1.012,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-08",
+  "bvid": "BV1V54y1q738",
+  "author": "",
+  "candidate_min": 184.5,
+  "ref_min": 184.0,
+  "ref_source": "site",
+  "ratio": 1.003,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-13",
+  "bvid": "BV1Mp4y1S7jn",
+  "author": "",
+  "candidate_min": 129.9,
+  "ref_min": 129.0,
+  "ref_source": "site",
+  "ratio": 1.007,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-15",
+  "bvid": "BV1jv411q7Nx",
+  "author": "",
+  "candidate_min": 195.6,
+  "ref_min": 194.0,
+  "ref_source": "site",
+  "ratio": 1.008,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-20",
+  "bvid": "BV1a54y1i788",
+  "author": "",
+  "candidate_min": 188.1,
+  "ref_min": 186.0,
+  "ref_source": "site",
+  "ratio": 1.011,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-22",
+  "bvid": "BV1k541187Ji",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 67.0,
+  "ref_source": "site",
+  "ratio": 1.791,
+  "verdict": "suspect"
+ },
+ {
+  "date": "2020-07-24",
+  "bvid": "BV1MZ4y1K7rs",
+  "author": "",
+  "candidate_min": 179.9,
+  "ref_min": 180.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-27",
+  "bvid": "BV1hv411v7Gh",
+  "author": "",
+  "candidate_min": 185.4,
+  "ref_min": 185.0,
+  "ref_source": "site",
+  "ratio": 1.002,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-29",
+  "bvid": "BV1yk4y117fe",
+  "author": "",
+  "candidate_min": 184.7,
+  "ref_min": 184.0,
+  "ref_source": "site",
+  "ratio": 1.004,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-07-31",
+  "bvid": "BV1YK411T7eQ",
+  "author": "",
+  "candidate_min": 182.6,
+  "ref_min": 182.0,
+  "ref_source": "site",
+  "ratio": 1.003,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-03",
+  "bvid": "BV1eD4y1U7bK",
+  "author": "",
+  "candidate_min": 182.0,
+  "ref_min": 180.0,
+  "ref_source": "site",
+  "ratio": 1.011,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-05",
+  "bvid": "BV18k4y117iW",
+  "author": "",
+  "candidate_min": 126.0,
+  "ref_min": 123.0,
+  "ref_source": "site",
+  "ratio": 1.024,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-12",
+  "bvid": "BV1UD4y127T9",
+  "author": "",
+  "candidate_min": 182.3,
+  "ref_min": 181.0,
+  "ref_source": "site",
+  "ratio": 1.007,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-14",
+  "bvid": "BV1Lf4y1Q7h3",
+  "author": "",
+  "candidate_min": 181.0,
+  "ref_min": 180.0,
+  "ref_source": "site",
+  "ratio": 1.006,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-17",
+  "bvid": "BV1xk4y127Dg",
+  "author": "",
+  "candidate_min": 186.4,
+  "ref_min": 187.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-19",
+  "bvid": "BV1pA411n7bp",
+  "author": "",
+  "candidate_min": 182.7,
+  "ref_min": 183.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-21",
+  "bvid": "BV1dt4y1U7KZ",
+  "author": "",
+  "candidate_min": 183.4,
+  "ref_min": 184.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-24",
+  "bvid": "BV1Lh411R79Y",
+  "author": "",
+  "candidate_min": 182.7,
+  "ref_min": 182.0,
+  "ref_source": "site",
+  "ratio": 1.004,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-08-26",
+  "bvid": "BV1XT4y1L7aT",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 123.0,
+  "ref_source": "site",
+  "ratio": 0.976,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-09-04",
+  "bvid": "BV14D4y1m7Ew",
+  "author": "",
+  "candidate_min": 102.2,
+  "ref_min": 221.0,
+  "ref_source": "site",
+  "ratio": 0.462,
+  "verdict": "clip"
+ },
+ {
+  "date": "2020-09-14",
+  "bvid": "BV1mD4y1R7nz",
+  "author": "",
+  "candidate_min": 179.4,
+  "ref_min": 131.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.37,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-09-16",
+  "bvid": "BV1th41197Cs",
+  "author": "",
+  "candidate_min": 191.3,
+  "ref_min": 218.0,
+  "ref_source": "site",
+  "ratio": 0.878,
+  "verdict": "partial"
+ },
+ {
+  "date": "2020-09-18",
+  "bvid": "BV1gK411N719",
+  "author": "",
+  "candidate_min": 184.1,
+  "ref_min": 163.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.129,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-09-23",
+  "bvid": "BV1gy4y1C76F",
+  "author": "",
+  "candidate_min": 190.5,
+  "ref_min": 134.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.422,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-09-25",
+  "bvid": "BV1vT4y1c7xQ",
+  "author": "",
+  "candidate_min": 120.0,
+  "ref_min": 55.0,
+  "ref_source": "song_span+10m",
+  "ratio": 2.182,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-09-28",
+  "bvid": "BV1hZ4y157a2",
+  "author": "",
+  "candidate_min": 138.0,
+  "ref_min": 139.0,
+  "ref_source": "site",
+  "ratio": 0.993,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-02",
+  "bvid": "BV1Hy4y1C7t3",
+  "author": "",
+  "candidate_min": 189.3,
+  "ref_min": 190.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-06",
+  "bvid": "BV1wT4y1w7Sg",
+  "author": "",
+  "candidate_min": 127.8,
+  "ref_min": 128.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-12",
+  "bvid": "BV1ay4y1B7dH",
+  "author": "",
+  "candidate_min": 183.3,
+  "ref_min": 167.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.098,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-14",
+  "bvid": "BV1G54y1r7RY",
+  "author": "",
+  "candidate_min": 184.7,
+  "ref_min": 183.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.009,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-16",
+  "bvid": "BV1uA411E7f8",
+  "author": "",
+  "candidate_min": 189.8,
+  "ref_min": 135.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.406,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-23",
+  "bvid": "BV1DZ4y1G7L4",
+  "author": "",
+  "candidate_min": 182.9,
+  "ref_min": 183.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-26",
+  "bvid": "BV1ap4y167YW",
+  "author": "",
+  "candidate_min": 184.9,
+  "ref_min": 167.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.107,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-10-28",
+  "bvid": "BV1Mv411r7Pi",
+  "author": "",
+  "candidate_min": 189.2,
+  "ref_min": 181.0,
+  "ref_source": "song_span+10m",
+  "ratio": 1.045,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-04",
+  "bvid": "BV1y54y1r7BT",
+  "author": "",
+  "candidate_min": 185.1,
+  "ref_min": 183.0,
+  "ref_source": "site",
+  "ratio": 1.012,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-09",
+  "bvid": "BV1Vz4y1y7JA",
+  "author": "",
+  "candidate_min": 180.4,
+  "ref_min": 178.0,
+  "ref_source": "site",
+  "ratio": 1.014,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-11",
+  "bvid": "BV1gp4y1r7ZQ",
+  "author": "",
+  "candidate_min": 189.1,
+  "ref_min": 190.0,
+  "ref_source": "site",
+  "ratio": 0.995,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-13",
+  "bvid": "BV1Ta4y1x7H7",
+  "author": "",
+  "candidate_min": 120.2,
+  "ref_min": 119.0,
+  "ref_source": "site",
+  "ratio": 1.01,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-16",
+  "bvid": "BV12K411G7Rm",
+  "author": "",
+  "candidate_min": 192.1,
+  "ref_min": 192.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-18",
+  "bvid": "BV1i54y1z7LN",
+  "author": "",
+  "candidate_min": 182.7,
+  "ref_min": 181.0,
+  "ref_source": "site",
+  "ratio": 1.009,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-20",
+  "bvid": "BV1Er4y1c7dk",
+  "author": "",
+  "candidate_min": 182.9,
+  "ref_min": 183.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-23",
+  "bvid": "BV1jD4y1X71N",
+  "author": "",
+  "candidate_min": 189.5,
+  "ref_min": 189.0,
+  "ref_source": "site",
+  "ratio": 1.002,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-11-30",
+  "bvid": "BV1Uy4y1q7qm",
+  "author": "",
+  "candidate_min": 200.4,
+  "ref_min": 200.0,
+  "ref_source": "site",
+  "ratio": 1.002,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-12-07",
+  "bvid": "BV1RA411W7My",
+  "author": "",
+  "candidate_min": 180.7,
+  "ref_min": 181.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-12-16",
+  "bvid": "BV1XT4y1K7mq",
+  "author": "",
+  "candidate_min": 189.7,
+  "ref_min": 190.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-12-17",
+  "bvid": "BV1Ep4y1B79W",
+  "author": "",
+  "candidate_min": 120.2,
+  "ref_min": 121.0,
+  "ref_source": "site",
+  "ratio": 0.993,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-12-21",
+  "bvid": "BV1wK4y1j7CC",
+  "author": "",
+  "candidate_min": 219.8,
+  "ref_min": 219.0,
+  "ref_source": "site",
+  "ratio": 1.004,
+  "verdict": "complete"
+ },
+ {
+  "date": "2020-12-30",
+  "bvid": "BV1Wy4y127X1",
+  "author": "",
+  "candidate_min": 187.4,
+  "ref_min": 187.0,
+  "ref_source": "site",
+  "ratio": 1.002,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-04",
+  "bvid": "BV1U54y1W7m8",
+  "author": "",
+  "candidate_min": 183.9,
+  "ref_min": 184.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-08",
+  "bvid": "BV1gA411H7HH",
+  "author": "",
+  "candidate_min": 194.0,
+  "ref_min": 194.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-11",
+  "bvid": "BV19v4y1Z7Bg",
+  "author": "",
+  "candidate_min": 185.6,
+  "ref_min": 186.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-13",
+  "bvid": "BV1St4y1z76x",
+  "author": "",
+  "candidate_min": 188.3,
+  "ref_min": 188.0,
+  "ref_source": "site",
+  "ratio": 1.002,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-18",
+  "bvid": "BV1mp4y1x7GD",
+  "author": "",
+  "candidate_min": 60.3,
+  "ref_min": 106.0,
+  "ref_source": "site",
+  "ratio": 0.569,
+  "verdict": "clip"
+ },
+ {
+  "date": "2021-01-22",
+  "bvid": "BV1TT4y1N7Xm",
+  "author": "",
+  "candidate_min": 201.5,
+  "ref_min": 205.0,
+  "ref_source": "site",
+  "ratio": 0.983,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-25",
+  "bvid": "BV1fV411v7jf",
+  "author": "",
+  "candidate_min": 183.5,
+  "ref_min": 184.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-27",
+  "bvid": "BV12A411T7q5",
+  "author": "",
+  "candidate_min": 188.2,
+  "ref_min": 188.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-01-29",
+  "bvid": "BV1AX4y157sr",
+  "author": "",
+  "candidate_min": 210.7,
+  "ref_min": 211.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-02-01",
+  "bvid": "BV1vt4y1B7Db",
+  "author": "",
+  "candidate_min": 226.2,
+  "ref_min": 227.0,
+  "ref_source": "site",
+  "ratio": 0.996,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-02-03",
+  "bvid": "BV1SX4y1N7QJ",
+  "author": "",
+  "candidate_min": 184.8,
+  "ref_min": 185.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-02-05",
+  "bvid": "BV14v4y1Z79b",
+  "author": "",
+  "candidate_min": 195.1,
+  "ref_min": 195.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-02-08",
+  "bvid": "BV1if4y1z7xH",
+  "author": "",
+  "candidate_min": 185.9,
+  "ref_min": 186.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-02-22",
+  "bvid": "BV1LK4y1J725",
+  "author": "",
+  "candidate_min": 183.3,
+  "ref_min": 184.0,
+  "ref_source": "site",
+  "ratio": 0.996,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-05-17",
+  "bvid": "BV1f5411u799",
+  "author": "",
+  "candidate_min": 128.2,
+  "ref_min": 129.0,
+  "ref_source": "site",
+  "ratio": 0.994,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-05-19",
+  "bvid": "BV1b64y1d7La",
+  "author": "",
+  "candidate_min": 180.2,
+  "ref_min": 182.0,
+  "ref_source": "site",
+  "ratio": 0.99,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-05-21",
+  "bvid": "BV1sA411g7fD",
+  "author": "",
+  "candidate_min": 174.0,
+  "ref_min": 174.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-05-24",
+  "bvid": "BV1Yo4y117Ww",
+  "author": "",
+  "candidate_min": 171.5,
+  "ref_min": 172.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-05-26",
+  "bvid": "BV1gK4y1V761",
+  "author": "",
+  "candidate_min": 194.9,
+  "ref_min": 195.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-02",
+  "bvid": "BV1ry4y137sJ",
+  "author": "",
+  "candidate_min": 187.7,
+  "ref_min": 188.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-04",
+  "bvid": "BV1v64y1R7tA",
+  "author": "",
+  "candidate_min": 185.1,
+  "ref_min": 185.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-18",
+  "bvid": "BV1g44y1B7qt",
+  "author": "",
+  "candidate_min": 182.5,
+  "ref_min": 183.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-21",
+  "bvid": "BV1fg411g7Sy",
+  "author": "",
+  "candidate_min": 178.6,
+  "ref_min": 179.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-23",
+  "bvid": "BV1dv411n7KN",
+  "author": "",
+  "candidate_min": 138.2,
+  "ref_min": 139.0,
+  "ref_source": "site",
+  "ratio": 0.994,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-25",
+  "bvid": "BV1y64y197K5",
+  "author": "",
+  "candidate_min": 180.6,
+  "ref_min": 181.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-28",
+  "bvid": "BV1Aw411Z7SQ",
+  "author": "",
+  "candidate_min": 181.6,
+  "ref_min": 182.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-06-30",
+  "bvid": "BV16v411H7om",
+  "author": "",
+  "candidate_min": 188.5,
+  "ref_min": 189.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-07-02",
+  "bvid": "BV1NU4y1V7pC",
+  "author": "",
+  "candidate_min": 120.2,
+  "ref_min": 204.0,
+  "ref_source": "site",
+  "ratio": 0.589,
+  "verdict": "clip"
+ },
+ {
+  "date": "2021-07-05",
+  "bvid": "BV1mq4y1p7Ee",
+  "author": "",
+  "candidate_min": 192.3,
+  "ref_min": 193.0,
+  "ref_source": "site",
+  "ratio": 0.996,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-07-14",
+  "bvid": "BV1Gg411M7xC",
+  "author": "",
+  "candidate_min": 194.0,
+  "ref_min": 194.0,
+  "ref_source": "site",
+  "ratio": 1.0,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-07-16",
+  "bvid": "BV1QU4y1n7f4",
+  "author": "",
+  "candidate_min": 166.4,
+  "ref_min": 167.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-07-21",
+  "bvid": "BV1cL411p7hk",
+  "author": "",
+  "candidate_min": 190.0,
+  "ref_min": 191.0,
+  "ref_source": "site",
+  "ratio": 0.995,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-07-23",
+  "bvid": "BV17w41197pm",
+  "author": "",
+  "candidate_min": 215.8,
+  "ref_min": 216.0,
+  "ref_source": "site",
+  "ratio": 0.999,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-07-28",
+  "bvid": "BV18b4y1r7hY",
+  "author": "",
+  "candidate_min": 192.4,
+  "ref_min": 193.0,
+  "ref_source": "site",
+  "ratio": 0.997,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-07-30",
+  "bvid": "BV1wM4y1K7WM",
+  "author": "",
+  "candidate_min": 186.6,
+  "ref_min": 187.0,
+  "ref_source": "site",
+  "ratio": 0.998,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-08-06",
+  "bvid": "BV1Zq4y1D7mz",
+  "author": "",
+  "candidate_min": 80.1,
+  "ref_min": 80.0,
+  "ref_source": "site",
+  "ratio": 1.001,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-08-23",
+  "bvid": "BV1g3411B7ne",
+  "author": "",
+  "candidate_min": 46.4,
+  "ref_min": 47.0,
+  "ref_source": "site",
+  "ratio": 0.988,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-10-03",
+  "bvid": "BV1uh411J7i2",
+  "author": "",
+  "candidate_min": 75.0,
+  "ref_min": 107.0,
+  "ref_source": "site",
+  "ratio": 0.701,
+  "verdict": "partial"
+ },
+ {
+  "date": "2021-10-05",
+  "bvid": "BV1Ab4y1Y7Qq",
+  "author": "",
+  "candidate_min": 93.2,
+  "ref_min": 93.0,
+  "ref_source": "site",
+  "ratio": 1.002,
+  "verdict": "complete"
+ },
+ {
+  "date": "2021-11-12",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2022-01-10",
+  "bvid": "BV1TY411h7zL",
+  "author": "",
+  "candidate_min": 194.1,
+  "ref_min": 195.0,
+  "ref_source": "site",
+  "ratio": 0.995,
+  "verdict": "complete"
+ },
+ {
+  "date": "2022-04-23",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2022-08-01",
+  "bvid": "BV1oT41157Gk",
+  "author": "",
+  "candidate_min": 119.3,
+  "ref_min": 139.0,
+  "ref_source": "site",
+  "ratio": 0.859,
+  "verdict": "partial"
+ },
+ {
+  "date": "2022-10-05",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 66.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2022-12-28",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2023-05-25",
+  "bvid": "BV1yg4y1c71Q",
+  "author": "hanser",
+  "candidate_min": 229.6,
+  "ref_min": 8.0,
+  "ref_source": "site",
+  "ratio": 28.698,
+  "verdict": "suspect"
+ },
+ {
+  "date": "2023-06-12",
+  "bvid": "BV1Ez4y1i7R2",
+  "author": "hanser",
+  "candidate_min": 133.3,
+  "ref_min": 1582.0,
+  "ref_source": "site",
+  "ratio": 0.084,
+  "verdict": "clip"
+ },
+ {
+  "date": "2023-07-30",
+  "bvid": "BV15V4y1B7sj",
+  "author": "",
+  "candidate_min": 49.5,
+  "ref_min": 85.0,
+  "ref_source": "site",
+  "ratio": 0.582,
+  "verdict": "clip"
+ },
+ {
+  "date": "2024-03-19",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2024-04-19",
+  "bvid": "BV1HT421y7HM",
+  "author": "",
+  "candidate_min": 205.9,
+  "ref_min": 207.0,
+  "ref_source": "site",
+  "ratio": 0.995,
+  "verdict": "complete"
+ },
+ {
+  "date": "2024-05-20",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2024-06-10",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2024-06-19",
+  "bvid": "BV1wx4y1t79g",
+  "author": "南梦小铺",
+  "candidate_min": 3.4,
+  "ref_min": 225.0,
+  "ref_source": "site",
+  "ratio": 0.015,
+  "verdict": "clip"
+ },
+ {
+  "date": "2024-08-14",
+  "bvid": "BV1zE421w7pe",
+  "author": "",
+  "candidate_min": 198.0,
+  "ref_min": 200.0,
+  "ref_source": "site",
+  "ratio": 0.99,
+  "verdict": "complete"
+ },
+ {
+  "date": "2024-08-22",
+  "bvid": null,
+  "author": "爱爱爱丽丝_",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ },
+ {
+  "date": "2024-10-12",
+  "bvid": "BV1CS2aYQEtG",
+  "author": "",
+  "candidate_min": 42.8,
+  "ref_min": 62.0,
+  "ref_source": "site",
+  "ratio": 0.69,
+  "verdict": "clip"
+ },
+ {
+  "date": "2025-09-26",
+  "bvid": "BV1D7n5zfEiL",
+  "author": "南梦小铺",
+  "candidate_min": 11.8,
+  "ref_min": 124.0,
+  "ref_source": "site",
+  "ratio": 0.095,
+  "verdict": "clip"
+ },
+ {
+  "date": "2025-10-09",
+  "bvid": "BV1Jpx2z5Ex6",
+  "author": "",
+  "candidate_min": 82.9,
+  "ref_min": 82.0,
+  "ref_source": "site",
+  "ratio": 1.011,
+  "verdict": "complete"
+ },
+ {
+  "date": "2026-05-04",
+  "bvid": "BV1MGRiBpEUW",
+  "author": "",
+  "candidate_min": 0.0,
+  "ref_min": 52.0,
+  "ref_source": "site",
+  "ratio": 0,
+  "verdict": "dead"
+ },
+ {
+  "date": "2026-08-28",
+  "bvid": null,
+  "author": "hanser",
+  "candidate_min": 0.0,
+  "ref_min": 0.0,
+  "ref_source": "",
+  "ratio": 0,
+  "verdict": "no_candidate"
+ }
+]
