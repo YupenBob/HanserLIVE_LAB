@@ -57,11 +57,15 @@ def main(argv=None):
     ap.add_argument("--wait", type=int, default=900)
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
+    ap.add_argument("--dates", default="")
     args = ap.parse_args(argv)
     c = HardwareCloud(load_cookies())
     arts = [i for i in c.children(COLUMN, page_size=300) if i.kind != "column"]
     long_arts = [a for a in arts if ((a.raw or {}).get("audioDuration") or 0) > LIMIT + 300
                  and (a.raw or {}).get("lrcStatus") == 0]
+    want = {d.strip() for d in (args.dates or "").split(",") if d.strip()}
+    if want:
+        long_arts = [a for a in long_arts if a.name.replace(".mp3", "") in want]
     if args.shards > 1:
         long_arts = [a for a in long_arts
                      if (zlib.crc32(a.name.encode()) % args.shards) == args.shard]

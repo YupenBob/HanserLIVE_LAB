@@ -60,18 +60,28 @@
 6. 超 200MB 需降码率，否则上传被拒（`文件大小超200M`）。
 7. twr 的 Python 3.6 不支持 `from __future__ import annotations`，未参与。
 
-## 六、下一步：有道云 ASR
+## 六、有道云 ASR 转写（已完成）
 
-接口已确认（`research/YOUDAO_ASR.md`）：
+接口：`POST /cloud/file/subtitle/make`（`articleKey, columnKey, langType=zh-CHS, translate=0`），异步产出 LRC + 逐句 `startTs/endTs`（毫秒）。
 
-- `POST /cloud/file/subtitle/make`，参数 `articleKey, columnKey, langType=zh-CHS, translate=0`；
-- 异步，产物为 LRC + 逐句 `startTs/endTs`（毫秒），`lrcStatus` 0→1；
-- `GET /cloud/subtitle/detail?articleKey=&columnKey=` 取明文；
-- 手动触发，语言仅中/英，未发现计费字段，但配额不透明。
+| 指标 | 数值 |
+|---|---|
+| 转写文件 | **858 / 858**（853 有文本，5 条空） |
+| 文本量 | **98.1 MB / 约 85 万句** |
+| ≤4 小时文件 | 745 条提交，744 成功；560 条因批量过载返回空，经小波次重跑恢复 555 条 |
+| >4 小时文件 | 113 条，切成 2–3 段（<3.75h）上传临时专辑转写，再按时间轴合并 |
+| 空结果 | 5 条（2023-01-11 / 01-25 / 02-06 / 02-08 / 02-17，疑为纯音乐/无人声场） |
+| 产物 | `output/asr/<date>.lrc`（`[mm:ss]` 文本）+ `<date>.json`（原始 subtitleList，本地保留） |
 
-工具：`tools/ydc_asr.py`（`status` / `submit` / `poll` / `fetch`）。
+限制与坑：
 
-建议先小批（3–5 条）验证配额与质量，再决定是否全量。
+1. **上限约 4 小时**：4.24h 失败、3.76h 成功；
+2. **并发过高会静默返回空**：745 条同时提交仅 25% 有文本，必须小波次（20 条/波）；
+3. 语言必须显式 `zh-CHS`（`audioLang` 不参与，默认 en 会出垃圾）；
+4. 无计费字段，但配额不透明；未触发配额失败；
+5. 识别有错字、断句与空格（「上 好 呀」），适合检索定位，不适合直接当字幕。
+
+播放器已接入：选中场次后按需加载 `asr/<date>.lrc`，台词可点击跳转。
 
 ## 七、复现
 

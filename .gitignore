@@ -63,3 +63,4 @@ data/archive.json
 
 qa1.txt
 logs/
+output/asr/*.json
