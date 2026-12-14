@@ -137,8 +137,8 @@ def cmd_plan(args):
         for v in json.load(open(BASE / "data/fan_verify.json")):
             if v.get("verdict") != "complete" or not v.get("bvid"):
                 continue
-            u = (rows.get(v["date"]) or {}).get("link_pure") or \
-                (rows.get(v["date"]) or {}).get("link_barrage") or ""
+            r0 = rows.get(v["date"]) or {}
+            u = (r0.get("bili_url") or r0.get("link_pure") or r0.get("link_barrage") or "")
             mm = re.search(r"[?&]p=(\d+)", u or "")
             add(v["date"], "fan", [{"bvid": v["bvid"], "page": int(mm.group(1)) if mm else 1}])
     conn.commit()
