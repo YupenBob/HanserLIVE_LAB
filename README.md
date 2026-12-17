@@ -96,7 +96,7 @@ python3 tools/monthly_update.py --apply --commit
 
 ## 音频归档（MP3 → 有道云盘）
 
-把官方回放 / 斗鱼原始档 / 通过校验的粉丝档转成 **96kbps 单声道 MP3**，上传到有道云盘专辑 `hanser直播回放_MP3`。**已完成 858 场 / 2290.8 小时 / 90.1GB，0 失败**（官方 498 + 斗鱼 129 + 校验粉丝 231），详见 [验收报告](output/MP3_ARCHIVE_REPORT.md)，并给每个文件内嵌 ID3 索引（10 分钟分段 + 歌单锚点 + 转录锚点），供网页检索与跳转。
+把官方回放 / 斗鱼原始档 / 通过校验的粉丝档转成 **96kbps 单声道 MP3**，上传到有道云盘专辑 `hanser直播回放_MP3`。**已完成 879 场 / 2694.7 小时 / 111.6GB，0 失败**（官方 498 + 斗鱼 129 + 校验粉丝 252），详见 [验收报告](output/MP3_ARCHIVE_REPORT.md)，并给每个文件内嵌 ID3 索引（10 分钟分段 + 歌单锚点 + 转录锚点），供网页检索与跳转。
 
 ```bash
 python3 tools/mp3_archive.py plan          # 建任务库 data/mp3/jobs.db
