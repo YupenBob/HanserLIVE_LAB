@@ -28,7 +28,7 @@ REMOTE_DIR = "/Quark/hanser直播回放_MP4"
 OL_URL = os.environ.get("OPENLIST_URL", "http://127.0.0.1:5244")
 CRED = Path("/home/ubuntu/CloverCloud/secrets/credentials.env")
 MAX_TOTAL = int(3.85 * 1024 ** 4)
-FREE_MIN_GB = 8
+FREE_MIN_GB = 15
 
 
 def log(*a):
