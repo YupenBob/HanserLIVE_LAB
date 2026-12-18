@@ -281,6 +281,14 @@ def cmd_work(args):
                     stale.unlink()
                 except Exception:
                     pass
+            parts0 = json.loads(job["parts"])
+            exp = [f"{date}.mp4"] if (job["source"] == "douyu" or len(parts0) == 1) else [f"{date}_p{i}.mp4" for i in range(1, len(parts0) + 1)]
+            rsz = [remote_size(token, f"{REMOTE_DIR}/{n}") for n in exp]
+            if all(x > 0 for x in rsz):
+                log("already remote, mark verified", date)
+                finish(job["id"], status="verified", error=None, node=args.node, lease=0,
+                       mp4_size=sum(rsz), files=json.dumps(exp))
+                continue
             log("start", job["id"], date, job["source"])
             if job["source"] == "douyu":
                 out, q, h = build_douyu(job, workdir)
