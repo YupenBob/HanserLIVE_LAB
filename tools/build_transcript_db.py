@@ -55,24 +55,24 @@ def parse_human(content):
                 cues.append(cur)
             h, mi, s = int(m.group(1)), int(m.group(2)), int(m.group(3) or 0)
             start = max(0, h * 3600 + mi * 60 + s)
-            cur = {"start_orig": start, "text": line[m.end():]}
+            rest = line[m.end():]
+            cur = {"start_orig": start, "text": rest,
+                   "plain": re.sub(r"<!--.*?-->", "", rest, flags=re.S)}
         elif cur is not None and line.strip():
             cur["text"] += " " + line.strip()
+            cur["plain"] += " " + re.sub(r"<!--.*?-->", "", line.strip(), flags=re.S)
     if cur:
         cues.append(cur)
-    for c in cues:
-        text = clean_text(c["text"])
-        text = re.sub(r"^\s*(记录负责|校对|期号)[^，。；]*[；;]?", "", text).strip()
-        c["text"] = text
-    # drop pure metadata lines
     out = []
     for c in cues:
-        t = clean_text(c["text"])
-        if not t:
+        text = clean_text(c["text"])
+        plain = clean_text(c["plain"])
+        if not text:
             continue
-        if META.match(t) and len(t) < 60:
+        if META.match(text) and len(text) < 60:
             continue
-        out.append({"start_orig": c["start_orig"], "text": t})
+        out.append({"start_orig": c["start_orig"], "text": text,
+                    "is_content": 1 if is_content(plain) else 0})
     return out
 
 
@@ -164,7 +164,7 @@ def main():
             best_min, sc = refine(c, bins)
             hrecs.append({"date": d, "idx": i, "start_orig": c["start_orig"],
                           "start_refined": best_min * 60.0, "text": c["text"],
-                          "is_content": 1 if is_content(c["text"]) else 0, "_score": sc})
+                          "is_content": c["is_content"], "_score": sc})
         # sort by refined time (keep order stable for ties)
         hrecs.sort(key=lambda x: (x["start_refined"], x["idx"]))
         for i, c in enumerate(hrecs):

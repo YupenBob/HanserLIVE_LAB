@@ -7,7 +7,7 @@
 | 文件 | 说明 |
 |---|---|
 | `data/transcript_db.sqlite` | SQLite 资料库（本地生成，不入 git；266MB） |
-| `data/transcript_db.jsonl.gz` | 每场一行 JSON 的合并时间轴（24MB gz，已入 git） |
+| `data/transcript_db.jsonl.gz` | 每场一行 JSON 的合并时间轴（26MB gz，已入 git） |
 | `data/transcript_db_stats.json` | 统计 |
 | `tools/build_transcript_db.py` | 构建脚本（可重跑） |
 | `tools/transcript_search.py` | 命令行检索 |
@@ -26,9 +26,9 @@
 | 文档（日期） | **879**（596 有人工，283 仅 ASR） |
 | 人工 cue | 20,278（2.79M 字） |
 | ASR cue 总数 | 1,124,215 |
-| 合并时间轴段 | **495,676** = 人工 20,278 + ASR 475,398 |
-| 合并后文本量 | 25.5M 字（原 ASR 65M 字中，人工覆盖区改用人工文本） |
-| 数据库 | 266MB；JSONL.gz 24MB |
+| 合并时间轴段 | **533,396** = 人工 20,278 + ASR 513,118 |
+| 合并后文本量 | 27.4M 字（原 ASR 65M 字中，人工覆盖区改用人工文本） |
+| 数据库 | 271MB；JSONL.gz 26MB |
 
 ## SQLite 结构
 
