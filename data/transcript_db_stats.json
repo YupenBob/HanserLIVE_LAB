@@ -1,0 +1,10 @@
+{
+ "dates": 879,
+ "human_dates": 596,
+ "human_cues": 20278,
+ "refined": 16588,
+ "asr_segments_used": 475398,
+ "merged_segments": 495676,
+ "human_only": 0,
+ "asr_only": 283
+}
