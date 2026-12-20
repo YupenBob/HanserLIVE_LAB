@@ -8788,5 +8788,15 @@
   "files": "[\"2026-11-30.mp4\"]",
   "status": "verified",
   "error": null
+ },
+ {
+  "date": "2026-12-18",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": null,
+  "files": null,
+  "status": "pending",
+  "error": "OpenListUploadError('chunk 41 rejected: HTTP 200, code=404 multipart upload session not found')"
  }
 ]

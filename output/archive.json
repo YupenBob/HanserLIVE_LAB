@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T16:33:07",
+ "generated_at": "2026-12-20T07:11:51",
  "source": "https://song.2550505.com/livestreams (API: https://2550505.com/song)",
- "stream_count": 1037,
+ "stream_count": 1039,
  "rows": [
   {
    "date": "2017-07-18",
@@ -19,77 +19,77 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:15",
+     "time": "20:15:00",
      "name": "サリシノハラ（离去之原）",
      "author": "Rib"
     },
     {
-     "time": "20:20",
+     "time": "20:20:32",
      "name": "干物妹小埋",
      "author": "田中AIMA"
     },
     {
-     "time": "20:24",
+     "time": "20:24:30",
      "name": "アスノヨゾラ哨戒班（明日夜空哨戒班）",
      "author": "IA,Orangestar"
     },
     {
-     "time": "20:32",
+     "time": "20:32:18",
      "name": "孜然炉火",
      "author": "初音未来，電ポルP"
     },
     {
-     "time": "20:37",
+     "time": "20:37:40",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "20:42",
+     "time": "20:42:00",
      "name": "ワールドイズマイン（世界第一公主殿下）",
      "author": "初音未来,ryo（supercell）"
     },
     {
-     "time": "20:47",
+     "time": "20:47:28",
      "name": "心做し（无心）",
      "author": "GUMI,蝶々P"
     },
     {
-     "time": "20:50",
+     "time": "20:50:16",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     },
     {
-     "time": "20:56",
+     "time": "20:56:32",
      "name": "心里有鬼",
      "author": "洛天依"
     },
     {
-     "time": "21:01",
+     "time": "21:01:26",
      "name": "纤夫的爱",
      "author": "尹相杰&于文华"
     },
     {
-     "time": "21:09",
+     "time": "21:09:23",
      "name": "いくつもの夜を越えて（跨越无数的夜晚）",
      "author": "初音ミク"
     },
     {
-     "time": "21:28",
+     "time": "21:28:32",
      "name": "シュガーソングとビターステップ （Sugar Song and Bitter Step）",
      "author": "UNISON SQUARE GARDEN"
     },
     {
-     "time": "21:35",
+     "time": "21:35:02",
      "name": "不得不爱",
      "author": "潘玮柏，弦子"
     },
     {
-     "time": "21:56",
+     "time": "21:56:40",
      "name": "平行線（平行线 ）",
      "author": "酸欠少女サユリ"
     },
     {
-     "time": "22:09",
+     "time": "22:09:22",
      "name": "ろりこんでよかった～（是萝莉控真是太好了）",
      "author": "初音ミク"
     }
@@ -98,36 +98,15 @@
    "prevDate": "",
    "nextDate": "2017-07-25",
    "has_link": false,
+   "bili_status": "none",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": null,
     "source": "none",
     "confidence": "none",
     "score": 0
    },
-   "bili_conf": "none",
-   "bili_url": "",
-   "bili_status": "none",
-   "replay_clips": [
-    {
-     "url": "https://www.bilibili.com/video/BV1XB4y1S7vg?p=1",
-     "title": "【hanser】不得不爱 15P全合集 P1「2017.7.18」(4:08)",
-     "duration_sec": 248,
-     "note": "合集最早 P 标注 2017.7.18；不得不要 与当日歌单第 13 位一致。"
-    },
-    {
-     "url": "https://www.bilibili.com/video/BV1Hu411k7dX?p=1",
-     "title": "【hanser】サリシノハラ 吉他版 17P全合集 P1「2017.7.18」(4:25)",
-     "duration_sec": 265,
-     "note": "合集从 2017.7.18 起算；サリシノハラ 为当日歌单第 1 首。"
-    },
-    {
-     "url": "https://www.bilibili.com/video/BV1ox411v7Ex",
-     "title": "【170718 YUKIri直播录制】唱歌聊天猫叫还是吃不到鸡",
-     "duration_sec": 12699,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
-    }
-   ],
-   "replay_note": "仅有同日 22:12 起的 13 分钟优酷片段（hyatt77），无整场。"
+   "bili_conf": "none"
   },
   {
    "date": "2017-07-25",
@@ -145,67 +124,67 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:04",
+     "time": "20:04:43",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     },
     {
-     "time": "20:10",
+     "time": "20:10:33",
      "name": "only my railgun",
      "author": "fripSide"
     },
     {
-     "time": "20:17",
+     "time": "20:17:45",
      "name": "丸ノ内サディスティック(丸之内虐待狂)",
      "author": "椎名林檎"
     },
     {
-     "time": "20:24",
+     "time": "20:24:10",
      "name": "ろりこんでよかった～（是萝莉控真是太好了）",
      "author": "初音ミク"
     },
     {
-     "time": "20:29",
+     "time": "20:29:25",
      "name": "First love",
      "author": "宇多田光"
     },
     {
-     "time": "20:35",
+     "time": "20:35:48",
      "name": "易燃易爆炸",
      "author": "陈粒"
     },
     {
-     "time": "20:42",
+     "time": "20:42:28",
      "name": "如果你也听说",
      "author": "张惠妹"
     },
     {
-     "time": "20:49",
+     "time": "20:49:37",
      "name": "威风堂堂",
      "author": "初音ミク&镜音铃&巡音ルカ&GUMI&IA"
     },
     {
-     "time": "21:17",
+     "time": "21:17:30",
      "name": "いけないボーダーライン（禁忌的边界线）",
      "author": "ワルキューレ"
     },
     {
-     "time": "21:23",
+     "time": "21:23:49",
      "name": "红豆",
      "author": "王菲"
     },
     {
-     "time": "21:37",
+     "time": "21:37:54",
      "name": "交织together",
      "author": "hanser,泠鸢yousa"
     },
     {
-     "time": "21:38",
+     "time": "21:38:00",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "21:45",
+     "time": "21:45:00",
      "name": "oath sign",
      "author": "LiSA"
     }
@@ -214,6 +193,8 @@
    "prevDate": "2017-07-18",
    "nextDate": "2017-08-01",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "https://v.youku.com/v_show/id_XMjkyMDE1NDM5Ng==.html",
     "url": "https://v.youku.com/v_show/id_XMjkyMDE1NDM5Ng==.html",
@@ -229,17 +210,7 @@
     "evidence": "优酷自动录制频道 hyatt77 上传，页面标题即录制时间戳（如 2017-08-12_22_31_47Hanser），时长与页面 duration 一致；匿名抓取受 -6004 限制，需登录优酷观看。"
    },
    "bili_conf": "medium",
-   "bili_url": "https://v.youku.com/v_show/id_XMjkyMDE1NDM5Ng==.html",
-   "bili_status": "matched",
-   "replay_clips": [
-    {
-     "url": "https://www.bilibili.com/video/BV1Mx411W7uu",
-     "title": "【170725 YUKIri直播录制】聊天唱歌+绝地求生大逃杀",
-     "duration_sec": 12047,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
-    }
-   ],
-   "replay_note": "覆盖 21:46–23:53（2h07m）；站点歌单 20:04–21:45 时段不在该录像内"
+   "bili_url": "https://v.youku.com/v_show/id_XMjkyMDE1NDM5Ng==.html"
   },
   {
    "date": "2017-08-01",
@@ -257,32 +228,32 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:18",
+     "time": "20:18:34",
      "name": "Clock Lock Works",
      "author": "米津玄师,初音未来"
     },
     {
-     "time": "20:41",
+     "time": "20:41:22",
      "name": "妄想税",
      "author": "初音ミク,DECO*27"
     },
     {
-     "time": "20:53",
+     "time": "20:53:22",
      "name": "ドーナツホール（DONUT HOLE）",
      "author": "米津玄师,GUMI"
     },
     {
-     "time": "21:04",
+     "time": "21:04:00",
      "name": "丸ノ内サディスティック(丸之内虐待狂)",
      "author": "椎名林檎"
     },
     {
-     "time": "21:21",
+     "time": "21:21:13",
      "name": "Melody in the sky",
      "author": "初音未来,40mp"
     },
     {
-     "time": "21:28",
+     "time": "21:28:13",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     }
@@ -291,29 +262,15 @@
    "prevDate": "2017-07-25",
    "nextDate": "2017-08-02",
    "has_link": false,
+   "bili_status": "none",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": null,
     "source": "none",
     "confidence": "none",
     "score": 0
    },
-   "bili_conf": "none",
-   "bili_url": "",
-   "bili_status": "none",
-   "replay_clips": [
-    {
-     "url": "https://music.163.com/program?id=2488309603",
-     "title": "Donut Hole 17-8.1",
-     "duration_sec": 242,
-     "type": "audio_clip"
-    },
-    {
-     "url": "https://music.163.com/program?id=2488278443",
-     "title": "3年目の浮気 17-8.1",
-     "duration_sec": 210,
-     "type": "audio_clip"
-    }
-   ]
+   "bili_conf": "none"
   },
   {
    "date": "2017-08-02",
@@ -331,42 +288,42 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:47",
+     "time": "20:47:19",
      "name": "右肩の蝶",
      "author": "镜音连,镜音铃,のりP"
     },
     {
-     "time": "21:12",
+     "time": "21:12:01",
      "name": "吉原ラメント（吉原哀歌）",
      "author": "亜沙&重音テト"
     },
     {
-     "time": "21:22",
+     "time": "21:22:03",
      "name": "努力婊",
      "author": "洛天依，GUMI，乐正绫"
     },
     {
-     "time": "21:26",
+     "time": "21:26:43",
      "name": "ゆるふわ樹海ガール（轻飘飘树海女孩）",
      "author": "石風呂"
     },
     {
-     "time": "21:32",
+     "time": "21:32:59",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "21:44",
+     "time": "21:44:03",
      "name": "うそつき（骗子）",
      "author": "初音ミク"
     },
     {
-     "time": "21:57",
+     "time": "21:57:16",
      "name": "高音厨音域テスト（高音厨音域测试）",
      "author": "初音未来,木村わいP"
     },
     {
-     "time": "22:08",
+     "time": "22:08:11",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     }
@@ -375,6 +332,8 @@
    "prevDate": "2017-08-01",
    "nextDate": "2017-08-03",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "https://v.youku.com/v_show/id_XMjk0MTk0MjQ1Mg==.html",
     "url": "https://v.youku.com/v_show/id_XMjk0MTk0MjQ1Mg==.html",
@@ -390,23 +349,7 @@
     "evidence": "优酷自动录制频道 hyatt77 上传，页面标题即录制时间戳（如 2017-08-12_22_31_47Hanser），时长与页面 duration 一致；匿名抓取受 -6004 限制，需登录优酷观看。"
    },
    "bili_conf": "medium",
-   "bili_url": "https://v.youku.com/v_show/id_XMjk0MTk0MjQ1Mg==.html",
-   "bili_status": "matched",
-   "replay_clips": [
-    {
-     "url": "https://v.youku.com/v_show/id_XMjk0MTM0ODQyNA==.html",
-     "title": "hanser的猫叫",
-     "duration_sec": 43,
-     "note": "openapi 元数据：published 2017-08-02 23:21:34, duration 42.67s, state normal；但 yt-dlp 播放报 -6004 账号被限制，不可播放。"
-    },
-    {
-     "url": "https://www.bilibili.com/video/BV12x411H7R9",
-     "title": "【170802 YUKIri直播录制】唱歌鱼汤+绝地求生大逃杀",
-     "duration_sec": 14850,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
-    }
-   ],
-   "replay_note": "覆盖 21:26–22:33（1h07m）；站点歌单 20:47 起，前段缺"
+   "bili_url": "https://v.youku.com/v_show/id_XMjk0MTk0MjQ1Mg==.html"
   },
   {
    "date": "2017-08-03",
@@ -424,27 +367,27 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:00",
+     "time": "20:00:08",
      "name": "サリシノハラ（离去之原）",
      "author": "Rib"
     },
     {
-     "time": "20:05",
+     "time": "20:05:40",
      "name": "的士哥（mr.taxi）",
      "author": "少女时代"
     },
     {
-     "time": "20:10",
+     "time": "20:10:46",
      "name": "小夜子",
      "author": "初音未来,mikitoP"
     },
     {
-     "time": "20:15",
+     "time": "20:15:18",
      "name": "Endless Story",
      "author": "伊藤由奈"
     },
     {
-     "time": "20:22",
+     "time": "20:22:19",
      "name": "平行線（平行线 ）",
      "author": "酸欠少女サユリ"
     }
@@ -453,6 +396,8 @@
    "prevDate": "2017-08-02",
    "nextDate": "2017-08-08",
    "has_link": true,
+   "bili_status": "suspected",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1PY4y1k7o1",
     "url": "https://www.bilibili.com/video/BV1PY4y1k7o1",
@@ -480,8 +425,7 @@
     "note": "标题含当日日期，但为片段/合集或弱证据，待核实"
    },
    "bili_conf": "suspected",
-   "bili_url": "https://www.bilibili.com/video/BV1PY4y1k7o1",
-   "bili_status": "suspected"
+   "bili_url": "https://www.bilibili.com/video/BV1PY4y1k7o1"
   },
   {
    "date": "2017-08-08",
@@ -499,92 +443,92 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:29",
+     "time": "20:29:04",
      "name": "PON PON PON",
      "author": "竹村桐子"
     },
     {
-     "time": "20:38",
+     "time": "20:38:07",
      "name": "シュガーソングとビターステップ （Sugar Song and Bitter Step）",
      "author": "UNISON SQUARE GARDEN"
     },
     {
-     "time": "20:46",
+     "time": "20:46:24",
      "name": "ろりこんでよかった～（是萝莉控真是太好了）",
      "author": "初音ミク"
     },
     {
-     "time": "20:50",
+     "time": "20:50:48",
      "name": "悠哉日常 悠哉悠哉～",
      "author": "阿澄佳奈&小岩井ことり&村川梨衣&佐仓绫音"
     },
     {
-     "time": "20:56",
+     "time": "20:56:34",
      "name": "一日都市",
      "author": "Hanser"
     },
     {
-     "time": "21:05",
+     "time": "21:05:18",
      "name": "Bad Apple!!",
      "author": "のみこ"
     },
     {
-     "time": "21:13",
+     "time": "21:13:15",
      "name": "shake it!",
      "author": "初音ミク"
     },
     {
-     "time": "21:17",
+     "time": "21:17:37",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "21:25",
+     "time": "21:25:45",
      "name": "因为我是活在二次元的女孩（Rainbow Girl）",
      "author": "バラド,初音未来"
     },
     {
-     "time": "21:35",
+     "time": "21:35:50",
      "name": "扉をあけて(打开心扉)",
      "author": "ANZA"
     },
     {
-     "time": "21:44",
+     "time": "21:44:00",
      "name": "千本桜",
      "author": "初音ミク"
     },
     {
-     "time": "21:51",
+     "time": "21:51:53",
      "name": "丸ノ内サディスティック(丸之内虐待狂)",
      "author": "椎名林檎"
     },
     {
-     "time": "21:57",
+     "time": "21:57:10",
      "name": "only my railgun",
      "author": "fripSide"
     },
     {
-     "time": "22:04",
+     "time": "22:04:15",
      "name": "First love",
      "author": "宇多田光"
     },
     {
-     "time": "22:11",
+     "time": "22:11:40",
      "name": "心做し（无心）",
      "author": "GUMI,蝶々P"
     },
     {
-     "time": "22:14",
+     "time": "22:14:35",
      "name": "ゆるふわ樹海ガール（轻飘飘树海女孩）",
      "author": "石風呂"
     },
     {
-     "time": "22:24",
+     "time": "22:24:10",
      "name": "Melody in the sky",
      "author": "初音未来,40mp"
     },
     {
-     "time": "22:35",
+     "time": "22:35:00",
      "name": "ヒビカセ",
      "author": "ギガP&初音ミク"
     }
@@ -593,23 +537,15 @@
    "prevDate": "2017-08-03",
    "nextDate": "2017-08-10",
    "has_link": false,
+   "bili_status": "none",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": null,
     "source": "none",
     "confidence": "none",
     "score": 0
    },
-   "bili_conf": "none",
-   "bili_url": "",
-   "bili_status": "none",
-   "replay_clips": [
-    {
-     "url": "https://music.163.com/program?id=2488307592",
-     "title": "HIBIKASE 17-8.8",
-     "duration_sec": 226,
-     "type": "audio_clip"
-    }
-   ]
+   "bili_conf": "none"
   },
   {
    "date": "2017-08-10",
@@ -627,97 +563,97 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:37",
+     "time": "20:37:28",
      "name": "Sweet Devil",
      "author": "初音ミク,八王子P"
     },
     {
-     "time": "20:42",
+     "time": "20:42:36",
      "name": "桃源恋歌",
      "author": "GARNiDELiA"
     },
     {
-     "time": "20:48",
+     "time": "20:48:15",
      "name": "サリシノハラ（离去之原）",
      "author": "Rib"
     },
     {
-     "time": "20:55",
+     "time": "20:55:36",
      "name": "右肩の蝶",
      "author": "镜音连,镜音铃,のりP"
     },
     {
-     "time": "21:00",
+     "time": "21:00:40",
      "name": "干物妹小埋",
      "author": "田中AIMA"
     },
     {
-     "time": "21:06",
+     "time": "21:06:43",
      "name": "Bad Apple!!",
      "author": "のみこ"
     },
     {
-     "time": "21:12",
+     "time": "21:12:56",
      "name": "交织together",
      "author": "hanser,泠鸢yousa"
     },
     {
-     "time": "21:18",
+     "time": "21:18:40",
      "name": "shake it!",
      "author": "初音ミク"
     },
     {
-     "time": "21:26",
+     "time": "21:26:02",
      "name": "unravel",
      "author": "TK"
     },
     {
-     "time": "21:29",
+     "time": "21:29:08",
      "name": "緋色月下、狂咲ノ絶（绯色月下、狂咲ノ绝）",
      "author": "nayuta"
     },
     {
-     "time": "21:37",
+     "time": "21:37:30",
      "name": "千本桜",
      "author": "初音ミク"
     },
     {
-     "time": "21:42",
+     "time": "21:42:48",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "21:49",
+     "time": "21:49:47",
      "name": "的士哥（Mr.Taxi）",
      "author": "少女时代"
     },
     {
-     "time": "21:55",
+     "time": "21:55:31",
      "name": "PON PON PON",
      "author": "竹村桐子"
     },
     {
-     "time": "22:01",
+     "time": "22:01:57",
      "name": "前前前世",
      "author": "RADWIMPS"
     },
     {
-     "time": "22:08",
+     "time": "22:08:41",
      "name": "桃源恋歌",
      "author": "GARNiDELiA"
     },
     {
-     "time": "22:15",
+     "time": "22:15:36",
      "name": "孜然炉火",
      "author": "初音未来，電ポルP"
     },
     {
-     "time": "22:19",
+     "time": "22:19:49",
      "name": "易燃易爆炸",
      "author": "陈粒"
     },
     {
-     "time": "22:23",
+     "time": "22:23:06",
      "name": "only my railgun",
      "author": "fripSide"
     }
@@ -726,6 +662,8 @@
    "prevDate": "2017-08-08",
    "nextDate": "2017-08-12",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV12x411n7Be",
     "url": "https://www.bilibili.com/video/BV12x411n7Be",
@@ -746,29 +684,7 @@
     ]
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV12x411n7Be",
-   "bili_status": "matched",
-   "replay_clips": [
-    {
-     "url": "https://www.bilibili.com/video/BV1Hu411k7dX?p=3",
-     "title": "【hanser】サリシノハラ 吉他版 P3「2017.8.10」(4:26)",
-     "duration_sec": 266,
-     "note": "P 标题 2017.8.10；サリシノハラ 为当日歌单第 3 首。"
-    },
-    {
-     "url": "https://v.youku.com/v_show/id_XMjk1OTA3NTIyNA==.html",
-     "title": "hanser2017.8.10",
-     "duration_sec": 308,
-     "note": "openapi：published 2017-08-10 23:25:07, duration 307.60s, state normal, category 生活；播放返回 -6004 账号限制。"
-    },
-    {
-     "url": "https://www.bilibili.com/video/BV12x411n7Be",
-     "title": "【170810 YUKIri直播录制】唱歌聊天+YH的世界",
-     "duration_sec": 12395,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
-    }
-   ],
-   "replay_note": "YUKIri 主视角同场合录 3P（206m35s）；优酷另有同日 27m37s 片段"
+   "bili_url": "https://www.bilibili.com/video/BV12x411n7Be"
   },
   {
    "date": "2017-08-12",
@@ -786,72 +702,72 @@
    "info_link": "",
    "songs": [
     {
-     "time": "21:18",
+     "time": "21:18:29",
      "name": "トエト",
      "author": "巡音ルカ"
     },
     {
-     "time": "21:24",
+     "time": "21:24:13",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     },
     {
-     "time": "21:29",
+     "time": "21:29:46",
      "name": "ドレミファロンド（音阶圆舞曲）",
      "author": "初音未来,40mp"
     },
     {
-     "time": "21:33",
+     "time": "21:33:10",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "21:39",
+     "time": "21:39:31",
      "name": "ようかい体操第一 （妖怪体操第一）",
      "author": "Dream5"
     },
     {
-     "time": "21:41",
+     "time": "21:41:50",
      "name": "PON PON PON",
      "author": "竹村桐子"
     },
     {
-     "time": "21:46",
+     "time": "21:46:12",
      "name": "からくりピエロ（活动小丑）",
      "author": "初音未来,40mP"
     },
     {
-     "time": "21:52",
+     "time": "21:52:33",
      "name": "因为我是活在二次元的女孩（Rainbow Girl）",
      "author": "バラド,初音未来"
     },
     {
-     "time": "12:56",
+     "time": "12:56:59",
      "name": "恋愛サーキュレーション（恋爱循环）",
      "author": "花泽香菜"
     },
     {
-     "time": "21:59",
+     "time": "21:59:20",
      "name": "Sweet Devil",
      "author": "初音ミク,八王子P"
     },
     {
-     "time": "21:03",
+     "time": "21:03:40",
      "name": "ルカルカ★ナイトフィーバー",
      "author": "samfree,巡音ルカ"
     },
     {
-     "time": "22:03",
+     "time": "22:03:01",
      "name": "only my railgun",
      "author": "fripSide"
     },
     {
-     "time": "22:16",
+     "time": "22:16:28",
      "name": "スキキライ（喜欢讨厌）",
      "author": "鏡音リン&鏡音レン"
     },
     {
-     "time": "23:51",
+     "time": "23:51:54",
      "name": "八重桜",
      "author": "泡泡"
     }
@@ -860,6 +776,8 @@
    "prevDate": "2017-08-10",
    "nextDate": "2017-08-14",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "https://v.youku.com/v_show/id_XMjk2NjQ4NzMwMA==.html",
     "url": "https://v.youku.com/v_show/id_XMjk2NjQ4NzMwMA==.html",
@@ -887,17 +805,7 @@
     ]
    },
    "bili_conf": "medium",
-   "bili_url": "https://v.youku.com/v_show/id_XMjk2NjQ4NzMwMA==.html",
-   "bili_status": "matched",
-   "replay_clips": [
-    {
-     "url": "https://v.youku.com/v_show/id_XMjk2NDY4ODgwNA==.html",
-     "title": "hanser2017.8.12",
-     "duration_sec": 2944,
-     "note": "openapi 元数据完整（49:03、上传时间紧贴直播）；yt-dlp 拉流报 -6004 账号限制播放。若日后该账号解封，这是本批 24 天里最有价值的单条链接。"
-    }
-   ],
-   "replay_note": "优酷 hyatt77 三段合计约 3 小时（22:31–次日00:2x），缺 20:00–22:31。"
+   "bili_url": "https://v.youku.com/v_show/id_XMjk2NjQ4NzMwMA==.html"
   },
   {
    "date": "2017-08-14",
@@ -915,52 +823,52 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:30",
+     "time": "20:30:28",
      "name": "secret base~君がくれたもの~",
      "author": "zone"
     },
     {
-     "time": "20:52",
+     "time": "20:52:23",
      "name": "お断りします",
      "author": "初音未来"
     },
     {
-     "time": "21:02",
+     "time": "21:02:54",
      "name": "STEP TO YOU",
      "author": "初音未来,40mP"
     },
     {
-     "time": "21:25",
+     "time": "21:25:38",
      "name": "letter song",
      "author": "ヲタみん"
     },
     {
-     "time": "21:32",
+     "time": "21:32:31",
      "name": "いけないボーダーライン（禁忌的边界线）",
      "author": "ワルキューレ"
     },
     {
-     "time": "21:37",
+     "time": "21:37:25",
      "name": "吉原ラメント（吉原哀歌）",
      "author": "亜沙&重音テト"
     },
     {
-     "time": "21:43",
+     "time": "21:43:10",
      "name": "トエト",
      "author": "巡音ルカ"
     },
     {
-     "time": "21:49",
+     "time": "21:49:00",
      "name": "ろりこんでよかった～（是萝莉控真是太好了）",
      "author": "初音ミク"
     },
     {
-     "time": "21:53",
+     "time": "21:53:54",
      "name": "only my railgun",
      "author": "fripSide"
     },
     {
-     "time": "22:04",
+     "time": "22:04:36",
      "name": "高音厨音域テスト（高音厨音域测试）",
      "author": "初音未来,木村わいP"
     }
@@ -969,6 +877,8 @@
    "prevDate": "2017-08-12",
    "nextDate": "2017-08-16",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV19x411E7GF",
     "url": "https://www.bilibili.com/video/BV19x411E7GF",
@@ -984,34 +894,7 @@
     "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 5P，246m59s"
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV19x411E7GF",
-   "bili_status": "matched",
-   "replay_clips": [
-    {
-     "url": "https://www.bilibili.com/video/BV1TB4y1i7eu?p=1",
-     "title": "【hanser】letter song 12P全合集 P1「2017.8.14」(5:34)",
-     "duration_sec": 334,
-     "note": "合集最早 P 即 2017.8.14；letter song 为当日歌单第 4 首。"
-    },
-    {
-     "url": "https://www.bilibili.com/video/BV1qB4y1U7Jb?p=1",
-     "title": "【hanser】secret base 合集 P1「2017.8.14」(5:42)",
-     "duration_sec": 342,
-     "note": "P 标题 2017.8.14；secret base 为当日歌单第 1 首。"
-    },
-    {
-     "url": "https://v.youku.com/v_show/id_XMjk3MDM1NjMwMA==.html",
-     "title": "hanser2017.8.14",
-     "duration_sec": 252,
-     "note": "openapi：published 2017-08-14 23:34:48, duration 252.40s, category 游戏；播放 -6004 账号限制。"
-    },
-    {
-     "url": "https://www.bilibili.com/video/BV19x411E7GF",
-     "title": "【170814 YUKIri直播录制】唱歌教日语+YH的世界",
-     "duration_sec": 14819,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
-    }
-   ]
+   "bili_url": "https://www.bilibili.com/video/BV19x411E7GF"
   },
   {
    "date": "2017-08-16",
@@ -1029,52 +912,52 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:13",
+     "time": "20:13:55",
      "name": "KN33S0XXX（过膝袜）",
      "author": "にーそっくすす"
     },
     {
-     "time": "20:27",
+     "time": "20:27:13",
      "name": "シュガーソングとビターステップ （Sugar Song and Bitter Step）",
      "author": "UNISON SQUARE GARDEN"
     },
     {
-     "time": "20:36",
+     "time": "20:36:15",
      "name": "恋愛サーキュレーション（恋爱循环）",
      "author": "花泽香菜"
     },
     {
-     "time": "20:44",
+     "time": "20:44:18",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     },
     {
-     "time": "20:51",
+     "time": "20:51:33",
      "name": "緋色月下、狂咲ノ絶（绯色月下、狂咲ノ绝）",
      "author": "nayuta"
     },
     {
-     "time": "20:58",
+     "time": "20:58:37",
      "name": "Bad Apple!!",
      "author": "のみこ"
     },
     {
-     "time": "21:04",
+     "time": "21:04:10",
      "name": "いけないボーダーライン（禁忌的边界线）",
      "author": "ワルキューレ"
     },
     {
-     "time": "21:43",
+     "time": "21:43:53",
      "name": "スキキライ（喜欢讨厌）",
      "author": "鏡音リン&鏡音レン"
     },
     {
-     "time": "21:49",
+     "time": "21:49:33",
      "name": "トエト",
      "author": "巡音ルカ"
     },
     {
-     "time": "21:53",
+     "time": "21:53:22",
      "name": "only my railgun",
      "author": "fripSide"
     }
@@ -1083,6 +966,8 @@
    "prevDate": "2017-08-14",
    "nextDate": "2017-08-18",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Ex411J7P2",
     "url": "https://www.bilibili.com/video/BV1Ex411J7P2",
@@ -1098,16 +983,7 @@
     "evidence": "tag 含 HANSER；YUKIri 主视角同场合录 4P，233m52s"
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Ex411J7P2",
-   "bili_status": "matched",
-   "replay_clips": [
-    {
-     "url": "https://www.bilibili.com/video/BV1Ex411J7P2",
-     "title": "【170816 YUKIri直播录制】唱歌教日语+YH的世界大冒险",
-     "duration_sec": 14032,
-     "note": "同日 YUKIri 主视角录像。标题/简介均只写 YUKIri 单人直播实录，未出现 hanser/憨色，不能作为 hanser 在场证据"
-    }
-   ]
+   "bili_url": "https://www.bilibili.com/video/BV1Ex411J7P2"
   },
   {
    "date": "2017-08-18",
@@ -1125,42 +1001,42 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:28",
+     "time": "20:28:05",
      "name": "KN33S0XXX（过膝袜）",
      "author": "にーそっくすす"
     },
     {
-     "time": "21:03",
+     "time": "21:03:12",
      "name": "神のまにまに（神的随波逐流）",
      "author": "泠鸢Yousa"
     },
     {
-     "time": "21:46",
+     "time": "21:46:16",
      "name": "纤夫的爱",
      "author": "尹相杰&于文华"
     },
     {
-     "time": "21:17",
+     "time": "21:17:12",
      "name": "Irony",
      "author": "ClariS"
     },
     {
-     "time": "21:32",
+     "time": "21:32:38",
      "name": "ヒトリゴト（自言自语）",
      "author": "ClariS"
     },
     {
-     "time": "21:36",
+     "time": "21:36:03",
      "name": "サリシノハラ（离去之原）",
      "author": "Rib"
     },
     {
-     "time": "21:41",
+     "time": "21:41:25",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "21:53",
+     "time": "21:53:25",
      "name": "only my railgun",
      "author": "fripSide"
     }
@@ -1169,6 +1045,8 @@
    "prevDate": "2017-08-16",
    "nextDate": "2017-08-21",
    "has_link": true,
+   "bili_status": "suspected",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1ig411R7xs",
     "url": "https://www.bilibili.com/video/BV1ig411R7xs",
@@ -1189,8 +1067,7 @@
     "note": "标题含当日日期，但为片段/合集或弱证据，待核实"
    },
    "bili_conf": "suspected",
-   "bili_url": "https://www.bilibili.com/video/BV1ig411R7xs",
-   "bili_status": "suspected"
+   "bili_url": "https://www.bilibili.com/video/BV1ig411R7xs"
   },
   {
    "date": "2017-08-21",
@@ -1208,57 +1085,57 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:10",
+     "time": "20:10:36",
      "name": "KN33S0XXX（过膝袜）",
      "author": "にーそっくすす"
     },
     {
-     "time": "20:18",
+     "time": "20:18:08",
      "name": "（打ち上げ花火）打上花火",
      "author": "DAOKO,米津玄师"
     },
     {
-     "time": "20:24",
+     "time": "20:24:33",
      "name": "ヒトリゴト（自言自语）",
      "author": "ClariS"
     },
     {
-     "time": "20:55",
+     "time": "20:55:30",
      "name": "コネクト(Connect)",
      "author": "ClariS"
     },
     {
-     "time": "21:15",
+     "time": "21:15:58",
      "name": "青空のラプソディ（青空狂想曲）",
      "author": "fhána"
     },
     {
-     "time": "21:20",
+     "time": "21:20:25",
      "name": "夜莺",
      "author": "佑可猫"
     },
     {
-     "time": "21:25",
+     "time": "21:25:14",
      "name": "シリョクケンサ（视力检查）",
      "author": "GUMI,40mP"
     },
     {
-     "time": "21:32",
+     "time": "21:32:01",
      "name": "スキキライ（喜欢讨厌）",
      "author": "鏡音リン&鏡音レン"
     },
     {
-     "time": "21:37",
+     "time": "21:37:55",
      "name": "PON PON PON",
      "author": "竹村桐子"
     },
     {
-     "time": "21:42",
+     "time": "21:42:53",
      "name": "Apple.com",
      "author": "初音ミク"
     },
     {
-     "time": "21:58",
+     "time": "21:58:10",
      "name": "only my railgun",
      "author": "fripSide"
     }
@@ -1267,6 +1144,8 @@
    "prevDate": "2017-08-18",
    "nextDate": "2017-08-23",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gx411b7dJ",
     "url": "https://www.bilibili.com/video/BV1Gx411b7dJ",
@@ -1289,9 +1168,7 @@
     ]
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gx411b7dJ",
-   "bili_status": "matched",
-   "replay_note": "同日早间早餐场：BV1kx411b7jd（53:39）"
+   "bili_url": "https://www.bilibili.com/video/BV1Gx411b7dJ"
   },
   {
    "date": "2017-08-23",
@@ -66938,10 +66815,10 @@
    "start": "2026-10-26 21:02:00",
    "end": "2026-10-26 23:59:00",
    "duration_min": 177,
-   "brief": "毛憨",
-   "content": "暂无",
-   "has_transcript": false,
-   "transcript_chars": 0,
+   "brief": "",
+   "content": "2026年10月26日 星期一\n期号：2026-17-A584期\nTitle：冒汗电台\n\n[00:00:00]\nhanser：好,翻转屏幕在哪里?我现在戴着墨镜看不清,你来看一下。你来看一下。翻转屏幕怎么点?\nhanser：翻转到这里。\n小缘喵：电，话设置。\nhanser：镜头翻转。\n小缘喵：我接下来点了?直接点。\nhanser：直接点?\n小缘喵：接下来点。\nhanser：你，这还吃吗?\nhanser：吃吗?\n小缘喵：还有几个薯条吗?\nhanser：吃。我意思就是说可以放下来吃。\n小缘喵：可以啊。\nhanser：你可以把这个沙发给。\n小缘喵：现在对着我吗?\nhanser：对着你。\n小缘喵：你开播了?嗯。已经开了吗?\nhanser：对啊。\n小缘喵：还，没有整理好我的仪容仪表呢?\nhanser：没事,美颜很好。是吗?嗯,我。\nhanser：把弹幕搞成了。\n小缘喵：哦,用你这个大派的弹幕。红。\n小缘喵：都吃掉了。这。\nhanser：弹幕只能看一个直播间的。\n小缘喵：那，怎么能行呢?\nhanser：那，你还有另外一个选项。\n小缘喵：那我们选战毛怎么办?那我用我的手机看好了。\n小缘喵：我看下我有没有塞iPhone。\nhanser：你不用你的手机播吗?\n小缘喵：用啊。\nhanser：你，开太快了嘛。\n小缘喵：我还真准备装着你就开了。\nhanser：诶,等一下,等一下,等一下。\nhanser：我用流量开的。\nhanser：好过分,我。\nhanser：切下网络。\n小缘喵：对,你外面是啥?告诉我一下。\nhanser：我给你输。你。\nhanser：应该有输过。\nhanser：我觉得。\n小缘喵：没有，连吗?\n小缘喵：我换新手机了。\nhanser：我，来给你输。\nhanser：等一下哦。我要给我宽带充个钱。宽。\nhanser：带充个钱。宽带欠费了。\nhanser：应该，也不是。\nhanser：你，用那个白色的那个充的特别快。那个是快充来的。\nhanser：你可以用眼镜。\n小缘喵：OK我，没搞头发了，我要看一下我的头。\nhanser：发在里面画不，完没有没有你。\n小缘喵：自己的直播间要我才是觉得有没有别的电子设备可以放BGM的。\nhanser：就用这个放吧。\n小缘喵：放BGM就不会那么干燥。\nhanser：我觉得就干燥一点就挺好的。\n小缘喵：行行行。\n小缘喵：你这手机一这么远它能听到咱们说话吗?\nhanser：可以,我有那个。我有三无Marblue给的非常专业的音频播放器。\n小缘喵：可以。标，题写啥呢?你标题写了啥呀?冒汗电台。OK。原。\nhanser：始BGM的播放讯息。\n小缘喵：什么区域啊?颜值。\nhanser：真的，要放颜值吗?\n小缘喵：我选颜值。\nhanser：所以有点大个。真的。\nhanser：选颜值啊?\n小缘喵：对啊,我经常选到颜值。\nhanser：我觉得我。\n小缘喵：跟颜值区很匹配嘛。我。\n小缘喵：头，发是不是有点乱啊?你看看我头发是不是乱了?\nhanser：你看看我的。\n[00:05:00]\nhanser：行，那你才有指甲感，你懂不懂松弛嗯。\n小缘喵：那，风太大了我被风吹忘了。\nhanser：我放那种没有人唱的BGM好，还是有人。\n小缘喵：唱的啥牛CD放BGM呀对呀可以，那你那你放你喜欢去吧这没人唱的吗？哎呀我还得把我支架拿出来。太突然了，这都没准备好我们。\nhanser：刚刚有一个小时在准备，到底在干什么？你。\n小缘喵：话太多了，为人来提醒我准备呀。\nhanser：这零量可以吗可以。\n小缘喵：啊，我，带著鸡修肉不是奥尔良味的，还有续，航鸡能胶能量胶。\n小缘喵：什么样?是轨迹里面的吗?好熟悉的音乐。我。\n小缘喵：用这个呢。\nhanser：好了，我们俩都有平方行。\nhanser：打光是不太好。我感觉少了点。\nhanser：真的，有点黑。\n小缘喵：你有那个打光灯吗?在这儿放一个。\n小缘喵：我家里连打光灯都没有。\nhanser：你觉得我会有这种专业的设备吗?\n小缘喵：早，知道我带了灯过来了。\n小缘喵：什么台灯什么的。\nhanser：我知道了,我把电视打开了。电视。\nhanser：有个放一张白色的体验项。\n小缘喵：在那里给你试一下,放个白色图片。\nhanser：对,就是这个意思。这。\n小缘喵：可能是要后字，前字溜亮亮的。\n小缘喵：唉我脸这么方呀，我跑一下。\n小缘喵：这个小V脸。\n小缘喵：脸睛\nhanser：小心就打开了PS5,准备开打了。\nhanser：我\nhanser：考PS5还没关呢。打。\nhanser：开电视就。控制不住的拿起了这个。\nhanser：我看看这个PS5里面能不能调出一张白色的画面。\n[00:10:00]\nhanser：什么\nhanser：东西播放?\nhanser：那，你就只能举着了。\nhanser：那你就放在桌子上吧。\nhanser：放在这里啊。\nhanser：放在这个地方。好。\nhanser：好奇啊,以前轨迹的BGM。播放器的音质。\nhanser：有没有觉得很爽?\n小缘喵：玩耳机太舒服了，他。\nhanser：去年送给我的。\nhanser：可以，啊，你。\nhanser：手机那么没电吗？玩。\nhanser：手机拍太久了。\n小缘喵：不玩游戏玩得挺吗它。\nhanser：面光有好一点吗？你看。\n小缘喵：一下其实没有什么餐。\nhanser：哦，我有一个那个面光呀，手。\n小缘喵：电口，我先打开吧。\n小缘喵：横行\nhanser：哎妈哦。\n小缘喵：这鱼色还挺亮的。\nhanser：有用吗？\n小缘喵：看看？\nhanser：还没有扯有。\n小缘喵：好像有个零一点用啊，一丁点。\n小缘喵：后，面拍到没事了然后拍了有。\nhanser：好像没什么用，看。\nhanser：这里能不能调那关系。\nhanser：特效美化，我也试一下美化呃清洗。\nhanser：美白。肚，子上吗?\nhanser：你那三脚架不是可以支撑开的吗?\n小缘喵：只能这样了。就这样了。你有没有什么盒子?不当然是这个高度的。\nhanser：放，放在盒子上放在盒子上。\n小缘喵：晚上，好，今天播电台，但是还没有正式开始还没有。\n小缘喵：正式开始比正式开始还有点确定。\n小缘喵：盒子好像太矮了。\nhanser：家还有个仓货。\n小缘喵：晚上好，呀累了。\n小缘喵：可以会可以试一下。\nhanser：倒了，哎。\nhanser：可以你这支架感觉很很菜哎。\nhanser：很舒重。\n小缘喵：可以，哎，这屏幕上的是东西啊？\n小缘喵：哎呀可了。\n小缘喵：晚上好。\n[00:15:00]\nhanser：也不必我这好像拿的有点太远了，稍微近一点。\nhanser：这样是不是近一点你们觉得。\nhanser：频，怪怪的,看的特别正式。\n小缘喵：那你重新开播了。\nhanser：不用呀。\nhanser：直接这样就可以了呀。\n小缘喵：那他们得把脖子拉过来呀。\nhanser：那就竖平吧,提供不同的视角。\nhanser：呀,我的美颜刚一瞬间掉了。\n小缘喵：我靠。\nhanser：你看这里我们看着好黑呀。\n小缘喵：我要种着了,要不然美颜就掉了。\nhanser：这样，我们看着好黑呀。\n小缘喵：我的，美颜不会掉耶,我的美颜怎么总会掉啊。\nhanser：就刚一，瞬间我的美颜。\n小缘喵：美颜居然掉了。\n小缘喵：晚上好晚上好晚上好晚上好。\nhanser：你就是个柔美，对吧。\nhanser：我觉得的时。\n小缘喵：就就觉不宽。\nhanser：所你最看的这这也是美。\nhanser：有吗?\n小缘喵：有一点吗?\nhanser：有吗?\nhanser：画面超级暗是吗?\nhanser：是吗?\n小缘喵：美化，我。\nhanser：怎么拉的这么多眼。\nhanser：特，效。\nhanser：她，有啊。\nhanser：是不是?有，很多啊。\n小缘喵：是不是?还行。\nhanser：还，行。\nhanser：好,自，我介绍一下。\n小缘喵：大家好,我是小缘。\nhanser：然后呢。\nhanser：因为她上次我去她家里做客的时候,我就讲话了。\nhanser：你这样是有点吵。是有点吵。我说话就有点紧紧的。\n小缘喵：不好意思。\nhanser：您在那个BGM当中通话。\nhanser：知道吗?\nhanser：这样吧。\nhanser：合适吗?你们觉得音量什么的?\n小缘喵：合适吗?合适吗?能听见我们说话吗?\nhanser：能听见我们说话吗?\nhanser：刚才是不是有点吵?\nhanser：好像亮了。怎么。\nhanser：感觉?那个啥?下巴疯狂拨动。哦,是吗?\n小缘喵：我们下巴疯狂拨动吗?\nhanser：是我们这边还是他们?是我的吗?\nhanser：有下巴,那我们应该还好。介。\nhanser：绍一下今天我们要干嘛。嗯。就我上次去她家里,她不是搞了一个什么电台吗?嗯。就整了一些题目来采访我。\n小缘喵：嗯。所以呢。\nhanser：现在她来我家,我也要整理全部采访她。\n小缘喵：好。好。\nhanser：自我介绍一下。嗯。介绍完了吗?\n小缘喵：我是小缘。嗯。我是...我来你家做客,你得介绍一下我呀。\nhanser：嗯。她是我有。\nhanser：点熟的一个同事。\n小缘喵：然后呢?\nhanser：是196的女主播。然后呢?然后,身高167。\n小缘喵：然后呢?我169。\nhanser：哦,169。\n小缘喵：然后呢?\nhanser：然后。\nhanser：体重我不晓得。\n小缘喵：我，体重49。\n[00:20:00]\nhanser：好,MBTI是?\nhanser：不是。\n小缘喵：介绍证件啥呀,又不是档案。\nhanser：我有点好奇。\n小缘喵：MBTI?我MBTI啥,你们快,谁记得,跟我说一下。我。\n小缘喵：之前跟三无聊天,他说,我连我的MBTI都不记得了,就说明了我的MBTI是什么了。\n小缘喵：好,他和三无说了。\n小缘喵：我的MBTI是什么呀?\n小缘喵：不是,我直播间有人知道,谁 谁记得跟我说一下主人公主。\nhanser：人公什么呀？ 这个注目是哪里记得的ENFPEN。\n小缘喵：FJ还是ENFP你知道。\nhanser：我的MBTI的官配是什么吗就是ENFP那不就是我。\n小缘喵：原，来是官配 你是啥。\n小缘喵：你是I人。对啊， 难道这有疑问吗？没有疑问？\nhanser：哎 不说接受我吗？哦， 对， 她是 她是比。\nhanser：赛音乐区声。\n小缘喵：音最可爱的不是 就是说为什么我会出现在这里你得讲一下理由。\nhanser：理由 理由是因为她她，强行要来我家住，所以就去跟在这里。别。\n小缘喵：的呢\nhanser：哦，你为什么来厦门是吧？\n小缘喵：不是是我为什么出现在这个屋里，然后跟你坐在一张沙发上。\nhanser：因为我家里只有一张沙发。\n小缘喵：不是我为什么坐这么长时间的时刻来到这里？今天是个什么样的日子？为什么会有这么一个电台节目呢？介绍一下。\nhanser：今天是10月26号，是我。\n小缘喵：为什么在这儿?是我们是什么关系在导致我在这里呢?\nhanser：我们，都是哔哩哔哩的女主播。\n小缘喵：我，那个。\nhanser：哦,我们是女同事嘛。\nhanser：我们，是女同事嘛。\nhanser：对吧?\nhanser：嗯。所以会出现在这里。\n小缘喵：对,我们其实就是,其实就像她说的这样子。因为我们是同事,然后呢,今天是我们的工作时间,就是直播时间,然后我们就是一起策划一个工作内容,这个内容就是冒汗电台。\nhanser：对,因为之前我去她家里的时候,她还给我准备了一些题目,所以我就会有一些题目要问你。好。准备好了吗?\n小缘喵：准备好了。问吧,你。\n小缘喵：还在淘宝呢?\nhanser：对,第一个问题,你觉得你的粉丝做的哪个行为最傻逼?等一下。\n小缘喵：我想想,从来没想过。\nhanser：居然还有吗?\n小缘喵：好像没有遇到过很傻逼的。哦。\n小缘喵：有,有,有,有一个粉丝。不知道她是不是粉丝啊。\nhanser：你不要说个体性的,你要讲那种,要讲那种就是,呃,可以概括的那种集体性的。\n小缘喵：我的卡吗?\nhanser：我的卡,我卡就好了。\nhanser：你们，看我卡吗?\nhanser：我们卡吗?\nhanser：不卡不卡不卡，卡。\n小缘喵：吗?那我怎么掉针呢?\nhanser：是不是你手机没电啊?\n小缘喵：那我不充电电。\nhanser：量还多好?\nhanser：我们这里很顺畅吧?\nhanser：诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶诶。\n小缘喵：瞧一下，等一下，我要瞧一下，我能不能先关了。那你一边想一想，你一边想一想那个问题的答案哦。\nhanser：我也看到了，我这里美颜一直在调你的美颜也掉了，能不能把美颜关掉啊？他就是一直在大时间。\n小缘喵：怎么可以怪美颜你这么。\nhanser：大时候变。\n小缘喵：那要不我不开了，我不开了，我的粉丝，我小对毛会不会伤心啊会的。\n小缘喵：怎么不太好够啊25。\nhanser：帧不卡不卡清。\n小缘喵：晰度出来的清晰度哦，刚刚开个蓝光开个720。对啊你开个蓝光干什么？你又不是720会怎么扶呢？你是720吗我开个我没有选手知道？那你应该也是1080P了对啊，那也没有到开蓝光的定位网络测速，它这上面写着蓝光1080。\n[00:25:00]\nhanser：你说是不可能的。而且。\nhanser：你这个美颜好吓人哦,脸都歪掉了。\n小缘喵：可是。\nhanser：那我这个美颜要咋调呢?\n小缘喵：别急,让个队友看一看。\n小缘喵：脸额有没有开呀?\n小缘喵：小,难道是这个小头吧。\nhanser：还是小头吧?\nhanser：小，头空气大了。我。\nhanser：最近在练这个。好难呀,好难呀。\nhanser：这是啥呀?\n小缘喵：舞蹈动作吗?\nhanser：手臂的位置呀,就是这个吗?\n小缘喵：好像，搞错相的。\nhanser：难，道不是这样子吗?\nhanser：正确的。\n小缘喵：好像搞错。\n小缘喵：这是Live吗?好像网上小手。\n小缘喵：拍视频搞抽象。\nhanser：我把我眼镜给打掉了。\nhanser：我，帮你挡着。\n小缘喵：你快戴上。\n小缘喵：我帮你挡着。快戴好了。\nhanser：不，搞抽象了。你，快瞧你的美颜。\n小缘喵：奇怪,我没拍什么东西。但是你先回答刚才的问题。回答刚才的问题?嗯。\n小缘喵：我好像没有,我的粉丝一般没有那种特别傻逼的,偶尔会遇到过的那种,就是每天不停地给我发消息,然后一直问在吗,在吗,就叫傻逼。\nhanser：这就是最傻逼的了。集体行为,就是那种很多人都会一起干,或者说不约而同地会干的那种傻逼行为。\n小缘喵：就说小缘我是你的狗。\nhanser：这个，行为很傻逼。你不喜欢?\n小缘喵：就是那种什么演唱会啥的,然后下面还有小孩,然后还有父母来的,就陪着他们的孩子来的。\nhanser：昨天没有啊。\nhanser：昨天我听他们喊的东西都很正常。\n小缘喵：昨，天,那是因为我已经说过了,因为他们很少干什么很傻逼的事情,这么让我说我还真想不到。\nhanser：我，昨天听他们在号台喊的东西都很正常,这一直是什么,我喜欢的人超厉害。\n小缘喵：对啊,现在已经都被我教过了,以前会喊一个奇奇怪怪的话。\n小缘喵：还有吗?什么还好?\nhanser：这个是，有点傻逼的。\n小缘喵：但是我可以理解他们都是开玩笑的。其实他们不干什么特别傻逼的事情。还好了,我的粉丝都很乖的。\nhanser：你说一直给你发私信说在吗?\nhanser：跟干嘛?你很傻逼吗?\n小缘喵：就是一直问在吗?然后就是跟我一直说话,然后说一些什么莫名其妙的话,就是那种把他的...，你日常事无巨细的分享给我然后让我给他期待我的回应然后就是就是我不管干什么都跑到那个比如我反正现在就跑到那个游戏里面去私信我然后也就说一些莫名其难。\nhanser：的话这种原因我觉得很傻逼对你。\nhanser：觉得不傻逼吗这个我觉得还好哎他其实并没有在期待你的回复他只是把你当树洞而已不。\n小缘喵：他期待他就他就有点像骚扰我一样那种的还。\n小缘喵：好然后他就会一直问你怎么还不回复,你怎么还不回复啊?\nhanser：但是就是在私信量很多的情况下,这种其实就是你看到,比如说你点开那个私信的列表嘛,不是有的,然后后面会显示一码,二码,然后你看到有一个,然后后面显示一个一百多,两百多。\nhanser：那这种的话。\nhanser：你不就觉得就可以不用去点开啊,就一定觉得肯定是有什么很，亮的,就会让人。\n小缘喵：就是我的粉丝一般没有这样的人,很少,没有。\n小缘喵：人会平时就是打扰我。\nhanser：你觉得你的粉丝最傻逼的行为是什么?\n小缘喵：很少，才会有这种情况。这种就是特例了。一般来说,大家都不会来打扰我。跟我说话都是说一些有用的话。\nhanser：还有吗?\n小缘喵：粉丝的傻逼行为吗?\nhanser：我感觉都不是很少。\n小缘喵：我的粉丝都可乖了,没有什么傻逼的行为。\nhanser：这种把我当树洞的这种,我感觉还挺多的。但是我觉得发布粉其实他们并没有期待说你去回应或者什么的。就不是很配合,无所谓回应的事情。\n小缘喵：没有,别的,我们粉丝都好乖的嘞,都很乖巧。没有什么,他们会无意做出一些让我很困扰的事情。比如?\n小缘喵：比如这是用苹果的前置摄像头拍我,然后又不P。摄像头。\n[00:30:00]\n小缘喵：拍我,然后又不P。\nhanser：然后呢?还有呢?\n小缘喵：然后翻了网上说好美,实在丑的意思。这。\n小缘喵：种就是。\nhanser：哦,还有。\n小缘喵：这种都是无意义的,他们也觉得很好看。\nhanser：一帧一帧的。\nhanser：找那些现场的那些就是比如说演唱会的那个录播什么的一针一针的表情包就专门截影那种特别丑。\n小缘喵：的那种一针啊对他们觉得很有趣但是这个我其实也不是很介意这个我也不介意就。\nhanser：我觉得还好你知道前两天那个有一个有一个这样的就是那个很哲学的一个我在看着你然后做了一个很哲学的姿势的那个我看到了我觉得那个那个节奏还蛮精彩的我。\n小缘喵：又开了现在开卡卡。\nhanser：吗卡吗回。\n小缘喵：来了,回来了,回来了。\nhanser：哇你不觉得这个眉眼真的有点过吗？脸怎么会这么小，显得头好大，你不觉得吗？要。\nhanser：不要调一下我这边的眉，你。\n小缘喵：不觉得吗？这显得人的脸，我不觉得呀我感觉挺好的呀，不觉得脸太，...我反正你这个比我这个好。\nhanser：看，不觉得脸太尖了吗？人类哪有...你看这个脸哪有精神这个呀这太尖了。你本来不就长这样。\nhanser：吗没有，你看我挡一下，我拿掉。\n小缘喵：你看你看那你调一下它是不是有尖下巴，你看是不是有尖下巴吗？改一下，把那个尖下巴去掉你，别一口气全关了请你一笑一笑慢慢关你听到没？一。\nhanser：笑一笑关它这里在哪里关？呀它。\n小缘喵：有个美颜的设置真的有吗？对，直播设置。\n小缘喵：樱花设。\nhanser：特效声音设置闪光灯麦克风可以我在看人脸特效礼，物特效相机设置直接这个吧。\nhanser：人脸特效影声。\n小缘喵：音\nhanser：设置美化没有，美化里面只有美白呀哦有了有了有了我看看好大眼我操清。\nhanser：晰小头小头不要没。\nhanser：搞那个什么小微脸的什么什么其他的设置全都没搞呀我就是不是。\nhanser：但是他下巴就是哦兽脸兽脸这个我关了吧我。\nhanser：兽脸那个真的太吓人了你现在拿手挡一下我看看会不会大小便你干嘛这样对待我那我试一下。\nhanser：正常的人类的脸。你看刚。\n小缘喵：才就是整个就是跟狐狸精一样，你不觉得就很过吗？我觉得还是开着那个素脸好看，我的脸现在又大了。\n小缘喵：哎，你的脸怎么跟刚才没有丝毫变坏啊有变坏啊咋回事呢。\nhanser：有，变坏啊要不就这样吧凑合一下算了，这样才这样才正。\nhanser：常。你看这才是正常的人类的脸可以就这么凑合一下算吧而且我这边比你那边好看，真的。\n小缘喵：假的，是不是。\nhanser：我这边镜头比他那边好看是。\n小缘喵：吗？是，吗？那就这样吧，跟他们早说，是不是。\nhanser：是不是我这边的镜头比他那边要好看，就是更自然一点。那。\n小缘喵：好吧，那就这样吧，就。\n小缘喵：这样吧，反正大家也知道我长什么样，我好味啊就这样吧。\nhanser：我，问你第二个问题。你当网红以来,觉得自己做的最正确的决定是什么?\nhanser：不能，算这种,这个太笼统了。\n小缘喵：露脸。说。\nhanser：说为什么。\n小缘喵：因为露脸是我真，正面对大家的第一步。\n小缘喵：不露脸的时候是...这个还是隐藏了一部分露脸了之后呢露脸需要更多的勇气需要就是有更多的心理斗争然后呢也能露脸站在舞台上的第一步对。\nhanser：我来说是很重要的只是因为你们那个年代就是技术力还比较落后但后来你知道有很多不用露脸也可以站上舞台的方式不不不就是。\n小缘喵：不用露脸真的。\n小缘喵：站上就是我要脚踩在舞台上那种可以。\nhanser：就是阿。\n[00:35:00]\nhanser：斗吗?阿斗的演唱会啊。怎么弄呢?他就是一个剪影,他也是教材在录音。\n小缘喵：不,我想要那种互动,我想要那种近距离互动。我想要的东西只有露脸才能带给我。\n小缘喵：虽然露脸这件事情给我带来了很多压力和负面的东西。\nhanser：你哪年露脸?18年?\n小缘喵：17年。哪年露脸啊?你都不知道。你不是来演出会了吗?\nhanser：对,不是18年去了吗?\n小缘喵：17年。\nhanser：就是我去。\nhanser：那个斗云的那年吗?对吧?\n小缘喵：17年。17年吗?对。就是。\n小缘喵：露脸了之后,才是真正的就是和粉丝面对面接触了。然后呢,也是真正的在舞台上露脸了之后,感觉是打开了一个全新的一扇门,然后一个全新的开始。虽然它是一个很难的事情,有点像双刃剑的感觉,但我仍然觉得这是很重要的一步。\nhanser：没有,我觉得双刃剑的反的那一面好像也就影响了头几年而已。\n小缘喵：没有,一直影响了很久。\nhanser：现在还有影响吗?现在没有吗?\n小缘喵：它给我造成了永不磨灭的创伤。\nhanser：就是现在没有持续伤害,但是以前的PTSD还在。\n小缘喵：对,是的,就是已经有心理阴影了。\nhanser：什么,容貌焦虑吗?对。\n小缘喵：但是我觉得这个是没有办法的事情。我仍然不会因为这个觉得后悔。\nhanser：我也发亮脚。\nhanser：你那个不算。\n小缘喵：我那个是,就是我刚开始露脸的时候,就是受到那个争议太多了吧。然后后面那几年,尤其是在杜宇直播的,在鲨，鱼直播的那几年,在。\n小缘喵：大鲨鱼直播的那几年都太艰难了。\nhanser：但我觉得会容貌焦虑的人，他，就算没有被，就是我觉得怎么样都会容貌焦虑，难道你露脸之前你就会容貌焦虑吗？我没有，因为根本。\nhanser：没有人说我丑，大家都说我很好看。不是啊，我觉得我想说的就是你以前也说我很好看。我想说的就是容貌焦虑的人的话不会因为别人说他但是很多人说你好看，你还是会容貌焦虑。就是我觉得会容貌焦虑。\n小缘喵：的人是这样子的，是我受到的这个前所未有的打击就是。\n小缘喵：我在，我在我们学校也算好看的,就没人说我丑,但是露脸的时候就说我丑的人实在太多了,就真的有好多人说我丑。\nhanser：但是不会容貌焦虑的人,就算别人这么说,他也不会容貌焦虑的人。不是。\n小缘喵：就是太多人都在说我丑了,就是本来就觉得一开始想着那些人都是嫉妒我,都是在说我坏话,我不要相信就好了,但是太多了,就说很多人自然而然的就觉得我丑,我就会意识到我好像真的不好看。\n小缘喵：是我想多了,我只在我们村好看而已。\nhanser：但是你当时在那个隔壁平台不是有一些我觉得巨好看的女主播,你也觉得巨好看的,对吧?结果她上那个什么盛典还是什么的,但不也是在骂人家丑吗?\n小缘喵：是这样子的。对啊。\nhanser：所以就是你看了这些以后,你还是骂我的更多。\nhanser：对啊。\nhanser：就是你看了这些以后,你还是不能够接受就是说。\nhanser：就是那些人是乱说话的这个道理。不是。\n小缘喵：就是不乱说话的人,他也会就是认同我长得不好看这件事情。\nhanser：那你怎么知道哪些人是乱说话的人?\n小缘喵：因为就是因为业内有很多人就是这么评价我的。\nhanser：业内?同事吗?对。怎么那么没品呢?\nhanser：就是。\n小缘喵：也不是说丑,就是大家就觉得我就是不是那种艺人长相,就不算好看。\nhanser：那本来就不是跟艺人一样。就是普通人。\n小缘喵：那就是现在怎么说也算进了艺人的行业了。\nhanser：我觉得网红跟艺人还是完全不同的一个概念。\n小缘喵：就是毕，竟有演出啥的,跟艺人就是你不能完全是……你知道这个感觉就跟什么吗?而且他们那些网红也都很好看呀。就是我那个时候跟一群女主播站在一起,我的画风都不一样。感觉就是我跟他们不在一个图层里面。\nhanser：听，听唱歌吧,看谁跟谁不在一个图层里面。\nhanser：我不能这么说。\n小缘喵：这是我唯一的底气了就是唱歌我是很有底气的就觉得我觉得网红跟艺人毕竟脸是天生的我没办法。\nhanser：改变艺人跟演员都不一定说你一定要好看或者说拔尖。\nhanser：要有自己的特色。\n小缘喵：其实我觉得现在是时代不同了。现在这个脸这个东西不是很重要了。\nhanser：网红重要的是人设。\n小缘喵：重要也是重要,但是就没有那么的重要了。就不像以前,因为我最开始露脸的那个时代对我来说特别不友好。那个时代就是长不好看真的会被,就是会。\n[00:40:00]\n小缘喵：说很多但是我还是不后悔我觉得这个事情对我来说是一个正确的决定那。\nhanser：最后悔的决定是什么?\n小缘喵：您说哪方面最后悔的决定?\nhanser：当网红最。\n小缘喵：后悔的决定?\nhanser：就是网红这个事业上你们。\n小缘喵：帮我想一下我。\n小缘喵：这个人一般吗?接。\nhanser：接着某个傻逼的单子过去。\n小缘喵：最后悔的但。\n小缘喵：这不能说呀。\nhanser：是社交方面的吗？\n小缘喵：就是以前遇到了一个工作上遇到的人，然后一起合作。结果那个人想泡我，感。\nhanser：到我很烦，但是人家要稍微有一点圈内地位还是怎么的吗那也不是，就是觉得早就不跟他合作了，那这个怎么会觉得很烦呢？我觉得如果就是没有利益牵扯的话，人家想泡你。\nhanser：就直接不理他就好关键是那个时候正好是我合作就无法不理他这么长期的合作吗就短期的合作，但。\n小缘喵：那短期的时间影响到了我的工作状态啊什么的，就是就搞得我很难受，就。\nhanser：很尴尬。也。\n小缘喵：李子豪,我好像没有什么特别后悔的事情。\nhanser：我给你印一下。\nhanser：我这边那条SCR,两个姐姐其实都已经很好看了,现实中都不多见的了。\n小缘喵：谢谢!\nhanser：那你多去见见人,好吧?\n小缘喵：谢谢!你说的对!\nhanser：这是两种不同的人格的反应。\n小缘喵：这个就是谢谢!\n小缘喵：谢谢。\nhanser：谢谢。\n小缘喵：我们其实还挺好看的。\nhanser：都去看点好的。就是的。\n小缘喵：我在我们家那一票真的算好看的。他们见到我都说我好看。我上网的时候当时我都怀疑人生了,露脸了。之后怎么那么多人说我不好看。我在我们那儿我就属于春花了。我在。\n小缘喵：我们村真的算好看的呀。我回老家说那儿十里八乡,那儿没几个比我好看。都说这家闺女最好看的,我爸我妈都得意的很啊。上个网真的是,网上说汉美女太多了,把我都比下去了。\nhanser：所以我就觉得你就算没有经历这些,你还是会容貌焦虑。就算没有人说你不好,你还是会容貌焦虑。\n小缘喵：我之前没有焦虑过呀,也没有因为容貌焦虑过。\nhanser：你之前的焦虑可能不是体现在这方面,就是表现形式可能就是希望自己会更好。\n小缘喵：以前吗?\nhanser：我以前。\n小缘喵：就在我露脸之前我没有过这种。\nhanser：那不会就是...我说实话。\n小缘喵：当时露脸我还挺有信心的。我以为我很好看的。我觉得我长得还不错呢。露脸,露，脸之后是我丑。我以为就是获得很少的。有一个问题。\nhanser：你早期妆造做得不好吗?\n小缘喵：那确实是。但是我那个时候甚至我也不觉得我的妆造有问题。不是妆造,就是我那个时候也不会弄发型啊什么的。\nhanser：那就是你的审美。\n小缘喵：就是我那时候怎么样我都觉得我挺好看的。就是我觉得我各种风格,我觉得我怎么打扮都好看。那个时候还是挺无忧无虑的,挺。\n小缘喵：珍贵的其实。那也是一种自信。\nhanser：你看你从小就会去观察自己是不是从最好看的这件事情就表示你。\n小缘喵：我没有观察,这是客观事实。在我们家可有名啊,唱歌。\nhanser：你会意识到这件事情就表示你。\nhanser：你的容貌的关系是很高的。\n小缘喵：我在我们家就属于那种诱惑。那个唱歌又好听,然后长得又好看,又乖巧,家家都喜欢。对啊。\nhanser：你就会一直这种事情,就像我从小到大,我从幼儿园到大学,我一直在意这件事情,就是我是我们全班最聪明的那个。我总会看着说,这个人特别傻,这个人，呢,还行吧,因为我一半聪明。我靠,这个人太聪明了。\n小缘喵：那这个聪明不聪明,你只能自己心里觉得了。\nhanser：不是的啊,我觉得这个也是有量化标准的啊。\n小缘喵：怎么个量化标准呢?怎么评判你聪明不聪明啊?\nhanser：就是你很容易看得出来。\n小缘喵：你做过我给你的那个距离测试吗?你多少分?\nhanser：哎呀,你61,我59,我真服了。\nhanser：我觉得聪明很容易看出来。\n小缘喵：一个59分的人说他自己聪明呢。你怎么量化呢?我给你,我不是给你量化题了吗?就是大家,你量化出来59分,你说你聪明啊。\nhanser：大家在,你别,不好意思,不好意思。\nhanser：大家在班上的时候也能看出来有些人就是一看就学习学得很用心,但是他考的就是那个样子。但是有些人呢,他就是感觉天天都很轻松,但是他就考得很轻松。\n小缘喵：那我也觉得我是最聪明的。\nhanser：还不如说班上的一些什么手工课啊什么之类的。\n[00:45:00]\n小缘喵：我当时学武师阴图,我只用了半个小时,我就继续了。\nhanser：那你这叫记忆力很好。\n小缘喵：但是学习能力也强啊。\nhanser：这叫记性很好。还有比如说掌握一项新技能,有些人速度就特别快,有些人就怎么搞都搞不明白。就他会绕在他的股里。\n小缘喵：我的学习能力很强的。\nhanser：我讲这个意思是说,我小时候就不会去看到这些点。就是说不会去在意说,这里谁最好看。我会,但是我是那种很凝视的。\n小缘喵：我不是,我一般。\n小缘喵：我是比较在意别人对我的评价,就是别人会不会给我小红花。\nhanser：你这个天生的网红。\n小缘喵：我觉得这是跟我的家庭环境有关系,因为我很在意我妈妈对我的评价,因为这个直接关系到我会不会挨打。\n小缘喵：对,因为整天挨打。就是如果得到妈妈的表扬,今天就安全了。如果没有得到表扬,今天就是很危险的一天。如果她脸色一沉。\nhanser：你妈又不会因为觉得你不好看打你。\n小缘喵：我妈会因为我的仪容仪表打我。\n小缘喵：就是比如说,比如说我现在这样摇头晃脑,小时候就是会被打。就是我这个做字都不合适,应该这样。\nhanser：难，怪你们提太多。\nhanser：我在我们看的那个录像。\n小缘喵：双腿病了,不能摇头晃脑。然后目光平视前方,说话要得体,笑不露齿。\n小缘喵：这样子就是绝对不会挨打的姿势。\nhanser：我在，我们家就是,我这样吃饭。\n小缘喵：我小的时候不行,我长大了才可以。\nhanser：你这样吃饭,我一把我给你打过去,我就哦。\n小缘喵：我在家里,小的时候在家里我可乖了。后来我主要是我赚钱了以后,独立了以后,我就爱干嘛干嘛。\n小缘喵：经济实力决定了我的自由。\n小缘喵：长，大了我,家里就不管我了。尤其是我后来青春期过了之后就开始叛逆了,我妈也管不上我了。小缘边上这个大叔是谁?她。\nhanser：说的那个最后悔的,你讲的话是不能说的,对吧?\n小缘喵：最后悔的不就刚才那个吗?就是不想和那个人合作呀。\nhanser：但是这个不能算是最后悔的事情啊?\n小缘喵：就是如果再给我一次机会,我绝对不跟他合作。\nhanser：我觉得这个单子你就不接了。\n小缘喵：不是单子,就是其实。\n小缘喵：是我经纪人。\nhanser：那你这不已经直接想出来了吗?\n小缘喵：想，跑了,她心一直落下。我希望她多花点时间在我的事业发展上。她今天过得深情的凝望我。\n小缘喵：但她也没给她换手,她就是一直看着我,呆呆的望着我。\nhanser：那不是很傻逼吗?拿着经纪人的工资。\nhanser：然后呆呆的望着我。\n小缘喵：上，班就应该...。\nhanser：有点辛苦的事情,就让她爽到了,又拿钱,又待在自己喜欢的人身边,天天凝视。\nhanser：哪有这么爽的事情啊?\n小缘喵：但她也不是坏人啊。其实我是觉得那段时间的工作对我来说是很重要的。如果我再有一次机会的话,我想找一个工作更加勤奋的牛马跟我合作。\nhanser：那就是坏人啊。\nhanser：我觉得她就是自己知道对。\nhanser：你的情感会碍事的话,她就不应该接这份活。\n小缘喵：活不是十一不是十一不是十。\n小缘喵：一，不是十一不是十一不是十一对，你要说清楚你要说清楚别打听这个了，这都是以前的事，其实那个人也挺好的，就是也没没没啥问题。就是我只是我自己哦我不是说这个人坏啊，这人其实也不坏，就是我自己的话，如果再给我一次机会，我就是我会挑选一下合作对象，确保一个就是不会爱上我的人。\nhanser：跟他合作那你想想，如果是帮你做事的人，他完全不喜欢你也不好。\nhanser：我觉得还是要就是适当的喜欢不是就是不要爱上我就行了，就是适当的喜欢他才能就是不要对我有。\n小缘喵：那种就是不要对我那种有那种情感就行了。就是就是我就希望他是其实这也看着然后有些人他就是工作第一的，哪怕是喜欢。\n[00:50:00]\n小缘喵：的人，他也是工作第一的就是他会把妻子放在工作上，那很好了。就当时那个人他就有点有点就沉迷了，他就在沉迷我了，有点好。\nhanser：下一个问题。你最喜欢的up主是谁？我。\n小缘喵：最喜欢的up主啊，你猜。\n小缘喵：真自己不。\nhanser：然呢?不，然呢?\n小缘喵：你猜是男的女的?\nhanser：我，猜性别是天使。真?\n小缘喵：我喜欢UP主有点多呀,很难说出一个“最”字。\nhanser：一定要，选一个“最”字。\n小缘喵：那好像是一个吃播〔词语待核〕的那个,是，个女孩,特别可爱。\nhanser：这不是我?\n小缘喵：好吧,今天限定好了,今天我最喜欢UP主的是你。\nhanser：好,其实重点我是想问下一个问题。\n小缘喵：好,你问吧。\nhanser：你最讨厌的UP主是谁?\nhanser：允许你回答我了,这个太难答了。\nhanser：那，你先说。\nhanser：我先说吗?已经。\nhanser：记得的一个好。\n小缘喵：要有这么残性的沉默，什么呀卡不清吗不是不是你喜欢卡不清吗不是。\nhanser：不是不是不是不是不是不是不是不是可能你不太知道那个事情，反正就是之前有矛盾的一个好但是人家已经就是这个企划就消。失了今天晚上告诉我反正这个企划就已经消失了，就是我本来都留存着就是一些一些证据想要毕业了以后把那些证据甩出来，但是谁知道呢？我还没等到我毕业，它就已经消失了，什么奇葩都没有你。\n小缘喵：跟我说过吗？应该是有，当时跟你说过你跟我说的好像是一个那种回。\nhanser：答你回答你的你的这个这个问题。\n小缘喵：呀我我很少有特别讨厌的人啦。\nhanser：那一定要回答这个字体我让你打我吧。\nhanser：你可以这样子，我。\n小缘喵：最讨厌女的Hanser。\nhanser：这样子。\n小缘喵：说。\n小缘喵：确实。\nhanser：我就算,这集就算你过了。\n小缘喵：确实,是挺讨厌你的。\nhanser：讨厌我们哪些部分?\nhanser：为什么讨厌?\n小缘喵：讨厌你说你是男的,就是。\n小缘喵：你不早点告诉我你是个女的,讨。\n小缘喵：厌了。\nhanser：下一题。\n小缘喵：为什么?我认真的。真的。\nhanser：真的。\n小缘喵：真的。\nhanser：你，怎么模糊我?你觉得人生最重要的过程还是结果?\n小缘喵：都重要啊。过程尤为重要。\nhanser：是吧,过程尤为重要。对吧。所以呢,我提早告诉你,那不就提早了让你缩短了这个相处的过程吗?在这个幻象当中相处的过程。我是在为你延长了这段美好的时光。\n小缘喵：怎么，个美好法?\nhanser：你觉得,哇,我遇到一个特别懂我。\n小缘喵：你为我延长了被骗的时光。\nhanser：那段时间,在你知道被骗的这个结果之前,那段时光你是非常开心的。你不知道你是被骗的,你就会觉得,哇,怎么出现了一个这么懂我,然后又这么照顾我的人,这么贴心的人,然后我对他有意思,我还可以每天跟他聊天,多么的快乐。这不是我为你延长了吗?但是我早点告诉你的话,那就是快点抵达了这个被骗的结果。对不对？我愿晚呢，这个结果就是越后面才出现。\nhanser：就可以把中间这个过程有多讨厌你的一点歪。\n小缘喵：理瞎扯。下。\nhanser：一个问题做。\nhanser：网红期间觉得压力最大最撑不下去的时候。\n小缘喵：我，被我粉丝骂的时候，被自己的粉丝骂的时候。对，那段时间最难受。就是其实。\n小缘喵：粉丝也是被煽动了。可能也有人冒充。不对,不是冒充,都是我熟悉的ID。\n小缘喵：有一段时间,本来之前我一直是被骂的,我就是在网上我就是一直被骂,一直被骂,就没有安生过啊。\nhanser：我就是永远都被骂。\n小缘喵：现在?现在好了,就自从我年纪大了就好了。\nhanser：年纪大是一个以什么为界线的年龄?\nhanser：不是。\n小缘喵：我感觉现在年纪大了,可能他们不想欺负老年人吧,我觉得。\nhanser：对,我们现在都是老年人了,所以为什么不要欺负人呢?\n[00:55:00]\n小缘喵：我觉得可能是有资历了,别人就不会随便欺负人了。\nhanser：不是吧,你说的这个资历,因为资历不欺负,最多也就是工作人员,或者说圈内的之类的。粉丝不会啊,粉，丝不会因为你的资历就欺负人。\n小缘喵：不是,现在,以前圈内随便,不是,我最开始被黑的时候,圈内哪个人不踩我一脚?\nhanser：谁，不?\nhanser：我感，觉……，你火的时候很多人像感觉是涉及王子不是当时在隔壁?\nhanser：不是。\n小缘喵：我说的不是在那个大鲨鱼的时候,是大鲨鱼之前。\nhanser：哦,是那个不能说的时期。\nhanser：对,是不是。\n小缘喵：人人都踩我一点。那个时候随便谁都可以骂我,就是一放现在哪有人能那么随随便骂我。\n小缘喵：那个时候有点任人宰割了。\n小缘喵：而且那个时候骂我甚至都是那种圈内的政治正确。大家必须一起骂小缘。\nhanser：我觉得那个原因只是因为当时的圈子太小了。现在。\nhanser：其实是观众说话的一个时代。那个时候呢,就更多是我在这个圈子里干事,是吧?我有一点声望,然后我就可以当圈子里的霸主,我就可以有话事成。但现在不一样了,现在是观众说话的时代。\n小缘喵：现在也有小圈子啊。\nhanser：是吗?\nhanser：那可能我完全没有接触到。\n小缘喵：现在也有的。\nhanser：完全没有接受过。\n小缘喵：但是反正我就是之前我一直经历的都是被别人骂,然后某种程，度上我其实已经习惯了这种感觉。我已经接受了这种现实,就是被骂已经是我的家常便饭,就是我已经可以适应它了。但有一段时间我被自己的粉丝骂了。\nhanser：就感觉天都塌了。\n小缘喵：那段时间是最难熬的。\nhanser：那你是怎么撑过来的呢?当时有想过要放弃吗?\n小缘喵：当时就是感觉有种被掏空了的感觉因为我的生活其实是很枯燥的我的生活除了唱歌什么都没有我的生活就只有唱歌她的生活就只有当网红就是唱歌就是我的一切就是我的粉丝就是我的一切了当时我的粉丝骂我我基本上就等于我当时感觉我的人生已经毫无意义了就是精神支柱直接崩塌那个时候就是比较难熬。但是也没有什么说怎么过来的。只要时间过得够久,一切都会过去。\nhanser：过了多久呢?\n小缘喵：大概，有一年多的时间很难熬吧。就是强颜欢笑,每天强颜欢笑去播。假装自己很开心。\nhanser：实际上很痛苦。哇,那种情况下你还会开播吗?你真是的。\n小缘喵：就是,因为那个时候不开播,被骂得更狠。\nhanser：啊?出，事了,我发现出事了有一个体会,就是先躲。先躲是最对的。\nhanser：就是。\nhanser：就是因为你播了之后你就给他们宣泄情绪。\n小缘喵：的那个点那个地方你知道吧其实反正当时就是就是当时有一个事情我是特别委屈的我其实我觉得在我的心里我的粉丝是我的好朋友然后我是希望我的粉丝安慰一下我然后我们就是大家站在同一边嘛,我们是同一战线的战友这样子的,队友的感觉。但是当时呢,粉丝是跟我产生了一种敌对的关系。粉丝觉得我的想法和我的做事方法都有问题啊什么的。\nhanser：然后呢。\n小缘喵：粉丝希望我给大家道歉。\nhanser：我记得那次。那你道歉了吗?妥协了吗?我道歉了。\n小缘喵：当，时呢,我身边有一个朋友跟我说了一句话。\nhanser：然后。\n小缘喵：我，还挺认同的。就是他跟我说,你想要，的是你要跟粉丝互相理解什么,但粉丝有时候他不想要。想。\n小缘喵：要你一个道歉,你道歉就开心了,哪怕你这么不真心的。你让他开心一点,你的粉丝开心一点,你会不会好受一点。\n小缘喵：然后他说你是不是希望你的粉丝开心点?我实际上是希望我的粉丝开心点。\nhanser：你知道吗?粉丝里面也分两部分嘛。\n小缘喵：他说你想要互相理解,现在有这么多粉丝,你的直播间有那么多的人,你没办法跟这些人互相理解,你们会一直吵下去。他们会一直说很难听的话,然后来激怒你,然后伤害你。但你现在只要道歉,这一切就结束了。然后也许等到很多年以后,再想起这个事情。可能大家就会有不一样的说法但是现在这种结果是达不到的但是你有没有想过粉丝里面其实有两拨人当然。\n小缘喵：啦总有一群粉丝就是永远都是为我喜欢说话不是不是不是。\nhanser：不是这一类我想到的是还有一类。还有一类呢就是觉得比如说发。\n[01:00:00]\nhanser：生一件事情，一部分人觉得你错了，你可以道歉。一部分人觉得你错了你可以道歉一部分人觉得你错了，你可以道歉。一部分人觉得他就是没错评你道歉。但你道歉的话就会觉得那些人就会觉得我喜欢你就是因为我觉得我喜欢你坚持自己。\n小缘喵：的观念没有当时没有这么一部分人没有吗没有，就是我觉得当时主要是有两部分人一部分人是心疼我觉得我受委屈了。一部分人是觉得我我应该有一个大主播的风范来决一个事情。如果出现让粉丝之间吵架了或者怎么样的我应该就是有一个有那么一个有那么一个气杆气杆对是的就是能解决这个事情然后呢就是很大气的暴露一切我觉得。\nhanser：总是会有一些粉丝他就是喜欢你桀骜不驯那样子也不是别人桀骜不驯就是说你有你的原则,你觉得没错,没有必要因为舆论或者风波去压力去道歉。\n小缘喵：没有吧,那个时候确实没有。那个时间确实是最难熬的时候。\nhanser：我就很希望有那么多人。\n小缘喵：但是我现在想想啊。\nhanser：吃屎感最重的时候就是明明觉得自己啥也没做,还要道歉的时候。\n小缘喵：哦,那我确实那个感受,我当时也觉得自己没做错,我当时觉得我好委屈,就是我觉得我特别。\nhanser：我觉得我好。\n小缘喵：我好委屈啊,我一点错都没有,但是我却要承受这种结果。\nhanser：那不会有一些人会觉得,你要是道歉了我反而要脱你的份没有。\n小缘喵：没有吗没有那我道歉了大家都开心了。可是有人就是说你没错，也不是说我道歉大家都开心了也还就是有一部分人就是会觉得哎呀就是大毛受苦了大毛是委屈了，肯定是有这些粉丝的。但是我觉得主要重要的是我的道歉为这个事情画了一个句号，让节奏平息，让争吵停下来了。其实我现在回想，这确实是我该做的事情。因为我是个主播。\n小缘喵：我并不是在直播的时候就真的要让朋友来哄我。我是一个主播,我必须要掌控这个直播间。如果这个直播间出现了问题,出现了节奏,我必须要平息它。哪怕这个事情会让我受到委屈,这也是我应该做的事情。对啊,就是因为...现在的想象下,我觉得这一切都很合理。\nhanser：就是因为必须得这么做。\nhanser：但是有些人他会觉得你这么做,他不能理解你的那个啥。他会觉得。\n小缘喵：你没说你为什么要道歉,气死我了。那没有。\nhanser：会有这种人的。\n小缘喵：会会有这种人的，他会不理解乎几没有吧。我当时有这么一段时间就是非常痛苦在那之后我就不看私信了，因为我记得太清楚了，两三天时间吧，也有大概有两三千条私信，我全看了，全是骂我的。\n小缘喵：还有很多我熟悉的ID都是我宝贝的粉丝。我会记住我粉丝的ID，记得他们叫什么名字，他们都来骂。\nhanser：我了。\nhanser：了很多年之后回旋,你还会接纳吗?\n小缘喵：我当然会啊。\nhanser：是他当时骂的特别难听的呢,就带家人的那种的。\n小缘喵：我已经不记得了。我这个人是这样子的,不好的回忆我会忘记。现在我已经不记得谁骂我了。然后这些人现在就叫过来给我送礼物说,大妈,我最喜欢你了。我还是会很开心,会很感激的,因为我根本不记得他骂过我。\nhanser：那你不觉得这样对那些一直都很支持你的人不公平吗?就是如果又接纳他们。\n小缘喵：如果如果一直很支持我，我就会对他就是更严熟啊。就是以前骂过我的人，我可能就把他忘了。然后他现在来了，我以为就是我的其中一个粉丝。然后别人跟我说，哎，他以前还黑过你的，就是然后我才哦哦原。\nhanser：来这样吗？你哦，哦起来之后，你会不会心里就。\n小缘喵：不接纳吗但是他们会说就是但是他现在已经变成他已经变成那个那个那个小颜庙他已经变成原四颜皮。\n小缘喵：变成小圆没有死猪粉了已经过去了。不是以前那个他了。我就会觉得,哎呀,不愧是我,还是我有魅力。\n小缘喵：反正那些不好的都过去了,而且我是觉得粉丝有时候,尤其是直播间的观众,很容易被某种言论,某种气氛裹挟,然后他就会被那种氛围带走,然后可能会被激怒啊什么之类的。也许他当时,如果。\n小缘喵：是换一个氛围的话,如果是一个非常和谐的氛围的话,可能，...可能那个粉丝不会骂我,他们是被煽动了。\nhanser：我觉得这种我是能理解的,就是说立场有改变,我就是能理解,但我不能理解就是说,我，刚举的极端的例子就是说,就是骂到家人,就是包括很难听的那些话的人,我觉得这种人只能暴露出来他原本在生活中是一个素质很恶劣的人,这种人不管他支持我还是讨厌我,我都不会接受。\n小缘喵：骂到家人,那如果是真的说话很难听的话,那可能。\nhanser：就不管他讨厌我也好,还是喜欢我也好,或者粉了我多少年也好,我都不能接纳这种人，就是那种在网上会会就是。\n[01:05:00]\n小缘喵：用生死去骂别人家人这种人，不管他是什么人，我都不能接纳因为这个说实话我都不记得了那些骂我的，但有一个我不能接纳，我不能接纳变态，哪种经文叫变态，自主上吗就是那种就是那种会跟着我呀什么的那种人那种我就是不能接纳了，不管怎么样都不能接纳了。别恶化,哪怕他曾经骂过我,反正看表现吧,一般就是看他表现,如果他表现得让我心情好了,那我可能就过。\n小缘喵：去,过去就过去了,就不计较了。\nhanser：你，对变态的定义就是那种,那你那种就是以前你不露脸的时候,会不会你那个形象画本子那种算变态了?\nhanser：不算。\nhanser：不，算?\nhanser：不算?\n小缘喵：确实有用我的形象画本子的。\nhanser：但它是为了卖钱。\nhanser：不是。\n小缘喵：其实是群里，几户,就是别的粉丝想看,然后那个时候。\nhanser：然后她就画了。\n小缘喵：就是我能感觉到她对我没有那种猥琐的心思啦,我感觉。我跟你说。\nhanser：你最好在这边界定一下,自用是可以传播是不是,因为传播是犯罪啊。\n小缘喵：不是,反正就是,确实。你能感觉到一个人对你的善，意和恶意,如果是恶意的话,我就不能接受。\nhanser：但是，善意。\n小缘喵：就是他如果没有恶意,他哪里说错话了,我也可以找理由原谅他。\nhanser：但是善意有时候也会做出一些很恶心的行为,这种你也能接受吗?就只要善意你都能接受。\n小缘喵：那肯定不能接受,那就是,那就是,但是就是,那。\n小缘喵：肯定不能接受,但他如果之后变好了,我就会原谅他,我会给他一个台阶的。\n小缘喵：对,就打个比方,比如说有个粉丝,他总是围着我转,但他没有想到那么多,他一直跟着我做线下活动啊什么的,他一直在那个LINE号室门口一直等着我,然后一直在我后面,但是他并不是以一种猥琐的心态在跟着我,他只是想要离我近点,再多看我一眼什么之类的。\nhanser：那线下活动跟着我觉得还好。\n小缘喵：不是啊,就是假如他一直跟一直跟。\nhanser：走到哪儿都跟到哪儿那种。\nhanser：剩下不是就是公开生活。\n小缘喵：假如他是跟,大家一般都有分寸的呀,就是,你想有见面的时候,有合影的时候,结束了不就各回各家了吗?如果有那种一直跟一直跟的,就是有点过头的,有时候粉丝就是有时候会做一些过头的事情。但是假如他就是,假如比如说,你跟他说你不要这样子,然后给我带来阔日照,然后他意识到这件事情了,他改了,那我就。\nhanser：也就还好。\n小缘喵：就知道她不是故意的。如果是故意的,那就不行。\nhanser：怎么叫故意?\n小缘喵：她明知道给你造成困扰了。一个宁，愿伤害我也要达成自己目的的人,那她就不是真的喜欢我。那我就不能宽容她了。如果她只是喜欢我,但是她是不想伤害我的,只是她的行为不小心伤到了我,然后她会努力的改变自己,让她不要伤害到我的话,那我就可以尽，量宽容。\nhanser：好,下，一个问题。\n小缘喵：但你那个事情我还是不能原谅,我跟你讲。\nhanser：哪个事情?\n小缘喵：就是你说你是男的那件事情。\nhanser：这个事情我为什么不能原谅呢?其实你想想,我也是出于善意的呀。\n小缘喵：你是什么善意?\nhanser：我觉得，你需要人陪伴呀。\n小缘喵：我需要女的呀,怎么会变成男的?\nhanser：但是觉得你需要一个人。\n小缘喵：你知道吗,你当时加我那么多次好友,我没有通过的唯一一个原因就是,我以为你是男的。你。\n小缘喵：早就加到我了,因为我特别想要女生朋友。\nhanser：不是，我。\n小缘喵：不然我当时喊老公的人就是你了,你记不记得?你还吃醋呢?因为。\n小缘喵：那是我唯一一个女生朋友。\nhanser：那也是没有必要,那也是没有必要,这个受不起。\n小缘喵：我怕了。\nhanser：我，只是怕了。\n小缘喵：你当，时就是以为你是男。\nhanser：的,所以我才跟你保持距离呢?没有恶意啊,这什么意思没有恶意?\n小缘喵：其实你是男的,你说自己是男的不是最重要的。\n小缘喵：哎呀。\nhanser：你知道吗?\nhanser：我昨天开始在转，视频的时候刷了一些我们前，两天赌台的切片。然后可能因此就有些营销号又开始来做我们的内容吧。\nhanser：我刷的开头是什么?\nhanser：揍手揍姿,Hanson跟。\n[01:10:00]\n小缘喵：你为什么不。\n小缘喵：告诉我你是女的呢?你竟然不想跟我网恋?\nhanser：我觉得没有必要啊。\n小缘喵：为什么没有必要啊?我现在好朋友,你不应该告诉我你的真实性别吗?\nhanser：不是啊。\nhanser：我把这些切得很开啊。为什么最开始在网上会有我是男的这个说法?就我们最开始一起在配音社里面的时候,玩配音,玩着玩着会聊日常,对吧?聊日常呢,会聊到就是说,班上喜欢的女生,或者说是恋爱的经历什么之类的。\n小缘喵：然后你就聊到我了。不是。\nhanser：因为他不认识你。\n小缘喵：但我说我的经历呢。\nhanser：说出来,你知道那个时候社会是比较滞后的,对吧?如果我那时候说,啊,我以前谈过女生,然后我是女生,那是不是别人就会用很奇怪的,对吧?我就为了省事,我就直接说。\n小缘喵：但是我们两个是好朋友啊。那是后来认识你。\nhanser：然后就是因为我在那个地方本来就没打算。\n小缘喵：你就是不想跟我做好乖乖。\nhanser：本来就是没打算做大的,结果呢,不小心发出一些作品。做大了,所以我的这个名字就从我们那个小QQ群里扩出去了。然后又从那个群里面把这个事又扩到外面去了。这个时候呢,已经不好解释什么了。\n小缘喵：但是我们是好朋友呀。\nhanser：对啊,我就觉得没有必要,因为我觉得跟网上的朋友更现实。\n小缘喵：但是我们天天都聊天了,我们那么亲密,那你也只是网友。\nhanser：我的边界感就是这样子的。就是我当时是觉得只做网友就好,就没有必要把现实当中的生活。\nhanser：不用去考虑以后现实中跟你接触会是什么样有什么顾虑什么之类的反正我倒是觉得反正我们，也不会见面我当时想的就是反正也不会这么见面我不需要告诉你这些东西。那你勾引我干什么呀？我就是这样子我超喜欢勾引人。不是。\nhanser：我要讲一个很难听的话了你跟我说那么多话干什么这不是勾引，我跟很多人说话都是这样的，只是你上钩了。天。\n小缘喵：天跟我说那么多话，你跟很多人都这样说话，那我说话父母就是这样子的，不是就是天天美就是跟很多。\nhanser：人都聊那么多。那你这是什么时候工作学习啊没有没有跟很多人聊那么多了，就是我。\nhanser：对一些比较欣赏的人呢，我就是会讲话就是会比较轻挑一点。对。\nhanser：也不说比较欣赏很欣很欣赏的人，我讲话就是会比较轻挑一点太，难喝谁调的果子这不是果子这是外面卖的，不是我调的。你不是说你做的吗？我泡的，我只是加了水。\n小缘喵：谁加的水加的是比例都不对水，太难喝。太难喝了。\nhanser：不对，不要讲这个不要讲那个,嗯。下一个紧张一点。\nhanser：我觉得当网红真爽的时候就可以讲很多歌,不一定要讲醉。\n小缘喵：有人陪我玩狼人杀,一下就能把人凑齐。\n小缘喵：狼人杀要凑十三个人很难。\nhanser：还有呢 就这做那个。\n小缘喵：可以打王者荣耀10V10一下子满人凑齐。\nhanser：就这你觉得站在舞台上的时候很爽吗?\n小缘喵：网红,那不是作为网红。\nhanser：那就是网红呀,就是网红这个事。\n小缘喵：那是作为歌手。\nhanser：那你就当网络歌手这件事情让你觉得真他妈爽的时候。\n小缘喵：那就是,但是。\n小缘喵：我觉得我在舞台上已经意识不到这点了。舞台上就是不会觉得有什么网红,是会觉得唱歌很开心。因为注意力集中在一件事情上了。\nhanser：你是唱歌本身很开心还是有很多人听为你欢呼这件事情?\n小缘喵：就是唱歌给我带来的一切都让我觉得很幸福。这一切都具象化在舞台上的那么一两小时里点点。就觉得。就这一切都凝缩在舞台上了,然后就觉得哇,欢喜不厉害。\nhanser：我觉得喜欢唱歌是一回事。喜欢自己唱的东西,底下有人欢呼,有人听,有人...有个什么卡掉了?不是蟑螂吧?不是,我的那个卡一直在掉。就是,我觉得这两件事情是分开的。\n小缘喵：我是希望有人听到的。因为我是显眼包啊。我喜欢所有人全体目光向我看齐。对啊。\nhanser：那这就是当网红的爽点呀。就是你喜欢被别人注视。\n小缘喵：对。对吧?我喜欢大家都看我,感。\n小缘喵：发魅力!\n[01:15:00]\nhanser：还有吗,就是当网红,就是你有当小缘喵,对,换个问题,当小缘喵。\n小缘喵：可以，很快就找到代练。\nhanser：其实，好像你是一个特别爱打游戏的人,但其实你也没有很爱打游戏吧?\n小缘喵：我爱打游戏啊,还有就是,一个是可以很快找到代练,而且是,就是因为我是主播,所以呢,我只要不会玩,我连攻略都不用查,我只要开播啊,我问这个打法这个打法,没有人会嫌我蠢,然后都会给我教,特别方便。然后还有就是我打游戏，我最讨厌的游戏没有啊，没有啊他们不会嫌我蠢的，他们嫌我蠢的时候，我马上就夸他们，我就说哇，你们咋这么厉害不是你们你们啥都。\n小缘喵：知道你们咋啥都懂的然后他们就他们就开心了，然后再给我教别的这叫什么。\nhanser：我知道这叫什么幼教。\nhanser：用儿童文学。\nhanser：虽然他们觉得靠我怎么啥。\n小缘喵：不知道,他们血压很高,但我这个时候就说,哇,你们打,你们真的知道,你们打啥都知道,你们看的这么仔细吗,太厉害了。\nhanser：这是高段位的女人,用儿童文学驯服观众。确实,这招确实很高。\n小缘喵：然后,大家就会给我教啊,而且,还有就是,吃饭呢,立刻就能找到人。打，游戏立刻就能找到人。什么,打异性人物,立刻就能,立刻就能开午黑。\nhanser：爽,我不需要。\n小缘喵：那你觉得什么时候爽?\n小缘喵：我觉得，就是这个爽呀。就是有人陪我玩。\nhanser：那，就是你社交需求特别的强,陪伴需求特别的强。\n小缘喵：就是如果不是网红的话,哪来那么多人,谁那么多人陪我玩呀。\n小缘喵：如果，不是网红的话,我看我们群里的人,他们平时Q1都要Q一个小时都Q不上人。就缺一个人都不好找。但是我,我一喊,马上就有人来了。就是因为我是网红。\nhanser：就是我可以把这个优点浓缩成就是感受到了自己的号召力。\n小缘喵：这个主，要是有人陪我玩。\nhanser：那你养条狗不是有人，陪你玩了吗你养个奴，不是你。\n小缘喵：第一天你一天都在想啥呢？你可以跟朋友玩啊朋友。\nhanser：也可以玩啊，我感觉这个不算是网红特有的爽点。\n小缘喵：我的粉丝后来都成为我的朋友了，陪。\n小缘喵：玩还是朋友朋友呀，后面就是跟粉丝关系越来越好，就变成朋友了。\nhanser：那你想想,就是你。\nhanser：没有当网红,你跟现实相通,只要朋友够多也可以啦。\n小缘喵：我，天天在打游戏,我上哪里生那么多朋友啊?\nhanser：不，带网红的话,你可能在上班呢?就是有正常的朋友呀。感，觉这种没有体现出带网红的特殊。\n小缘喵：在公司总共能认识几个朋友啊?\n小缘喵：肯定跟现在不一样啊。在公司能认识几个朋友?我们直播间肯定有很多上班人。你们说在公司能认识几个朋友?能找到共同爱好的人都不错了。我直播间全是跟我都同一爱好的。大家都跟我是同好者。\nhanser：感觉直播间有很多人跟自己不是同好。\n小缘喵：看我直播干嘛?\nhanser：从学校里一直玩到现在的朋友呀。\n小缘喵：那人家都生孩子了呀。\nhanser：也没有多,可以跟孩子玩。可以把孩子叫看。\n小缘喵：过来看一。\nhanser：都结婚生孩子了。\n小缘喵：我同学都结婚生孩子了。要么就是孩子被孕了没有生。但人家都结婚了就比较忙了。关。\n小缘喵：键是也聊不到一起去了。因为其实同学的话,我跟同学的话,就算关系好,就可能也不是同好。其实同学关系好可能只是因为当时在一个寝室啊什么的,走得比较近。但是在爱好上面可能并不是非常的合。\n小缘喵：得来。跟，直播间的人就很合得来。\nhanser：我总觉得还是没有听清楚网红的特殊性。\n小缘喵：网红的特殊性?网红没有差特殊的。\nhanser：哦,我想到了。真他妈爽的时候。\n小缘喵：哦,我。爽钱的时候。我点，外卖可以不看价格。\nhanser：对。\nhanser：就是收到甲方爸爸打来的钱的时候,这是我觉得最爽的。\n[01:20:00]\nhanser：我喜欢接。\n小缘喵：单的那一刻。\nhanser：我喜欢收单的那一刻。\n小缘喵：收钱我根本都不记得。\nhanser：接，单的那一刻感觉就是拿到了一个饼。\n小缘喵：经常时宜提醒我说还有一个单子,半年前的单子到现在还没打款,我都不知道。\nhanser：就是因为他们经常一年两年才给钱。\nhanser：所以拿到钱的时候会觉得原来这笔钱还有啊。这我说就很开心啊。\nhanser：那我没有。\n小缘喵：经常就是已经我都把这件事给忘了，我没有我只有在接单的那一刻，我感觉到我我借到活干了，我太牛逼了，然后呢就很开心，但是就是因为这个行业经常都是可能拿钱了，我只会默默的给它存起来。经常就是哎。\nhanser：这是以前是什么呀？哦，三年前做那个单子哦，这是什么哦，五年前跟那个公司的款啊，今天结了呀会觉得哇。\n小缘喵：但是我在1688。\nhanser：我也经常上拼多多买东西。\n小缘喵：其实，拿到钱倒也不会那么爽,本来就是我该拿的钱,我活都干了,没有，觉得特别爽。除非他多给我钱了,那我就会爽,但是根本就不会有这样的价格。\nhanser：不可能多给。你都忘了自己干了啥拿到的钱,因为很多都太久了,所以就会觉得意外之喜,就好像啥也没干,白拿钱一样。因为干个活的记忆已经太久远了。\n小缘喵：那没有,我没有这种感觉。我觉得就是我应得的。因为接的时候才会很开心。\nhanser：然后我接的时候就没有很开心。因为我知道我总有一天会忘记我干了啥。\n小缘喵：那我都记得。我。\n小缘喵：都记得。我，都记得。\nhanser：这些都是业务问题啊,业务问题部分。\n小缘喵：有没有那种比较有趣的问题啊?\nhanser：这下是私生活问题。你觉得恋人跟朋友哪个更重要?\n小缘喵：朋友。\nhanser：啊，这么重要啊?当然啦。\n========================\n22点场｜片长 01:25:38\n========================\n[00:00:00]\n小缘喵：我先让他们简短的跟我说一下发生啥了,然后我判断一下谁的情况更紧急,然后我就先去找那个更紧急的人。\nhanser：那怎么。\nhanser：你什么量化标准判断谁的情况更紧急?\n小缘喵：我还有一种解决方法。\n小缘喵：我就是我抑郁症犯了,谁也管不了。我要一个人静一静。\nhanser：两个都不去。\nhanser：我一个人静一静。\nhanser：两个都不去是吧?我一个人静一静。\n小缘喵：这样就解决了。\nhanser：那确实。\nhanser：那你最等于没有我自己打成戏剧那你就等于没有回答他们两个谁更重要的这个问题。\n小缘喵：如果，是结婚了，我觉得。\n小缘喵：是这样子不管是恋人还是朋友，谁更重要，就要看这个人对我到底有多好。如果这个朋友真的对我特别特别好，他明显比我的恋人对我更好，就是你衡量一个人对你有。\nhanser：多重要的标准,其实是包含了对方对你的态度。\n小缘喵：对。非常，非常好。\n小缘喵：他不是我的恋人,他是我的一个朋友,但他对我特别特别特别好。那我就会非常看重他,非常非常重视他,因为他对我很好,对我来说重要。\nhanser：他对我都很好。\n小缘喵：朋友对我都很好。\n小缘喵：就是总，的来说还是朋友更重要的。\n小缘喵：因为朋友多，那。\nhanser：你就还是没有回答那个问题。哪个问题就是朋友跟恋人那个更重要还是。\nhanser：吧。结婚的那种恋人。你的答案就是说,如果是没结婚的话,那就是朋友更重要。但如果结婚的话,是老公更重要。因为他会给你送终把屎把尿。\n小缘喵：那，也不好说。主要是我觉得恋情。\n小缘喵：它会冷却呀。\nhanser：有情就不会冷却吗?\n小缘喵：有情要怎么冷却呀?它本来就不是一个很火热的东西。\nhanser：你难，道没有跟朋友之间,因为，爱恨情仇,哭到喘不上气吗?\nhanser：没有。\nhanser：哎哟,我以为女生之间都会有呢。\n小缘喵：你跟谁啊,很清楚,怎样哭到喘不过气,你跟我怎么没有?\nhanser：就跟我最好的一个闺蜜,我们高中吵架的时候,在家里哭到,哇哇哇,都喘不上气了。就这辈子哭得最伤心的一次,就是跟闺蜜吵架。\n小缘喵：为什么吵架?\nhanser：就是因为我把她当最好的朋友,然后她说我也是她最好的朋友,但是当，中来了第三个人,然后她觉得我更重视她,没有,我就忽视了她。他觉得我没有做到承诺,就把他当成好的朋友,然后他就进行一些勾心斗角,然后说了一些伤害我的话。\n小缘喵：哦,你好这么可爱。\nhanser：还有就是,那个时候我谈恋爱,然后他会觉得，我谈恋爱就把他给抛下了,其实。\nhanser：我没有,他，会说我对他不忠诚,不是不忠诚,就是说我对他变心了,所以我们只是朋友,但是我们真的会用这些措辞。\nhanser：你居然没有经历过这样的友情吗?\n小缘喵：我没有过这样的情况啊。\n小缘喵：我的朋友没有,可能。\n小缘喵：就是有我,因为我不陪他,然后他可能会有一点失落什么的。\nhanser：你没有为别人如此哭到撕心裂肺过吗?没有为朋友哭到撕心裂肺过吗?\n小缘喵：也不至于撕心裂肺吧,但是有很伤心过。就是。\n小缘喵：我很重视的朋友,他对我的态度让我,就是伤害到了我那种的。\nhanser：为什么很伤心过都没有到哭到撕心裂肺吗?你是不是不爱哭啊?\n小缘喵：哭,但我哭一般不是撕心裂肺的哭,就是那种默，默流泪。\nhanser：就是停不下来,会喘不上气,会抽抽抽的那种,有过吗?\n小缘喵：那好像没到那个地步吧。\nhanser：你有这样哭过吗?为什么,人过了什么事情?\nhanser：没有,你的，人生就没有。\n小缘喵：哭到喘不上气,为。\n小缘喵：粉丝这么哭过?\n[00:05:00]\nhanser：就是因为被他们骂嘛,每次。\nhanser：嗯。\nhanser：你不知道。\n小缘喵：我有点记不清了,但是要哭到这么厉害,只能是因为粉丝。现在。\n小缘喵：我的朋友不会让我哭到这个地步。\nhanser：朋友?那，你有。\nhanser：为爱情哭到过这种地步吗?\nhanser：没有。\n小缘喵：爱，因为爱情哭没有。\n小缘喵：因为爱情也就是默默流泪那种。\nhanser：我因为流过钱哭到撕心裂肺，那以后我想说有很多次，我想想。\n小缘喵：我知道了撕心裂肺，就我妈打我的时候哭到撕心裂肺，我也是我妈打我的时候哭到撕心裂肺我妈打我的时候，哭到私心裂。\n小缘喵：我也是那种非常伤感的那种凄惨的空巷停不下来的那种。只有我妈打我会那样哭，长大了就没有那样哭了。为什么呢你们打的也不是很痛，我妈打的很痛。\nhanser：我妈是用工具打的，我打。\nhanser：的痛，其实反倒不会让我哭。因为我觉得身体上的疼痛还好，要还是心里的那种难受会让我哭到撕心裂肺。身体上的疼痛,我觉得再痛都不会让你哭到撕心裂肺吧。\n小缘喵：反正我想的时候,可能因为我细精嘛。\nhanser：就是我细多的。哦,你只想装自己可怜。\nhanser：我不是啊。\n小缘喵：我可能是我细多,我那一刻我觉得悲伤就是往心头上涌了上来。我的妈妈为什么要这样对待我。\nhanser：主要还是心理的感受才对。我看电影或者看故事什么的,会扣掉撕心裂肺吗?会。\n小缘喵：但是我实际的事情就不会了。我看文艺作品啊,或者是看电视剧啊,什么打游戏,看剧情什么的,会。但是，实际很难遇到我。那文艺作品里面的事情多悲伤啊。\nhanser：但是那跟你无关的事情?\n小缘喵：但是我沉浸了,我怠怒了。我直接代入到那个故事里面,决胜身上了。我就是他披露我,所以我就是很伤心。我看小说也会,就，会伤心,就是很难过。但是自己，的事,很难有那么让人痛的事情。我的。\n小缘喵：伤感总是那种,就。\n小缘喵：像上海。\nhanser：的天气那种。\n小缘喵：就是那种像上海。\n小缘喵：的冬天一样,我伤心的时候就是那种感觉。上。\n小缘喵：海的冬天,是，冷的那种感觉。我伤心的时候就是那种感觉。\nhanser：什么叫伤心?是湿冷的感觉?\n小缘喵：就是它的冷,它不是一阵冷风刮过来,它是那种你。\n小缘喵：一直在瑟瑟发抖的那种冷。\nhanser：它不是防御不了的冷吗?\n小缘喵：就是那种会像,就是那种亲入身体的那种冷,然后它不会让你一下子嚎啕大哭,但是就是会一直。比如说我会因为某些事情,某个人某个事情,然后我的精神状态一直非常的脆弱。\nhanser：就是那种淡淡的,不是轻，道式的悲伤。\n小缘喵：我可能一直没有办法集中注意力,然后我一直想到一个人或者一个事情,然后我想到了,我可能就会坐在那里,我就哗啦哗啦,眼泪就流下来,但我不会死尽裂肺的哭。\nhanser：就是，淡淡的忧伤。\n小缘喵：这也不是淡淡的忧伤,对我来说是浓重的忧伤才会有那种效果。\nhanser：一盆水给你泼下去的。\n小缘喵：对,它像一个debuff一样。这个debuff就是像是我挂了虚弱的。你知道虚弱是什么东西吗?\nhanser：哎呀,我在，21世纪上网的。\nhanser：好吧。\n小缘喵：就像挂了虚弱一样,然后就是可能某个人或者某件事情他给我挂了虚弱,然后我就会一直被这个虚弱笼罩,然后就是整个人就好像埋在某种阴雨之中一样,就是埋在上海的冬天里一样。\nhanser：埋在阴雨宿。\n小缘喵：对。就那种感觉。我也会因为朋友说的话或者是怎么样。\nhanser：就有这种感觉。\n小缘喵：然后会长时间因为一个事情伤心。下。\nhanser：一个问题。\n小缘喵：你没有感觉到我在暗示谁吗?\nhanser：我没有让你伤心过呀。我没有。\nhanser：我，没有让你伤心过呀。\n[00:10:00]\nhanser：那不是让你愤怒吗？那不是伤心啊，那不是愤怒吗？你觉得愤怒跟伤心是一回事吗？不是啊。\n小缘喵：嗯呀我很少愤怒诶。\nhanser：但你刚刚不是说的是你刚刚的说法是不原谅不原谅，难道不是愤怒吗？就是下一个问题吧我们下一个问题就是如果。\nhanser：有暗恋的人，你会怎么行动？\n小缘喵：告白，我，感觉我好像喜欢上你了。\nhanser：我如果想跟他在一起，你是不是被人家三姐一的，快澄清一下。我。\n小缘喵：如果我就是这样的人啊我如果喜欢一个人，我决定和他在一起我想和他在一起，我想和大家交往，有更深一步的接触，那我就会直接告白。如果我没有这个打算，那我就不说了。不管。\nhanser：对方是一个什么样的人，都直接告白。那。\nhanser：我如果想跟他交往的话，我就告白啊如果你们才认识一天呢，你不会觉得很突兀吗？我不会死认识一天。\nhanser：就喜欢上那个人万一呢我不会你不要把话说这么死，我不是那种人我。\n小缘喵：必须要刷好感才会喜欢上那个人。你没有一见钟情过没有。\nhanser：你这个话，不要说太死，了跟你说，人生很长的，没有我。\n小缘喵：不是这种人我一定要刷好感才可以。我，没办法看，只看人一眼，我就喜欢上他，我必须要接触到他的形式风格说话什么的，我才能喜欢上一个人。我。\nhanser：必须要从她的举止里面感受到魅力。那你可能你第一眼就感受到她的举止了。第一次见她你就已经感受到这些并喜欢她了。目前没有遇到这样的人。对呀，所以话不要说太死。了。\nhanser：你就假设一下，如果是这种情况，你也第一天你就告白了。我要。\n小缘喵：先行动一段时间了怎么，的行动一段时间，就是在她的周边出现呀，散发我的魅力彰显我的存在感，让她意识到我的存在，但是又不是那种特别，就是那种不让她意识到我是在勾引她但是让我在勾引她就是我总是在她的附近出现，在她会去的场所出现。你刚才。\nhanser：出现的时候，我就想了一个，别。\n小缘喵：人会喜欢一个人，然后我就会在她会出现了场所，然后频繁的出现，然后去做一些就是那种也不是说吧，就是反正就是散发魅力，然后让他意识到我的存在。但是呢又让他感觉到这一切都是不经意的。然后让他已经习惯我的存在之后，那得突然开始拉近，那得多平稳，突然开始拉近还是拉近拉近就是一会儿离远，一会儿离近。然后呢让他意识到我不再和再有不一样的感觉。这个时候火候着差不多。\n小缘喵：了。如果他对我有感觉，我一定会感到。我就进一步。如果他对我没感觉,我就继续再酝酿一段时间。差不多了就可以告白了。就问他吧,你打算咋样?我喜欢你,你看你有没有意思吧。\nhanser：我，当然不会这么说。\n小缘喵：我会说的浪漫一点。而且我很会写情书的。\nhanser：把我作为练习对象,说说你怎么浪漫一点。你。\n小缘喵：为什么要占我便宜?\nhanser：这是你的告白的第一句话吗?\nhanser：怎么，好好的要占我便宜呢?\nhanser：这是你的第一句话吗?我觉得有点烂的。像真的。\n小缘喵：哎,你别说,我好像给你写过那种一段一段的话,以前,但你从来没给我写过。我也要听告白,你先,你先,你先,我就是来说下一段。\nhanser：哎,我们IFJ经理又不会怎么样。\n小缘喵：那，你挑我的告白。\n小缘喵：那怎么有这种人呢?\nhanser：怎么白找?\nhanser：是你自己白送的呀。\n小缘喵：我，现在不能白给了,我要交换的。你说点好听的,把我很开心了,我就跟你说。\nhanser：对,我那个问题还没有问完。那如果。\nhanser：对方是一个那种回。\nhanser：避型的人呢?\n小缘喵：回，避型的人?\nhanser：不管，他回不回避呢。\n小缘喵：他在我面前就是不能回避。\nhanser：其实我就是有点回避。\nhanser：你知道什么是回避型吗?\n小缘喵：对,那你想咋地吗?\nhanser：你感觉我可能很冷漠很疏离但其实你喜欢我不是我心里是觉得如果我跟你待在一起的时候太开心太热闹的分别的时候我不是会一个人在房间里喝奶我会给你分别的不是啊你要去坐飞机了你要走了呀这种分别那你要是要说的话我也不走我可以改天那。\nhanser：不行他已经想办事了就是我们还有自己的生活要继续。没事。\n[00:15:00]\n小缘喵：不用办了。\nhanser：没有,就是就。\nhanser：得分开的情况下。\n小缘喵：没有什么必须分开,一切都在我的掌控之中。我的。\n小缘喵：人生难道不是我就做决定吗?我不想分开,就可以不分开。\nhanser：你想分开,但是对方他会觉得就是说。\n小缘喵：我都喜欢他了,我为什么要跟他分开呢?\nhanser：总，有要分开的一天。我只是跟你解释什么叫回忆。\n小缘喵：对啊,所以我就这么面对啊。\nhanser：就，捏起来,当脸子一样。\n小缘喵：不是,就是一切都可以解决呀,没有什么不行。\nhanser：啊,因为回避险的人他既要个人的相...他又喜欢自己待在一起。\n小缘喵：可以啊,那就想一个人待在这儿,你就一个人待吧。\nhanser：但他又不希望你离开。\n小缘喵：那我就不离开呗,我在附近做个房子。\nhanser：但是，...这不解决了?这样又会觉得你有点太近了,太...太来压力了。\n小缘喵：哦,那我就去两公里以外呗,你知道不正好呢?\nhanser：两公里还是有点近,还是有点压力。\n小缘喵：哦,那我就换个地方呗。\nhanser：哎哟,我觉得分开好焦虑哦。很。\n小缘喵：焦虑是吧?那你想我的时候叫我就行了,我就打个车过来。我就。\n小缘喵：觉得一切都在,一切还不是看人的行动,行动起来一切都可以解决。\nhanser：不,回避最大的问题是他自己想法完全不会说出来,他只会表现出来。\n小缘喵：那我就会问,怎么了有什么不开心的,你在担心什么?不说。\nhanser：不会，说出来的。\n小缘喵：你就不说了吗?\nhanser：我这只是因为在说屁话。\n小缘喵：不会的,面对我没有人是说不出来的。\n小缘喵：我能把一切内向的人都让他开口说话。\n小缘喵：我身边的朋友都是这样的,我身边的朋友本来都是那种一句话不说的,跟我在一起就没有什么不能说的,接。\n小缘喵：待一切。不会。\nhanser：如果我跟你谈恋爱的话,我觉得我很多想法,肯定不会像当朋友这样子生活。你说。\n小缘喵：是什么阻止了我们恋爱,你说吧,看来是有事情阻止了我们。性别。\n小缘喵：啥，意思?\nhanser：你还要问是吗?\n小缘喵：性别阻止了我们恋爱?对啊。是我。\n小缘喵：少了东西吗?\nhanser：是我少了东西了吗?\nhanser：不是，啊。\n小缘喵：我觉得不是性别阻止了我们恋爱,怎么办,好想跟我手机充电啊。\n小缘喵：但是长度不够啊。\nhanser：你可以把它就是放在脸上,这样子拿着。\nhanser：对呀。\nhanser：这样贴近,这样拿着。\n小缘喵：能行啊。\nhanser：冲，上了。\n小缘喵：冲上了,但是已经,我把这个箱子呢,哇。对。\nhanser：你把箱子拿过来。那个。\nhanser：开关开了。\nhanser：你说哪了?\nhanser：嗯,什么阻止了我们恋爱?\n小缘喵：不是性别。\nhanser：就是性别啊。\n小缘喵：不是性别。\nhanser：哦,我知道了,我对你没意思。\n小缘喵：你，对我没意思,你勾搭我干嘛?\n小缘喵：咱们俩可是你先开始的。\nhanser：我不是说了吗,我就是这样,我没意思,我也喜欢勾搭,我到处勾搭啊。也不是勾搭啦。就是我说话就是那种风格,有人要把它理解成勾搭,那是他的问题。\n小缘喵：你没意思,你在招惹我干什么?\nhanser：没有。\nhanser：我都不叫招惹。\nhanser：就是我对很多人都是这个态度。只是有些人会把它理解成是在招惹。\n小缘喵：那就是招惹很多人。\nhanser：嗯,是这个意思,但是有些人就不会理解成招惹啦。就是,但有人就理解成招惹了呀。\n小缘喵：不不不,你跟我说的那个话题可私密得很啊。\nhanser：我就，觉得……有没有对很多人这样子的?显得我好不解。\nhanser：你看。\n小缘喵：很多人都这样说话嘛。我们聊的话题,那可相当私密了。\nhanser：好啦,是有过一段时间想法。但是接受了以后发现,他妈真都不要恋人。就单单一点我就不能接受了。当时我不是问了你吗?我说如果你谈恋爱的时候,你还会跟男性朋友,就是异性朋友,对你有意思的朋友吹吹玩吗?你说会。我觉得,哇靠,这还咋聊?\nhanser：不会，啊。\n小缘喵：我又不喜欢他。\nhanser：还，咋聊?\nhanser：但是人家对你有意思,哇靠,你是让我去单挑是吗?\n小缘喵：我可以带着你一起啊,然后呢,介绍你们认识啊。\nhanser：那恶心我啊,这不准事。\n小缘喵：为什么恶心你呢?我们两个坐一边,他坐一边呢。那其实要说恶心,应该是对面的人恶心他。\nhanser：那这霸凌别人也不好呀。\n小缘喵：我做朋友都很坦诚的,我也遇到过有朋友跟我告白的,我都直接说我对你没有意思,你要是放下这些想法,咱们要能做朋友,你放不下来,咱们现在愿意一段时间,等你什么时候谈上别人的女朋友了,咱们再相处就可以了。\n[00:20:00]\nhanser：那对方就是没有告诉你真的就是暗暗的暗恋你，你还会跟他出去玩。那那要看他的行为有没有越界。\n小缘喵：就是如果他把他的喜欢表现出来，我就会说我感觉你好像喜欢我，他。\nhanser：没有表现出来，但我感觉到了如果我是你的伴侣，然后你还要跟他出去，玩我是世界上最敏感的人不。\nhanser：可能你的感觉到我还没感觉到，我必定是最先感觉到的那你感觉到你还是会觉得跟他出去玩。\n小缘喵：如果他让我感觉到了她的一些行为,那就说明她有些地方有点特别了,就是那个,可能，行为举止啥的,可能就是超越了兄弟的范畴了,那我就会提醒她,敲打她一下,指点她一下,但是说。\nhanser：你还是不跟她绝交,你还是会跟她说什么。\n小缘喵：为什么绝交呢,就是别人喜欢自己,我觉得这是一件好事,所以她认可我,认同我的优点,她发现了我的闪光之处,她认同我,她喜欢我,这是一个我的一种欣赏,我觉得我是应该感激的。\nhanser：但你已经有伴侣了。\n小缘喵：我又不跟他好,就是如果我的朋友喜欢我,然后他的喜欢已经表现出来了,我就会提点他一下,你不会想泡我吧。\n小缘喵：然后这个时候呢,对方可能就会说,我在看不下你呢,什么的。\nhanser：对方就会说,我就是想泡你咧。\n小缘喵：那，我就会说,咱俩没戏,你别做梦吧。\nhanser：好,我知道了,但是如此呢,我还是要待在你身边看看你有没有可能挖墙角。\n小缘喵：什么叫待在你身边,啊,我没有这种朋友哎。你女朋友呢?不是,如果这么个颜色,那我就不跟他当朋友了。\nhanser：你想想,就是如果我是你的伴侣,以我的视角,我就觉得那个人都已经喜欢你了,然后你还跟他出去,还把我叫上,我就觉得那个人就站在我的头上拉屎,你知道吗?他在挑衅我。他就是好像随时,他呼吸,我都觉得他就对我说,你看你女朋友,还不是跟我们一起出来玩了?\nhanser：他知道我喜欢他。\nhanser：他还跟我出来玩。他就是,他就是在给我机会挖墙角。\n小缘喵：这么生气呀。\n小缘喵：如果我们两个谈恋爱。\nhanser：如果我们两。\n小缘喵：个在一起的话,我一般会对我的恋人坦诚这件事情。就比如说,今天谁谁谁,我会给他介绍我的每一个朋友。我的朋友是谁谁谁谁,他有什么什么优点,他有什么什么优点。然后呢,有人约我出去,我就会问他,今天谁谁谁,要约我出去玩,你要不要去呀,我们要不要一起去呀。\nhanser：我们的恋爱观完全打架,你知道吗?完全打架。我是控制欲为零,占有欲为一百的人。你这样就是在侵犯我的占有欲。\nhanser：不是。\n小缘喵：那跟你在一起了,那别的朋友怎么办啊?别把别的朋友都抛弃。\nhanser：对,就对你有意思的都得抛弃。你刚，刚不是说朋友更重要吗?\n小缘喵：你不是讨厌重测亲友的人吗?\nhanser：那是对我来说。\nhanser：但是你那边的话,你就必须得为我把你的那些对你有意思的朋友全部抛弃。\nhanser：你普通朋友可以,但是喜欢你的。\nhanser：不可以。\n小缘喵：那太重了。\nhanser：小缘喵。\nhanser：小缘喵。\n小缘喵：小，缘，有人喜欢你的恋人，就是说明他很优秀吗？我不需要靠这些我喜欢他他就很优秀，我不需要靠别人来喜欢他，他有可以正常的，他可以有正常的朋友。是我的话，我会就是我看到有很多人喜欢我喜欢的人，我。\nhanser：会觉得嗯没错，他就是这么的吸引人。不。\nhanser：我不需要靠这些人证明他的魅力。\nhanser：我光喜欢他，我就觉得他已经。\nhanser：是世界上最好了不需要。\nhanser：但是他也有他的社交圈他可以有他的社交圈但是他社交圈里面可以是正常的普通朋友，不能是有那。\nhanser：些喜欢他的，对他有歹心的对他有人。\n小缘喵：家不是人家人家的喜欢，可能只是一种默默的守护你喜欢一个人的心情是控制不了的。他虽然喜欢，但他可能他不会越界，他只是作为朋友相处，人家也没什么坏心思呀，这。\nhanser：种也不行吗？不行，他就能让人让我感觉到了，那肯定他也能感觉到那那这种的我一般。\n小缘喵：不会让这种事情发生。\nhanser：要试一下吗？就是说他在在把这个心思落伤之前，你就已经把他杀了，是吗？就是我会把这个。\n小缘喵：苗头就提前掐掉，怎么掐啊就杀掉了吗？不是就是这个做法我也蛮支持，就是就是我我会我会让这个人感觉到他确实是没有戏。不是。\n小缘喵：说了吗？情感的控制住了我跟你说，这几年都没人跟我告白了，因为没有人觉得跟我会有戏。之前我的粉丝还会跟我告白，什么现在已经没有人跟我告白了。\n[00:25:00]\n小缘喵：以前有很多很多现在都没有了，没有人觉得跟我会有些那我觉得是你没有人胆敢跟我告白，了是那种就是你没有接触过的。\nhanser：粉丝，还是接触过的都有还有。\n小缘喵：朋友就是一起玩的朋友告白了。然后我就会跟他说，我觉得我会说我真的觉得很开心，我觉得很感激。但是我对你没有意思。我觉得。\nhanser：接触过的丝还会有很多跟你告白,那一定是你有问题。\n小缘喵：是我，太有魅力呗,那咋办呢?\nhanser：我觉得是你没有住，好这个高墙。\n小缘喵：什么高墙?那就是我太有魅力了呗。你跟我玩着玩着就想着。\nhanser：我不会说很感激,我很愤怒。\n小缘喵：我不会,而且我会语音词说,就是这个事情我绝对不会打字数。如果我把他当我的好朋友了,如果我对这个人已经有意见了,那我就干脆,我就会,如果这个人跟我不重视,他不是我的朋友的意愿的话,那我不会为他在花心思。如果他是我的好朋友的话,他喜欢我,然后他肯定也马上要失恋了,我的好朋友要失恋了,虽然是我甩他,但是就，他的告白即将失败了,我也要照顾一下他的这个心情。所以我。\n小缘喵：都不会打字,我一般会语音,打电话跟他说。我说我会很感激你对我的这一份喜欢,但是我对你没有意思。\nhanser：现在会感激吗?\n小缘喵：因为他就是对你的一种欣赏呀,就是他认可你,他喜欢你,他认可你,他觉得你很优秀。\nhanser：他觉得你...我觉得这个不划等号啊。\nhanser：不，划等号啊?\nhanser：我觉得这个不划等号。\n小缘喵：什么东西不划等号啊?\nhanser：嗯,就，喜欢一个人跟不欣赏他可能不一定有关系。\nhanser：对。喜欢，不代表欣赏,欣赏也不一定会变成喜欢。\n小缘喵：喜欢一个人却不欣赏他吗?\nhanser：嗯,有这种情况。\n小缘喵：反正我觉得喜欢我的人都是欣赏我。\n小缘喵：我就这么认为,喜欢我肯定是因为我太迷人了嘛。比如呢。\nhanser：比如你想想,我是一个那种,嗯,我就是喜欢找一个天天在家以后洗衣服拖地,然后做饭带孩子的那种人。然后我觉得,哇操,你太合适了。我。\nhanser：喜欢。我，算欣赏吗?我欣赏你作为我家人。没有。\n小缘喵：我身边没有这种人。我身边的人都是欣赏我,然后喜欢我的。\nhanser：就是。\n小缘喵：其实也没那么多吧,就是有时候会有,有时候会有朋友就是喜欢我。当然。\n小缘喵：我也在这上面栽过跟头。\nhanser：多少次啊。\nhanser：就是你的粉丝告白,就接触过的,就不要算那种完全没有接触过的。十。\n小缘喵：年前的话,那就是每年都有。现在。\n小缘喵：就是没,现在已经很多年没有了。十年前的话就是没有了。\nhanser：现在为什么没有了?年纪大了吧?\n小缘喵：就是不敢,他们不敢。首先。\n小缘喵：就是一个是年纪大了,本来就有代工哦,差距就很大。\n小缘喵：可能为什么他们觉得我们是一个世界的人现在都感觉不是一个世界的而且。\n小缘喵：这个问题我跟我身边的关系好的粉丝朋友还就是聊天的时候聊到过他们也不喜欢我这样的觉得。\n小缘喵：跟我当朋友其实正正好但恋人的话有点遭不住为什么遭不住就是太把事业放了对因为对啊因为我的生活我的事业。\n小缘喵：更靠前的。\nhanser：对,我非常看重一点就是控。\nhanser：制欲我是零,但占有欲是百分之百。\nhanser：你占有欲跟控制欲不是在一起的吗?\nhanser：不是。占有的话我就要确认我是完全占有欲的,没有别人可以共享的。\n小缘喵：哪来的共享呢?怎么共享法?你说的共享是哪种共享法?\nhanser：你干嘛是微笑讲这个,这很怪。\nhanser：这个味道就很怪。\nhanser：没有,就是比如说过什么节日的时候你要陪粉丝,你没办法陪我。这种就是我感觉我在被四位共享。\n小缘喵：你可以跟我一起直播呀。\nhanser：然后，我垮了一个屁脸。\n小缘喵：你可以一起直播,然后大家祝福我们呀。\n小缘喵：那我也陪你了呀。\nhanser：你觉得你的粉丝是那么祝福吗?我觉得你同时又恶心我,又恶心你的粉丝。\n小缘喵：我的粉丝很开心,你看他们都嗨起来了。不是。\nhanser：你要把我换一个人。你不要把这个,我现在说的就是我我现在。\n[00:30:00]\nhanser：说的就是我我现在说的这个我不是那个可爱善良纯真的穿似小天使，而是一个不知道你们不知道从哪来的一个男的。\nhanser：我跟你谈了， 我在你直播间突然啊 今天圣诞节我说好要陪大家一起直播的对 我现在陪大家直播了这个时候我带来了一个你们从没见过一个陌生男人，那不会 那不会 那不会 那不会 那。\n小缘喵：不会 那不会 那不会 那 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会那不会 那不会 那不会不会 那不会 那不会 那不会那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那不会 那。\n小缘喵：你刚才说的不是你的情况吗？刚。\n小缘喵：才说的是你的情况但那个时候你说我的情况，我根本不会和这样的男朋友谈那个时候的世界线我的男朋友不能影响我的工作。对啊，就是会影响我也不会影响他的工作。我。\nhanser：会支持他的，我觉得你不影响对方的工作是OK的对我来说，不影响我的工作是OK的那。\n小缘喵：我要平等啊。\n小缘喵：我们两个无法在一起的愿意。\nhanser：对,我要双标。\nhanser：那你这样。\n小缘喵：不是,你这样很容易找到不是特别有魅力的人。\nhanser：不会的,但其实我的底线还蛮容易妥协的。就是,如果我真的太喜欢了,我怎么妥协。所有的都能妥协。\n小缘喵：这是对我的暗示吗?\nhanser：你看明显我没有妥协,所以我们后面聊着聊着就。\n小缘喵：不我们后面聊着聊着就出问题了，是因为我的性别不是因为你的性别，说实话性别啊。\nhanser：你不是铁直女吗？其实。\n小缘喵：我觉得不是。\n小缘喵：我觉得你是呃，不是我呃直女确实我觉得不是性别影响了我。\nhanser：那是就是哎呀我操，我非常想这个，又又又觉得罪恶又觉得我不想了解这个，就是我不想说了。\nhanser：你知道我刚刚学你吗?\n小缘喵：没有啊。就是你的真情流露。不是啊。你急了。\nhanser：你慌了。就是你那个经典的路光。\n小缘喵：行行行,我是直女,我是直女。哎。\nhanser：我不想说了。\n小缘喵：就是因为是别人。从来没有人见过像我这么惊。\nhanser：人的。\n小缘喵：就是因为是别人执着我们。对对对对。错了。\nhanser：好,下一个问题。\n小缘喵：下一个问题。\nhanser：你喜欢的人不喜欢你怎么办?\n小缘喵：好,下一个呗。\nhanser：反，正有人不喜欢我。\n小缘喵：没,没遇到这种情况,都喜欢我。\nhanser：你讲实话,人生这么长,我话都要说死了。\n小缘喵：真的没遇到过,要么就是他自己就喜欢我了,要么就是我勾引了一下就喜欢我了。\nhanser：假设假设,就是有人喜欢你。\n小缘喵：尤其是他在看我的眼神会一下就喜欢上我。不是啊。\nhanser：有人就是不喜欢你这一款呢。\n小缘喵：不喜欢就算了没有,换下一位。\nhanser：但你特别喜欢。你。\n小缘喵：一个。\nhanser：你能不能,演员,这位演员,你能不能代入一点,入戏一点。\n小缘喵：特别特别喜欢一个人。\nhanser：嗯,能，不能入戏一点。\n小缘喵：那没办法,那没招呗。不喜欢就不喜欢呗。不喜欢我就带他戏去呗,我唱歌去呗。那他不喜欢我能打扮啊。\nhanser：你不会努力一下吗?\n小缘喵：就是,那我就散发魅力啊,那我的魅力都散发完了。\nhanser：他不喜欢我。怎么散发?就是。\nhanser：我，自己。\n小缘喵：我说实话,我的散发魅力是这样子的,彰显我的存在感,就是让他意识到我的存在。\n小缘喵：但是假如她已经意识到我的存在,但是我的存在没有吸引到她,那我也没辙了,我不能在一个人面前假装我自己,这样子我以后怎么跟她在一起啊,我终究还是要回到我本身的,我最原本的样子,我就展现最原本,原始的自我,她不喜欢原始的自我,那就要面辙了呀,就没招了。\nhanser：那，能咋办呢?\nhanser：那你就放弃?对啊。\nhanser：放，弃吧。\nhanser：那，你这份习惯也太轻盈了。那太轻了?不是!\n小缘喵：我干嘛要在一个人身上浪费那么多心思呢?没有啊。\nhanser：不是说你计划要怎么浪费一个人的心思,就是你特别特别喜欢他,你根本无法自拔。\n小缘喵：那就是没有办法,那就是,那我就那么待着呗。是，这样子的话,我觉得,如果我真的特别特别喜欢一个人,那我可能不是很,我甚至可能都不介意我要不要跟他在一起,我只要跟他能说话就可以了。\nhanser：就是，你喜欢他只是你的事情。\n小缘喵：对啊,只是我的事情啊。\nhanser：那看到他跟别人在一起呢?\n小缘喵：祝幸福呗,那我也找下一个。\n[00:35:00]\nhanser：你就老是想跑,我才服了你呢。\nhanser：不是。\n小缘喵：人家都带人家。\nhanser：这个势力就是没那么好跑。\n小缘喵：她跟别人在一起了,那我还要咋样?那我当然要祝福她了,我不能破坏人家家庭吧。\nhanser：她人家没有结婚啊,她只是跟别人谈了。\n小缘喵：那人家也有对象了呀。\nhanser：那咋办?你可以磕她吧。我可以磕。\nhanser：我不会,我不会。\n小缘喵：我真的,我还想象这种情况哎。\nhanser：我经过。\n小缘喵：我一，般，上就是耗费这种心，思。我只会在我的唱歌,我在事业上就是。\nhanser：我懂了,唱歌这个心里突然化成了人形。\n小缘喵：我也，不行,我很难对一个人的心,费那么大的心思。但是我觉得我可能会,如果我很喜欢一个人,比如说我很欣赏一个人,我很喜欢他,我可能会默默喜欢一个人,只，默默喜欢他。\nhanser：不让他知道的。\n小缘喵：我，让他知道的。\nhanser：那怎么叫默默呢?\n小缘喵：就告诉他我喜欢你啊,然后他说他不喜欢我,那就算了呗。\nhanser：哦,就像你当初对我那样。\n小缘喵：我没告诉你,我根本就没打算跟你在一起。\nhanser：我知道。\nhanser：你是默默的喜欢。\nhanser：差不多，吧。\n小缘喵：确实。因为没打算跟你有什么发展。\nhanser：那什么样的情况会导致你只默默的喜欢,然后不去发展?现。\nhanser：实阻力。我知道了,我帮你说啦,就是他这个人内在挺好的,但是外在感觉是个侏儒。是不是,你想说这个,你当时对我的想法就是这样子。\n小缘喵：不是哪。\nhanser：说那么难听。\n小缘喵：说那么，难听啥啊?\nhanser：不是,你当时以为我是一个一米五多的男的吗?\n小缘喵：这，确实是个问题。\nhanser：这确实是个问题。不是。\n小缘喵：这确实是个问题,但是也太。\n小缘喵：娘了。\nhanser：就是说。\nhanser：你喜欢的是这个灵魂,但是一些外在条件,你在受不了的情况下,你就会选择默默喜欢,但是不去发展,对吧?\n小缘喵：不是,就感觉都没法接吻啊,还得低头,这像啥事啊?\nhanser：总，结一下,就是你，心理上喜欢,但是你觉得有些条件你不能接受的情况下,你就会默默喜欢。\n小缘喵：对,主要是我的那个喜欢其实也没有到那个程度,如果就是特别特别喜欢的话。\nhanser：也许是...特别特别喜欢的话,就算是1米4的男的那种,OK。\n小缘喵：那我确实说不准,1米4,万一他真的就是特别有魅力,特别特别喜欢的话,很有魅力,他有一些很...。\n小缘喵：很吸引我的想光点,可以盖住它这些让我觉得不太能接受的地方的话。\nhanser：我可能也可以。也。\nhanser：好像也可以吧。\nhanser：可以。\n小缘喵：就是,假如是特别喜欢的话。\nhanser：特，别喜欢。所以就是你默默喜欢,但却不想发展的原因,只是因为就不够喜欢。就有一些点还是不能够接受,对不对?\nhanser：没事，吧?\n小缘喵：没有。\nhanser：没有。你还喝水吗?水喝完了。喝。\nhanser：你要喝一样，的还是?\n小缘喵：我要喝在冰块的。去吧。\nhanser：我脱鞋了。\nhanser：还是喝一样的还是要喝点别的?\n小缘喵：还有别的吗?有什么味道的?\nhanser：我看一下有什么。哎呀,我报个菜单。哦。\nhanser：晚上的话我觉得喝茶也不太好。\n小缘喵：不喝茶,你想睡觉。哦,原来你不想睡觉,没关系,喝茶也行吧。\nhanser：果茶可以吗?就水果干的那种。\n小缘喵：里面要放茶吗?\nhanser：里面没有茶,只有水果干。可以啊。\n小缘喵：原来你今天不打算睡觉,要干嘛呀?就这么不想睡。\nhanser：但是果茶的话就不是冰的了。\n小缘喵：做冰的果茶吗?能不能机灵一点?\nhanser：冰的果茶它得先用热水给它冲泡出来之后,然后再凉一会儿。\n小缘喵：你是不是想问我这个心思吗?\nhanser：把它冰块放进去热水里会融化掉,你有没有小学物理?我给你做一样的好不好?\n小缘喵：好,那行。\nhanser：做一样的。\nhanser：这个就可以马上做冰的。好。\nhanser：我没有见过你这么胡搅蛮缠的女人。\n[00:40:00]\n小缘喵：胡搅蛮缠,我感觉我们俩比起来是不是我比较讲道理?你们说是不是?是不是她的胡搅蛮缠?她说不要,她有这么的人吗?\nhanser：不,但我的胡搅蛮缠就是,你不觉得我的胡搅蛮缠是一种奖励吗?也不是奖励了。\n小缘喵：奖励?不是。\nhanser：就是我平常是一个特别照顾别人感受,特别讲道理的人,但只有在对恋人的时候才会展现出这些胡搅蛮缠,所以这是一个特殊的待遇。你懂吗?懂这种感觉吗?所有人都只能接触到我非常体面、懂事的那一面。\n小缘喵：那不是应该对自己喜欢的人更温柔吗?\nhanser：我觉得，恋人就是来享受我最糟糕的一面。恋。\nhanser：人就是理应来感。\nhanser：受我最糟糕的那一面。\n小缘喵：我不会这样。\nhanser：冰块打满是吧?\nhanser：很冰很冰了那就一点点冰吧，少冰会。\n小缘喵：饮料吗？要少冰啊，我是那种会对我是那种会对恋人展示我的弱点，展，示你的什么弱点，就是，我不想被人看到的那一部分，我会让我的恋人看到。比如说我的一些自卑的一些情节，这些地方，我不想就是我不想让别人知道的某个弱点,我可能会让我珍贵的人知道。\nhanser：那我不会。\n小缘喵：让他了解到我的弱点,但我不会展示我最不好的一面,我会尽量把好的一面展示给真人。\nhanser：我是希望恋人能够依靠我,所以我不会展示自己的弱点。\n小缘喵：弱点不影响你的依靠呀。\nhanser：弱，了?\nhanser：不是,他都看着我这么弱的样子,怎么还能依靠我呢?\n小缘喵：他，都看着你弱的样子了,这是。\n小缘喵：有信任呢。信，任才是让两个人维系得更牢固的最重要的东西。你，把你的弱点展示给他,就说明你信任他,就像小猫翻肚皮一样。他把肚肚都给你摸了,他得多信任你呢。\nhanser：但是你不是把猫当孩子吗?\n小缘喵：我只是举个例子嘛。就是这种信任,会让你们两个之间的这个〔原词待核〕更加紧密啊。你。\n小缘喵：还没长大啊?\nhanser：不，懂。\n小缘喵：你，还没长大呢?宝宝。\nhanser：你看看这个冰量够不够?微。\nhanser：微冰,但是，冰块还没融化,你知道吗?\nhanser：年纪大了,我都开始喝热的了。\n小缘喵：还，可以,还。\n小缘喵：可以一般般吧。\nhanser：还要冰吗?\n小缘喵：可以,这样就正好。我们。\nhanser：播了多久了?\n小缘喵：不知道啊。11点了。\nhanser：我们几点开始播的啊?\n小缘喵：几点开始播的呀?\nhanser：我们几点开始播的啊?\n小缘喵：哦,播了一个小时42分钟。\nhanser：啊?你在哪里可以看?我这个。\nhanser：断过。\nhanser：你呢没断。\n小缘喵：哦,我这个断过啊。那应该是拨了两小时了吧?不止。\nhanser：我感觉...诶?\n小缘喵：你问完了吗?你的问题。\nhanser：我看是我的问题。\nhanser：哦,还有最后一个是那个操作题。\n小缘喵：操作?\nhanser：那搬个手腕吧,去。\nhanser：那里吧。\n小缘喵：还，不到啊。\nhanser：我这个转进去可以。\n小缘喵：在，哪儿搬?那。\n小缘喵：我这个怎么办?\nhanser：转过去不就好了吗?\n小缘喵：怎么搬?\nhanser：这这这这。\n小缘喵：你这也太少了。\nhanser：简易的。\nhanser：我自己做。好,来。\nhanser：你这，儿...不是挺小的吗?咋变大了?你。\nhanser：这样变大了呀!\nhanser：我不是一直都叫给你大吗?我变了呀。\n[00:45:00]\n小缘喵：但是你动身子好像有点赖皮呀。\nhanser：本来就是要用核心的。\n小缘喵：啊,你这是用的核心吗?嗯。但是为什么是身子动呢?要。\n小缘喵：不认输吧,要。\n小缘喵：不认输吧,要，不认输吧,都已经这样了。\nhanser：靠你手臂比我长。\n小缘喵：哎,你没劲了,我现在就没用劲了。真的吗?\nhanser：你没用劲?\n小缘喵：因为你手移下去了,我只要勾着就可以了。\nhanser：对啊,因为我感觉我只能拿到你劲儿了。再。\nhanser：过，来一点,你没发现你的手臂比我长吗?\n小缘喵：对啊。\nhanser：你的劲儿。\n小缘喵：太强了。不对啊。\nhanser：你以前的劲儿没有这么大的呀。\n小缘喵：不是啊,之前我们俩搬走了,不是还是你输了吧?\nhanser：是啊。\nhanser：但是那个时候我等于没劲儿啊。\n小缘喵：没事,你赢了。\nhanser：我，说你的劲儿应该没有这么大的呀。\n小缘喵：你赢了。你的劲儿应该没有这么大的。\n小缘喵：嗯,确实,我手臂确实没差距。但是我应该比你近点。\nhanser：那，你知道我跟当年已经完全不一样了吗?\nhanser：确实。我以前连三五,我搬三五一点都帮不了。\n小缘喵：你以前就把身子整个挂过来都帮不了我。\nhanser：我觉得，我现在跟你的差距不应该只有这么一点。\n小缘喵：现在已经可以扳倒我了。已经很强了。\nhanser：不是啊。\nhanser：我觉得我的差距应该不止这么一点。\nhanser：我想象当中是半分钟之内就能拿下你啊。怎么，会如此?\nhanser：怎么还僵持了这么久?\nhanser：我，还以为10。\nhanser：秒之内我就能拿下你。\nhanser：怎么会僵持这么久。\n小缘喵：哎呀,可以了。\nhanser：你有健身吗?\n小缘喵：没有。\nhanser：你有，做什么力量训练吗?\n小缘喵：没有,我这两年身体不好。\n小缘喵：确实,我没有肌肉。\nhanser：用全力,攻击。这个还是有一点的。嗯,可以的。\n小缘喵：你还挺厉害的,我都出汗了。\nhanser：我，倒是还没出汗。但是我确实没想到要僵持这么久。\n小缘喵：我都出汗了。哎呦,手都酸死我了。天哪。\nhanser：那你练到了。\n小缘喵：哎呀,你太有劲了。把我手都搬红了。\nhanser：不对。\nhanser：我应该不只这么有劲儿,怎么会如此,不行,我要回去继续练啊。\n小缘喵：把我手都搬红了,太有劲儿了。\nhanser：我也没有太坚强,我自己练剑。\n小缘喵：练剑,是要练臂力的对吧?\nhanser：没有,就是合劲儿。\n小缘喵：我其实胳膊没有什么劲儿,然后我记得我之前做重量训练,然后我那个杠上什么都不能挂,一挂就拿不动了。然后这样练都无语了。还有那个引体向上的那个,我都挂不住。\nhanser：我也挂不了引体向上。\n小缘喵：就是手扎在上面就掉走都掉不住。你都掉不住吗?我也掉不住。就是那个当时的教练的力但量。\nhanser：那个靠的不是这里的力量吗?\n小缘喵：就是臂力也,我就抓。\nhanser：就是抓都抓不住，手疼的根本就勾不住，那是手指的。\nhanser：那个力量不去就整个这胳膊都很有减反省。\n小缘喵：我很不去就是我只能就是做那个力量那个这个的那个训练，当时只能拿一个杆子，只能有杆子，就，不能挂，就是它那个杆，它一个杆，然后旁边挂那个铁的那个像大饼一样的东西嘛？哦， 你说那个哑铃是吧？对吧？就一个长的那种就是我只有练腿的时候可以挂东西，可以。\n小缘喵：挂很多，但是也没有很多吧，然后就可以硬拉，我可以拉我的体重。但是什么叫可以硬拉你的体重就是做硬拉那个动作。\n小缘喵：是硬拉吧，硬。\n小缘喵：拉你的体重，就是硬拉是一个动作，是。\n小缘喵：一个练腿的动作，就是腿的那个力。\n[00:50:00]\n小缘喵：量训练。你们知道吗,硬拉是啥?我没说错吧?就叫硬拉,我记得当时。就是。\n小缘喵：硬拉我可以拉我的那个,有到45公斤好像是。但是如果是根部的话,我就是一点都不能挂。\nhanser：你的体重是45公斤?\n小缘喵：之前是。\nhanser：现在呢?\n小缘喵：现在是49。\n小缘喵：长胖了。\nhanser：我，感觉我可能也长胖了。\n小缘喵：然后有时候会到50公斤〔数字待核〕。\nhanser：就是,哦,你的腿能够,能够。\nhanser：顶起一个跟你自己体重一样的人吗?\n小缘喵：她的动作是那种就是下蹲然后把拉一个那个叫什么东西啊一个杠两个饼那个哑铃把那个拉起来用腿拉呀就是就蹲下去然后再拉起来一个动作是蹲下去然后再把它拉起来那不也是靠手动力吗?\n小缘喵：就是主要靠腿部肌肉的力量主要靠腿和屁股腰就是那就是借力了但。\n小缘喵：也要用腰,反正也要用腰的力量。我记得好像是,也会用腰的力量。\nhanser：而且我也要去健身,我。\nhanser：以为我已经产生智能了。\n小缘喵：但是那个已经是好久以前的事情了,是我广州730那些什么,2023年健，身的事情了,已经好几年没有健身了。\nhanser：我也要去健身我一直很怕健身房里，就是我老是要弄视频嘛。就是健身房里有人怪叫，我是一个特别怕尴尬的人，就是那种场合会让我你就是报私教呗，但是你要在那个健身房里吗？不是就算私教，那。\nhanser：你管人家怎么怪叫呢？\n小缘喵：你就自己练自己。\nhanser：我自己听都很尴尬。\nhanser：我就不想去哦。\nhanser：我是无所谓那个叫杠铃啊，不叫雅铃，那雅铃是什么那是杠铃吗？\n小缘喵：我也不知道，反正这是一个杠铃两个饼。但，我已经好久没有健身了，这两年我这两年就是要生病了，身体状况不太好，说硬拉能够拉到自重是很厉害的是吗？但我现在肯定不行，我当时可以，因为。\nhanser：我当时在练拳。那你当时跟我搬手位一秒钟把我搬倒了。对。\n小缘喵：啊，因为我当时在练拳你说你臂。\nhanser：力不行，我当时以为我挑战了一个就是Level1的人我确实啊，那个健身房里面的。\n小缘喵：其他人都没有健身房里的人比呢都可以，但是我就是完全不行。然后那个教练也说说你这个臂力我们都没法练，就是那个器械，他都说你的器械都没法练，因为我的那个那个力量太小了，然后教练根本就拿我没有办法，而且。\n小缘喵：而且我当时我那个时候在练起来，我稍微还蛮好的一点，现在手无腹肌之力教练听听给我发微信，什么时候来练，当。\nhanser：时是在练泰拳呢？你现在肯定不止手无腹肌之力，当时是有练泰拳。\nhanser：因为我跟我私教有掰手腕都能够掰得有来有回的,就是女生她力气很大的,天天跳街舞的。\n小缘喵：有来有回?\nhanser：对,就是要坚持,坚持很久才会学到那种。\n小缘喵：但是你也是客户。\nhanser：不是回的。不是。我。\nhanser：挑战了她第二次的时候,班赢了。然后第三次又输给她了。班赢了?对,我第二次赢了。我感觉那边可能是个山。肯定是让你的。他来姨妈了。\n小缘喵：肯定是让你的。我真的是手无缚鸡之力。有。\n小缘喵：些\nhanser：看起来手印象还挺大的人跟我搬。\nhanser：都没搬赢我。你看。\nhanser：出来这个是什么周边吗?不知道你有没有玩这个游戏。没，玩到。\n小缘喵：这是，方，舟的周边。\nhanser：哦,这个线其实是你的。\nhanser：是方舟的。\n小缘喵：你有\nhanser：玩吗?我也玩。\nhanser：那你怎么没认出?\n小缘喵：我也玩呀。\nhanser：那你怎么没认出?这个可以稍微拿过去,这样线不长。\n小缘喵：因为我都不会看剧情啥的。\nhanser：那你玩啥?\n小缘喵：我就玩上那个关卡呀。哎呦,等一下。\nhanser：重玩战斗。\n小缘喵：对,重，玩战斗。\nhanser：我懂你们这重玩战斗的。\n小缘喵：后来，把你们搞倒了。我甩到你们了。\nhanser：好了好了好了。\n小缘喵：不疼了不疼了,去去,呼呼。\n[00:55:00]\n小缘喵：不是。\nhanser：哎哟。\nhanser：你给我把腰都给搬掉。不是,我真的没有那么弱。大咩手臂还挺有力量的。\n小缘喵：你是挺弱的。因为我跟你们说,我真的属于那种很弱的。\nhanser：我没有那么弱。我上次跟包包在这掰,我一秒就给他掰掉了。那包包也不算手臂很弱这么弱的。三无我也掰赢了。三无我也掰赢了。\n小缘喵：〔主语待核〕身体不好呀。哎,把你挡住了不对。\nhanser：但是你知道扳手腕的那个啥。\nhanser：扳手腕其实就是体格体格小的人是永远扳不赢体格大的。\n小缘喵：那你今天是厉害了。\nhanser：刚才都把我扳赢了。对,体格差是扳手腕上的绝对差距。就是，这个的长度,这个的宽度决定了半手腕的能力。有道理就是几个决定。有道理确。\nhanser：实但我觉得我不应该。\nhanser：讲道理，我们班人比你几个再大一号的真的。\n小缘喵：假的真的真的人，家肯定是让你了，肯定是让你了，你。\nhanser：还有，这么多人让我人家肯定是让你了，你那个劲儿太小了。\n小缘喵：从321开始我就感觉她这笔劲儿。\nhanser：手，已经往我这边倾斜了。没有。\nhanser：一开始的时候你没发现我们两个人是这样子的吗?就是因为你的手长。所以我只能握到你稍微下面一点,所以我开局的时候就是这个样子的。\n小缘喵：开局的时候不是这样吗?2321还是她喊的?她喊321开始。我没有准备。\nhanser：开局的时候是这样子,因为我的手短一些,所以我只能握到这个部分。所以你的手是盖的,我的手是上面的,所以第一局我用不了力。\nhanser：力，后面是再搬了一次呢对啊后面我就赢了呀。怪不得，也是。\nhanser：这样使不上劲，你知道吗？我真的没有那么弱，怪。\n小缘喵：不得确，实听。\nhanser：不懂多有儿童文学快快我。\n小缘喵：怪，不得呢，怪不得第二局赢了。\nhanser：确实确实怪不得第二局赢了赢小时了要下班了要下班了。\n小缘喵：为什么要播过两小时。\nhanser：你有任务吗？没有啊，就是觉得两小时才比较完整有。\n小缘喵：合同的时候的肌肉记忆。对对对，有合同的时候两小时才算一天不播过两小时就等于没播。对合同当时是必须要播过两小时，才算一天，然后每天有天后要求肌肉记忆了。他后面还要找你学生。\nhanser：有。没有找我。\n小缘喵：有开了就是让我难以接受的条件。\nhanser：没有找我,完全就没有找我。没有问我这个事了就直接。\n小缘喵：睡觉了。\nhanser：明天有事呢。\n小缘喵：对,我们也要睡觉呢。不要打扰我们啊。\nhanser：对,而且我们当然了解不能聊的。\n小缘喵：对,就是的。她都不想睡觉了。也不知道今天晚上搞了几点,明天明天也得考考。\nhanser：我想睡觉的呀。\n小缘喵：我是一个体力很,就是我的体力真的非常的有限。\nhanser：我现在作息也没有那么的乱啊。\nhanser：你昨天几点睡?\nhanser：昨天好像四点。\nhanser：那，可以了。\nhanser：怎么，办?哎呀,其实我有段时间已经坚持了不错的做起来,但不知道早就又给掉回去了。\nhanser：四，点。\n小缘喵：她说还可以。\nhanser：没有,有段时间我差不多就两点钟。\n小缘喵：不过没事,我经常早上九点才睡觉。\nhanser：我以前是这样的。我以前是这样的,但是我自从开始运动之后,我就没有这样子,我觉得那样子还是不太好。确实还是太伤。\nhanser：身体了,太不健康了。\n小缘喵：哎呀,喝饮料喝得我口红都掉了。我好腻。\nhanser：我都没有口红,搞定了我口红。\n小缘喵：没事,你嘴巴的颜色真好,又嫩又好看。\nhanser：连口红都不用涂。\nhanser：那就是没掉。因为掉了的话我觉得是惨白的。\n小缘喵：哦,是这样吗?嗯。没有,不白。\nhanser：口，红掉了之后就是像死人一样的那种,白的。\n小缘喵：哦,我也是啊。\nhanser：就是完全没有血色的。\n小缘喵：我口红一掉了我就,我一没眼睛。\nhanser：我觉得那就是因为我们可能贫血或者干嘛。\n小缘喵：呀,我讨厌哔哩哔哩。\nhanser：你在,你在说什么,这里可是哔哩哔哩。\n小缘喵：我讨厌哔哩哔哩,老。\n[01:00:00]\n小缘喵：喜欢我家那个美颜软件。\nhanser：就不是哔哩哔哩的问题。\n小缘喵：哔哩哔哩这个手机端真的不好用啊。听说人家那个小音符的那个美颜就做的特别好啊,要不要学一下人家。\nhanser：确实,我看那个小音符的那个滤镜啊,拍的特别好。对啊。\n小缘喵：说人家小音符的那个美颜搞得可好了。\nhanser：就是。是的。\n小缘喵：啊,但是这样真实。我感觉这里面都没有我这人好看的。不是吧,你们现在都见过我的。但是没有我这人好看的。\nhanser：他那个美颜有点太厉害了,就是。太不真实了,有点。不是。\n小缘喵：没有我本人好看。对。\n小缘喵：不对,有没有去过厦门场的?我，感觉都没有我本人好看,她这个美颜怎么这么怪的。\nhanser：厦门场的在灯光打的,我。\nhanser：感觉打的很好。因为我很怕笑的,我一直在台上笑着,我脸上的肉就一坨一坨的。没有啊。我看了录像很好看。我自己也唱过录播的,我只能看到自己脸上一坨一坨的。\n小缘喵：哎呀,你太在意了。我看都没有啊,我都看了。\nhanser：太有福相了。\n小缘喵：我都看了,我觉得正正好。\n小缘喵：是吧?那是因为有我。那。\n小缘喵：是因为有我,然后你的表情变得特别美。\nhanser：我一直在尬笑。哇,你不知道我真的很紧张。其实看我的紧张程度,看驼背程度就知道了。\nhanser：感觉你没有很驼。真的很驼。\n小缘喵：但是我确实看到你尬笑了。其实吧。\nhanser：我一直在发抖。你没有发现牵着我的手的时候我一直在发抖吗?\n小缘喵：其实要的就是你尬笑。\nhanser：这没关系。\n小缘喵：我一直在唱歌。我都想好了。那一段的节目效果就是我在那儿转来转去,然后你在那儿一顿尬笑,不知所措。要的就是这个效果,所以我都没让你彩排。\nhanser：那我就真不知道。\n小缘喵：哎呀,怎么又掉了?\nhanser：我的手一直在...。\n小缘喵：就是唱得很垮。\nhanser：哎,难受。\nhanser：其实我私下练了很多遍的,我没有忽略你。\nhanser：我真的很认真的,练了很多遍。\n小缘喵：我感觉大了呗。好了好了,不哭了,哎呀,没事没事。\nhanser：可是怎么还是唱的那么快。\n小缘喵：其实只有开头那一句有点抖。\nhanser：没有,后面有一句跑音走。\n小缘喵：我觉得后面,没关系，我唱的也很烂，结束了就摄影跟我说你唱最烂的就是和汉子合唱的两首歌是。\n小缘喵：在配合我我们摄影就会说你今天表现的不错啊，照的这么好，就只有两首歌唱最烂的就是和汉子合唱。\nhanser：的两首歌。我只见到你开口有一句走了就是那个就是跑了。哎呀，我靠，就是那个游舞曲的开口第一句你跑了，但后面有一句我跑的很厉害，那叫什么Tender Jesus和你的那些脆弱脆弱的两。\nhanser：不来自外界,别人怎么说,我自己觉得不好就不好。\n小缘喵：这个演出的时候呢,一个演出成不成功主要是看大家有没有感受到氛围和快乐。其实主。\n小缘喵：要是这个,从，现场的热烈程度就已经这个简单已经成功了，就是已经OK了，剩下的就是一些自我的要求，我。\nhanser：不是哈哈。\nhanser：哈哈没有，我只是这里卡的那里没卡，我刚特意看了一下，只是这里卡，好。\nhanser：笑的表情，我剪图一下。\n小缘喵：他好坏，啊。\nhanser：这个筷子键截图是什么?\nhanser：不知道,好像。\nhanser：是这样。不行。\n小缘喵：我发现我不能转头。哎呀,我不能转头,那我只能这样跟你说话呀。\nhanser：为什么不能转头?\n小缘喵：因为一转,美颜就掉了。\nhanser：她是逼着没有配置那种侧面美颜。\n小缘喵：对呀,我一转头,我的美颜就掉了。\nhanser：我的画面是不是卡了呀。\n小缘喵：我一边看着是卡的。那那你要跟我说话，你只能就是错了我耳边讲就得与我近一点，反。\n小缘喵：正你只能这样说了我不能站头了，这没有办法的事情。下次麻烦变开了下次这次还没播完就去下次了这次播完了那怎么又来扭脸呀。\nhanser：这次播完了。\n小缘喵：这次已经结束了，问的问题感觉好普通啊，你不觉得很难还是我问的问题好啊我上次问的问题是我yousa掉水里的，先救谁。\n[01:05:00]\nhanser：你上次问的里面是刘亦菲在电梯里放屁,怎么办?\n小缘喵：我，上次问的是,对,我上次还是,我上次都在干嘛了,然后给yousa发消息,说我们分手吧,还是我的意思。你。\n小缘喵：不能来劲爆的吗?\nhanser：是不是不敢?\nhanser：你还背我在墙上?\nhanser：我不能,我不能。\n小缘喵：它后面也会掉啊。\nhanser：你，头上就有我们的话,就有yousa,我,你,还有三位。\n小缘喵：等一会儿关播了我看。\nhanser：看吧,看吧。\n小缘喵：你给我发过的是不是?对啊。那里有什么劲爆的?\nhanser：我画的画呢。\n小缘喵：这里面有什么?是你认得我有什么特殊的地方吗?\nhanser：不是啊。\nhanser：就是这张图里面,另外两个人就是被你整过的那一批人。\nhanser：那\nhanser：为什么我真的完全看不了?我先进一趟吧。\n小缘喵：再，来一次。不是,今天是他采访我。对。\nhanser：他们，说晚安歌，要。\nhanser：不再把你的心动圆舞曲再谈一次可以啊你，就是网上被送到奔走吗。\n小缘喵：呃直接，直接放原唱呗明。\n小缘喵：天呢明天就几天，明天我回家了，没有。\n小缘喵：明天再来一次。没了，咱们以后有机会。\n小缘喵：我现在已经僵住了，不能转头，我的我的姿势已经固定了，现在只能这样，那你唱歌我来我就这样唱呀。\nhanser：你的逼在雪发嗯。\nhanser：你还要看词吗？不用打谢谢。\nhanser：【《心动圆舞曲》唱段；歌词及夹杂插话待核，原始识别另存参考】。\n[01:10:00]\n小缘喵：我们俩都没把这个歌自己记住了。我真的根本没把记,我一直看等发。\nhanser：因为没有歌词了。我没自己写的歌,自己记不住了。\nhanser：但是那太重了,我会背。\n小缘喵：那个我没背过。\nhanser：那个你不会背。\n小缘喵：心动圆舞曲是我写的词,但是我老记不住了,记混。\nhanser：我就能记住我自己写的词了。唱吗给你看个词。\nhanser：你可以看的可以啊那你不看吗。\nhanser：我不看我会呗。\nhanser：那你给我不然我。\nhanser：你看，一个。\n小缘喵：音乐平台呗。\nhanser：我这个拍的时候没有。\nhanser：百，度一下。\nhanser：都不必吃榴莲。\n小缘喵：你不用，看啊,那给我看。\nhanser：不用看。\nhanser：我给这个播放一下。\nhanser：【《那太重了》唱段；歌词及夹杂插话待核，原始识别另存参考】。\n[01:15:00]\nhanser：心，别吃在吃得移情变脸。\n小缘喵：猜新鲜啊猜新新鲜不是猜新，你发的你。\n小缘喵：你发的唱的呀?\nhanser：没有。\nhanser：我发的就是蔡欣贤呀。\nhanser：然后还有这个……在酷补上那个……对呀。\nhanser：蔡欣贤呀。\n小缘喵：我听着不是蔡欣贤,就当我甘愿。\nhanser：蔡欣贤,就当我甘愿,是这样的。还有一句是这个,轻盈点。\n小缘喵：轻……\nhanser：对,轻盈……我们学习剧,还有一个地方。\n小缘喵：我看……你。\nhanser：自己爱我啊。\n小缘喵：这两\nhanser：个字,本，来就是一个声的音。\nhanser：那个调,我听起来感觉,感，觉是这首音。\n小缘喵：对吧。\nhanser：对啊,这才感觉这个词是轻。\nhanser：对不对?\nhanser：这里也，不对。\nhanser：我，那个。\n小缘喵：歌我听了。\nhanser：你自己爱玩。\nhanser：听，起来不是飞远这两个字。\n小缘喵：声啊，可能。\nhanser：是哦，对我听了你的和声伴奏。对我给你发的是和声伴奏，对你一直在唱和声。\nhanser：我不确定和声是怎样的但很有可能有可能但是我明明是我明明在酷狗上搜。\n小缘喵：了你的那个原创然后跟着学了，呀你。\nhanser：为什么不在B站听呢。\n小缘喵：因为B站不方便看歌词的好了。\nhanser：好了下播下播下播播。\nhanser：看下播啦。\n小缘喵：我们要去聊天了。\nhanser：洗了。\n小缘喵：我们要去洗澡了。\nhanser：你今除了来这，你还出过门吗？\n小缘喵：我们要去洗澡了啊。\nhanser：不是我们我说你今天今天除了来这，你还出个门吗？如果你没去过别的地方，我允许你不洗澡。\n小缘喵：不洗澡那么多没意思呢，还是得洗一下吧。\nhanser：他妈的单人洗澡有啥好有意思的。\n小缘喵：哎，不是干嘛呢,节省时间,两人一起洗,洗快一点。\n[01:20:00]\nhanser：没有这回事。\n小缘喵：赶紧洗了,好聊天啊。\n小缘喵：所以你要不要洗澡。\nhanser：如果你没去过别的地方,允许你不洗。\n小缘喵：但是我吹头发有吹很久。\nhanser：那你可以,我有那个干发帽,这个可以包着。\n小缘喵：那也可以啊。\nhanser：就是那个,你包着睡觉吗,或者包一晚上。肯。\nhanser：定不能。\n小缘喵：那，发型都没有。\nhanser：反正你明天又不见人了。\n小缘喵：那我就吹一吹吧。\nhanser：明天你又不见人了。\n小缘喵：我明天不见你,明天我都不想化妆了。\nhanser：对啊。\nhanser：明天我拿着口罩给你,然后你戴个帽子。\n小缘喵：我，这两天过敏了,我感觉说我太累了。\nhanser：化妆好累啊。\n小缘喵：这两天过敏了,然后身上都起雷,然后起红疹。\nhanser：这不是最后一场吗?为什么会太累?\n小缘喵：不是,就是前面的事情太多了,然后我一夜之内又休息,有点超负荷了。\nhanser：对我来说。\nhanser：那已经办完了。\n小缘喵：对,现在就是该回去休息了。\nhanser：你寻衍会不会办的办的办的后面有点麻?\nhanser：没有啊。\nhanser：就是比如说很多场的话,前面几场还会很有精力的,后面就是稍微有点麻木。\n小缘喵：其实我觉得不是巡演的问题,是我最近正好,我有几个演出,有几个商演都挤在这个时间里,导致我没有时间休息,就是连续做的每一天都是。\nhanser：那，不是很幸福的事情吗?不是。\n小缘喵：就是有点有点太累了,有点,就是有点。\nhanser：没有。\n小缘喵：中间没有空打了。\nhanser：没有空打不是很幸福的事情吗?\n小缘喵：就是每一天都在彩排和演出。\nhanser：很，幸福。\n小缘喵：每一天,每一天都是彩排和正式演出彩排。\nhanser：那你可以拒绝掉几个啊?\n小缘喵：我舍不得有演出的机会啊。演出对我来说还是很重要的。能演出肯定很开心啊。反。\n小缘喵：正就是,其实也正好,就是巧了,最近的事情。但是呢,没事就搞完了。什么，今天就是休息的第一天。\nhanser：但是今天直播也不算休息,既然是班。\nhanser：这也算上班。\n小缘喵：你，跟我一起直播原来是在上班吗?\nhanser：我觉得直播不管播啥都是在上班。\n小缘喵：班，我会呢？你看我坐在你旁边，你不觉得很幸福吗？今天晚上的直播会不会感觉时间过得特别快，不。\nhanser：开播也可以坐得特别快下来 拜拜你。\nhanser：谢礼物， 你要谢礼物吗？我看不清 我想谢谢谢大家今天的礼物我解约以后我就再也没谢过了。\n小缘喵：谢谢大家的礼物给。\n小缘喵：你们发送一个星星。\n小缘喵：你\nhanser：那边下播的戏这么多,显得我很呆啊。\n小缘喵：你，也给他们发信息,学我学我。\n小缘喵：谢谢大家的礼物,谢谢大家,谢谢大家来看我们直播,今天就播到这里啦。虽然今天播的比较随意,但希望大家不要介意啊,大家应该就喜欢这种自然随意的吧。\nhanser：对啊,都穿着睡衣来播了,还要怎样?诶,你这个睡衣是有那个奶垫的吗?我。\nhanser：这件是有的,我就是买这种超级方便的,就不用在里面再穿一件。可以开门拿外卖,快递。\nhanser：什么干嘛啦我只是推荐一下。\nhanser：大家买睡衣可以挑这种,有这种垫子的方便我这种没有。\n小缘喵：所以我专门还穿了一个。\nhanser：对啊,这种就不方便啊。一会就脱掉，有时候那个快递他会敲门敲得很急嘛，然后你这时候还要找，等一下就很慌润了然后我发现有这种睡衣就特别方便。\n小缘喵：他们说这跟狭小还不走这些我有准的女。\nhanser：粉谁还不知道这个啊没有啊我以前就不知道啊，我是今年才买到这种衣服啊，你以前不知道，吗？我以前都要就是慌润的赶紧去找啊，然后一边对着我们还等一下等一下，马上马上马上，你过的啥日。\n小缘喵：子呀好穿怪不得你上次给我一个板来点对啊对啊这也没有这种这种上次来他家，他拿一个板。\nhanser：让我塞到胸口对啊我已经过的就是走日子。不知道，有种东西啊，我今年我才发现原来睡衣也有这样的我的穿是这种，因为。\n小缘喵：我会穿着下楼。\nhanser：会直接穿着下楼热拉机什么的，我也会直接穿这个有这个垫子，我就会穿着下楼什么的对我都穿那种。\n小缘喵：口外穿的衣服。\n[01:25:00]\nhanser：关了,好，近的怼脸拍。\nhanser：诶?我的关播键在哪啊?\n小缘喵：你关了吗?\n记录负责：我可能是个假的极客，鲸濑喵\n校对：是七夏呀_\n//小剧场部分 别问为什么放在这 你猜\nhanser：假设你不幸结婚了 还有个孩子\n小缘喵：结婚勉强可以接受 就有孩子还是算了\nhanser：你对象特别好 有一天你老公和你的朋友同一时间发消息一起吃饭 两个朋友都是i人\n小缘喵：那就一起吃呗\nhanser：那我就要跟你一起吃呢\n小缘喵：那我只能优先选老公了 但是我会弥补 选个更好的日子\n\n记录负责：我可能是个假的极客，鲸濑喵\n校对：是七夏呀_",
+   "has_transcript": true,
+   "transcript_chars": 51243,
    "link_pure": "https://www.bilibili.com/video/BV13Bno6KE84",
    "link_barrage": "",
    "info_link": "",
@@ -67099,7 +66976,7 @@
    "songs": [],
    "song_count": 0,
    "prevDate": "2026-11-14",
-   "nextDate": "",
+   "nextDate": "2026-12-14",
    "has_link": true,
    "bili_status": "matched",
    "bili_match": {
@@ -67125,6 +67002,49 @@
    },
    "bili_conf": "high",
    "bili_url": "https://www.bilibili.com/video/BV15N1dzjEvS"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一",
+   "title": "玩玩白银之城～",
+   "start": "2026-12-14 20:03:00",
+   "end": "2026-12-14 23:17:00",
+   "duration_min": 194,
+   "brief": "",
+   "content": "2026年12月14日 星期一\n期号：2026-15-A582期\nTitle：玩玩白银之城～\n\n0.04；为什么每次开直播间都想拉屎\n255真的很好拉\n不算保底不算～\n咱们的保底不是唱歌就是聊天的\n啊你们开始玩了吗？不要剧透啊，但是我已经被剧透一点了\n我要玩女孩子，女角色好看，对就是这么个名字\n0.07；<!-- <!-- 游戏环节开始，为了获得最佳的记录质量，且避免涉及剧透等问题，游戏环节不参与本次记录，想获得游戏部分完整内容请移步至录播 -->-->\n\n\n记录负责：我可能是个假的极客\n校对：我可能是个假的极客",
+   "has_transcript": true,
+   "transcript_chars": 259,
+   "link_pure": "",
+   "link_barrage": "",
+   "info_link": "",
+   "songs": [],
+   "song_count": 0,
+   "prevDate": "2026-11-30",
+   "nextDate": "2026-12-18",
+   "has_link": false,
+   "bili_status": "none"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五",
+   "title": "玩玩白银之城～D2",
+   "start": "2026-12-18 20:29:00",
+   "end": "2026-12-19 00:22:00",
+   "duration_min": 233,
+   "brief": "",
+   "content": "2026年12月18日 星期五\n期号：2026-16-A583期\nTitle：玩玩白银之城～\n\n0.29；晚上好呀 上次拿手机播的快瞎了，我今天打算拿iPad播，我买了一台新的iPad，然后配送出了问题，现在还在下游戏\n我的好多设备都是参加各种活动薅来的，旧的iPad怎么办？旧的iPad原地回收\n下周四咱们有活动，会和另外两个up联动下，什么活动？跟哎呀不能讲，24号那天，我自己的直播间也会开，偏互动的\n我的衣服出镜过的我私下不能穿了，我翻翻衣柜看看有哪件不打算穿的就出镜穿了\n之前不是跟翠翠拍法绣散打那套就是不打算穿的\n这个月我觉得看情况有没有保底，我觉得下周的情况可以算保底\n上海好冷啊，我昨天还在录音，太冷了我滴天，我也就十天没去上海\n你们那都下雪了吗？我想去北京看雪，不知道能不能看到鹅毛大雪的故宫\n厦门还十八度嘞！我滴天今天还是十八，我只是想看故宫雪，白顶红墙的故宫\n米津玄憨我做完那个造型也在录视频\n当时是再拍戒断mv，我要扮演两个角色，那个形象其实属于毛怪，它会有些肢体动作，我设计了的动作都有点奇怪，我觉得我演的应该蛮像的，demo其实已经剪出来了我有点不敢看\n但是扣的不是很明显，戒断的正式版歌还没录\n表演它是一个戒断的状态的，我好想来一遍timeloop，反正就是精神状态不是特别好的状态是吧\n拿着周边一边看一边摸一边傻笑\n我觉得我揣摩的应该挺到位，我跟你们讲我现在会叶问蹲了！！！震惊！！！我左脚比右脚还要稳一点，就花葱时候设置的可以叶问蹲，我记得可以继两分，果然还得把大腿强度连起来\n叶问蹲真的很难的，蹲下是一口气，站起来一股劲，过去就好了，资源解压中83%了\n只是站起来不稳，这段时间一如既往练剑练跳舞\n扎马步差不多练三到四个月，背靠着墙挺直那样子，练到了七月份就没再练，七月份到现在一直没再练，现在还能蹲五分钟我问豆包说很强了已经\n空蹲能蹲三分钟，我以为我这么久没练已经退化了\n我当时花葱的体力站我给你们设置的一分钟还是三十秒来着？\n多多少少找点啥东西练，身体好真的很重要\n锻炼是真的很有用\n我感觉再不练我体态会歪的越来越夸张\n唱跳还是真的太难了\n我现在测身高我已经有一米六了！！！我一直在练有氧，唱跳要专门的训练\n我好像下载完了，太多人一样的问题了\n<!-- 殴打着色器ing -->轨迹发售之后我还没打完\n因为没有一直让我瘫倒好几个月契机，拜年相关的歌我录了七首，扮演33录了五首\n戒断拍好了，但是还没录，明明他们做了个aihanser为啥不用了，去年开始就不用了，我感觉唱的还蛮好的\n我觉得它唱的和hanser不一样，但是和33录的一样\nai没有灵魂哈哈哈\nai不可能比我贵啊，那都做好了\n我听到了游戏下载好的声音，哇我的视野终于开阔了\n0.50；<!-- <!-- 游戏环节开始，为了获得最佳的记录质量，且避免涉及剧透等问题，游戏环节不参与本次记录，想获得游戏部分完整内容请移步至录播 -->-->\n\n\n记录负责：我可能是个假的极客\n校对：我可能是个假的极客",
+   "has_transcript": true,
+   "transcript_chars": 1249,
+   "link_pure": "https://www.bilibili.com/video/BV1uNUizxE9B",
+   "link_barrage": "",
+   "info_link": "https://www.bilibili.com/video/BV1uNUizxE9B",
+   "songs": [],
+   "song_count": 0,
+   "prevDate": "2026-12-14",
+   "nextDate": "",
+   "has_link": true,
+   "bili_status": "matched",
+   "bili_url": "https://www.bilibili.com/video/BV1uNUizxE9B"
   }
  ]
 }
