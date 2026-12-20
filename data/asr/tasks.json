@@ -7904,10 +7904,10 @@
  "A_B66C3335C08743719A59B29F099059E2": {
   "title": "2026-12-18.mp3",
   "taskId": "7f445e2e5428060bfd99a0ba27de77c2",
-  "status": "running",
+  "status": "done",
   "submitted": 1797751217,
   "lang": "zh-CHS",
-  "lrcStatus": 2,
+  "lrcStatus": 1,
   "msg": null
  }
 }

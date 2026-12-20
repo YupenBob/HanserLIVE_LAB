@@ -8797,6 +8797,6 @@
   "mp4_size": null,
   "files": null,
   "status": "pending",
-  "error": "OpenListUploadError('chunk 41 rejected: HTTP 200, code=404 multipart upload session not found')"
+  "error": "OpenListUploadError('chunk 8 rejected: HTTP 200, code=400 upload attempt failed, resend from chunk 0 to retry: Post \"https://drive.quark.cn/1/clouddrive/file/upload/pre?fr=pc&pr=ucpro\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)')"
  }
 ]
