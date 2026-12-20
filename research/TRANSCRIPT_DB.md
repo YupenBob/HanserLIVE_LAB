@@ -7,7 +7,7 @@
 | 文件 | 说明 |
 |---|---|
 | `data/transcript_db.sqlite` | SQLite 资料库（本地生成，不入 git；266MB） |
-| `data/transcript_db.jsonl.gz` | 每场一行 JSON 的合并时间轴（26MB gz，已入 git） |
+| `data/transcript_db/<date>.jsonl.gz` | 每场一行 JSON 的合并时间轴（26MB gz，已入 git） |
 | `data/transcript_db_stats.json` | 统计 |
 | `tools/build_transcript_db.py` | 构建脚本（可重跑） |
 | `tools/transcript_search.py` | 命令行检索 |

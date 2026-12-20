@@ -275,6 +275,84 @@ def up_one(token, path, name, log):
     return name, size
 
 
+# ----------------------------------------------------------- agent helpers ---
+def ensure_job_from_mp3(date: str, title: str = None) -> dict:
+    """Create an MP4 job for a verified MP3 job date if missing; return the row."""
+    init_db()
+    c = db()
+    row = c.execute("SELECT * FROM jobs WHERE date=?", (date,)).fetchone()
+    if row:
+        return dict(row)
+    src = sqlite3.connect(MP3_DB)
+    src.row_factory = sqlite3.Row
+    j = src.execute("SELECT date,source,title,parts FROM jobs WHERE date=?", (date,)).fetchone()
+    if not j:
+        raise RuntimeError(f"no mp3 job for {date}")
+    c.execute("INSERT INTO jobs(date,source,title,parts,status,updated) VALUES(?,?,?,?,'pending',?)",
+              (j["date"], j["source"], title or j["title"] or "", j["parts"], time.time()))
+    c.commit()
+    return dict(c.execute("SELECT * FROM jobs WHERE date=?", (date,)).fetchone())
+
+
+def process_date(date: str, node: str = "agent", workdir=None, log=print,
+                 max_attempts: int = 5) -> dict:
+    """Build the MP4 part(s) for one date and upload them to Quark (bounded)."""
+    init_db()
+    job = ensure_job_from_mp3(date)
+    if job["status"] == "verified":
+        return {"date": date, "status": "verified", "mp4_size": job["mp4_size"],
+                "files": job["files"]}
+    workdir = Path(workdir or WORK)
+    workdir.mkdir(parents=True, exist_ok=True)
+    token = get_token()
+    try:
+        import shutil as _sh
+        free = _sh.disk_usage(workdir).free
+        if free < FREE_MIN_GB * 1e9:
+            raise RuntimeError(f"low disk {round(free/1e9,1)}GB")
+        used = db().execute("SELECT COALESCE(SUM(mp4_size),0) FROM jobs WHERE status='verified'").fetchone()[0]
+        if used > MAX_TOTAL:
+            raise RuntimeError("Quark quota guard reached")
+        for stale in workdir.glob(f"{date}*"):
+            try:
+                stale.unlink()
+            except Exception:
+                pass
+        parts = json.loads(job["parts"])
+        exp = [f"{date}.mp4"] if (job["source"] == "douyu" or len(parts) == 1) else [
+            f"{date}_p{i}.mp4" for i in range(1, len(parts) + 1)]
+        rsz = [remote_size(token, f"{REMOTE_DIR}/{n}") for n in exp]
+        if all(x > 0 for x in rsz):
+            finish(job["id"], status="verified", error=None, node=node, lease=0,
+                   mp4_size=sum(rsz), files=json.dumps(exp))
+            log("already remote, mark verified", date)
+            return {"date": date, "status": "verified", "mp4_size": sum(rsz), "files": exp}
+        if job["source"] == "douyu":
+            out, q, h = build_douyu(job, workdir)
+            name, size = up_one(token, out, f"{date}.mp4", log)
+            names, sizes, qmax, hmax = [name], [size], q, h
+        else:
+            names, sizes, qmax, hmax = [], [], 0, 0
+            for i, p in enumerate(parts, 1):
+                out, qi, hi = build_bside_part(p, i, date, workdir)
+                name = f"{date}.mp4" if len(parts) == 1 else f"{date}_p{i}.mp4"
+                name, size = up_one(token, out, name, log)
+                names.append(name)
+                sizes.append(size)
+                qmax = max(qmax, qi)
+                hmax = max(hmax, hi)
+        finish(job["id"], status="verified", error=None, node=node, lease=0,
+               mp4_size=sum(sizes), files=json.dumps(names), quality=qmax, height=hmax)
+        log("done", date, len(names), "files", round(sum(sizes) / 1e6), "MB")
+        return {"date": date, "status": "verified", "mp4_size": sum(sizes),
+                "files": names, "quality": qmax, "height": hmax}
+    except Exception as e:
+        att = (job["attempts"] or 0) + 1
+        finish(job["id"], status=("failed" if att >= max_attempts else "pending"),
+               error=repr(e)[:400], node=None, lease=0, attempts=att)
+        raise
+
+
 def cmd_work(args):
     init_db()
     workdir = Path(args.workdir or WORK)

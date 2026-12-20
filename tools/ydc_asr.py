@@ -146,9 +146,12 @@ def cmd_fetch(args):
     tasks = load_tasks()
     OUT.mkdir(parents=True, exist_ok=True)
     n = 0
+    want = set(d.strip() for d in (getattr(args, "dates", "") or "").split(",") if d.strip())
     for k, v in tasks.items():
         if args.limit and n >= args.limit:
             break
+        if want and str(v.get("title", "")).replace(".mp3", "") not in want:
+            continue
         a = arts.get(k)
         if not a or a["lrc"] != 1:
             continue
@@ -198,6 +201,7 @@ def main(argv=None):
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--sleep", type=float, default=2)
     p.add_argument("--force", action="store_true")
+    p.add_argument("--dates", default="")
     p.set_defaults(func=cmd_fetch)
     sub.add_parser("report").set_defaults(func=cmd_report)
     a = ap.parse_args(argv)

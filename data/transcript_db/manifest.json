@@ -1,0 +1,6158 @@
+{
+ "generated_at": "2026-12-20T07:10:13",
+ "dates": {
+  "2017-08-03": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 212
+  },
+  "2017-08-10": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1623
+  },
+  "2017-08-14": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1729
+  },
+  "2017-08-16": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1443
+  },
+  "2017-08-21": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1532
+  },
+  "2017-09-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1522
+  },
+  "2017-09-08": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1599
+  },
+  "2017-09-12": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1484
+  },
+  "2017-09-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1611
+  },
+  "2017-10-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 804
+  },
+  "2017-10-25": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 913
+  },
+  "2017-10-27": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1377
+  },
+  "2017-10-30": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1035
+  },
+  "2017-11-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 778
+  },
+  "2017-11-10": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 851
+  },
+  "2017-11-13": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1190
+  },
+  "2017-11-17": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 768
+  },
+  "2017-11-20": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1064
+  },
+  "2017-11-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 332
+  },
+  "2017-11-29": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 814
+  },
+  "2017-12-04": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1463
+  },
+  "2017-12-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1564
+  },
+  "2017-12-12": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1748
+  },
+  "2017-12-15": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 647
+  },
+  "2017-12-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 814
+  },
+  "2017-12-20": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1623
+  },
+  "2017-12-27": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 1069
+  },
+  "2017-12-29": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 865
+  },
+  "2018-01-03": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1884
+  },
+  "2018-01-05": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1545
+  },
+  "2018-01-09": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1541
+  },
+  "2018-01-10": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 1063
+  },
+  "2018-01-17": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1629
+  },
+  "2018-01-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1777
+  },
+  "2018-01-19": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1126
+  },
+  "2018-01-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 2247
+  },
+  "2018-01-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1448
+  },
+  "2018-01-26": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 959
+  },
+  "2018-01-29": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1674
+  },
+  "2018-02-02": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1133
+  },
+  "2018-02-05": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1618
+  },
+  "2018-02-07": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1569
+  },
+  "2018-02-14": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1933
+  },
+  "2018-02-16": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 630
+  },
+  "2018-02-19": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1964
+  },
+  "2018-02-21": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1601
+  },
+  "2018-02-23": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1194
+  },
+  "2018-02-26": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 2040
+  },
+  "2018-02-28": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1980
+  },
+  "2018-03-02": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1193
+  },
+  "2018-03-05": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1201
+  },
+  "2018-03-09": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1012
+  },
+  "2018-03-23": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1180
+  },
+  "2018-03-27": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1861
+  },
+  "2018-03-30": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1737
+  },
+  "2018-04-02": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1803
+  },
+  "2018-04-04": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1852
+  },
+  "2018-04-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 907
+  },
+  "2018-04-09": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1801
+  },
+  "2018-04-11": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1823
+  },
+  "2018-04-16": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1786
+  },
+  "2018-04-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 851
+  },
+  "2018-04-25": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1792
+  },
+  "2018-06-01": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1279
+  },
+  "2018-06-04": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1823
+  },
+  "2018-06-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1749
+  },
+  "2018-06-11": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1522
+  },
+  "2018-06-14": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1142
+  },
+  "2018-06-15": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1174
+  },
+  "2018-06-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1474
+  },
+  "2018-06-20": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1492
+  },
+  "2018-06-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1820
+  },
+  "2018-06-25": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1736
+  },
+  "2018-06-27": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1634
+  },
+  "2018-07-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1664
+  },
+  "2018-07-09": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1351
+  },
+  "2018-07-11": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1581
+  },
+  "2018-07-16": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1703
+  },
+  "2018-07-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1417
+  },
+  "2018-07-23": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1691
+  },
+  "2018-07-25": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1898
+  },
+  "2018-07-30": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1814
+  },
+  "2018-10-01": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1333
+  },
+  "2018-10-03": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1598
+  },
+  "2018-10-08": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1812
+  },
+  "2018-10-10": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1728
+  },
+  "2018-10-15": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1987
+  },
+  "2018-10-17": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1736
+  },
+  "2018-10-19": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1844
+  },
+  "2018-10-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1745
+  },
+  "2018-10-26": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 2096
+  },
+  "2018-10-29": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 980
+  },
+  "2018-10-31": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1595
+  },
+  "2018-11-02": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1210
+  },
+  "2018-11-05": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1751
+  },
+  "2018-11-07": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 840
+  },
+  "2018-11-09": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1039
+  },
+  "2018-11-12": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1671
+  },
+  "2018-11-14": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1459
+  },
+  "2018-11-16": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1079
+  },
+  "2018-11-21": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 133
+  },
+  "2018-11-23": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 2182
+  },
+  "2018-11-26": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1873
+  },
+  "2018-11-28": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1520
+  },
+  "2018-12-11": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1077
+  },
+  "2018-12-12": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 837
+  },
+  "2019-01-02": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1428
+  },
+  "2019-01-04": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1768
+  },
+  "2019-01-07": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1586
+  },
+  "2019-01-08": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1644
+  },
+  "2019-01-09": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1618
+  },
+  "2019-01-16": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1836
+  },
+  "2019-01-17": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1718
+  },
+  "2019-01-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1628
+  },
+  "2019-01-21": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1734
+  },
+  "2019-01-23": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1689
+  },
+  "2019-01-27": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1373
+  },
+  "2019-01-28": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1622
+  },
+  "2019-01-30": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1560
+  },
+  "2019-02-01": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 969
+  },
+  "2019-02-05": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1852
+  },
+  "2019-02-11": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1529
+  },
+  "2019-02-13": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1565
+  },
+  "2019-02-14": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1719
+  },
+  "2019-02-15": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 858
+  },
+  "2019-02-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1694
+  },
+  "2019-02-27": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1365
+  },
+  "2019-03-01": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 860
+  },
+  "2019-03-04": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 721
+  },
+  "2019-03-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1488
+  },
+  "2019-03-08": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 860
+  },
+  "2019-03-15": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 830
+  },
+  "2019-03-20": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1577
+  },
+  "2019-03-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 884
+  },
+  "2019-03-27": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1617
+  },
+  "2019-03-28": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 428
+  },
+  "2019-04-01": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 833
+  },
+  "2019-04-10": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1631
+  },
+  "2019-04-11": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1536
+  },
+  "2019-04-12": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1499
+  },
+  "2019-04-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1661
+  },
+  "2019-04-26": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1679
+  },
+  "2019-04-29": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1555
+  },
+  "2019-05-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1290
+  },
+  "2019-05-08": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 412
+  },
+  "2019-05-10": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 74
+  },
+  "2019-05-13": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1298
+  },
+  "2019-05-15": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 775
+  },
+  "2019-05-20": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1662
+  },
+  "2019-05-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 692
+  },
+  "2019-05-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1016
+  },
+  "2019-06-07": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1545
+  },
+  "2019-06-10": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1557
+  },
+  "2019-06-12": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1646
+  },
+  "2019-06-17": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1719
+  },
+  "2019-06-19": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1629
+  },
+  "2019-06-21": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 854
+  },
+  "2019-06-26": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1125
+  },
+  "2019-07-19": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 149
+  },
+  "2019-07-29": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 777
+  },
+  "2019-08-02": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 907
+  },
+  "2019-08-23": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 979
+  },
+  "2019-10-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 617
+  },
+  "2019-10-21": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1658
+  },
+  "2019-10-25": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 790
+  },
+  "2019-10-28": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 906
+  },
+  "2019-11-01": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 679
+  },
+  "2019-11-04": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 727
+  },
+  "2019-11-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 787
+  },
+  "2019-11-08": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 696
+  },
+  "2019-11-13": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 941
+  },
+  "2019-11-20": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 757
+  },
+  "2019-12-16": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 802
+  },
+  "2019-12-18": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1007
+  },
+  "2019-12-27": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 740
+  },
+  "2019-12-30": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 709
+  },
+  "2020-01-02": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 346
+  },
+  "2020-01-03": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1457
+  },
+  "2020-01-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1513
+  },
+  "2020-01-08": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1488
+  },
+  "2020-01-10": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 895
+  },
+  "2020-01-13": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1632
+  },
+  "2020-01-15": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 741
+  },
+  "2020-01-31": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1536
+  },
+  "2020-02-03": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1712
+  },
+  "2020-02-05": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 673
+  },
+  "2020-02-07": {
+   "title": "hanser】2月7日",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 772
+  },
+  "2020-02-10": {
+   "title": "hanser】2月10日哎",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 702
+  },
+  "2020-02-12": {
+   "title": "hanser】2月12日啊",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 893
+  },
+  "2020-02-14": {
+   "title": "hanser】214而已嘛 切",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1614
+  },
+  "2020-02-17": {
+   "title": "hanser】千奇百态",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 839
+  },
+  "2020-02-19": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1388
+  },
+  "2020-02-21": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 322
+  },
+  "2020-02-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1016
+  },
+  "2020-02-26": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1374
+  },
+  "2020-02-28": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 818
+  },
+  "2020-03-02": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1613
+  },
+  "2020-03-04": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 780
+  },
+  "2020-03-06": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 781
+  },
+  "2020-03-09": {
+   "title": "hanser】迟到啦！！",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1194
+  },
+  "2020-03-11": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1428
+  },
+  "2020-03-13": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 901
+  },
+  "2020-03-16": {
+   "title": "hanser】农妇三拳",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1614
+  },
+  "2020-03-18": {
+   "title": "hanser】空气稀薄",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1686
+  },
+  "2020-03-20": {
+   "title": "hanser】空气稀薄",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1086
+  },
+  "2020-03-23": {
+   "title": "hanser】周一啊",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1659
+  },
+  "2020-03-25": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 639
+  },
+  "2020-03-27": {
+   "title": "hanser】突然安静",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 913
+  },
+  "2020-03-30": {
+   "title": "hanser】春困",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 961
+  },
+  "2020-04-01": {
+   "title": "hanser】咚咚咚",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 860
+  },
+  "2020-04-03": {
+   "title": "hanser】锵锵锵",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 897
+  },
+  "2020-04-06": {
+   "title": "hanser】好冷啊！",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1646
+  },
+  "2020-04-10": {
+   "title": "hanser】回暖啦",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1079
+  },
+  "2020-04-13": {
+   "title": "hanser】又冷拉",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1629
+  },
+  "2020-04-15": {
+   "title": "hanser】疲~~~~",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 748
+  },
+  "2020-04-17": {
+   "title": "hanser】lei了lei了",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 944
+  },
+  "2020-04-20": {
+   "title": "hanser】夏天啦！",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1623
+  },
+  "2020-04-22": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1550
+  },
+  "2020-04-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1659
+  },
+  "2020-04-27": {
+   "title": "hanser】咋回事呢",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1511
+  },
+  "2020-04-29": {
+   "title": "hanser】多吃维C",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1580
+  },
+  "2020-05-01": {
+   "title": "hanser】没有意外",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 834
+  },
+  "2020-05-04": {
+   "title": "hanser】嘿嘿",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1641
+  },
+  "2020-05-06": {
+   "title": "hanser】嘿嘿",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1489
+  },
+  "2020-05-11": {
+   "title": "hanser】今晚到10点~",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 942
+  },
+  "2020-05-13": {
+   "title": "hanser】5月13",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 837
+  },
+  "2020-05-15": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1019
+  },
+  "2020-05-18": {
+   "title": "hanser】515",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 773
+  },
+  "2020-05-20": {
+   "title": "hanser】daidaidai",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 754
+  },
+  "2020-05-22": {
+   "title": "hanser】晚上好~",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 815
+  },
+  "2020-05-25": {
+   "title": "hanser】被窝是青春的坟墓",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1579
+  },
+  "2020-05-27": {
+   "title": "hanser】气氛开始升温",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 831
+  },
+  "2020-05-29": {
+   "title": "hanser】比吉拟斯憨",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 771
+  },
+  "2020-06-01": {
+   "title": "hanser】工作一小时 抖擞一整天",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1656
+  },
+  "2020-06-03": {
+   "title": "hanser】儿童节快乐~~",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1583
+  },
+  "2020-06-05": {
+   "title": "hanser】鹿乃吃憨八嘎",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 682
+  },
+  "2020-06-08": {
+   "title": "hanser】鹿乃吃憨八嘎",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 925
+  },
+  "2020-06-10": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 450
+  },
+  "2020-06-12": {
+   "title": "hanser】哎哎哎哎哎哎哎",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1556
+  },
+  "2020-06-15": {
+   "title": "hanser】泰尔德",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1307
+  },
+  "2020-06-19": {
+   "title": "hanser】鹅鹅鹅鹅鹅",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 455
+  },
+  "2020-06-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1064
+  },
+  "2020-06-26": {
+   "title": "hanser】瓶颈",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 475
+  },
+  "2020-06-29": {
+   "title": "hanser】健康美满",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1056
+  },
+  "2020-07-01": {
+   "title": "hanser】红糖姜枣",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1261
+  },
+  "2020-07-03": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1037
+  },
+  "2020-07-06": {
+   "title": "hanser】百合茉莉",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1011
+  },
+  "2020-07-08": {
+   "title": "hanser】洛神桑葚",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1284
+  },
+  "2020-07-10": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 270
+  },
+  "2020-07-13": {
+   "title": "hanser】我不是 我没有",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 750
+  },
+  "2020-07-15": {
+   "title": "hanser】新工具get！",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1276
+  },
+  "2020-07-17": {
+   "title": "hanser】新工具upgrade",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 456
+  },
+  "2020-07-20": {
+   "title": "hanser】720",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1266
+  },
+  "2020-07-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1244
+  },
+  "2020-07-27": {
+   "title": "hanser】红枣枸杞",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1263
+  },
+  "2020-07-29": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1142
+  },
+  "2020-07-31": {
+   "title": "hanser】猛龙锅里的也想要？？",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1111
+  },
+  "2020-08-03": {
+   "title": "hanser】来得正是时候",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1272
+  },
+  "2020-08-05": {
+   "title": "hanser】明天开始出差",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 673
+  },
+  "2020-08-12": {
+   "title": "hanser】出差回来~~",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1386
+  },
+  "2020-08-14": {
+   "title": "hanser】居然秋天了吗",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1191
+  },
+  "2020-08-17": {
+   "title": "hanser】周五投合唱~",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1212
+  },
+  "2020-08-19": {
+   "title": "hanser】太强了",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1197
+  },
+  "2020-08-21": {
+   "title": "hanser】跳票了QAQ",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1157
+  },
+  "2020-08-24": {
+   "title": "",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1160
+  },
+  "2020-08-26": {
+   "title": "hanser】忙忙碌碌",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 837
+  },
+  "2020-08-28": {
+   "title": "hanser】aiteaiteaite",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 241
+  },
+  "2020-08-31": {
+   "title": "",
+   "source": "douyu",
+   "has_human": false,
+   "style": "none",
+   "segments": 758
+  },
+  "2020-09-02": {
+   "title": "hanser】空心菜",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 83
+  },
+  "2020-09-04": {
+   "title": "hanser】你让我感觉像个感觉像个",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 175
+  },
+  "2020-09-14": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 106
+  },
+  "2020-09-18": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 99
+  },
+  "2020-09-21": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 31
+  },
+  "2020-09-23": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 288
+  },
+  "2020-09-25": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 40
+  },
+  "2020-09-28": {
+   "title": "hanser】佩服！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 163
+  },
+  "2020-09-30": {
+   "title": "hanser】反正有大把时光",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 232
+  },
+  "2020-10-02": {
+   "title": "hanser】6号晚上见~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 219
+  },
+  "2020-10-06": {
+   "title": "hanser】匆匆忙忙",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 78
+  },
+  "2020-10-07": {
+   "title": "hanser】紧紧张张",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 78
+  },
+  "2020-10-12": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 203
+  },
+  "2020-10-14": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 75
+  },
+  "2020-10-16": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 127
+  },
+  "2020-10-23": {
+   "title": "hanser】周末快乐~~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 97
+  },
+  "2020-10-26": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 89
+  },
+  "2020-10-28": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 178
+  },
+  "2020-10-30": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 125
+  },
+  "2020-11-02": {
+   "title": "hanser】闲鱼的一周",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 74
+  },
+  "2020-11-04": {
+   "title": "hanser】闲鱼的第三天",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 229
+  },
+  "2020-11-06": {
+   "title": "hanser】五人剧本杀",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 69
+  },
+  "2020-11-09": {
+   "title": "hanser】呀要迟到要迟到",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 177
+  },
+  "2020-11-11": {
+   "title": "hanser】年末加油",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 148
+  },
+  "2020-11-13": {
+   "title": "hanser】变！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 71
+  },
+  "2020-11-16": {
+   "title": "hanser】我不能悲伤的坐在你身旁",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 218
+  },
+  "2020-11-18": {
+   "title": "hanser】被窝是青春的坟墓",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 406
+  },
+  "2020-11-20": {
+   "title": "hanser】9点游戏",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 77
+  },
+  "2020-11-23": {
+   "title": "hanser】积少成多",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 23
+  },
+  "2020-11-25": {
+   "title": "hanser】少聚多散",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 51
+  },
+  "2020-11-30": {
+   "title": "hanser】小别",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 193
+  },
+  "2020-12-07": {
+   "title": "hanser】哇！！！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 256
+  },
+  "2020-12-09": {
+   "title": "hanser】哎！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 62
+  },
+  "2020-12-14": {
+   "title": "hanser】奔奔走走",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 72
+  },
+  "2020-12-16": {
+   "title": "hanser】年末干巴碟",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 62
+  },
+  "2020-12-17": {
+   "title": "hanser】幻书启世录",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 73
+  },
+  "2020-12-21": {
+   "title": "hanser】第一次因为干饭迟到",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 175
+  },
+  "2020-12-23": {
+   "title": "hanser】第一次因为干饭迟到",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 100
+  },
+  "2020-12-28": {
+   "title": "hanser】转校生的仪式",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 73
+  },
+  "2020-12-30": {
+   "title": "hanser】2020的小尾巴~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 464
+  },
+  "2021-01-01": {
+   "title": "hanser】元旦快乐！！！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 35
+  },
+  "2021-01-04": {
+   "title": "hanser】2021了呢！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 90
+  },
+  "2021-01-06": {
+   "title": "hanser】哈啊~（哈欠）",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 50
+  },
+  "2021-01-08": {
+   "title": "hanser】第二次干饭迟到",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 75
+  },
+  "2021-01-11": {
+   "title": "hanser】0111",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 80
+  },
+  "2021-01-13": {
+   "title": "hanser】寒潮没完了！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 69
+  },
+  "2021-01-18": {
+   "title": "hanser】哎呀糖吃多了！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 55
+  },
+  "2021-01-20": {
+   "title": "hanser】急事处理 今晚不播 抱歉！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 224
+  },
+  "2021-01-22": {
+   "title": "hanser】快过年啦！！！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 58
+  },
+  "2021-01-25": {
+   "title": "hanser】全都是泡沫！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 224
+  },
+  "2021-01-27": {
+   "title": "hanser】年前也要勤奋工作！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 146
+  },
+  "2021-01-29": {
+   "title": "hanser】就地过年好哇",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 138
+  },
+  "2021-02-01": {
+   "title": "hanser】囤年货嘞",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 205
+  },
+  "2021-02-03": {
+   "title": "hanser】准备好过年了嘛~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 72
+  },
+  "2021-02-05": {
+   "title": "hanser】9点玩mc",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 184
+  },
+  "2021-02-08": {
+   "title": "hanser】换新麦了捏~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 250
+  },
+  "2021-02-10": {
+   "title": "hanser】新年快乐啊！！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 89
+  },
+  "2021-02-15": {
+   "title": "hanser】周三见！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 59
+  },
+  "2021-02-17": {
+   "title": "hanser】我还是铁",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 81
+  },
+  "2021-02-19": {
+   "title": "hanser】嗯混护嗓",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 117
+  },
+  "2021-02-22": {
+   "title": "hanser】这周要出个大差",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 192
+  },
+  "2021-02-26": {
+   "title": "hanser】周三周五出差啦",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 24
+  },
+  "2021-03-01": {
+   "title": "hanser】这周三五也出差呀",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 118
+  },
+  "2021-03-08": {
+   "title": "hanser】哇啊 好久不见",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 203
+  },
+  "2021-03-10": {
+   "title": "hanser】一年之计在于春",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 113
+  },
+  "2021-03-12": {
+   "title": "hanser】植树好啊植树妙",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 144
+  },
+  "2021-03-15": {
+   "title": "hanser】好春光",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 123
+  },
+  "2021-03-17": {
+   "title": "hanser】gang！eieiei",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 107
+  },
+  "2021-03-19": {
+   "title": "hanser】今晚是使君",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 115
+  },
+  "2021-03-22": {
+   "title": "hanser】这周只播周一",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 144
+  },
+  "2021-03-31": {
+   "title": "hanser】还记得我吗",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 251
+  },
+  "2021-04-02": {
+   "title": "hanser】下周完整正常直播~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 528
+  },
+  "2021-04-05": {
+   "title": "hanser】全勤的一周呀",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 139
+  },
+  "2021-04-07": {
+   "title": "hanser】我以为会全勤QAQ",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 105
+  },
+  "2021-04-09": {
+   "title": "hanser】出差啦 16号见~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 316
+  },
+  "2021-04-16": {
+   "title": "hanser】顺利抵达~~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 117
+  },
+  "2021-04-19": {
+   "title": "hanser】懵",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 148
+  },
+  "2021-04-21": {
+   "title": "hanser】游戏：daisuki",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 93
+  },
+  "2021-04-23": {
+   "title": "hanser】游戏：家畜娘",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 23
+  },
+  "2021-04-28": {
+   "title": "hanser】春天注意别生病啦！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 146
+  },
+  "2021-04-30": {
+   "title": "hanser】注意别病啦！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 102
+  },
+  "2021-05-03": {
+   "title": "hanser】哎哟 发炎",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 113
+  },
+  "2021-05-05": {
+   "title": "hanser】假期结束了吧",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 177
+  },
+  "2021-05-07": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 82
+  },
+  "2021-05-12": {
+   "title": "hanser】晚上好~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 111
+  },
+  "2021-05-14": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 206
+  },
+  "2021-05-17": {
+   "title": "hanser】知了~知了~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 94
+  },
+  "2021-05-19": {
+   "title": "hanser】种植西瓜",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 116
+  },
+  "2021-05-21": {
+   "title": "hanser】咋啥都在涨价啊",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 278
+  },
+  "2021-05-24": {
+   "title": "hanser】muramura",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 191
+  },
+  "2021-05-26": {
+   "title": "hanser】月亮有比月饼好吃吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 100
+  },
+  "2021-06-02": {
+   "title": "hanser】龙卷风！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 214
+  },
+  "2021-06-04": {
+   "title": "hanser】出差月",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 148
+  },
+  "2021-06-18": {
+   "title": "hanser】周易建",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 252
+  },
+  "2021-06-21": {
+   "title": "hanser】打雷下雨",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 185
+  },
+  "2021-06-23": {
+   "title": "hanser】录歌录废了",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 74
+  },
+  "2021-06-25": {
+   "title": "hanser】昏昏沉沉",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 147
+  },
+  "2021-06-28": {
+   "title": "hanser】dododododo",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 318
+  },
+  "2021-06-30": {
+   "title": "hanser】炎炎夏日",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 278
+  },
+  "2021-07-05": {
+   "title": "hanser】出差中",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 279
+  },
+  "2021-07-14": {
+   "title": "hanser】嘀嗒嘀嗒嘀",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 167
+  },
+  "2021-07-16": {
+   "title": "hanser】恍如隔世",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 172
+  },
+  "2021-07-21": {
+   "title": "hanser】stop thinking",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 109
+  },
+  "2021-07-23": {
+   "title": "hanser】谨防夏季病",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 102
+  },
+  "2021-07-28": {
+   "title": "hanser】倒二天",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 118
+  },
+  "2021-07-30": {
+   "title": "hanser】感谢陪伴~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 154
+  },
+  "2021-08-06": {
+   "title": "hanser】感谢陪伴~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 465
+  },
+  "2021-08-23": {
+   "title": "hanser】感谢陪伴~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 264
+  },
+  "2021-10-05": {
+   "title": "纯测试 无内容",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 752
+  },
+  "2021-10-08": {
+   "title": "请多指教",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 97
+  },
+  "2021-10-10": {
+   "title": "请多指教",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 177
+  },
+  "2021-10-11": {
+   "title": "打起精神上班上学咯",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 238
+  },
+  "2021-10-13": {
+   "title": "夏天夏天悄悄过...根本过不去!",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 149
+  },
+  "2021-10-15": {
+   "title": "秋天在哪里呀秋天在哪里",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 181
+  },
+  "2021-10-17": {
+   "title": "无内容",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 289
+  },
+  "2021-10-18": {
+   "title": "高强度补班儿",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 86
+  },
+  "2021-10-20": {
+   "title": "抢先玩AVG 葬花",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 239
+  },
+  "2021-10-22": {
+   "title": "继续玩葬花",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 159
+  },
+  "2021-10-27": {
+   "title": "划水 看演唱会录播聊天",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 83
+  },
+  "2021-10-29": {
+   "title": "无内容",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 31
+  },
+  "2021-11-01": {
+   "title": "呀迟到了！！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 176
+  },
+  "2021-11-03": {
+   "title": "不参加不参加",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 190
+  },
+  "2021-11-05": {
+   "title": "不参加嘞~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 126
+  },
+  "2021-11-08": {
+   "title": "怎么就立冬了呢！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 84
+  },
+  "2021-11-09": {
+   "title": "划水儿 看片儿",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 125
+  },
+  "2021-11-10": {
+   "title": "周末又要出差啦",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 204
+  },
+  "2021-11-16": {
+   "title": "回家啦",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 56
+  },
+  "2021-11-17": {
+   "title": "我的快乐是熬夜做的",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 254
+  },
+  "2021-11-19": {
+   "title": "周末好哇",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 59
+  },
+  "2021-11-22": {
+   "title": "标题随便写",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 154
+  },
+  "2021-11-24": {
+   "title": "你就不能做到早睡早起吗！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 234
+  },
+  "2021-11-26": {
+   "title": "我做到早睡早起了！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 75
+  },
+  "2021-11-29": {
+   "title": "气候这么怪有没有人人的责任",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 94
+  },
+  "2021-12-01": {
+   "title": "终于有冬天的感觉啦",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 306
+  },
+  "2021-12-03": {
+   "title": "宅久了运动也要适量",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 84
+  },
+  "2021-12-06": {
+   "title": "有中年危机那有青年危机吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 95
+  },
+  "2021-12-08": {
+   "title": "向月亮出发反正别停下！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 163
+  },
+  "2021-12-10": {
+   "title": "你好 茂密人生！！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 162
+  },
+  "2021-12-14": {
+   "title": "无内容 划水看番",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 370
+  },
+  "2021-12-15": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 174
+  },
+  "2021-12-17": {
+   "title": "艰难回家",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 78
+  },
+  "2021-12-20": {
+   "title": "游戏有防沉迷是因为会沉迷",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 291
+  },
+  "2021-12-22": {
+   "title": "不自律是工作效率最大的敌人！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 63
+  },
+  "2021-12-24": {
+   "title": "平安夜快乐呀",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 69
+  },
+  "2021-12-27": {
+   "title": "年末~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 90
+  },
+  "2021-12-30": {
+   "title": "元旦快乐呀~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 102
+  },
+  "2022-01-03": {
+   "title": "新的一年~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 230
+  },
+  "2022-01-05": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 137
+  },
+  "2022-01-07": {
+   "title": "不知道什么标题",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 119
+  },
+  "2022-01-10": {
+   "title": "络腮胡保暖吗",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 110
+  },
+  "2022-01-12": {
+   "title": "墨镜能保暖吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 108
+  },
+  "2022-01-14": {
+   "title": "出差顺利出差顺利",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 120
+  },
+  "2022-01-19": {
+   "title": "好几天都是蒸肉！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 165
+  },
+  "2022-01-21": {
+   "title": "店都开始关门儿了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 97
+  },
+  "2022-01-23": {
+   "title": "看片儿划水儿",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 136
+  },
+  "2022-01-24": {
+   "title": "卯足劲儿等过年",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 114
+  },
+  "2022-01-26": {
+   "title": "不经意玩的梗可能会成现实",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 318
+  },
+  "2022-01-28": {
+   "title": "up们的爆肝季",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 176
+  },
+  "2022-01-30": {
+   "title": "终摆（看片划水",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 129
+  },
+  "2022-02-08": {
+   "title": "复工咯！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 253
+  },
+  "2022-02-09": {
+   "title": "想打一夜的游戏",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 168
+  },
+  "2022-02-11": {
+   "title": "突然的任务",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 163
+  },
+  "2022-02-13": {
+   "title": "看片儿审视自己配的怎样",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 193
+  },
+  "2022-02-14": {
+   "title": "来吧！春天",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 233
+  },
+  "2022-02-16": {
+   "title": "开学的该收收心了",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 190
+  },
+  "2022-02-18": {
+   "title": "晚上好~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 227
+  },
+  "2022-02-20": {
+   "title": "人类的身体真是麻烦",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 327
+  },
+  "2022-02-21": {
+   "title": "寒风刺骨啊啊",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 75
+  },
+  "2022-02-23": {
+   "title": "自制力",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 130
+  },
+  "2022-02-25": {
+   "title": "周末啦～",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 81
+  },
+  "2022-02-27": {
+   "title": "二爷春风似剪刀",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 179
+  },
+  "2022-02-28": {
+   "title": "哇哦 月底",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 212
+  },
+  "2022-03-02": {
+   "title": "哇哦 月头",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 174
+  },
+  "2022-03-03": {
+   "title": "明儿出差 今天补班",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 252
+  },
+  "2022-03-07": {
+   "title": "这周正常播",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 144
+  },
+  "2022-03-09": {
+   "title": "呀！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 99
+  },
+  "2022-03-11": {
+   "title": "突然升温",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 156
+  },
+  "2022-03-14": {
+   "title": "给我躲进昏暗的房间沐浴显示器冷光",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 138
+  },
+  "2022-03-16": {
+   "title": "棉花能导电吗",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 206
+  },
+  "2022-03-18": {
+   "title": "奶粉跟肥肉很配哦！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 127
+  },
+  "2022-03-21": {
+   "title": "持续降雨",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 106
+  },
+  "2022-03-23": {
+   "title": "冷饭不炒热了吃会浪费",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 145
+  },
+  "2022-03-25": {
+   "title": "倒春寒啦！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 259
+  },
+  "2022-03-28": {
+   "title": "喵汪嘎咩牟～",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 106
+  },
+  "2022-03-30": {
+   "title": "凉快～",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 161
+  },
+  "2022-04-01": {
+   "title": "购物前要注意排雷",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 128
+  },
+  "2022-04-04": {
+   "title": "天干物燥 注意防火",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 133
+  },
+  "2022-04-06": {
+   "title": "偶尔倦怠是OK的",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 178
+  },
+  "2022-04-08": {
+   "title": "春风扯裤腿",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 173
+  },
+  "2022-04-11": {
+   "title": "热起来啦！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 161
+  },
+  "2022-04-13": {
+   "title": "老番 常看常新！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 166
+  },
+  "2022-04-15": {
+   "title": "学习无止尽！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 123
+  },
+  "2022-04-18": {
+   "title": "措手不及啊",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 195
+  },
+  "2022-04-20": {
+   "title": "继续看老番",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 135
+  },
+  "2022-04-22": {
+   "title": "呀 查房",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 73
+  },
+  "2022-04-25": {
+   "title": "长假要来啦",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 61
+  },
+  "2022-04-27": {
+   "title": "今天也看老番呀",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 127
+  },
+  "2022-04-29": {
+   "title": "长假愉快呀！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 211
+  },
+  "2022-05-06": {
+   "title": "你的下一个盼头找到了吗～",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 262
+  },
+  "2022-05-09": {
+   "title": "准备迎接爆肝季！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 223
+  },
+  "2022-05-11": {
+   "title": "警惕换季病！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 105
+  },
+  "2022-05-13": {
+   "title": "高速旋转就一定能升天吗",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 163
+  },
+  "2022-05-15": {
+   "title": "天天开心～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 236
+  },
+  "2022-05-16": {
+   "title": "人类何时战胜过敏",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 264
+  },
+  "2022-05-18": {
+   "title": "看番看番～",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 196
+  },
+  "2022-05-20": {
+   "title": "水友歌会~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 79
+  },
+  "2022-05-23": {
+   "title": "如果你突然打了个喷嚏~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 121
+  },
+  "2022-05-25": {
+   "title": "不 你来的正是时候~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 110
+  },
+  "2022-05-26": {
+   "title": "继续看番呐~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 126
+  },
+  "2022-05-27": {
+   "title": "毕业了也会有很多考前冲刺的体验",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 64
+  },
+  "2022-05-30": {
+   "title": "经历一定会成为经验吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 144
+  },
+  "2022-06-01": {
+   "title": "童言无忌",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 86
+  },
+  "2022-06-07": {
+   "title": "6月随缘直播~做个人专辑去啦",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 37
+  },
+  "2022-06-18": {
+   "title": "6月随缘直播~做个人专辑去啦",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 299
+  },
+  "2022-07-01": {
+   "title": "复播第一天～",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 117
+  },
+  "2022-07-04": {
+   "title": "每天做梦都都是版号",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 165
+  },
+  "2022-07-06": {
+   "title": "厦门很凉爽～",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 278
+  },
+  "2022-07-08": {
+   "title": "和小缘玩游戏",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 73
+  },
+  "2022-07-11": {
+   "title": "谢谢惠顾～～",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 87
+  },
+  "2022-07-13": {
+   "title": "呀！承蒙厚爱！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 96
+  },
+  "2022-07-15": {
+   "title": "跟小缘继续双人成型~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 77
+  },
+  "2022-07-18": {
+   "title": "换位思考是销售的第一步",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 168
+  },
+  "2022-07-20": {
+   "title": "旧物里怎么区分纯废物和承载记忆的物品",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 65
+  },
+  "2022-07-22": {
+   "title": "经历磨难也不一定有默契",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 146
+  },
+  "2022-07-25": {
+   "title": "好热哇啊！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 58
+  },
+  "2022-07-27": {
+   "title": "人类的什么可以被瞬间改变",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 69
+  },
+  "2022-07-29": {
+   "title": "",
+   "source": "official",
+   "has_human": false,
+   "style": "none",
+   "segments": 2397
+  },
+  "2022-08-08": {
+   "title": "如果要搬砖就无法拥抱你QAQ",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 122
+  },
+  "2022-08-09": {
+   "title": "如果要搬砖就无法拥抱你QAQ",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1753
+  },
+  "2022-08-10": {
+   "title": "人类的事情关猫猫什么事喵~~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 35
+  },
+  "2022-08-12": {
+   "title": "不怕不怕",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 114
+  },
+  "2022-08-15": {
+   "title": "像被追赶着一样!",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 49
+  },
+  "2022-08-16": {
+   "title": "把fate看完!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 141
+  },
+  "2022-08-17": {
+   "title": "把fate看完完完!",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 72
+  },
+  "2022-08-19": {
+   "title": "五人剧本杀!",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 32
+  },
+  "2022-08-21": {
+   "title": "在出差,但是凑时长",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 81
+  },
+  "2022-08-27": {
+   "title": "聊聊天 补时长",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 1037
+  },
+  "2022-09-19": {
+   "title": "回家了!",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 48
+  },
+  "2022-09-21": {
+   "title": "随便播播~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 34
+  },
+  "2022-09-28": {
+   "title": "和小缘一起播一会儿",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 44
+  },
+  "2022-09-29": {
+   "title": "再和小缘一起播一会儿",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 438
+  },
+  "2022-10-03": {
+   "title": "朋友们假期愉快呀~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 96
+  },
+  "2022-10-09": {
+   "title": "每次躺着伸懒腰都觉得自己有1m8",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 119
+  },
+  "2022-10-10": {
+   "title": "每次躺着伸懒腰都觉得自己有1m8",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 1
+  },
+  "2022-10-11": {
+   "title": "加播3h黎轨～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 196
+  },
+  "2022-10-12": {
+   "title": "手冻脚冻心冻！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 63
+  },
+  "2022-10-14": {
+   "title": "搓完死皮鞋码能小几号?",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 133
+  },
+  "2022-10-17": {
+   "title": "搓完死皮鞋码能小几号?",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 230
+  },
+  "2022-10-19": {
+   "title": "出差着 本周135不定时开~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 17
+  },
+  "2022-10-21": {
+   "title": "出差着 本周135不定时开~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 64
+  },
+  "2022-10-24": {
+   "title": "继续打电动~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 16
+  },
+  "2022-10-26": {
+   "title": "懒腰伸多了会变成长臂猿吧！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 56
+  },
+  "2022-10-28": {
+   "title": "秋困要打起精神",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 121
+  },
+  "2022-10-31": {
+   "title": "又是游戏礼拜一~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 31
+  },
+  "2022-11-02": {
+   "title": "年年都是本命年",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 72
+  },
+  "2022-11-04": {
+   "title": "老寒腿要发作了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 217
+  },
+  "2022-11-07": {
+   "title": "黎轨1啥时候结束呀",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 6
+  },
+  "2022-11-08": {
+   "title": "",
+   "source": "official",
+   "has_human": false,
+   "style": "none",
+   "segments": 1284
+  },
+  "2022-11-09": {
+   "title": "冬天好像一年比一年推迟了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 136
+  },
+  "2022-11-11": {
+   "title": "囤吃的一定要注意观察保质期",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 67
+  },
+  "2022-11-13": {
+   "title": "怎么还在休息 打一下电动好不好",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 181
+  },
+  "2022-11-14": {
+   "title": "还在打电动！还打！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 47
+  },
+  "2022-11-15": {
+   "title": "想快点打黎轨2！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 37
+  },
+  "2022-11-16": {
+   "title": "直播投稿两手抓好难(；ﾟДﾟ)",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 37
+  },
+  "2022-11-18": {
+   "title": "没有了回忆时间就没了概念呀",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 72
+  },
+  "2022-11-20": {
+   "title": "这两天必须通关黎轨1！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 9
+  },
+  "2022-11-21": {
+   "title": "通关吧！黎之轨迹~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 9
+  },
+  "2022-11-23": {
+   "title": "hey 没想到吧 我没出差",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 48
+  },
+  "2022-11-24": {
+   "title": "开始黎轨2啦！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 29
+  },
+  "2022-11-27": {
+   "title": "弟弟来做客~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 18
+  },
+  "2022-12-04": {
+   "title": "又是一年年底啊",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 47
+  },
+  "2022-12-05": {
+   "title": "游戏打个开头就停真的难受！",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 16
+  },
+  "2022-12-07": {
+   "title": "兄弟姐妹~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 33
+  },
+  "2022-12-09": {
+   "title": "厦门会有一天下雪吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 99
+  },
+  "2022-12-12": {
+   "title": "黎轨2 才第二章呢",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 6
+  },
+  "2022-12-14": {
+   "title": "先看邮件 再打游戏~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 61
+  },
+  "2022-12-15": {
+   "title": "打黎轨～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1724
+  },
+  "2022-12-16": {
+   "title": "锅边好吃但是好烫！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 216
+  },
+  "2022-12-18": {
+   "title": "现在是电动时间！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 18
+  },
+  "2022-12-19": {
+   "title": "礼拜一~~~打电动~~~~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1595
+  },
+  "2022-12-21": {
+   "title": "习俗那可都是文化呀~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 38
+  },
+  "2022-12-23": {
+   "title": "当音乐区up主真是太好啦!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 40
+  },
+  "2022-12-26": {
+   "title": "游戏的怪也打了我 为什么是我“打游戏”",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1551
+  },
+  "2022-12-27": {
+   "title": "随便回溯时间会翻车的!（打电动",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1604
+  },
+  "2022-12-31": {
+   "title": "只跨个年就下～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 16
+  },
+  "2023-01-02": {
+   "title": "几岁开始会失去穿越二次元的能力",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 80
+  },
+  "2023-01-03": {
+   "title": "几岁开始梦不到在玩的游戏",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 21
+  },
+  "2023-01-06": {
+   "title": "蚊子冬天都是不吃不喝的吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 41
+  },
+  "2023-01-09": {
+   "title": "黎轨2完结篇~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 2410
+  },
+  "2023-01-11": {
+   "title": "平凡日常是连续发生的奇迹",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 26
+  },
+  "2023-01-13": {
+   "title": "你们都下雪了吗~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 81
+  },
+  "2023-01-16": {
+   "title": "看看老番剧~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 3
+  },
+  "2023-01-17": {
+   "title": "继续看完老番剧~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 7
+  },
+  "2023-01-18": {
+   "title": "你会和10年前的自己打起来吗",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 49
+  },
+  "2023-01-20": {
+   "title": "享乐太过也伤身 卷得太猛易致病",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 114
+  },
+  "2023-01-23": {
+   "title": "读书回1",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 34
+  },
+  "2023-01-24": {
+   "title": "开一整晚的箱",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 84
+  },
+  "2023-01-25": {
+   "title": "播完今天我再放年假",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 110
+  },
+  "2023-02-03": {
+   "title": "假放完啦!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 137
+  },
+  "2023-02-06": {
+   "title": "读书回 2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 86
+  },
+  "2023-02-07": {
+   "title": "看看番~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1363
+  },
+  "2023-02-08": {
+   "title": "你宿舍的墙是黄色的吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 104
+  },
+  "2023-02-10": {
+   "title": "这是你掉的金狼还是银狼",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 14
+  },
+  "2023-02-14": {
+   "title": "出差中也不忘营业",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 288
+  },
+  "2023-02-15": {
+   "title": "嗓子冒烟 不宜聊天",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 31
+  },
+  "2023-02-16": {
+   "title": "看别人恋爱有意思吼",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 2
+  },
+  "2023-02-17": {
+   "title": "春天在哪里呀在哪里~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 167
+  },
+  "2023-02-20": {
+   "title": "读书回 3~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 60
+  },
+  "2023-02-21": {
+   "title": "文艺 清新 补番",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 6
+  },
+  "2023-02-22": {
+   "title": "八卦是人类永远的榨菜",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 55
+  },
+  "2023-02-23": {
+   "title": "补番~补去宇宙~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1531
+  },
+  "2023-02-24": {
+   "title": "春可以挂脖子上了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 140
+  },
+  "2023-02-27": {
+   "title": "读书回4~~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 102
+  },
+  "2023-02-28": {
+   "title": "2月尾巴补补番",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 936
+  },
+  "2023-03-03": {
+   "title": "秋裤可以脱掉了吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 134
+  },
+  "2023-03-06": {
+   "title": "读书回5~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 794
+  },
+  "2023-03-08": {
+   "title": "脏话本是脏东西要擦干净用~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 39
+  },
+  "2023-03-10": {
+   "title": "不需等天晴 马上就前去~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 217
+  },
+  "2023-03-13": {
+   "title": "要出差了 今天随便播播~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 152
+  },
+  "2023-03-17": {
+   "title": "二分之一~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 22
+  },
+  "2023-03-20": {
+   "title": "读书回6-宋朝艺术",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 110
+  },
+  "2023-03-21": {
+   "title": "跟阿毛打游戏~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 2458
+  },
+  "2023-03-22": {
+   "title": "day2 跟阿毛打游戏~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 2307
+  },
+  "2023-03-24": {
+   "title": "好大的雨~~虎纹鲨雨~~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 74
+  },
+  "2023-03-31": {
+   "title": "恢复中 轻巧播~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1181
+  },
+  "2023-04-03": {
+   "title": "康复中 看看电子榨菜吧",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 19
+  },
+  "2023-04-05": {
+   "title": "依然在康复中 继续电子榨菜吧",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 29
+  },
+  "2023-04-06": {
+   "title": "跟阿毛打游戏~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 9
+  },
+  "2023-04-07": {
+   "title": "水龙头里的水会过期吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 231
+  },
+  "2023-04-10": {
+   "title": "读书回7 元代艺术",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 249
+  },
+  "2023-04-11": {
+   "title": "《凯瑟琳》FB~day2",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 1671
+  },
+  "2023-04-12": {
+   "title": "日常就是烦恼和喜悦堆积而成的呀~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 80
+  },
+  "2023-04-14": {
+   "title": "人类的喜和喜其实都不相通嘛",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 83
+  },
+  "2023-04-17": {
+   "title": "读书回8 明清艺术",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 56
+  },
+  "2023-04-18": {
+   "title": "凯瑟琳 FB day4",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 110
+  },
+  "2023-04-19": {
+   "title": "闽南人的心灵鸡汤可以叫心灵佛跳墙吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 56
+  },
+  "2023-04-24": {
+   "title": "VR联动~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 232
+  },
+  "2023-04-25": {
+   "title": "漫无目的播~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 69
+  },
+  "2023-04-26": {
+   "title": "游戏会吃掉你的时间！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 214
+  },
+  "2023-04-27": {
+   "title": "越长大越没自制力吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 38
+  },
+  "2023-04-28": {
+   "title": "假期最累的是不是高速公路",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 215
+  },
+  "2023-04-30": {
+   "title": "byon",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 27
+  },
+  "2023-05-01": {
+   "title": "读书回9 明清艺术2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 30
+  },
+  "2023-05-03": {
+   "title": "地球online也会有长草期吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 68
+  },
+  "2023-05-05": {
+   "title": "晒多太阳 晚上就好睡",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 235
+  },
+  "2023-05-08": {
+   "title": "读书回10 近代艺术(完)",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 32
+  },
+  "2023-05-11": {
+   "title": "阈值越低越是其乐无穷哇!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 50
+  },
+  "2023-05-12": {
+   "title": "过于集中就会忘记时间流逝",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 132
+  },
+  "2023-05-15": {
+   "title": "XD 天天开心",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 243
+  },
+  "2023-05-17": {
+   "title": "谢谢大家的视频~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 35
+  },
+  "2023-05-19": {
+   "title": "踏上旅途~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 155
+  },
+  "2023-05-22": {
+   "title": "3D回聊天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 144
+  },
+  "2023-05-23": {
+   "title": "4D聊天回",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 153
+  },
+  "2023-05-24": {
+   "title": "5D回",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 579
+  },
+  "2023-05-26": {
+   "title": "",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 433
+  },
+  "2023-05-29": {
+   "title": "提前完成工作任务真快乐",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 45
+  },
+  "2023-06-01": {
+   "title": "今天的你长大了吗~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 150
+  },
+  "2023-06-07": {
+   "title": "提前下班令人精神抖擞",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 625
+  },
+  "2023-06-09": {
+   "title": "让我摸个鱼吧~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 92
+  },
+  "2023-06-13": {
+   "title": "",
+   "source": "official",
+   "has_human": false,
+   "style": "none",
+   "segments": 1088
+  },
+  "2023-06-15": {
+   "title": "逛逛美泉花园",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 551
+  },
+  "2023-06-17": {
+   "title": "",
+   "source": "official",
+   "has_human": false,
+   "style": "none",
+   "segments": 1186
+  },
+  "2023-06-21": {
+   "title": "播不满？混！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 114
+  },
+  "2023-06-22": {
+   "title": "再混一天吧～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 36
+  },
+  "2023-06-23": {
+   "title": "夏天你的手长倒刺吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 176
+  },
+  "2023-06-27": {
+   "title": "继续看NANA～",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 22
+  },
+  "2023-06-28": {
+   "title": "平头会不会扎坏枕头",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 89
+  },
+  "2023-06-29": {
+   "title": "最后再划水一天！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 39
+  },
+  "2023-06-30": {
+   "title": "暑假愉快~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 124
+  },
+  "2023-07-03": {
+   "title": "读书回：胡思乱想消除指南1",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 34
+  },
+  "2023-07-05": {
+   "title": "那也是你的错觉！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 35
+  },
+  "2023-07-07": {
+   "title": "夏天你会去海边吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 267
+  },
+  "2023-07-10": {
+   "title": "猫眼不会被闪瞎",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 310
+  },
+  "2023-07-12": {
+   "title": "怎么没有知了叫哇",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 27
+  },
+  "2023-07-14": {
+   "title": "空调开久当心流鼻血！",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 72
+  },
+  "2023-07-17": {
+   "title": "开始下雨了好诶!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 93
+  },
+  "2023-07-19": {
+   "title": "美女加微恐好棒啊",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 24
+  },
+  "2023-07-21": {
+   "title": "毛怪代逛bw",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 826
+  },
+  "2023-07-22": {
+   "title": "毛怪代逛bw",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 435
+  },
+  "2023-07-23": {
+   "title": "bw即将收尾",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 34
+  },
+  "2023-07-26": {
+   "title": "鸟憨联播day1~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 587
+  },
+  "2023-07-27": {
+   "title": "鸟憨联播day222~",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 136
+  },
+  "2023-07-31": {
+   "title": "狠狠补时长",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 12
+  },
+  "2023-08-02": {
+   "title": "星云和膝盖的淤青不是很像吗",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 99
+  },
+  "2023-08-04": {
+   "title": "可以开始做暑假戒断反应应对了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 185
+  },
+  "2023-08-07": {
+   "title": "天气炎热多多喝水",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 572
+  },
+  "2023-08-09": {
+   "title": "有盼头才有动力生活",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 86
+  },
+  "2023-08-10": {
+   "title": "加播 邮件念完～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 545
+  },
+  "2023-08-11": {
+   "title": "葱花浓郁了很像脚臭啊",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 72
+  },
+  "2023-08-14": {
+   "title": "春困是真的很困呢",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 50
+  },
+  "2023-08-16": {
+   "title": "哐哐打雷啊",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 24
+  },
+  "2023-08-18": {
+   "title": "小学现在还有秋游吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 194
+  },
+  "2023-08-21": {
+   "title": "你的假期焦虑传给我啦！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 361
+  },
+  "2023-08-23": {
+   "title": "夏天吃不到冰的真的会玉玉",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 64
+  },
+  "2023-08-25": {
+   "title": "拼效果抵抗的时候到了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 183
+  },
+  "2023-08-28": {
+   "title": "小播一小时～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 482
+  },
+  "2023-08-30": {
+   "title": "暴晒等日落/再混一小时",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 925
+  },
+  "2023-09-06": {
+   "title": "回到厦门~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1041
+  },
+  "2023-09-07": {
+   "title": "打铁补班儿～",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1592
+  },
+  "2023-09-08": {
+   "title": "夏日已消散殆尽！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 140
+  },
+  "2023-09-11": {
+   "title": "好学生文具多不多",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 83
+  },
+  "2023-09-13": {
+   "title": "辉夜中配看完呀",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 56
+  },
+  "2023-09-15": {
+   "title": "浪费了超难吃的食物怪食客还是怪厨师",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 95
+  },
+  "2023-09-18": {
+   "title": "凉爽的天气",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 150
+  },
+  "2023-09-20": {
+   "title": "6人剧本杀!",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 1755
+  },
+  "2023-09-22": {
+   "title": "你的假期即将到账",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1420
+  },
+  "2023-09-25": {
+   "title": "胡思乱想消除指南8",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 51
+  },
+  "2023-09-27": {
+   "title": "最久睡过几小时呢",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 211
+  },
+  "2023-09-29": {
+   "title": "五人剧本杀~中秋快乐",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 8
+  },
+  "2023-10-02": {
+   "title": "云旅游三亚和大理咯",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 138
+  },
+  "2023-10-04": {
+   "title": "信件盲盒",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 88
+  },
+  "2023-10-06": {
+   "title": "假期留下了美好回忆吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 142
+  },
+  "2023-10-10": {
+   "title": "读书回：胡思乱想消除指南9",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 111
+  },
+  "2023-10-11": {
+   "title": "没有娱乐时间 怎么结束一天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1802
+  },
+  "2023-10-12": {
+   "title": "主播一生要想多少标题",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 117
+  },
+  "2023-10-17": {
+   "title": "主播一生要想多少话题",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 57
+  },
+  "2023-10-18": {
+   "title": "忽冷忽热的天气",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 141
+  },
+  "2023-10-20": {
+   "title": "主播都是e人 这是误解！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 145
+  },
+  "2023-10-23": {
+   "title": "读书回：胡思乱想消除指南10",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 87
+  },
+  "2023-10-25": {
+   "title": "我的观众真的没有女校男老师吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 74
+  },
+  "2023-10-29": {
+   "title": "补班儿~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 272
+  },
+  "2023-10-30": {
+   "title": "住手 你已经被包围了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1398
+  },
+  "2023-11-01": {
+   "title": "缓慢掏出保温杯",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 506
+  },
+  "2023-11-08": {
+   "title": "鲸纹鲨鱼",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 62
+  },
+  "2023-11-10": {
+   "title": "跟发小一起播一下",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 190
+  },
+  "2023-11-13": {
+   "title": "读书回：胡思乱想消除指南11",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 142
+  },
+  "2023-11-14": {
+   "title": "打p5的第一天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1613
+  },
+  "2023-11-15": {
+   "title": "打p5的第二天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1581
+  },
+  "2023-11-17": {
+   "title": "年底啦年底啦",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 63
+  },
+  "2023-11-19": {
+   "title": "打p5的第三天",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 3
+  },
+  "2023-11-20": {
+   "title": "毛憨电台-我有一个朋友...",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 22
+  },
+  "2023-11-24": {
+   "title": "碰到同好就多社交!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 244
+  },
+  "2023-11-27": {
+   "title": "晚点看新书～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 107
+  },
+  "2023-11-28": {
+   "title": "打p5的第四天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1405
+  },
+  "2023-11-29": {
+   "title": "打P5的第五天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 10
+  },
+  "2023-12-01": {
+   "title": "肝脏不是准点上工的吧",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 53
+  },
+  "2023-12-04": {
+   "title": "读书回：天使脸意大利杀人案",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 183
+  },
+  "2023-12-05": {
+   "title": "打p5的第六天!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1431
+  },
+  "2023-12-06": {
+   "title": "打P5的第七天诶~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1385
+  },
+  "2023-12-07": {
+   "title": "打p5的第八天呢!",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 6
+  },
+  "2023-12-08": {
+   "title": "换被套是最繁重的家务",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 140
+  },
+  "2023-12-11": {
+   "title": "跟鲨鱼少女一起做鲨鱼憨八嘎",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 66
+  },
+  "2023-12-12": {
+   "title": "打P5的第⑨天~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1598
+  },
+  "2023-12-14": {
+   "title": "打P5的第10天~好长啊!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1438
+  },
+  "2023-12-15": {
+   "title": "听说羽绒服里穿短袖最保暖",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 156
+  },
+  "2023-12-22": {
+   "title": "吹冷风会头晕不会清醒",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 68
+  },
+  "2023-12-24": {
+   "title": "周可儿大冒险 第11天",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 2
+  },
+  "2023-12-25": {
+   "title": "读书回:圣诞夜女童星被害悬案",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 757
+  },
+  "2023-12-26": {
+   "title": "周可儿大冒险第13天~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1232
+  },
+  "2024-01-01": {
+   "title": "世界需要节日和假期~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 27
+  },
+  "2024-01-03": {
+   "title": "看看你们的地方差异",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 959
+  },
+  "2024-01-04": {
+   "title": "打P5第15天能完结吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1188
+  },
+  "2024-01-05": {
+   "title": "趴着睡好像不会压迫心脏",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 63
+  },
+  "2024-01-08": {
+   "title": "读书回:反社会人格杀人案例",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 70
+  },
+  "2024-01-09": {
+   "title": "看全职猎人咯～day2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1366
+  },
+  "2024-01-10": {
+   "title": "真的有那么好用咩？",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 941
+  },
+  "2024-01-11": {
+   "title": "看全职猎人咯～day4",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1386
+  },
+  "2024-01-12": {
+   "title": "不会被天黑天亮打扰",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 186
+  },
+  "2024-01-15": {
+   "title": "读书回：颈环炸弹谜案",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 81
+  },
+  "2024-01-22": {
+   "title": "读书回：黑色大丽花著名悬案",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 87
+  },
+  "2024-01-24": {
+   "title": "当心被骗哦！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 32
+  },
+  "2024-01-25": {
+   "title": "冷的麻和压到的麻很像",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 119
+  },
+  "2024-01-29": {
+   "title": "读书回：名古屋剖腹取婴案",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 104
+  },
+  "2024-02-01": {
+   "title": "你让我感到陌生(｡ ́︿ ̀｡)",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 545
+  },
+  "2024-02-02": {
+   "title": "回南天让你做个潮人",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1051
+  },
+  "2024-02-04": {
+   "title": "星铁新春会 要看不如一起看",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 49
+  },
+  "2024-02-05": {
+   "title": "读书回:蓝可儿&amp;美国最大枪击案",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 765
+  },
+  "2024-02-06": {
+   "title": "还没到四月但那是你的谎言",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1618
+  },
+  "2024-02-07": {
+   "title": "快要过年嘞~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 433
+  },
+  "2024-02-08": {
+   "title": "像放假一样上班",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 39
+  },
+  "2024-02-12": {
+   "title": "读书回:两起情杀案件",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 137
+  },
+  "2024-02-13": {
+   "title": "看番！捉弄高木同学",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 37
+  },
+  "2024-02-14": {
+   "title": "又播了一年呀 老主播",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 184
+  },
+  "2024-02-15": {
+   "title": "看高木同学第三季~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1692
+  },
+  "2024-02-16": {
+   "title": "福建的蚊子上班一级早",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 343
+  },
+  "2024-02-29": {
+   "title": "再划一天！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 11
+  },
+  "2024-03-01": {
+   "title": "收心！收腹！收腰！上班～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 299
+  },
+  "2024-03-04": {
+   "title": "读书回：森林失踪女孩和90张神秘照片",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 74
+  },
+  "2024-03-06": {
+   "title": "太难的话 家家可以选择不去念经",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 293
+  },
+  "2024-03-08": {
+   "title": "三月的风",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 353
+  },
+  "2024-03-11": {
+   "title": "读书回:两起华人海外遇害案件",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 88
+  },
+  "2024-03-12": {
+   "title": "开始玩P3R day1~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1834
+  },
+  "2024-03-13": {
+   "title": "Hi！why~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 156
+  },
+  "2024-03-15": {
+   "title": "南方的树冬天也不秃",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 183
+  },
+  "2024-03-18": {
+   "title": "读书回：儿童读物《许愿树》",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 491
+  },
+  "2024-03-20": {
+   "title": "汗流浃背了吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 153
+  },
+  "2024-03-21": {
+   "title": "打打打P3R day2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 2044
+  },
+  "2024-03-22": {
+   "title": "请输入标题",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 208
+  },
+  "2024-03-25": {
+   "title": "读书回：盛唐盛哪 1",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1159
+  },
+  "2024-03-26": {
+   "title": "继续继续P3r day4~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1715
+  },
+  "2024-03-27": {
+   "title": "看看你的第一桶金",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 909
+  },
+  "2024-03-29": {
+   "title": "今天开始脱敏治疗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 115
+  },
+  "2024-04-01": {
+   "title": "读书回：盛唐盛在哪2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 862
+  },
+  "2024-04-02": {
+   "title": "继续打P3r！ day7",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1359
+  },
+  "2024-04-03": {
+   "title": "冲动是魔鬼 冷静是天使",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 31
+  },
+  "2024-04-05": {
+   "title": "氧化的颜色为啥是黄色",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 227
+  },
+  "2024-04-08": {
+   "title": "读书回：盛唐盛在哪3",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1166
+  },
+  "2024-04-10": {
+   "title": "毛憨电台2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 18
+  },
+  "2024-04-15": {
+   "title": "读书回 盛唐盛在哪 4",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 335
+  },
+  "2024-04-16": {
+   "title": "P3r 启动! day10",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 23
+  },
+  "2024-04-19": {
+   "title": "和蚊子的战斗已经打响",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 1460
+  },
+  "2024-04-23": {
+   "title": "鸟憨读书回~短篇科幻小说",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 152
+  },
+  "2024-04-24": {
+   "title": "玩玩饿殍~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1510
+  },
+  "2024-04-25": {
+   "title": "P3r day11了要完结了吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1852
+  },
+  "2024-04-26": {
+   "title": "我们要游览好多别人的人生！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 44
+  },
+  "2024-04-29": {
+   "title": "读书回:盛唐盛在哪5",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1164
+  },
+  "2024-04-30": {
+   "title": "看看芙莉莲～day3",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 3
+  },
+  "2024-05-01": {
+   "title": "反差是角色最好的医美",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 23
+  },
+  "2024-05-06": {
+   "title": "读书回:不是叫你诈 1",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 523
+  },
+  "2024-05-08": {
+   "title": "回顾假期美好 增添生活动力",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 678
+  },
+  "2024-05-09": {
+   "title": "看看看蓝锁 day3",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1488
+  },
+  "2024-05-10": {
+   "title": "晚上好呀",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 65
+  },
+  "2024-05-13": {
+   "title": "画画画画",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 142
+  },
+  "2024-05-15": {
+   "title": "感谢又又又又一年的陪伴～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 58
+  },
+  "2024-05-17": {
+   "title": "警惕夏季病",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 58
+  },
+  "2024-05-22": {
+   "title": "咳咳还是播不咳咳动啊咳咳",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 17
+  },
+  "2024-05-24": {
+   "title": "是谁那么菜 是我啊",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 66
+  },
+  "2024-05-27": {
+   "title": "读书回 给青年的12封信 1",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1004
+  },
+  "2024-05-28": {
+   "title": "看小樱! day3",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 1370
+  },
+  "2024-05-29": {
+   "title": "我就是动漫大王",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 49
+  },
+  "2024-05-31": {
+   "title": "现代人是不是都很脆皮",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 25
+  },
+  "2024-06-03": {
+   "title": "读书回：法医精神科工作笔记 1",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 98
+  },
+  "2024-06-04": {
+   "title": "绘画区主播上线",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 25
+  },
+  "2024-06-05": {
+   "title": "下了好久的雨哇",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 128
+  },
+  "2024-06-11": {
+   "title": "随意播胡乱走",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 481
+  },
+  "2024-06-15": {
+   "title": "冰岛旅行报告",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 35
+  },
+  "2024-06-17": {
+   "title": "读书回：西方艺术史 1",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 80
+  },
+  "2024-06-18": {
+   "title": "星星力量的钥匙啊！看小樱 day7",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1287
+  },
+  "2024-06-20": {
+   "title": "知世就是力量！看小樱 day9",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1815
+  },
+  "2024-06-21": {
+   "title": "痱子和弃子听着像兄弟",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 80
+  },
+  "2024-06-26": {
+   "title": "出差酒店闲聊聊",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 160
+  },
+  "2024-06-28": {
+   "title": "i人社交后需要补充独处能量",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 204
+  },
+  "2024-06-29": {
+   "title": "从半年前开始打铁 day1",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 2174
+  },
+  "2024-07-01": {
+   "title": "书没带 要不打铁吧!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1882
+  },
+  "2024-07-02": {
+   "title": "怀揣开拓精神打铁！ day3",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1865
+  },
+  "2024-07-03": {
+   "title": "虚无地打铁! day4",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1930
+  },
+  "2024-07-04": {
+   "title": "能追上这半年进度吗 打铁day5",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 25
+  },
+  "2024-07-05": {
+   "title": "盛夏哇",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 83
+  },
+  "2024-07-08": {
+   "title": "读书回：西方艺术史 2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 158
+  },
+  "2024-07-09": {
+   "title": "终于快补完啦 打铁 day6",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 8
+  },
+  "2024-07-10": {
+   "title": "今年又要bili water了吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 85
+  },
+  "2024-07-12": {
+   "title": "bw互动舞台播播",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 466
+  },
+  "2024-07-22": {
+   "title": "再厚的爱也只是一叠纸片",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 55
+  },
+  "2024-07-24": {
+   "title": "要在青春时留足回忆呀",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 21
+  },
+  "2024-07-27": {
+   "title": "今年还会有台风吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 104
+  },
+  "2024-07-29": {
+   "title": "读书回：宋朝人生活日常 1",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 194
+  },
+  "2024-07-31": {
+   "title": "又来画画了!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 105
+  },
+  "2024-08-02": {
+   "title": "酷暑哪里酷了！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 172
+  },
+  "2024-08-05": {
+   "title": "读书回:宋朝忍生活日常2",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 332
+  },
+  "2024-08-07": {
+   "title": "小游戏：便利店的常客",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1221
+  },
+  "2024-08-09": {
+   "title": "一起玩阿瓦隆~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 1121
+  },
+  "2024-08-12": {
+   "title": "读书回：宋朝人生活日常3",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 24
+  },
+  "2024-08-14": {
+   "title": "读书回：宋朝人生活日常3",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 203
+  },
+  "2024-08-16": {
+   "title": "好想玩界轨啊",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 161
+  },
+  "2024-08-19": {
+   "title": "读书回：宋朝人生活日常4",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1128
+  },
+  "2024-08-21": {
+   "title": "上一次开心到跳起是啥时候",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 524
+  },
+  "2024-08-23": {
+   "title": "hey!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 203
+  },
+  "2024-08-26": {
+   "title": "读书回;宋朝人生活日常5",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 88
+  },
+  "2024-08-27": {
+   "title": "未命名",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1563
+  },
+  "2024-08-28": {
+   "title": "不怕不怕不怕 科学科学",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1072
+  },
+  "2024-08-30": {
+   "title": "特别不特别的一天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 737
+  },
+  "2024-09-03": {
+   "title": "和serena面基!",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 69
+  },
+  "2024-09-14": {
+   "title": "会发现吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 24
+  },
+  "2024-10-13": {
+   "title": "跟小缘喵吃宵夜",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 658
+  },
+  "2024-11-15": {
+   "title": "每月保底来啦！",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 243
+  },
+  "2024-12-22": {
+   "title": "哇 年底",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 482
+  },
+  "2025-01-23": {
+   "title": "...我一句话都不会说的!",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 261
+  },
+  "2025-02-04": {
+   "title": "和Serena一起播~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 330
+  },
+  "2025-02-22": {
+   "title": "哇 这是保底双黄",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 441
+  },
+  "2025-03-22": {
+   "title": "布置痛墙",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 379
+  },
+  "2025-03-28": {
+   "title": "这是春天该有的气温吗",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 384
+  },
+  "2025-04-19": {
+   "title": "换头像嘞~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 674
+  },
+  "2025-05-28": {
+   "title": "从新疆归来~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 78
+  },
+  "2025-06-15": {
+   "title": "热蝉鸣泣之时",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 193
+  },
+  "2025-06-20": {
+   "title": "看看生贺~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 735
+  },
+  "2025-07-20": {
+   "title": "热得和蝉一起爆鸣",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 102
+  },
+  "2025-08-15": {
+   "title": "二专开售~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 66
+  },
+  "2025-08-25": {
+   "title": "毛憨电台!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 316
+  },
+  "2025-08-30": {
+   "title": "夏季注意饮食卫生",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 314
+  },
+  "2025-10-09": {
+   "title": "测试新机架",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 202
+  },
+  "2025-10-11": {
+   "title": "再测新机架",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 67
+  },
+  "2025-10-29": {
+   "title": "空之轨迹1st 第1天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 25
+  },
+  "2025-10-30": {
+   "title": "空之轨迹1st 第2天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 7
+  },
+  "2025-10-31": {
+   "title": "空之轨迹1st 第3天",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 1790
+  },
+  "2025-11-01": {
+   "title": "空之轨迹1st 第4天",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 1512
+  },
+  "2025-11-02": {
+   "title": "空之轨迹1st 第5天",
+   "source": "",
+   "has_human": true,
+   "style": "summary",
+   "segments": 5
+  },
+  "2025-11-06": {
+   "title": "空之轨迹1st 第6天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1634
+  },
+  "2025-11-07": {
+   "title": "空之轨迹1st 第7天",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 1098
+  },
+  "2025-11-08": {
+   "title": "空之轨迹1st 完结",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 992
+  },
+  "2025-11-28": {
+   "title": "这个月居然还有保底!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 426
+  },
+  "2025-12-28": {
+   "title": "冬练贴肥膘~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 436
+  },
+  "2026-01-24": {
+   "title": "一月保底诶",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 562
+  },
+  "2026-02-23": {
+   "title": "收拾好心情复工/开学啦",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 477
+  },
+  "2026-03-27": {
+   "title": "好久不见!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 414
+  },
+  "2026-04-03": {
+   "title": "",
+   "source": "official",
+   "has_human": false,
+   "style": "none",
+   "segments": 88
+  },
+  "2026-04-05": {
+   "title": "各回各家!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 137
+  },
+  "2026-04-24": {
+   "title": "4月保底～",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 446
+  },
+  "2026-05-15": {
+   "title": "嘿!生日快乐",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 370
+  },
+  "2026-05-29": {
+   "title": "看看生贺聊聊天~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 29
+  },
+  "2026-06-14": {
+   "title": "一些live的QA!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 38
+  },
+  "2026-06-29": {
+   "title": "感谢大家捧场嘞~",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 429
+  },
+  "2026-07-18": {
+   "title": "谁说的live之前要多播?",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 198
+  },
+  "2026-08-18": {
+   "title": "还有三天!",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 13
+  },
+  "2026-08-22": {
+   "title": "",
+   "source": "official",
+   "has_human": false,
+   "style": "none",
+   "segments": 2654
+  },
+  "2026-08-23": {
+   "title": "",
+   "source": "official",
+   "has_human": false,
+   "style": "none",
+   "segments": 2176
+  },
+  "2026-08-25": {
+   "title": "花葱事后~",
+   "source": "",
+   "has_human": true,
+   "style": "mixed",
+   "segments": 376
+  },
+  "2026-09-21": {
+   "title": "9月的来交差咯",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 839
+  },
+  "2026-10-07": {
+   "title": "一起看花葱回放!",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1322
+  },
+  "2026-10-26": {
+   "title": "冒汗电台",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 1443
+  },
+  "2026-11-14": {
+   "title": "什么 这就年底了",
+   "source": "",
+   "has_human": true,
+   "style": "record",
+   "segments": 192
+  },
+  "2026-11-30": {
+   "title": "偷袭！",
+   "source": "",
+   "has_human": false,
+   "style": "none",
+   "segments": 427
+  }
+ }
+}

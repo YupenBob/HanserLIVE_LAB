@@ -544,6 +544,98 @@ def cmd_catalog(args):
     print("catalog", len(cat), "with url", sum(1 for c in cat if c["url"]), "->", out)
 
 
+# ----------------------------------------------------------- agent helpers ---
+def ensure_job(date: str, title: str, source: str, parts: list, songs=None,
+               transcript: str = "", partial: int = 0) -> dict:
+    """Insert a pending MP3 job for a date if none exists; return the row."""
+    conn = db()
+    init_db(conn)
+    row = conn.execute("SELECT * FROM jobs WHERE date=?", (date,)).fetchone()
+    if row:
+        return dict(row)
+    conn.execute(
+        "INSERT INTO jobs(date,source,title,parts,songs,transcript,partial,status,updated)"
+        " VALUES(?,?,?,?,?,?,?,'pending',?)",
+        (date, source or "official", title or "", json.dumps(parts, ensure_ascii=False),
+         json.dumps(songs or [], ensure_ascii=False), transcript or "", int(partial), time.time()))
+    conn.commit()
+    return dict(conn.execute("SELECT * FROM jobs WHERE date=?", (date,)).fetchone())
+
+
+def _youdao_index() -> dict:
+    try:
+        return {str(i.get("title")): i for i in m.list_column(m.column_key(), 200)}
+    except Exception:
+        return {}
+
+
+def process_date(date: str, workdir=None, log=print, max_attempts: int = 5) -> dict:
+    """Build <date>.mp3 and upload it to the Youdao ASR column.
+
+    Bounded and idempotent: skips an already-verified job, links an existing
+    Youdao article with the same title, reuses a previously built local file.
+    """
+    conn = db()
+    init_db(conn)
+    row = conn.execute("SELECT * FROM jobs WHERE date=?", (date,)).fetchone()
+    if not row:
+        raise ValueError(f"no mp3 job for {date}")
+    if row["status"] == "verified":
+        return {"date": date, "status": "verified", "mp3_size": row["mp3_size"],
+                "remote_key": row["remote_key"]}
+    workdir = Path(workdir or WORK_DIR)
+    workdir.mkdir(parents=True, exist_ok=True)
+    out = workdir / f"{date}.mp3"
+    try:
+        col = m.column_key()
+        hit = _youdao_index().get(f"{date}.mp3")
+        if hit:
+            upd(conn, row["id"], status="verified",
+                remote_key=hit.get("key") or row["remote_key"],
+                mp3_size=hit.get("size") or row["mp3_size"], error=None)
+            log(f"{date}: already on Youdao; linked")
+            return {"date": date, "status": "verified", "mp3_size": hit.get("size"),
+                    "remote_key": hit.get("key")}
+        job = dict(row)
+        # use the latest archive metadata for the embedded ID3 index
+        try:
+            arc_rows = {r["date"]: r for r in json.load(open(BASE / "output/archive.json"))["rows"]}
+            ar = arc_rows.get(date)
+            if ar:
+                job["title"] = ar.get("title") or job.get("title") or ""
+                job["songs"] = json.dumps(ar.get("songs") or [], ensure_ascii=False)
+                job["transcript"] = ar.get("content") or ""
+        except Exception:
+            pass
+        if not (out.is_file() and out.stat().st_size > 1 << 20):
+            upd(conn, row["id"], status="building", node="agent", error=None)
+            build_job(job, workdir)
+        if mp3lib_quota_used() > QUOTA_LIMIT:
+            raise RuntimeError("Youdao quota guard hit")
+        upd(conn, row["id"], status="uploading", node="agent")
+        resp = m.upload_file(out, col, "audio/mpeg")
+        first = ((resp.get("data") or {}).get("list") or [{}])[0]
+        ok = resp.get("code") == 0 and first.get("status") == 0
+        if not ok and "存在同名" in str(first.get("msg", "")):
+            ok = f"{date}.mp3" in _youdao_index()
+        if not ok:
+            raise RuntimeError(f"Youdao upload failed: {str(resp)[:300]}")
+        key = first.get("articleKey") or (_youdao_index().get(f"{date}.mp3") or {}).get("key")
+        size = out.stat().st_size
+        upd(conn, row["id"], status="verified", remote_key=key, mp3_size=size, error=None)
+        out.unlink(missing_ok=True)
+        log(f"{date}: uploaded {round(size/1e6,1)}MB -> {key}")
+        return {"date": date, "status": "verified", "mp3_size": size, "remote_key": key}
+    except Exception as e:
+        att = (row["attempts"] or 0) + 1
+        try:
+            upd(conn, row["id"], status=("failed" if att >= max_attempts else "pending"),
+                attempts=att, error=str(e)[:400], node="agent")
+        except Exception:
+            pass
+        raise
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)

@@ -65,3 +65,11 @@ qa1.txt
 logs/
 output/asr/*.json
 data/transcript_db.sqlite
+
+# ---- agent / local state (regenerable) ----
+data/agent/
+data/mp4/
+data/mp3/jobs.db
+data/audio_fp.json
+data/fp_mid_sim.npy
+data/transcript_db.jsonl.gz

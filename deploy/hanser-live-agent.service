@@ -1,0 +1,26 @@
+[Unit]
+Description=Hanser live archive agent (Bilibili replays + 2550505 transcripts + Youdao/Quark/git)
+Documentation=file:///home/ubuntu/HanserLIVE_SUPERLIB/docs/AGENT.md
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=clover-openlist.service
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/HanserLIVE_SUPERLIB
+ExecStart=/usr/bin/python3 tools/hanser_agent.py --sleep 30
+Restart=always
+RestartSec=30
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONPATH=/home/ubuntu/HanserLIVE_SUPERLIB/tools
+StandardOutput=append:/home/ubuntu/HanserLIVE_SUPERLIB/logs/agent.log
+StandardError=append:/home/ubuntu/HanserLIVE_SUPERLIB/logs/agent.log
+TimeoutStopSec=60
+KillSignal=SIGINT
+NoNewPrivileges=true
+PrivateTmp=false
+
+[Install]
+WantedBy=multi-user.target

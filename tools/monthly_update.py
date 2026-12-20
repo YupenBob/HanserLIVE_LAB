@@ -243,9 +243,17 @@ def update_dates_json(rows: list[dict], probed: list[str]):
     return out
 
 
-def git_commit(message: str) -> bool:
+GIT_PATHS = ["output", "data/dates.json"]
+
+
+def git_commit(message: str, paths=None, push: bool = False) -> bool:
+    paths = paths or GIT_PATHS
     try:
-        subprocess.run(["git", "add", "-A"], cwd=BASE, check=True)
+        existing = [p for p in paths if os.path.exists(os.path.join(BASE, p))]
+        if not existing:
+            log("git: no paths to stage")
+            return False
+        subprocess.run(["git", "add", "-A", "--", *existing], cwd=BASE, check=True)
         diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=BASE)
         if diff.returncode == 0:
             log("git: nothing to commit")
@@ -257,40 +265,97 @@ def git_commit(message: str) -> bool:
                             "GIT_COMMITTER_NAME": "hanser-live-bot",
                             "GIT_COMMITTER_EMAIL": "bot@localhost"})
         log("git: committed")
-        return True
     except subprocess.CalledProcessError as e:
         log("git: commit failed", e)
         return False
+    if push:
+        r = subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=BASE,
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            log("git: pushed")
+            return True
+        log("git: push failed", (r.stderr or "")[-300:])
+        return False
+    return True
 
 
-def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="Incremental monthly update of the hanser livestream archive")
-    ap.add_argument("--months", type=int, default=3, help="look back N months (default 3)")
-    ap.add_argument("--apply", action="store_true", help="write archive + rebuild deliverables")
-    ap.add_argument("--commit", action="store_true", help="git commit when something changed")
-    ap.add_argument("--min-score", type=int, default=70, help="catalogue match confidence gate")
-    args = ap.parse_args(argv)
+def site_day(ds: str):
+    """Fetch one day's info / songs / transcript from the fan site."""
+    info_l = api("/lives/getinfo", {"date": ds}).get("list") or []
+    songs_l = api("/lives/getbydate", {"date": ds}).get("list") or []
+    cont_l = api("/livecontents/getbydate", {"date": ds}).get("list") or []
+    info = info_l[0] if info_l else {}
+    content = cont_l[0].get("content") if cont_l else ""
+    return info, songs_l, content or ""
 
+
+def _copy_site_meta(row: dict, fresh: dict) -> dict:
+    """Keep links / Bilibili match fields from the existing row."""
+    for k in ("link_pure", "link_barrage", "info_link", "bili_match", "bili_conf",
+              "bili_url", "bili_status"):
+        if row.get(k):
+            fresh[k] = row[k]
+    fresh["has_link"] = bool(fresh.get("link_pure") or fresh.get("link_barrage")
+                             or fresh.get("bili_url") or fresh.get("info_link"))
+    return fresh
+
+
+def make_stub_row(d: str, title: str = "", url: str = "", duration_min=None) -> dict:
+    """Placeholder row from the Bilibili series before the fan site records the stream."""
+    title = clean(title)
+    name = re.sub(r"^【直播回放】", "", title)
+    name = re.sub(r"\s*\d{4}年.*$", "", name).strip() or title or d
+    row = build_row(d, {"title": name, "start_time": "", "end_time": "", "link": url},
+                    [], "暂无")
+    url2 = norm_link(url)
+    row["link_pure"] = url2
+    row["bili_url"] = url2
+    row["bili_status"] = "matched"
+    row["has_link"] = bool(url2)
+    row["duration_min"] = duration_min
+    row["stub"] = True
+    return row
+
+
+_DATA_KEYS = ("title", "start", "end", "duration_min", "content", "has_transcript",
+              "transcript_chars", "songs", "song_count", "weekday", "has_link")
+
+
+def _row_changed(old: dict, new: dict) -> bool:
+    if bool(old.get("stub")) != bool(new.get("stub")):
+        return True
+    return any(old.get(k) != new.get(k) for k in _DATA_KEYS)
+
+
+def run_update(apply: bool = False, months: int = 3, min_score: int = 70,
+               refresh_dates=None, rebuild: bool = True, commit: bool = False,
+               push: bool = False, logger=None) -> dict:
+    """Incremental site update.
+
+    - adds site dates that are unknown *or only stub rows*
+    - optionally refreshes existing rows (``refresh_dates``) to pick up newly
+      added transcripts / songs / corrected metadata
+    Returns {"new": [...], "refreshed": [...], "changed": bool}.
+    """
+    lf = logger or log
+    refresh_dates = set(refresh_dates or [])
     arc = json.load(open(ARCHIVE, encoding="utf-8"))
     rows = arc["rows"]
-    known = {r["date"] for r in rows}
-    last_date = max(known) if known else ""
-    log("archive rows=%d last=%s" % (len(rows), last_date))
+    by_date = {r["date"]: r for r in rows}
+    known_real = {r["date"] for r in rows if not r.get("stub")}
+    last_date = max(by_date) if by_date else ""
+    lf("archive rows=%d last=%s" % (len(rows), last_date))
 
-    months = month_keys(args.months, last_date)
-    log("probing months:", ", ".join(months))
-    new_dates: list[str] = []
-    for mk in months:
+    months_list = month_keys(months, last_date)
+    lf("probing months:", ", ".join(months_list))
+    site_dates = set()
+    for mk in months_list:
         d = api("/lives/getdate", {"date": mk + "-01"})
         for dd in d.get("list") or []:
-            ds = "%s-%02d" % (mk, int(dd))
-            if ds not in known:
-                new_dates.append(ds)
-    new_dates = sorted(set(new_dates))
-    if not new_dates:
-        log("no new dates found; done")
-        return 0
-    log("new dates:", ", ".join(new_dates))
+            site_dates.add("%s-%02d" % (mk, int(dd)))
+    new_dates = sorted(d for d in site_dates if d not in known_real)
+    to_refresh = sorted(d for d in refresh_dates if d in by_date and d not in new_dates)
+    lf("new dates:", ", ".join(new_dates) or "-", "| refresh:", ", ".join(to_refresh) or "-")
 
     index = []
     idx_path = os.path.join(TOOLS, ".cache", "bili_index.json")
@@ -298,53 +363,89 @@ def main(argv=None) -> int:
         try:
             index = json.load(open(idx_path, encoding="utf-8")).get("items", [])
         except Exception as e:  # noqa: BLE001
-            log("! index load failed:", e)
+            lf("! index load failed:", e)
 
-    added = []
+    new_rows = {}
+    refreshed = []
     for ds in new_dates:
-        info_l = api("/lives/getinfo", {"date": ds}).get("list") or []
-        songs_l = api("/lives/getbydate", {"date": ds}).get("list") or []
-        cont_l = api("/livecontents/getbydate", {"date": ds}).get("list") or []
-        info = info_l[0] if info_l else {}
-        content = cont_l[0].get("content") if cont_l else ""
-        row = build_row(ds, info, songs_l, content or "")
-        m = offline_match(ds, row.get("title", ""), index, args.min_score)
-        if m and not (row.get("link_pure") or row.get("link_barrage")):
-            row["bili_match"] = m
-            row["bili_conf"] = m["confidence"]
-            row["bili_url"] = m["url"] or ""
-            row["bili_status"] = "matched"
-            row["has_link"] = True
-        added.append(row)
-        log("  + %s | %s | songs=%d | tr=%d | %s" % (
-            ds, row["title"][:28], row["song_count"], row["transcript_chars"],
-            "replay:" + (row.get("bili_url") or "-")))
+        info, songs, content = site_day(ds)
+        fresh = build_row(ds, info, songs, content)
+        old = by_date.get(ds)
+        if old is not None:  # replace a stub row with the real site row
+            fresh = _copy_site_meta(old, fresh)
+        if not (fresh.get("link_pure") or fresh.get("link_barrage")) and not fresh.get("bili_url"):
+            m = offline_match(ds, fresh.get("title", ""), index, min_score)
+            if m:
+                fresh["bili_match"] = m
+                fresh["bili_conf"] = m["confidence"]
+                fresh["bili_url"] = m["url"] or ""
+                fresh["bili_status"] = "matched"
+                fresh["has_link"] = True
+        new_rows[ds] = fresh
+        lf("  + %s | %s | songs=%d | tr=%d | %s" % (
+            ds, fresh["title"][:28], fresh["song_count"], fresh["transcript_chars"],
+            "replay:" + (fresh.get("bili_url") or "-")))
 
+    for ds in to_refresh:
+        old = by_date[ds]
+        info, songs, content = site_day(ds)
+        fresh = _copy_site_meta(old, build_row(ds, info, songs, content))
+        if _row_changed(old, fresh):
+            new_rows[ds] = fresh
+            refreshed.append(ds)
+
+    changed = bool(new_rows)
+    if changed and apply:
+        for ds, row in new_rows.items():
+            if ds in by_date:
+                rows[rows.index(by_date[ds])] = row
+            else:
+                rows.append(row)
+        recompute_neighbors(rows)
+        arc["rows"] = rows
+        arc["stream_count"] = len(rows)
+        arc["generated_at"] = datetime.now().isoformat(timespec="seconds")
+        json.dump(arc, open(ARCHIVE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        update_dates_json(rows, months_list)
+        os.makedirs(DATA, exist_ok=True)
+        subprocess.run(["cp", ARCHIVE, os.path.join(DATA, "archive.json")], check=True)
+        if rebuild:
+            py = sys.executable or "python3"
+            r = subprocess.run([py, os.path.join(BASE, "build_outputs.py")], cwd=BASE)
+            if r.returncode != 0:
+                lf("! build_outputs failed with", r.returncode)
+                raise RuntimeError("build_outputs failed")
+        if commit:
+            msg = "auto: 月度更新 %s（新增 %d 场，刷新 %d 场）" % (
+                datetime.now().strftime("%Y-%m"), len(new_rows) - len(refreshed), len(refreshed))
+            git_commit(msg, push=push)
+    return {"new": sorted(set(new_rows) - set(refreshed)), "refreshed": refreshed,
+            "changed": changed}
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="Incremental update of the hanser livestream archive")
+    ap.add_argument("--months", type=int, default=3, help="look back N months (default 3)")
+    ap.add_argument("--apply", action="store_true", help="write archive + rebuild deliverables")
+    ap.add_argument("--commit", action="store_true", help="git commit when something changed")
+    ap.add_argument("--push", action="store_true", help="git push after commit")
+    ap.add_argument("--min-score", type=int, default=70, help="catalogue match confidence gate")
+    ap.add_argument("--refresh-days", type=int, default=0,
+                    help="also refresh existing rows within the last N days")
+    args = ap.parse_args(argv)
+
+    refresh = []
+    if args.refresh_days > 0:
+        rows = json.load(open(ARCHIVE, encoding="utf-8"))["rows"]
+        cutoff = (datetime.now() - timedelta(days=args.refresh_days)).strftime("%Y-%m-%d")
+        refresh = [r["date"] for r in rows if r["date"] >= cutoff and not r.get("stub")]
+    res = run_update(apply=args.apply, months=args.months, min_score=args.min_score,
+                     refresh_dates=refresh, commit=args.commit, push=args.push)
     if not args.apply:
-        log("dry run: %d new rows would be added (use --apply)" % len(added))
-        return 0
-
-    rows.extend(added)
-    recompute_neighbors(rows)
-    arc["rows"] = rows
-    arc["stream_count"] = len(rows)
-    arc["generated_at"] = datetime.now().isoformat(timespec="seconds")
-    json.dump(arc, open(ARCHIVE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    update_dates_json(rows, months)
-
-    # rebuild deliverables
-    os.makedirs(DATA, exist_ok=True)
-    subprocess.run(["cp", ARCHIVE, os.path.join(DATA, "archive.json")], check=True)
-    py = sys.executable or "python3"
-    r = subprocess.run([py, os.path.join(BASE, "build_outputs.py")], cwd=BASE)
-    if r.returncode != 0:
-        log("! build_outputs failed with", r.returncode)
-        return 1
-    log("rebuilt deliverables for %d streams (+%d)" % (len(rows), len(added)))
-
-    if args.commit:
-        msg = "auto: 月度更新 %s（新增 %d 场）" % (datetime.now().strftime("%Y-%m"), len(added))
-        git_commit(msg)
+        log("dry run: %d new, %d refreshed would change (use --apply)" % (
+            len(res["new"]), len(res["refreshed"])))
+    elif not res["changed"]:
+        log("no changes")
     return 0
 
 
