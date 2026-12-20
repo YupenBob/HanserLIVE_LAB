@@ -224,6 +224,38 @@ def ensure_stubs(items, log=log) -> bool:
     return changed
 
 
+def ensure_archive_links(items, log=log) -> bool:
+    """Fill the Bilibili URL on existing site rows that lack one (discovery backfill)."""
+    arc = load_archive()
+    rows = arc["rows"]
+    by = {r["date"]: r for r in rows}
+    changed = False
+    for g in items:
+        r = by.get(g["date"])
+        if not r or r.get("stub") or r.get("bili_url") or r.get("link_pure"):
+            continue
+        url = "https://www.bilibili.com/video/" + g["videos"][0]["bvid"]
+        r["bili_url"] = url
+        r["bili_status"] = "matched"
+        r["bili_conf"] = "high"
+        r["has_link"] = True
+        changed = True
+        log("  + bili link", g["date"], url)
+    if changed:
+        mu.recompute_neighbors(rows)
+        arc["rows"] = rows
+        arc["generated_at"] = datetime.now().isoformat(timespec="seconds")
+        json.dump(arc, open(ARCHIVE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        mu.update_dates_json(rows, [])
+        subprocess.run(["cp", ARCHIVE, str(BASE / "data/archive.json")], check=True)
+        r = subprocess.run([sys.executable or "python3", str(BASE / "build_outputs.py")],
+                           cwd=str(BASE))
+        if r.returncode != 0:
+            raise RuntimeError("build_outputs failed")
+    return changed
+
+
+
 def live_probe() -> tuple:
     url = "https://api.live.bilibili.com/room/v1/Room/get_info?room_id=%d" % LIVE_ROOM
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0",
@@ -475,8 +507,10 @@ def tick(opts, log=log):
                                    now, now))
                     c.commit()
                     c.close()
-                    if ensure_stubs(cand, log):
-                        actions.append("stubs:" + ",".join(g["date"] for g in cand))
+                    a = ensure_stubs(cand, log)
+                    b = ensure_archive_links(cand, log)
+                    if a or b:
+                        actions.append("archive:" + ",".join(g["date"] for g in cand))
                 else:
                     actions.append("would_add:" + ",".join(g["date"] for g in cand))
             if persist:
@@ -509,7 +543,20 @@ def tick(opts, log=log):
             actions.append("errors:%d" % len(p["errors"]))
     # transcript DB rebuild trigger
     need_tdb = set()
+    full_ran = False
     if not opts.dry_run:
+        # nightly full rebuild first, so per-date exports are normalised deterministically
+        if now - float(kv_get("last_full", 0) or 0) >= INTERVALS["full"]:
+            try:
+                r = subprocess.run([sys.executable or "python3",
+                                    str(TOOLS / "build_transcript_db.py"), "--full",
+                                    "--no-combined"], cwd=str(BASE), capture_output=True,
+                                   text=True, timeout=7200)
+                log("tdb full:", (r.stdout or r.stderr or "").strip()[-160:])
+                full_ran = True
+            except Exception as e:
+                log("tdb full error", repr(e)[:160])
+            kv_set("last_full", now)
         manifest_dates = set()
         try:
             manifest_dates = set(json.load(open(BASE / "data/transcript_db/manifest.json",
@@ -518,14 +565,17 @@ def tick(opts, log=log):
             pass
         lrc_dates = {p.stem for p in ASR_DIR.glob("*.lrc")}
         need_tdb = {d for d in lrc_dates if d in changed_dates or d not in manifest_dates}
-        if need_tdb:
+        if full_ran:
+            need_tdb = set()
+            actions.append("tdb_full")
+        elif need_tdb:
             rebuild_transcript_db(need_tdb, log)
             actions.append("tdb:%d" % len(need_tdb))
         # catalogs + publish when something changed
         if changed_dates or actions or any(x.startswith("mp3") or x.startswith("mp4") for x in actions):
             rebuild_catalogs(log)
-        publish_needed = bool(changed_dates or need_tdb or "mp3" in actions or "mp4" in actions
-                              or any(a.startswith("stubs:") for a in actions))
+        publish_needed = bool(changed_dates or need_tdb or full_ran or "mp3" in actions or "mp4" in actions
+                              or any(a.startswith(("stubs:", "archive:")) for a in actions))
         if publish_needed and not opts.no_git:
             dates_s = ",".join(sorted(changed_dates)) or "queue"
             ok = git_publish("auto: %s 更新（%s）" % (dates_s[:80], ",".join(actions) or "queue"),
@@ -543,16 +593,6 @@ def tick(opts, log=log):
             except Exception as e:
                 log("bili index error", repr(e)[:160])
             kv_set("last_index", now)
-        if now - float(kv_get("last_full", 0) or 0) >= INTERVALS["full"]:
-            try:
-                r = subprocess.run([sys.executable or "python3",
-                                    str(TOOLS / "build_transcript_db.py"), "--full",
-                                    "--no-combined"], cwd=str(BASE), capture_output=True,
-                                   text=True, timeout=7200)
-                log("tdb full:", (r.stdout or r.stderr or "").strip()[-160:])
-            except Exception as e:
-                log("tdb full error", repr(e)[:160])
-            kv_set("last_full", now)
     # heartbeat
     if persist:
         try:

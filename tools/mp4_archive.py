@@ -314,6 +314,8 @@ def process_date(date: str, node: str = "agent", workdir=None, log=print,
         if used > MAX_TOTAL:
             raise RuntimeError("Quark quota guard reached")
         for stale in workdir.glob(f"{date}*"):
+            if stale.suffix == ".mp4":
+                continue  # keep already-built parts for cheap retries
             try:
                 stale.unlink()
             except Exception:
@@ -334,7 +336,19 @@ def process_date(date: str, node: str = "agent", workdir=None, log=print,
         else:
             names, sizes, qmax, hmax = [], [], 0, 0
             for i, p in enumerate(parts, 1):
-                out, qi, hi = build_bside_part(p, i, date, workdir)
+                candidate = workdir / f"{date}_p{i}.mp4"
+                if candidate.is_file() and candidate.stat().st_size > 1 << 20:
+                    out = candidate
+                    try:
+                        v = m.bili_view(p["bvid"], p.get("page") or 1)
+                        pl = playurl_max(p["bvid"], v["cid"])
+                        vid0 = pick_video(pl.get("dash") or {})
+                        qi, hi = (vid0.get("id") or 0), (vid0.get("height") or 0)
+                    except Exception:
+                        qi, hi = 0, 0
+                    log("reuse part", out.name, round(out.stat().st_size / 1e6), "MB")
+                else:
+                    out, qi, hi = build_bside_part(p, i, date, workdir)
                 name = f"{date}.mp4" if len(parts) == 1 else f"{date}_p{i}.mp4"
                 name, size = up_one(token, out, name, log)
                 names.append(name)

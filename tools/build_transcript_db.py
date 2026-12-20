@@ -206,8 +206,11 @@ def load_rows():
 def write_export(doc):
     EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     dest = EXPORT_DIR / f"{doc['date']}.jsonl.gz"
-    with gzip.open(dest, "wt", encoding="utf-8") as fh:
-        fh.write(json.dumps(doc, ensure_ascii=False) + "\n")
+    raw = (json.dumps(doc, ensure_ascii=False) + "\n").encode("utf-8")
+    # deterministic gzip header (mtime=0) so unchanged dates do not dirty git
+    with open(dest, "wb") as f:
+        with gzip.GzipFile(fileobj=f, mode="wb", mtime=0) as fh:
+            fh.write(raw)
     return dest
 
 
@@ -283,10 +286,16 @@ def main(argv=None):
                                  "segments": len(doc["segments"])}
     # drop manifest entries whose files disappeared
     manifest = {k: v for k, v in manifest.items() if (EXPORT_DIR / f"{k}.jsonl.gz").exists()}
-    EXPORT_DIR.mkdir(parents=True, exist_ok=True)
-    json.dump({"generated_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
-               "dates": dict(sorted(manifest.items()))},
-              open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    manifest = dict(sorted(manifest.items()))
+    old_manifest = {}
+    try:
+        old_manifest = json.load(open(MANIFEST, encoding="utf-8"))
+    except Exception:
+        pass
+    if old_manifest.get("dates") != manifest or not MANIFEST.exists():
+        EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+        json.dump({"generated_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "dates": manifest},
+                  open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(stats, open(STATS, "w"), ensure_ascii=False, indent=1)
     if full and not args.no_combined:
         with gzip.open(EXPORT, "wt", encoding="utf-8") as fh:

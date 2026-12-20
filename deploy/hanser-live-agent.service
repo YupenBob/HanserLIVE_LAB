@@ -3,7 +3,6 @@ Description=Hanser live archive agent (Bilibili replays + 2550505 transcripts + 
 Documentation=file:///home/ubuntu/HanserLIVE_SUPERLIB/docs/AGENT.md
 After=network-online.target docker.service
 Wants=network-online.target
-Requires=clover-openlist.service
 
 [Service]
 Type=simple
