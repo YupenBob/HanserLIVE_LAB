@@ -116,7 +116,7 @@ def _read_env_file(path: str) -> dict:
                     value = value[1:-1]
                 if key:
                     values[key] = value
-    except FileNotFoundError:
+    except (FileNotFoundError, PermissionError, OSError):
         pass
     return values
 
@@ -405,8 +405,8 @@ def _put_chunk_with_retry(
                 return
             last_detail = f"HTTP {status}, {_brief(body)}"
             if not (
-                status in (409, 429)
-                or code in (409, 429)
+                status in (401, 409, 429)
+                or code in (401, 409, 429)
                 or status >= 500
             ):
                 raise OpenListUploadError(
@@ -414,6 +414,11 @@ def _put_chunk_with_retry(
                     upload_id=upload_id,
                     http_status=status,
                 )
+            if status == 401 or code == 401:
+                try:
+                    client.login()
+                except Exception as exc:
+                    last_detail += f"; relogin failed: {exc}"
         if attempt >= MAX_CHUNK_ATTEMPTS:
             raise OpenListUploadError(
                 f"chunk {index} failed after {attempt} attempts: {last_detail}",

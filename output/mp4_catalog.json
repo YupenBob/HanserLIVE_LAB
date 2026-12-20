@@ -1,0 +1,8792 @@
+[
+ {
+  "date": "2017-08-03",
+  "source": "fan",
+  "quality": 16,
+  "height": 360,
+  "mp4_size": 107482236,
+  "files": "[\"2017-08-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-08-10",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2199338291,
+  "files": "[\"2017-08-10_p1.mp4\", \"2017-08-10_p2.mp4\", \"2017-08-10_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-08-14",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2416454376,
+  "files": "[\"2017-08-14_p1.mp4\", \"2017-08-14_p2.mp4\", \"2017-08-14_p3.mp4\", \"2017-08-14_p4.mp4\", \"2017-08-14_p5.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-08-16",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2304060466,
+  "files": "[\"2017-08-16_p1.mp4\", \"2017-08-16_p2.mp4\", \"2017-08-16_p3.mp4\", \"2017-08-16_p4.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-08-21",
+  "source": "fan",
+  "quality": 80,
+  "height": 768,
+  "mp4_size": 2317308263,
+  "files": "[\"2017-08-21_p1.mp4\", \"2017-08-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-09-06",
+  "source": "fan",
+  "quality": 80,
+  "height": 768,
+  "mp4_size": 2155005149,
+  "files": "[\"2017-09-06_p1.mp4\", \"2017-09-06_p2.mp4\", \"2017-09-06_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-09-08",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2201691583,
+  "files": "[\"2017-09-08_p1.mp4\", \"2017-09-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-09-12",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1996801485,
+  "files": "[\"2017-09-12_p1.mp4\", \"2017-09-12_p2.mp4\", \"2017-09-12_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-09-22",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2340925469,
+  "files": "[\"2017-09-22_p1.mp4\", \"2017-09-22_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-10-24",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 834343071,
+  "files": "[\"2017-10-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-10-25",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 834406233,
+  "files": "[\"2017-10-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-10-27",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1662832610,
+  "files": "[\"2017-10-27_p1.mp4\", \"2017-10-27_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-10-30",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1293380270,
+  "files": "[\"2017-10-30_p1.mp4\", \"2017-10-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-11-06",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 834627944,
+  "files": "[\"2017-11-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-11-10",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 833266045,
+  "files": "[\"2017-11-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-11-13",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1317215057,
+  "files": "[\"2017-11-13_p1.mp4\", \"2017-11-13_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-11-17",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 834504188,
+  "files": "[\"2017-11-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-11-20",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1162307342,
+  "files": "[\"2017-11-20_p1.mp4\", \"2017-11-20_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-11-24",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 223965117,
+  "files": "[\"2017-11-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-11-29",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 828062587,
+  "files": "[\"2017-11-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-04",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1306190557,
+  "files": "[\"2017-12-04_p1.mp4\", \"2017-12-04_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-06",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1288174896,
+  "files": "[\"2017-12-06_p1.mp4\", \"2017-12-06_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-12",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1318276907,
+  "files": "[\"2017-12-12_p1.mp4\", \"2017-12-12_p2.mp4\", \"2017-12-12_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1297203939,
+  "files": "[\"2017-12-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-18",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 873568394,
+  "files": "[\"2017-12-18_p1.mp4\", \"2017-12-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-20",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 733571958,
+  "files": "[\"2017-12-20_p1.mp4\", \"2017-12-20_p2.mp4\", \"2017-12-20_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-27",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2203931037,
+  "files": "[\"2017-12-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2017-12-29",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1260918118,
+  "files": "[\"2017-12-29_p1.mp4\", \"2017-12-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-03",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1574932801,
+  "files": "[\"2018-01-03_p1.mp4\", \"2018-01-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-05",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1668413477,
+  "files": "[\"2018-01-05_p1.mp4\", \"2018-01-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-09",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1293696484,
+  "files": "[\"2018-01-09_p1.mp4\", \"2018-01-09_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2093556988,
+  "files": "[\"2018-01-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-17",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1673655022,
+  "files": "[\"2018-01-17_p1.mp4\", \"2018-01-17_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-18",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1674057100,
+  "files": "[\"2018-01-18_p1.mp4\", \"2018-01-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-19",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2088773242,
+  "files": "[\"2018-01-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-22",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1839129514,
+  "files": "[\"2018-01-22_p1.mp4\", \"2018-01-22_p2.mp4\", \"2018-01-22_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-24",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1223540192,
+  "files": "[\"2018-01-24_p1.mp4\", \"2018-01-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-26",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2116670627,
+  "files": "[\"2018-01-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-01-29",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1271295499,
+  "files": "[\"2018-01-29_p1.mp4\", \"2018-01-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2124571018,
+  "files": "[\"2018-02-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-05",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1334122040,
+  "files": "[\"2018-02-05_p1.mp4\", \"2018-02-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-07",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1123949550,
+  "files": "[\"2018-02-07_p1.mp4\", \"2018-02-07_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-14",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1651550115,
+  "files": "[\"2018-02-14_p1.mp4\", \"2018-02-14_p2.mp4\", \"2018-02-14_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-16",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1112593751,
+  "files": "[\"2018-02-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-19",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1477153928,
+  "files": "[\"2018-02-19_p1.mp4\", \"2018-02-19_p2.mp4\", \"2018-02-19_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-21",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1361879169,
+  "files": "[\"2018-02-21_p1.mp4\", \"2018-02-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-23",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2544394360,
+  "files": "[\"2018-02-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-26",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1276873285,
+  "files": "[\"2018-02-26_p1.mp4\", \"2018-02-26_p2.mp4\", \"2018-02-26_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-02-28",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1253239286,
+  "files": "[\"2018-02-28_p1.mp4\", \"2018-02-28_p2.mp4\", \"2018-02-28_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-03-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2505436693,
+  "files": "[\"2018-03-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-03-05",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 986712322,
+  "files": "[\"2018-03-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-03-09",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2377649035,
+  "files": "[\"2018-03-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-03-23",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2453742245,
+  "files": "[\"2018-03-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-03-27",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1720595663,
+  "files": "[\"2018-03-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-03-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3622246456,
+  "files": "[\"2018-03-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-02",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3453256148,
+  "files": "[\"2018-04-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3507870818,
+  "files": "[\"2018-04-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-06",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1884980535,
+  "files": "[\"2018-04-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-09",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3434133781,
+  "files": "[\"2018-04-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-11",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3301941432,
+  "files": "[\"2018-04-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-16",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1640057241,
+  "files": "[\"2018-04-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1636616092,
+  "files": "[\"2018-04-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-04-25",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3559663634,
+  "files": "[\"2018-04-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-01",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2175445399,
+  "files": "[\"2018-06-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2781087151,
+  "files": "[\"2018-06-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-06",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3291298558,
+  "files": "[\"2018-06-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-11",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2465641875,
+  "files": "[\"2018-06-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-14",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1429289910,
+  "files": "[\"2018-06-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-15",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2708813518,
+  "files": "[\"2018-06-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2789604083,
+  "files": "[\"2018-06-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-20",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3276936986,
+  "files": "[\"2018-06-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-22",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2769000500,
+  "files": "[\"2018-06-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-25",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2930812747,
+  "files": "[\"2018-06-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-06-27",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3057894022,
+  "files": "[\"2018-06-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-06",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2537378723,
+  "files": "[\"2018-07-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-09",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2209994607,
+  "files": "[\"2018-07-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-11",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1716685756,
+  "files": "[\"2018-07-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-16",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2509871577,
+  "files": "[\"2018-07-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1537178508,
+  "files": "[\"2018-07-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-23",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2689033615,
+  "files": "[\"2018-07-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-25",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2704804088,
+  "files": "[\"2018-07-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-07-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2732224977,
+  "files": "[\"2018-07-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-01",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2430252406,
+  "files": "[\"2018-10-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-03",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2865141364,
+  "files": "[\"2018-10-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-08",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2027641742,
+  "files": "[\"2018-10-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-10",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2356105920,
+  "files": "[\"2018-10-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-15",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1937052214,
+  "files": "[\"2018-10-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-17",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2439451258,
+  "files": "[\"2018-10-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-19",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1498910289,
+  "files": "[\"2018-10-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-22",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2089266870,
+  "files": "[\"2018-10-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-26",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1762718202,
+  "files": "[\"2018-10-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-29",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2100894212,
+  "files": "[\"2018-10-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-10-31",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2391465658,
+  "files": "[\"2018-10-31.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1926856218,
+  "files": "[\"2018-11-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-05",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1986992058,
+  "files": "[\"2018-11-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-07",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2485200170,
+  "files": "[\"2018-11-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-09",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2016524466,
+  "files": "[\"2018-11-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-12",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1890926908,
+  "files": "[\"2018-11-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-14",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2321500608,
+  "files": "[\"2018-11-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-16",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2072876077,
+  "files": "[\"2018-11-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-21",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 208660622,
+  "files": "[\"2018-11-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-23",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2034937609,
+  "files": "[\"2018-11-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-26",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3584516078,
+  "files": "[\"2018-11-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-11-28",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2347039368,
+  "files": "[\"2018-11-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-12-11",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2149575733,
+  "files": "[\"2018-12-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2018-12-12",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2198186030,
+  "files": "[\"2018-12-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-02",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2462611754,
+  "files": "[\"2019-01-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2087720693,
+  "files": "[\"2019-01-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-07",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2107670239,
+  "files": "[\"2019-01-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-08",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2357925221,
+  "files": "[\"2019-01-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-09",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2730870041,
+  "files": "[\"2019-01-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-16",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1590753079,
+  "files": "[\"2019-01-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-17",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2196367864,
+  "files": "[\"2019-01-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1680116190,
+  "files": "[\"2019-01-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-21",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1822863910,
+  "files": "[\"2019-01-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-23",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1917579260,
+  "files": "[\"2019-01-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-27",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2033404662,
+  "files": "[\"2019-01-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-28",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2574593756,
+  "files": "[\"2019-01-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-01-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2433723998,
+  "files": "[\"2019-01-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2192735346,
+  "files": "[\"2019-02-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-05",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2099301230,
+  "files": "[\"2019-02-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-11",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1923931647,
+  "files": "[\"2019-02-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-13",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2352016226,
+  "files": "[\"2019-02-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-14",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2437105851,
+  "files": "[\"2019-02-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2235759079,
+  "files": "[\"2019-02-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1812504436,
+  "files": "[\"2019-02-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-02-27",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2401452726,
+  "files": "[\"2019-02-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2238393245,
+  "files": "[\"2019-03-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1286422758,
+  "files": "[\"2019-03-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-06",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2326725234,
+  "files": "[\"2019-03-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-08",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2511740856,
+  "files": "[\"2019-03-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2138259088,
+  "files": "[\"2019-03-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-20",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 838612758,
+  "files": "[\"2019-03-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-22",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2314732967,
+  "files": "[\"2019-03-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-27",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 846409851,
+  "files": "[\"2019-03-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-03-28",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2509511204,
+  "files": "[\"2019-03-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-04-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2252883661,
+  "files": "[\"2019-04-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-04-10",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 807181751,
+  "files": "[\"2019-04-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-04-11",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 896847960,
+  "files": "[\"2019-04-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-04-12",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 881067371,
+  "files": "[\"2019-04-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-04-22",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 844428324,
+  "files": "[\"2019-04-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-04-26",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 918919803,
+  "files": "[\"2019-04-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-04-29",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 766544995,
+  "files": "[\"2019-04-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-06",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 707804138,
+  "files": "[\"2019-05-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-08",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 256284960,
+  "files": "[\"2019-05-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 142445137,
+  "files": "[\"2019-05-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-13",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 949106566,
+  "files": "[\"2019-05-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-15",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 548047520,
+  "files": "[\"2019-05-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-20",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 839790989,
+  "files": "[\"2019-05-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-22",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 439695759,
+  "files": "[\"2019-05-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-05-24",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1459326609,
+  "files": "[\"2019-05-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-06-07",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 883063997,
+  "files": "[\"2019-06-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-06-10",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1026193890,
+  "files": "[\"2019-06-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-06-12",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 1012673370,
+  "files": "[\"2019-06-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-06-17",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 937837883,
+  "files": "[\"2019-06-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-06-19",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 813534661,
+  "files": "[\"2019-06-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-06-21",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2193484872,
+  "files": "[\"2019-06-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-06-26",
+  "source": "fan",
+  "quality": 32,
+  "height": 478,
+  "mp4_size": 691680367,
+  "files": "[\"2019-06-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-07-19",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 343095335,
+  "files": "[\"2019-07-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-07-29",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2034462929,
+  "files": "[\"2019-07-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-08-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1858130059,
+  "files": "[\"2019-08-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-08-23",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1716943470,
+  "files": "[\"2019-08-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-10-18",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2742093013,
+  "files": "[\"2019-10-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-10-21",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 4396806540,
+  "files": "[\"2019-10-21_p1.mp4\", \"2019-10-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-10-25",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2644289544,
+  "files": "[\"2019-10-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-10-28",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2050146708,
+  "files": "[\"2019-10-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-11-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2708002809,
+  "files": "[\"2019-11-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-11-04",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1962941667,
+  "files": "[\"2019-11-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-11-06",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2069843683,
+  "files": "[\"2019-11-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-11-08",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2381173548,
+  "files": "[\"2019-11-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-11-13",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2150608286,
+  "files": "[\"2019-11-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-11-20",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2152727064,
+  "files": "[\"2019-11-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-12-16",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1952184222,
+  "files": "[\"2019-12-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-12-18",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1969904433,
+  "files": "[\"2019-12-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-12-27",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2478258589,
+  "files": "[\"2019-12-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2019-12-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1150820705,
+  "files": "[\"2019-12-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1180626161,
+  "files": "[\"2020-01-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-03",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2014636384,
+  "files": "[\"2020-01-03_p1.mp4\", \"2020-01-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-06",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2087530463,
+  "files": "[\"2020-01-06_p1.mp4\", \"2020-01-06_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-08",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 4533458425,
+  "files": "[\"2020-01-08_p1.mp4\", \"2020-01-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2091713133,
+  "files": "[\"2020-01-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-13",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2095079837,
+  "files": "[\"2020-01-13_p1.mp4\", \"2020-01-13_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2214968556,
+  "files": "[\"2020-01-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-01-31",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1533338163,
+  "files": "[\"2020-01-31_p1.mp4\", \"2020-01-31_p2.mp4\", \"2020-01-31_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-03",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2231017279,
+  "files": "[\"2020-02-03_p1.mp4\", \"2020-02-03_p2.mp4\", \"2020-02-03_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-05",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2460786268,
+  "files": "[\"2020-02-05_p1.mp4\", \"2020-02-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-07",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2227451904,
+  "files": "[\"2020-02-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1891187537,
+  "files": "[\"2020-02-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-12",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2444104553,
+  "files": "[\"2020-02-12_p1.mp4\", \"2020-02-12_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-14",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1849902718,
+  "files": "[\"2020-02-14_p1.mp4\", \"2020-02-14_p2.mp4\", \"2020-02-14_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-17",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2095714817,
+  "files": "[\"2020-02-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-19",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2364102759,
+  "files": "[\"2020-02-19_p1.mp4\", \"2020-02-19_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-21",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 908434951,
+  "files": "[\"2020-02-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-24",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2197427663,
+  "files": "[\"2020-02-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-26",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2504213248,
+  "files": "[\"2020-02-26_p1.mp4\", \"2020-02-26_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-02-28",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2162510916,
+  "files": "[\"2020-02-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-02",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2361049695,
+  "files": "[\"2020-03-02_p1.mp4\", \"2020-03-02_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-04",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2214213067,
+  "files": "[\"2020-03-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-06",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2058582169,
+  "files": "[\"2020-03-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-09",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2000665028,
+  "files": "[\"2020-03-09_p1.mp4\", \"2020-03-09_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-11",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2275438901,
+  "files": "[\"2020-03-11_p1.mp4\", \"2020-03-11_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-13",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2032032085,
+  "files": "[\"2020-03-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-16",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2315080997,
+  "files": "[\"2020-03-16_p1.mp4\", \"2020-03-16_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2396097908,
+  "files": "[\"2020-03-18_p1.mp4\", \"2020-03-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-20",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 988195442,
+  "files": "[\"2020-03-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-23",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2246471861,
+  "files": "[\"2020-03-23_p1.mp4\", \"2020-03-23_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-25",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2170207534,
+  "files": "[\"2020-03-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-27",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2267614677,
+  "files": "[\"2020-03-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-03-30",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2077832095,
+  "files": "[\"2020-03-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2138008435,
+  "files": "[\"2020-04-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-03",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1588703018,
+  "files": "[\"2020-04-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-06",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2300863142,
+  "files": "[\"2020-04-06_p1.mp4\", \"2020-04-06_p2.mp4\", \"2020-04-06_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1233181586,
+  "files": "[\"2020-04-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-13",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2401408044,
+  "files": "[\"2020-04-13_p1.mp4\", \"2020-04-13_p2.mp4\", \"2020-04-13_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2200609774,
+  "files": "[\"2020-04-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-17",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1720701827,
+  "files": "[\"2020-04-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-20",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2248026068,
+  "files": "[\"2020-04-20_p1.mp4\", \"2020-04-20_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-22",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2381218803,
+  "files": "[\"2020-04-22_p1.mp4\", \"2020-04-22_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-24",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2184886765,
+  "files": "[\"2020-04-24_p1.mp4\", \"2020-04-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-27",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2232796325,
+  "files": "[\"2020-04-27_p1.mp4\", \"2020-04-27_p2.mp4\", \"2020-04-27_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-04-29",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2217929359,
+  "files": "[\"2020-04-29_p1.mp4\", \"2020-04-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2063498749,
+  "files": "[\"2020-05-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2204080356,
+  "files": "[\"2020-05-04_p1.mp4\", \"2020-05-04_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-06",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2123281256,
+  "files": "[\"2020-05-06_p1.mp4\", \"2020-05-06_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-11",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2148198514,
+  "files": "[\"2020-05-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-13",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2059846466,
+  "files": "[\"2020-05-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2260548952,
+  "files": "[\"2020-05-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-18",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2205756562,
+  "files": "[\"2020-05-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-20",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2170623106,
+  "files": "[\"2020-05-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-22",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2233518424,
+  "files": "[\"2020-05-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-25",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2531603559,
+  "files": "[\"2020-05-25_p1.mp4\", \"2020-05-25_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-27",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2133529226,
+  "files": "[\"2020-05-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-05-29",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2381341643,
+  "files": "[\"2020-05-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-01",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2522669845,
+  "files": "[\"2020-06-01_p1.mp4\", \"2020-06-01_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-03",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2275469729,
+  "files": "[\"2020-06-03_p1.mp4\", \"2020-06-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-05",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2193886091,
+  "files": "[\"2020-06-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-08",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2328135068,
+  "files": "[\"2020-06-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1031648094,
+  "files": "[\"2020-06-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-12",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1638248954,
+  "files": "[\"2020-06-12_p1.mp4\", \"2020-06-12_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-15",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1881411439,
+  "files": "[\"2020-06-15_p1.mp4\", \"2020-06-15_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-19",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1100553574,
+  "files": "[\"2020-06-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-24",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1609713610,
+  "files": "[\"2020-06-24_p1.mp4\", \"2020-06-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-26",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1242446979,
+  "files": "[\"2020-06-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-06-29",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1601371221,
+  "files": "[\"2020-06-29_p1.mp4\", \"2020-06-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-01",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1781190422,
+  "files": "[\"2020-07-01_p1.mp4\", \"2020-07-01_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-03",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 2012922955,
+  "files": "[\"2020-07-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-06",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1777425340,
+  "files": "[\"2020-07-06_p1.mp4\", \"2020-07-06_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-08",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1809582608,
+  "files": "[\"2020-07-08_p1.mp4\", \"2020-07-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 303960402,
+  "files": "[\"2020-07-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-13",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1325503965,
+  "files": "[\"2020-07-13_p1.mp4\", \"2020-07-13_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-15",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1958929915,
+  "files": "[\"2020-07-15_p1.mp4\", \"2020-07-15_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-17",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1250032147,
+  "files": "[\"2020-07-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-20",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1766899817,
+  "files": "[\"2020-07-20_p1.mp4\", \"2020-07-20_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-24",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1770819396,
+  "files": "[\"2020-07-24_p1.mp4\", \"2020-07-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-27",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1747893827,
+  "files": "[\"2020-07-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-29",
+  "source": "fan",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1517100120,
+  "files": "[\"2020-07-29_p1.mp4\", \"2020-07-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-07-31",
+  "source": "fan",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1422016311,
+  "files": "[\"2020-07-31_p1.mp4\", \"2020-07-31_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-03",
+  "source": "fan",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1395692253,
+  "files": "[\"2020-08-03_p1.mp4\", \"2020-08-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-05",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1149225259,
+  "files": "[\"2020-08-05_p1.mp4\", \"2020-08-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-12",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1428426972,
+  "files": "[\"2020-08-12_p1.mp4\", \"2020-08-12_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-14",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1346509829,
+  "files": "[\"2020-08-14_p1.mp4\", \"2020-08-14_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-17",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1502369852,
+  "files": "[\"2020-08-17_p1.mp4\", \"2020-08-17_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-19",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1479511367,
+  "files": "[\"2020-08-19_p1.mp4\", \"2020-08-19_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-21",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1415595134,
+  "files": "[\"2020-08-21_p1.mp4\", \"2020-08-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-24",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1407986382,
+  "files": "[\"2020-08-24_p1.mp4\", \"2020-08-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-26",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1025818648,
+  "files": "[\"2020-08-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-28",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 326621929,
+  "files": "[\"2020-08-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-08-31",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 867207657,
+  "files": "[\"2020-08-31.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 960742419,
+  "files": "[\"2020-09-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2659454091,
+  "files": "[\"2020-09-04_p1.mp4\", \"2020-09-04_p2.mp4\", \"2020-09-04_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-14",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1229990673,
+  "files": "[\"2020-09-14_p1.mp4\", \"2020-09-14_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-18",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1384327526,
+  "files": "[\"2020-09-18_p1.mp4\", \"2020-09-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-21",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1166030022,
+  "files": "[\"2020-09-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-23",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1346815646,
+  "files": "[\"2020-09-23_p1.mp4\", \"2020-09-23_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-25",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 848923786,
+  "files": "[\"2020-09-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-28",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1063537713,
+  "files": "[\"2020-09-28_p1.mp4\", \"2020-09-28_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-09-30",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 739483243,
+  "files": "[\"2020-09-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-02",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1398462693,
+  "files": "[\"2020-10-02_p1.mp4\", \"2020-10-02_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-06",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1026108808,
+  "files": "[\"2020-10-06_p1.mp4\", \"2020-10-06_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-07",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1549812109,
+  "files": "[\"2020-10-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-12",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1334593117,
+  "files": "[\"2020-10-12_p1.mp4\", \"2020-10-12_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-14",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1504257508,
+  "files": "[\"2020-10-14_p1.mp4\", \"2020-10-14_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-16",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1433325070,
+  "files": "[\"2020-10-16_p1.mp4\", \"2020-10-16_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-23",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1984724542,
+  "files": "[\"2020-10-23_p1.mp4\", \"2020-10-23_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-26",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1149965105,
+  "files": "[\"2020-10-26_p1.mp4\", \"2020-10-26_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-28",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1369987089,
+  "files": "[\"2020-10-28_p1.mp4\", \"2020-10-28_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-10-30",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1469521173,
+  "files": "[\"2020-10-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1477501203,
+  "files": "[\"2020-11-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-04",
+  "source": "fan",
+  "quality": 80,
+  "height": 864,
+  "mp4_size": 1826528606,
+  "files": "[\"2020-11-04_p1.mp4\", \"2020-11-04_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-06",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1343816756,
+  "files": "[\"2020-11-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-09",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1345982476,
+  "files": "[\"2020-11-09_p1.mp4\", \"2020-11-09_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-11",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1425827129,
+  "files": "[\"2020-11-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-13",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 934614760,
+  "files": "[\"2020-11-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-16",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1452467651,
+  "files": "[\"2020-11-16_p1.mp4\", \"2020-11-16_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1468812972,
+  "files": "[\"2020-11-18_p1.mp4\", \"2020-11-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-20",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1530993644,
+  "files": "[\"2020-11-20_p1.mp4\", \"2020-11-20_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-23",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1339373894,
+  "files": "[\"2020-11-23_p1.mp4\", \"2020-11-23_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-25",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1337317930,
+  "files": "[\"2020-11-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-11-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1457820234,
+  "files": "[\"2020-11-30_p1.mp4\", \"2020-11-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-07",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1373864499,
+  "files": "[\"2020-12-07_p1.mp4\", \"2020-12-07_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-09",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 371027138,
+  "files": "[\"2020-12-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-14",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1160333558,
+  "files": "[\"2020-12-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-16",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1269269314,
+  "files": "[\"2020-12-16_p1.mp4\", \"2020-12-16_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-17",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1578356912,
+  "files": "[\"2020-12-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-21",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2134637202,
+  "files": "[\"2020-12-21_p1.mp4\", \"2020-12-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-23",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1275109014,
+  "files": "[\"2020-12-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-28",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1260181087,
+  "files": "[\"2020-12-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2020-12-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1312035077,
+  "files": "[\"2020-12-30_p1.mp4\", \"2020-12-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1422447502,
+  "files": "[\"2021-01-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1478862173,
+  "files": "[\"2021-01-04_p1.mp4\", \"2021-01-04_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-06",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1421569688,
+  "files": "[\"2021-01-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-08",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1984982548,
+  "files": "[\"2021-01-08_p1.mp4\", \"2021-01-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-11",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1448346308,
+  "files": "[\"2021-01-11_p1.mp4\", \"2021-01-11_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-13",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1486480437,
+  "files": "[\"2021-01-13_p1.mp4\", \"2021-01-13_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-18",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1903334278,
+  "files": "[\"2021-01-18_p1.mp4\", \"2021-01-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-20",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 310437487,
+  "files": "[\"2021-01-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-22",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1625066350,
+  "files": "[\"2021-01-22_p1.mp4\", \"2021-01-22_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-25",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1565442384,
+  "files": "[\"2021-01-25_p1.mp4\", \"2021-01-25_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-27",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1562788696,
+  "files": "[\"2021-01-27_p1.mp4\", \"2021-01-27_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-01-29",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1756755211,
+  "files": "[\"2021-01-29_p1.mp4\", \"2021-01-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-01",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2463553955,
+  "files": "[\"2021-02-01_p1.mp4\", \"2021-02-01_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-03",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1444113412,
+  "files": "[\"2021-02-03_p1.mp4\", \"2021-02-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-05",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2110729669,
+  "files": "[\"2021-02-05_p1.mp4\", \"2021-02-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-08",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1354227526,
+  "files": "[\"2021-02-08_p1.mp4\", \"2021-02-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1356059857,
+  "files": "[\"2021-02-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1047214381,
+  "files": "[\"2021-02-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-17",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1223184630,
+  "files": "[\"2021-02-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-19",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1010950597,
+  "files": "[\"2021-02-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-22",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1422720020,
+  "files": "[\"2021-02-22_p1.mp4\", \"2021-02-22_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-02-26",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 69381158,
+  "files": "[\"2021-02-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-01",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1275114179,
+  "files": "[\"2021-03-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-08",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1182154948,
+  "files": "[\"2021-03-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-10",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1278725056,
+  "files": "[\"2021-03-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-12",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1316367575,
+  "files": "[\"2021-03-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-15",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1238145043,
+  "files": "[\"2021-03-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-17",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1307104882,
+  "files": "[\"2021-03-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-19",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1284639974,
+  "files": "[\"2021-03-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-22",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1238726585,
+  "files": "[\"2021-03-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-03-31",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1267752746,
+  "files": "[\"2021-03-31.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-02",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 665248440,
+  "files": "[\"2021-04-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-05",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1010619960,
+  "files": "[\"2021-04-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-07",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1259226787,
+  "files": "[\"2021-04-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-09",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 403787768,
+  "files": "[\"2021-04-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-16",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1177588705,
+  "files": "[\"2021-04-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-19",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1169133993,
+  "files": "[\"2021-04-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-21",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1102657584,
+  "files": "[\"2021-04-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-23",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 885802908,
+  "files": "[\"2021-04-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-28",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1224018033,
+  "files": "[\"2021-04-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-04-30",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1092005579,
+  "files": "[\"2021-04-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-03",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1223490667,
+  "files": "[\"2021-05-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-05",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1227212256,
+  "files": "[\"2021-05-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-07",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 989235270,
+  "files": "[\"2021-05-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-12",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 654892830,
+  "files": "[\"2021-05-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-14",
+  "source": "douyu",
+  "quality": 0,
+  "height": 480,
+  "mp4_size": 1220643913,
+  "files": "[\"2021-05-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-17",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 905619999,
+  "files": "[\"2021-05-17_p1.mp4\", \"2021-05-17_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-19",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1294762736,
+  "files": "[\"2021-05-19_p1.mp4\", \"2021-05-19_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-21",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1054288749,
+  "files": "[\"2021-05-21_p1.mp4\", \"2021-05-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-24",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1268334713,
+  "files": "[\"2021-05-24_p1.mp4\", \"2021-05-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-05-26",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1858778415,
+  "files": "[\"2021-05-26_p1.mp4\", \"2021-05-26_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-02",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1338628649,
+  "files": "[\"2021-06-02_p1.mp4\", \"2021-06-02_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-04",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1119283929,
+  "files": "[\"2021-06-04_p1.mp4\", \"2021-06-04_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-18",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1347762283,
+  "files": "[\"2021-06-18_p1.mp4\", \"2021-06-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-21",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1280088428,
+  "files": "[\"2021-06-21_p1.mp4\", \"2021-06-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-23",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1232177869,
+  "files": "[\"2021-06-23_p1.mp4\", \"2021-06-23_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-25",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1106393032,
+  "files": "[\"2021-06-25_p1.mp4\", \"2021-06-25_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-28",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1356880486,
+  "files": "[\"2021-06-28_p1.mp4\", \"2021-06-28_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-06-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1447101430,
+  "files": "[\"2021-06-30_p1.mp4\", \"2021-06-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-07-05",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1344218908,
+  "files": "[\"2021-07-05_p1.mp4\", \"2021-07-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-07-14",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1394452681,
+  "files": "[\"2021-07-14_p1.mp4\", \"2021-07-14_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-07-16",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1015414870,
+  "files": "[\"2021-07-16_p1.mp4\", \"2021-07-16_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-07-21",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1380511104,
+  "files": "[\"2021-07-21_p1.mp4\", \"2021-07-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-07-23",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1063071795,
+  "files": "[\"2021-07-23_p1.mp4\", \"2021-07-23_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-07-28",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1195447500,
+  "files": "[\"2021-07-28_p1.mp4\", \"2021-07-28_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-07-30",
+  "source": "fan",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 1425717413,
+  "files": "[\"2021-07-30_p1.mp4\", \"2021-07-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-08-06",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 474618199,
+  "files": "[\"2021-08-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-08-23",
+  "source": "fan",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 186840283,
+  "files": "[\"2021-08-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-05",
+  "source": "fan",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 144302973,
+  "files": "[\"2021-10-05_p1.mp4\", \"2021-10-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2057645054,
+  "files": "[\"2021-10-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2501737925,
+  "files": "[\"2021-10-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 5095868085,
+  "files": "[\"2021-10-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4327196621,
+  "files": "[\"2021-10-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 5105724556,
+  "files": "[\"2021-10-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2744428821,
+  "files": "[\"2021-10-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 5092889610,
+  "files": "[\"2021-10-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3379322257,
+  "files": "[\"2021-10-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2799773017,
+  "files": "[\"2021-10-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2814527031,
+  "files": "[\"2021-10-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-10-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3030074583,
+  "files": "[\"2021-10-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4101731936,
+  "files": "[\"2021-11-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4140823892,
+  "files": "[\"2021-11-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4333043398,
+  "files": "[\"2021-11-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1771334957,
+  "files": "[\"2021-11-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2102154904,
+  "files": "[\"2021-11-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1817151415,
+  "files": "[\"2021-11-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3914782273,
+  "files": "[\"2021-11-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3918715727,
+  "files": "[\"2021-11-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4136558272,
+  "files": "[\"2021-11-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4087246771,
+  "files": "[\"2021-11-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3937316297,
+  "files": "[\"2021-11-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3884265690,
+  "files": "[\"2021-11-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-11-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1723937291,
+  "files": "[\"2021-11-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1683386604,
+  "files": "[\"2021-12-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1476531847,
+  "files": "[\"2021-12-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1816486601,
+  "files": "[\"2021-12-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1797781906,
+  "files": "[\"2021-12-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1874333023,
+  "files": "[\"2021-12-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2274006819,
+  "files": "[\"2021-12-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1652881343,
+  "files": "[\"2021-12-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3664495964,
+  "files": "[\"2021-12-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2316287581,
+  "files": "[\"2021-12-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1822089760,
+  "files": "[\"2021-12-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4545194548,
+  "files": "[\"2021-12-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2430626007,
+  "files": "[\"2021-12-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2021-12-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2286806742,
+  "files": "[\"2021-12-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2219828852,
+  "files": "[\"2022-01-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2127044647,
+  "files": "[\"2022-01-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2144290181,
+  "files": "[\"2022-01-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-10",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2902725973,
+  "files": "[\"2022-01-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2185325069,
+  "files": "[\"2022-01-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1770948886,
+  "files": "[\"2022-01-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1859154845,
+  "files": "[\"2022-01-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2046738302,
+  "files": "[\"2022-01-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2019772919,
+  "files": "[\"2022-01-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1880886709,
+  "files": "[\"2022-01-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1949292848,
+  "files": "[\"2022-01-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2096586629,
+  "files": "[\"2022-01-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-01-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1513713359,
+  "files": "[\"2022-01-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1832949064,
+  "files": "[\"2022-02-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2640782000,
+  "files": "[\"2022-02-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1886016049,
+  "files": "[\"2022-02-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2091420358,
+  "files": "[\"2022-02-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1802132958,
+  "files": "[\"2022-02-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1471571898,
+  "files": "[\"2022-02-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1559634998,
+  "files": "[\"2022-02-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1974686391,
+  "files": "[\"2022-02-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1552128773,
+  "files": "[\"2022-02-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1391940724,
+  "files": "[\"2022-02-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1625226004,
+  "files": "[\"2022-02-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1607769577,
+  "files": "[\"2022-02-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-02-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1280526579,
+  "files": "[\"2022-02-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1437661622,
+  "files": "[\"2022-03-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1527738701,
+  "files": "[\"2022-03-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1471593262,
+  "files": "[\"2022-03-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1228660787,
+  "files": "[\"2022-03-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1329060085,
+  "files": "[\"2022-03-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1305399076,
+  "files": "[\"2022-03-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1271439158,
+  "files": "[\"2022-03-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1377123900,
+  "files": "[\"2022-03-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1257196178,
+  "files": "[\"2022-03-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1061939946,
+  "files": "[\"2022-03-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1270003085,
+  "files": "[\"2022-03-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1362072641,
+  "files": "[\"2022-03-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-03-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1262304470,
+  "files": "[\"2022-03-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1313737763,
+  "files": "[\"2022-04-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-04",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1291882428,
+  "files": "[\"2022-04-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1656546653,
+  "files": "[\"2022-04-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1381608728,
+  "files": "[\"2022-04-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1270422602,
+  "files": "[\"2022-04-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1651052205,
+  "files": "[\"2022-04-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1410215222,
+  "files": "[\"2022-04-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1152836725,
+  "files": "[\"2022-04-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2014633984,
+  "files": "[\"2022-04-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1640055729,
+  "files": "[\"2022-04-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1278860923,
+  "files": "[\"2022-04-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1738152326,
+  "files": "[\"2022-04-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-04-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 865765922,
+  "files": "[\"2022-04-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1360895204,
+  "files": "[\"2022-05-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1312975894,
+  "files": "[\"2022-05-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1701319636,
+  "files": "[\"2022-05-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1330645900,
+  "files": "[\"2022-05-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1331592074,
+  "files": "[\"2022-05-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1287441094,
+  "files": "[\"2022-05-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1822016030,
+  "files": "[\"2022-05-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-20",
+  "source": "official",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2175361455,
+  "files": "[\"2022-05-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-23",
+  "source": "official",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 2517228677,
+  "files": "[\"2022-05-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3169518110,
+  "files": "[\"2022-05-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1725063773,
+  "files": "[\"2022-05-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-27",
+  "source": "official",
+  "quality": 64,
+  "height": 720,
+  "mp4_size": 3160781611,
+  "files": "[\"2022-05-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-05-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1275345282,
+  "files": "[\"2022-05-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-06-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2395282263,
+  "files": "[\"2022-06-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-06-07",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 98319616,
+  "files": "[\"2022-06-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-06-18",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 417161004,
+  "files": "[\"2022-06-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2904920487,
+  "files": "[\"2022-07-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-04",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3608523235,
+  "files": "[\"2022-07-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3099528774,
+  "files": "[\"2022-07-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-08",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 4698812186,
+  "files": "[\"2022-07-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2852434185,
+  "files": "[\"2022-07-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1891305782,
+  "files": "[\"2022-07-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-15",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 4555056727,
+  "files": "[\"2022-07-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-18",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2581625900,
+  "files": "[\"2022-07-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2820165964,
+  "files": "[\"2022-07-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-22",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 4871044536,
+  "files": "[\"2022-07-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1970439904,
+  "files": "[\"2022-07-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-27",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2148190661,
+  "files": "[\"2022-07-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-07-29",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 5634203873,
+  "files": "[\"2022-07-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-08",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1977228759,
+  "files": "[\"2022-08-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1280,
+  "mp4_size": 4389989556,
+  "files": "[\"2022-08-09_p1.mp4\", \"2022-08-09_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 4004940032,
+  "files": "[\"2022-08-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4098793904,
+  "files": "[\"2022-08-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2811345581,
+  "files": "[\"2022-08-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1925689035,
+  "files": "[\"2022-08-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1877489527,
+  "files": "[\"2022-08-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-19",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3725787482,
+  "files": "[\"2022-08-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-21",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 220322031,
+  "files": "[\"2022-08-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-08-27",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 214340314,
+  "files": "[\"2022-08-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-09-19",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3039664871,
+  "files": "[\"2022-09-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-09-21",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2119468449,
+  "files": "[\"2022-09-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-09-28",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 206897139,
+  "files": "[\"2022-09-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-09-29",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 175893424,
+  "files": "[\"2022-09-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 4440330337,
+  "files": "[\"2022-10-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3662568393,
+  "files": "[\"2022-10-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1280,
+  "mp4_size": 5573644958,
+  "files": "[\"2022-10-10_p1.mp4\", \"2022-10-10_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1658883520,
+  "files": "[\"2022-10-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2382618303,
+  "files": "[\"2022-10-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-14",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3050430516,
+  "files": "[\"2022-10-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-17",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 98416888,
+  "files": "[\"2022-10-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-19",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 105285718,
+  "files": "[\"2022-10-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2783600177,
+  "files": "[\"2022-10-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3949190464,
+  "files": "[\"2022-10-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2924723762,
+  "files": "[\"2022-10-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2744574414,
+  "files": "[\"2022-10-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-10-31",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2038188608,
+  "files": "[\"2022-10-31.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2833686316,
+  "files": "[\"2022-11-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-04",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2835998867,
+  "files": "[\"2022-11-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 5620642134,
+  "files": "[\"2022-11-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1854730193,
+  "files": "[\"2022-11-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3259171557,
+  "files": "[\"2022-11-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2698516070,
+  "files": "[\"2022-11-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-13",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3589409957,
+  "files": "[\"2022-11-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 6454869747,
+  "files": "[\"2022-11-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1862789830,
+  "files": "[\"2022-11-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3259064162,
+  "files": "[\"2022-11-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3206493253,
+  "files": "[\"2022-11-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-20",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2892221165,
+  "files": "[\"2022-11-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-21",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 5863746271,
+  "files": "[\"2022-11-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2799085357,
+  "files": "[\"2022-11-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2996090792,
+  "files": "[\"2022-11-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-11-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1886903364,
+  "files": "[\"2022-11-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-04",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2695934217,
+  "files": "[\"2022-12-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-05",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2809405279,
+  "files": "[\"2022-12-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-07",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3253840278,
+  "files": "[\"2022-12-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-09",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 743025868,
+  "files": "[\"2022-12-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2235749243,
+  "files": "[\"2022-12-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-14",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2684422997,
+  "files": "[\"2022-12-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-15",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2975438159,
+  "files": "[\"2022-12-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-16",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 5863886940,
+  "files": "[\"2022-12-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2817682136,
+  "files": "[\"2022-12-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3984117820,
+  "files": "[\"2022-12-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 730898581,
+  "files": "[\"2022-12-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 546220789,
+  "files": "[\"2022-12-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2299821314,
+  "files": "[\"2022-12-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2842745993,
+  "files": "[\"2022-12-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2022-12-31",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 40617512,
+  "files": "[\"2022-12-31.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 617704273,
+  "files": "[\"2023-01-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3688924906,
+  "files": "[\"2023-01-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 686428000,
+  "files": "[\"2023-01-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3593841076,
+  "files": "[\"2023-01-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 761244762,
+  "files": "[\"2023-01-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 556074026,
+  "files": "[\"2023-01-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1135571577,
+  "files": "[\"2023-01-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2056072435,
+  "files": "[\"2023-01-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 745497629,
+  "files": "[\"2023-01-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 676019096,
+  "files": "[\"2023-01-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 584719468,
+  "files": "[\"2023-01-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-24",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 1490670704,
+  "files": "[\"2023-01-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-01-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1057127677,
+  "files": "[\"2023-01-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 620652489,
+  "files": "[\"2023-02-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 834246446,
+  "files": "[\"2023-02-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1664716949,
+  "files": "[\"2023-02-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 936641062,
+  "files": "[\"2023-02-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2663941710,
+  "files": "[\"2023-02-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-14",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 159047271,
+  "files": "[\"2023-02-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1998434840,
+  "files": "[\"2023-02-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2100652229,
+  "files": "[\"2023-02-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 891071284,
+  "files": "[\"2023-02-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 601018551,
+  "files": "[\"2023-02-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1652730333,
+  "files": "[\"2023-02-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 657222673,
+  "files": "[\"2023-02-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1637662472,
+  "files": "[\"2023-02-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 693516559,
+  "files": "[\"2023-02-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 564162870,
+  "files": "[\"2023-02-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-02-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1155103620,
+  "files": "[\"2023-02-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 897370745,
+  "files": "[\"2023-03-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1810407519,
+  "files": "[\"2023-03-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1629030649,
+  "files": "[\"2023-03-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 950256749,
+  "files": "[\"2023-03-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 896055868,
+  "files": "[\"2023-03-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1673155695,
+  "files": "[\"2023-03-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 532219600,
+  "files": "[\"2023-03-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3167444782,
+  "files": "[\"2023-03-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3326081450,
+  "files": "[\"2023-03-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 938733503,
+  "files": "[\"2023-03-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-03-31",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2206129122,
+  "files": "[\"2023-03-31.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2055114833,
+  "files": "[\"2023-04-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3133662646,
+  "files": "[\"2023-04-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1738264340,
+  "files": "[\"2023-04-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 872305506,
+  "files": "[\"2023-04-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1769551918,
+  "files": "[\"2023-04-10_p1.mp4\", \"2023-04-10_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2165158632,
+  "files": "[\"2023-04-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 730112941,
+  "files": "[\"2023-04-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 665540663,
+  "files": "[\"2023-04-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2256523570,
+  "files": "[\"2023-04-17_p1.mp4\", \"2023-04-17_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2150911386,
+  "files": "[\"2023-04-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 642862391,
+  "files": "[\"2023-04-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 580706047,
+  "files": "[\"2023-04-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 814813445,
+  "files": "[\"2023-04-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 156436929,
+  "files": "[\"2023-04-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 953462917,
+  "files": "[\"2023-04-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1726489173,
+  "files": "[\"2023-04-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-04-30",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 53833363,
+  "files": "[\"2023-04-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 636665984,
+  "files": "[\"2023-05-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 950418310,
+  "files": "[\"2023-05-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1044484430,
+  "files": "[\"2023-05-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 700257651,
+  "files": "[\"2023-05-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1050282115,
+  "files": "[\"2023-05-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1034398584,
+  "files": "[\"2023-05-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1059484098,
+  "files": "[\"2023-05-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 749791176,
+  "files": "[\"2023-05-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1654036870,
+  "files": "[\"2023-05-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3585763029,
+  "files": "[\"2023-05-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2444966044,
+  "files": "[\"2023-05-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2565061432,
+  "files": "[\"2023-05-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1134200017,
+  "files": "[\"2023-05-26_p1.mp4\", \"2023-05-26_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-05-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 716862477,
+  "files": "[\"2023-05-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1468580413,
+  "files": "[\"2023-06-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-07",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 508997617,
+  "files": "[\"2023-06-07_p1.mp4\", \"2023-06-07_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1764171522,
+  "files": "[\"2023-06-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-13",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 1673235495,
+  "files": "[\"2023-06-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-15",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 1759698060,
+  "files": "[\"2023-06-15_p1.mp4\", \"2023-06-15_p2.mp4\", \"2023-06-15_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-17",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 1987644064,
+  "files": "[\"2023-06-17_p1.mp4\", \"2023-06-17_p2.mp4\", \"2023-06-17_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1853506994,
+  "files": "[\"2023-06-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1341537751,
+  "files": "[\"2023-06-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2367572526,
+  "files": "[\"2023-06-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1391448604,
+  "files": "[\"2023-06-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2241521260,
+  "files": "[\"2023-06-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1338111048,
+  "files": "[\"2023-06-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-06-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1628251777,
+  "files": "[\"2023-06-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2113278649,
+  "files": "[\"2023-07-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1166267710,
+  "files": "[\"2023-07-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2852920433,
+  "files": "[\"2023-07-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3308051301,
+  "files": "[\"2023-07-10_p1.mp4\", \"2023-07-10_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2838050125,
+  "files": "[\"2023-07-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2925323263,
+  "files": "[\"2023-07-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2109613190,
+  "files": "[\"2023-07-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1901181196,
+  "files": "[\"2023-07-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1280,
+  "mp4_size": 822153566,
+  "files": "[\"2023-07-21_p1.mp4\", \"2023-07-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-22",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 898765861,
+  "files": "[\"2023-07-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-23",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 77248950,
+  "files": "[\"2023-07-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 703455636,
+  "files": "[\"2023-07-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 705113024,
+  "files": "[\"2023-07-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-07-31",
+  "source": "official",
+  "quality": 80,
+  "height": 1280,
+  "mp4_size": 3637554020,
+  "files": "[\"2023-07-31_p1.mp4\", \"2023-07-31_p2.mp4\", \"2023-07-31_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2835835720,
+  "files": "[\"2023-08-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-04",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2753174992,
+  "files": "[\"2023-08-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3003553965,
+  "files": "[\"2023-08-07_p1.mp4\", \"2023-08-07_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2968165739,
+  "files": "[\"2023-08-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1768500502,
+  "files": "[\"2023-08-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2685515962,
+  "files": "[\"2023-08-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2804138678,
+  "files": "[\"2023-08-14_p1.mp4\", \"2023-08-14_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2820333685,
+  "files": "[\"2023-08-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2691837105,
+  "files": "[\"2023-08-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2877366318,
+  "files": "[\"2023-08-21_p1.mp4\", \"2023-08-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-23",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2686762084,
+  "files": "[\"2023-08-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2786446428,
+  "files": "[\"2023-08-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1000720159,
+  "files": "[\"2023-08-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-08-30",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 783195183,
+  "files": "[\"2023-08-30_p1.mp4\", \"2023-08-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2874920746,
+  "files": "[\"2023-09-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1662352556,
+  "files": "[\"2023-09-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2133838530,
+  "files": "[\"2023-09-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-11",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 5317859536,
+  "files": "[\"2023-09-11_p1.mp4\", \"2023-09-11_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2685680751,
+  "files": "[\"2023-09-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1980949242,
+  "files": "[\"2023-09-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-18",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1947365567,
+  "files": "[\"2023-09-18_p1.mp4\", \"2023-09-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1838410638,
+  "files": "[\"2023-09-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1608698855,
+  "files": "[\"2023-09-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1437976972,
+  "files": "[\"2023-09-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2037415849,
+  "files": "[\"2023-09-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-09-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 936850753,
+  "files": "[\"2023-09-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2053555814,
+  "files": "[\"2023-10-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-04",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1365902549,
+  "files": "[\"2023-10-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1954086477,
+  "files": "[\"2023-10-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1709464987,
+  "files": "[\"2023-10-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1784137179,
+  "files": "[\"2023-10-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-12",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1991447387,
+  "files": "[\"2023-10-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4361561463,
+  "files": "[\"2023-10-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2029614171,
+  "files": "[\"2023-10-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1957669704,
+  "files": "[\"2023-10-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1882097242,
+  "files": "[\"2023-10-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1836328506,
+  "files": "[\"2023-10-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-29",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1904746446,
+  "files": "[\"2023-10-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-10-30",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1568661554,
+  "files": "[\"2023-10-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1721029082,
+  "files": "[\"2023-11-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-08",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1980101391,
+  "files": "[\"2023-11-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2299634198,
+  "files": "[\"2023-11-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2631172904,
+  "files": "[\"2023-11-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2130561909,
+  "files": "[\"2023-11-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2906083547,
+  "files": "[\"2023-11-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-17",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2071062009,
+  "files": "[\"2023-11-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3625503743,
+  "files": "[\"2023-11-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1654592717,
+  "files": "[\"2023-11-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3615414564,
+  "files": "[\"2023-11-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1486886074,
+  "files": "[\"2023-11-27_p1.mp4\", \"2023-11-27_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2592048262,
+  "files": "[\"2023-11-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-11-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2263488461,
+  "files": "[\"2023-11-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1019629755,
+  "files": "[\"2023-12-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-04",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1653507025,
+  "files": "[\"2023-12-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-05",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2717262339,
+  "files": "[\"2023-12-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1753355239,
+  "files": "[\"2023-12-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-07",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3267222516,
+  "files": "[\"2023-12-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-08",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2050709838,
+  "files": "[\"2023-12-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-11",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 723023873,
+  "files": "[\"2023-12-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-12",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2094912258,
+  "files": "[\"2023-12-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-14",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2154935810,
+  "files": "[\"2023-12-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-15",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1266129187,
+  "files": "[\"2023-12-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-22",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1463943463,
+  "files": "[\"2023-12-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-24",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2445682349,
+  "files": "[\"2023-12-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-25",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1599637299,
+  "files": "[\"2023-12-25_p1.mp4\", \"2023-12-25_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2023-12-26",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2975585946,
+  "files": "[\"2023-12-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1070186282,
+  "files": "[\"2024-01-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2284979331,
+  "files": "[\"2024-01-03_p1.mp4\", \"2024-01-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-04",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2573919577,
+  "files": "[\"2024-01-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3487707293,
+  "files": "[\"2024-01-05_p1.mp4\", \"2024-01-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1283605277,
+  "files": "[\"2024-01-08_p1.mp4\", \"2024-01-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1298956550,
+  "files": "[\"2024-01-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1823528628,
+  "files": "[\"2024-01-10_p1.mp4\", \"2024-01-10_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1233186298,
+  "files": "[\"2024-01-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1146100325,
+  "files": "[\"2024-01-12_p1.mp4\", \"2024-01-12_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1078240305,
+  "files": "[\"2024-01-15_p1.mp4\", \"2024-01-15_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1222545165,
+  "files": "[\"2024-01-22_p1.mp4\", \"2024-01-22_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1481164207,
+  "files": "[\"2024-01-24_p1.mp4\", \"2024-01-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1534988136,
+  "files": "[\"2024-01-25_p1.mp4\", \"2024-01-25_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-01-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1502714636,
+  "files": "[\"2024-01-29_p1.mp4\", \"2024-01-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2165486705,
+  "files": "[\"2024-02-01_p1.mp4\", \"2024-02-01_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2293576215,
+  "files": "[\"2024-02-02_p1.mp4\", \"2024-02-02_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-04",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3107580932,
+  "files": "[\"2024-02-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1497616646,
+  "files": "[\"2024-02-05_p1.mp4\", \"2024-02-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2139879614,
+  "files": "[\"2024-02-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1684871913,
+  "files": "[\"2024-02-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1280,
+  "mp4_size": 2441628234,
+  "files": "[\"2024-02-08_p1.mp4\", \"2024-02-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1192589962,
+  "files": "[\"2024-02-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2038099786,
+  "files": "[\"2024-02-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1976732743,
+  "files": "[\"2024-02-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1879946381,
+  "files": "[\"2024-02-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1580213278,
+  "files": "[\"2024-02-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-02-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1099157940,
+  "files": "[\"2024-02-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1012010922,
+  "files": "[\"2024-03-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-04",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 929504744,
+  "files": "[\"2024-03-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1352967400,
+  "files": "[\"2024-03-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1772846306,
+  "files": "[\"2024-03-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 526524594,
+  "files": "[\"2024-03-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3193072513,
+  "files": "[\"2024-03-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1469327938,
+  "files": "[\"2024-03-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1606916866,
+  "files": "[\"2024-03-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 905682686,
+  "files": "[\"2024-03-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1887848890,
+  "files": "[\"2024-03-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3368268313,
+  "files": "[\"2024-03-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2426332758,
+  "files": "[\"2024-03-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1876710234,
+  "files": "[\"2024-03-25_p1.mp4\", \"2024-03-25_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-26",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2720640493,
+  "files": "[\"2024-03-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-27",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2483987332,
+  "files": "[\"2024-03-27_p1.mp4\", \"2024-03-27_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-03-29",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1594582303,
+  "files": "[\"2024-03-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-01",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1892893105,
+  "files": "[\"2024-04-01_p1.mp4\", \"2024-04-01_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1418796015,
+  "files": "[\"2024-04-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-03",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2632169630,
+  "files": "[\"2024-04-03_p1.mp4\", \"2024-04-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-05",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 788998245,
+  "files": "[\"2024-04-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-08",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2300537959,
+  "files": "[\"2024-04-08_p1.mp4\", \"2024-04-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-10",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2024224430,
+  "files": "[\"2024-04-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-15",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 369782737,
+  "files": "[\"2024-04-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-16",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2393857867,
+  "files": "[\"2024-04-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-19",
+  "source": "fan",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2652942704,
+  "files": "[\"2024-04-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 961987620,
+  "files": "[\"2024-04-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-24",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1881411365,
+  "files": "[\"2024-04-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-25",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2360855673,
+  "files": "[\"2024-04-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-26",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2139467110,
+  "files": "[\"2024-04-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-29",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1194105218,
+  "files": "[\"2024-04-29_p1.mp4\", \"2024-04-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-04-30",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1975358720,
+  "files": "[\"2024-04-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-01",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2244953273,
+  "files": "[\"2024-05-01_p1.mp4\", \"2024-05-01_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-06",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2275060459,
+  "files": "[\"2024-05-06.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-08",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1680035114,
+  "files": "[\"2024-05-08_p1.mp4\", \"2024-05-08_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-09",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2011344062,
+  "files": "[\"2024-05-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-10",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2351573720,
+  "files": "[\"2024-05-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-13",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1618349602,
+  "files": "[\"2024-05-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-15",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2586426612,
+  "files": "[\"2024-05-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-17",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2297189964,
+  "files": "[\"2024-05-17.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-22",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 17510054,
+  "files": "[\"2024-05-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-24",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1495892710,
+  "files": "[\"2024-05-24_p1.mp4\", \"2024-05-24_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-27",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1060564108,
+  "files": "[\"2024-05-27_p1.mp4\", \"2024-05-27_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-28",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1065047174,
+  "files": "[\"2024-05-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-29",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2365542161,
+  "files": "[\"2024-05-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-05-31",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2744330026,
+  "files": "[\"2024-05-31_p1.mp4\", \"2024-05-31_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-03",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1211919576,
+  "files": "[\"2024-06-03_p1.mp4\", \"2024-06-03_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-04",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1926726954,
+  "files": "[\"2024-06-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-05",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3176119005,
+  "files": "[\"2024-06-05_p1.mp4\", \"2024-06-05_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-11",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1250885494,
+  "files": "[\"2024-06-11_p1.mp4\", \"2024-06-11_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-15",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2518875411,
+  "files": "[\"2024-06-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-17",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1221303105,
+  "files": "[\"2024-06-17_p1.mp4\", \"2024-06-17_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-18",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1015783541,
+  "files": "[\"2024-06-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-20",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1260510967,
+  "files": "[\"2024-06-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-21",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 2700464795,
+  "files": "[\"2024-06-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-26",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 175633550,
+  "files": "[\"2024-06-26.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-28",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1535664780,
+  "files": "[\"2024-06-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-06-29",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1895722775,
+  "files": "[\"2024-06-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3586284286,
+  "files": "[\"2024-07-01.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2318773186,
+  "files": "[\"2024-07-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-03",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1293622207,
+  "files": "[\"2024-07-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-04",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1628349225,
+  "files": "[\"2024-07-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1225427356,
+  "files": "[\"2024-07-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 633510823,
+  "files": "[\"2024-07-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1516281201,
+  "files": "[\"2024-07-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-10",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1327847538,
+  "files": "[\"2024-07-10.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 365223598,
+  "files": "[\"2024-07-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-22",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 1074705012,
+  "files": "[\"2024-07-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3054362439,
+  "files": "[\"2024-07-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2793230275,
+  "files": "[\"2024-07-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1315506351,
+  "files": "[\"2024-07-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-07-31",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 763214564,
+  "files": "[\"2024-07-31_p1.mp4\", \"2024-07-31_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2717898466,
+  "files": "[\"2024-08-02.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1279740934,
+  "files": "[\"2024-08-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 478424447,
+  "files": "[\"2024-08-07.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-09",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2105548432,
+  "files": "[\"2024-08-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-12",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 506791228,
+  "files": "[\"2024-08-12.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-14",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1655334312,
+  "files": "[\"2024-08-14_p1.mp4\", \"2024-08-14_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-16",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 742598041,
+  "files": "[\"2024-08-16.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1280,
+  "mp4_size": 756240132,
+  "files": "[\"2024-08-19_p1.mp4\", \"2024-08-19_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1279109120,
+  "files": "[\"2024-08-21_p1.mp4\", \"2024-08-21_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3816025196,
+  "files": "[\"2024-08-23_p1.mp4\", \"2024-08-23_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-26",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3374422971,
+  "files": "[\"2024-08-26_p1.mp4\", \"2024-08-26_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1029246499,
+  "files": "[\"2024-08-27_p1.mp4\", \"2024-08-27_p2.mp4\", \"2024-08-27_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 5265133467,
+  "files": "[\"2024-08-28_p1.mp4\", \"2024-08-28_p2.mp4\", \"2024-08-28_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-08-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 3732294149,
+  "files": "[\"2024-08-30_p1.mp4\", \"2024-08-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-09-03",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 47033594,
+  "files": "[\"2024-09-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-09-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 195129324,
+  "files": "[\"2024-09-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-10-13",
+  "source": "official",
+  "quality": 80,
+  "height": 1920,
+  "mp4_size": 1028320632,
+  "files": "[\"2024-10-13.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-11-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 976846358,
+  "files": "[\"2024-11-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2024-12-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 686249706,
+  "files": "[\"2024-12-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-01-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 436966916,
+  "files": "[\"2025-01-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-02-04",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 676330450,
+  "files": "[\"2025-02-04.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-02-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1920,
+  "mp4_size": 4244030516,
+  "files": "[\"2025-02-22_p1.mp4\", \"2025-02-22_p2.mp4\", \"2025-02-22_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-03-22",
+  "source": "official",
+  "quality": 80,
+  "height": 1920,
+  "mp4_size": 1894154757,
+  "files": "[\"2025-03-22.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-03-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 712090870,
+  "files": "[\"2025-03-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-04-19",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 448849616,
+  "files": "[\"2025-04-19.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-05-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 627156139,
+  "files": "[\"2025-05-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-06-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 472991074,
+  "files": "[\"2025-06-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-06-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 579813765,
+  "files": "[\"2025-06-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-07-20",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 555579018,
+  "files": "[\"2025-07-20.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-08-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 399406939,
+  "files": "[\"2025-08-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-08-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1920,
+  "mp4_size": 1788711446,
+  "files": "[\"2025-08-25.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-08-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1277799509,
+  "files": "[\"2025-08-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-10-09",
+  "source": "fan",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1036695621,
+  "files": "[\"2025-10-09.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-10-11",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 525527427,
+  "files": "[\"2025-10-11.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-10-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3441728964,
+  "files": "[\"2025-10-29_p1.mp4\", \"2025-10-29_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-10-30",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3718358373,
+  "files": "[\"2025-10-30_p1.mp4\", \"2025-10-30_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-10-31",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3636795183,
+  "files": "[\"2025-10-31_p1.mp4\", \"2025-10-31_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-11-01",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3366150698,
+  "files": "[\"2025-11-01_p1.mp4\", \"2025-11-01_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-11-02",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3391457302,
+  "files": "[\"2025-11-02_p1.mp4\", \"2025-11-02_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-11-06",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 3188686599,
+  "files": "[\"2025-11-06_p1.mp4\", \"2025-11-06_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-11-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 5028881500,
+  "files": "[\"2025-11-07_p1.mp4\", \"2025-11-07_p2.mp4\", \"2025-11-07_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-11-08",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2549837435,
+  "files": "[\"2025-11-08.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-11-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 869102942,
+  "files": "[\"2025-11-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2025-12-28",
+  "source": "official",
+  "quality": 80,
+  "height": 1920,
+  "mp4_size": 1473377810,
+  "files": "[\"2025-12-28.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-01-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 1716191214,
+  "files": "[\"2026-01-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-02-23",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 832165518,
+  "files": "[\"2026-02-23.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-03-27",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 82157325,
+  "files": "[\"2026-03-27.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-04-03",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 16870121,
+  "files": "[\"2026-04-03.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-04-05",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 823304097,
+  "files": "[\"2026-04-05.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-04-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 772417552,
+  "files": "[\"2026-04-24.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-05-15",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 615357109,
+  "files": "[\"2026-05-15.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-05-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 936958425,
+  "files": "[\"2026-05-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-06-14",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 116428322,
+  "files": "[\"2026-06-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-06-29",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 544929213,
+  "files": "[\"2026-06-29.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-07-18",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2084565901,
+  "files": "[\"2026-07-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-08-18",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 42851818,
+  "files": "[\"2026-08-18.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-08-22",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 11272916352,
+  "files": "[\"2026-08-22_p1.mp4\", \"2026-08-22_p2.mp4\", \"2026-08-22_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-08-23",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 9509038779,
+  "files": "[\"2026-08-23_p1.mp4\", \"2026-08-23_p2.mp4\", \"2026-08-23_p3.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-08-25",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 4274317995,
+  "files": "[\"2026-08-25_p1.mp4\", \"2026-08-25_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-09-21",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 983168693,
+  "files": "[\"2026-09-21.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-10-07",
+  "source": "official",
+  "quality": 80,
+  "height": 1024,
+  "mp4_size": 2207536851,
+  "files": "[\"2026-10-07_p1.mp4\", \"2026-10-07_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-10-26",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 3417862624,
+  "files": "[\"2026-10-26_p1.mp4\", \"2026-10-26_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-11-14",
+  "source": "official",
+  "quality": null,
+  "height": null,
+  "mp4_size": 1256294730,
+  "files": "[\"2026-11-14.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-11-30",
+  "source": "official",
+  "quality": 64,
+  "height": 1280,
+  "mp4_size": 59649363,
+  "files": "[\"2026-11-30.mp4\"]",
+  "status": "verified",
+  "error": null
+ }
+]

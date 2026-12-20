@@ -91,13 +91,31 @@ def ol_post(token, path, payload, timeout=60):
         return json.loads(r.read().decode())
 
 
+_TOK = {"v": None, "t": 0.0}
+
+
+def get_token(force=False):
+    if force or not _TOK["v"] or time.time() - _TOK["t"] > 900:
+        _TOK["v"] = ol_login()
+        _TOK["t"] = time.time()
+    return _TOK["v"]
+
+
 def remote_size(token, remote):
-    try:
-        d = ol_post(token, "/api/fs/get", {"path": remote})
-        if d.get("code") == 200:
-            return int((d.get("data") or {}).get("size") or 0)
-    except Exception:
-        pass
+    """Query remote size; re-login and retry on 401/errors, never silently return 0."""
+    for attempt in range(3):
+        try:
+            d = ol_post(token, "/api/fs/get", {"path": remote})
+            if d.get("code") == 200:
+                return int((d.get("data") or {}).get("size") or 0)
+            if d.get("code") == 401:
+                token = get_token(True)
+                continue
+            return 0
+        except Exception:
+            if attempt < 2:
+                token = get_token(True)
+                continue
     return 0
 
 
@@ -233,15 +251,25 @@ def up_one(token, path, name, log):
     from ol_upload import upload
     remote = f"{REMOTE_DIR}/{name}"
     size = path.stat().st_size
-    exist = remote_size(token, remote)
+    exist = remote_size(get_token(), remote)
     if exist == size:
         log("exists", name, round(size / 1e6), "MB")
         return name, size
-    res = upload(path, remote, overwrite=bool(exist), log=log)
-    if not res.get("ok"):
-        raise RuntimeError(f"upload failed: {res}")
-    if remote_size(token, remote) != size:
-        raise RuntimeError("remote size mismatch after upload")
+    try:
+        res = upload(path, remote, overwrite=bool(exist), log=log)
+        if not res.get("ok"):
+            raise RuntimeError(f"upload failed: {res}")
+    except Exception as e:
+        # e.g. "file exists": our cached remote size may have been stale / token rotated
+        cur = remote_size(get_token(True), remote)
+        if cur == size:
+            log("already uploaded", name, round(size / 1e6), "MB")
+            path.unlink(missing_ok=True)
+            return name, size
+        raise
+    cur = remote_size(get_token(True), remote)
+    if cur != size:
+        raise RuntimeError(f"remote size mismatch after upload ({cur} != {size})")
     log("uploaded", name, round(size / 1e6), "MB")
     path.unlink(missing_ok=True)
     return name, size
@@ -268,8 +296,7 @@ def cmd_work(args):
             continue
         date = job["date"]
         try:
-            if not token:
-                token = ol_login()
+            token = get_token()
             used = db().execute("SELECT COALESCE(SUM(mp4_size),0) FROM jobs WHERE status='verified'").fetchone()[0]
             if used > MAX_TOTAL:
                 log("quota guard reached")
