@@ -8790,13 +8790,33 @@
   "error": null
  },
  {
+  "date": "2026-12-14",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2393673416,
+  "files": "[\"2026-12-14_p1.mp4\", \"2026-12-14_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
   "date": "2026-12-18",
   "source": "official",
-  "quality": null,
-  "height": null,
-  "mp4_size": null,
-  "files": null,
-  "status": "pending",
-  "error": "OpenListUploadError('chunk 8 rejected: HTTP 200, code=400 upload attempt failed, resend from chunk 0 to retry: Post \"https://drive.quark.cn/1/clouddrive/file/upload/pre?fr=pc&pr=ucpro\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)')"
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 2437104957,
+  "files": "[\"2026-12-18_p1.mp4\", \"2026-12-18_p2.mp4\"]",
+  "status": "verified",
+  "error": null
+ },
+ {
+  "date": "2026-12-24",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1781800337,
+  "files": "[\"2026-12-24.mp4\"]",
+  "status": "verified",
+  "error": null
  }
 ]
