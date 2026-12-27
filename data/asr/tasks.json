@@ -7931,10 +7931,10 @@
  "A_A72C1618A8694C0AA1B58122CFA57C02": {
   "title": "2026-12-27.mp3",
   "taskId": "05facfb8dc1871dbaa83825d0ac4c21d",
-  "status": "running",
+  "status": "done",
   "submitted": 1798387889,
   "lang": "zh-CHS",
-  "lrcStatus": 2,
+  "lrcStatus": 1,
   "msg": null
  }
 }
