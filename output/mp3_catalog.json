@@ -1694,7 +1694,7 @@
   "date": "2018-01-03",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 172202163,
   "url": "https://hardware-yd.nosdn.127.net/41afe5f4919ad0a33ed051285441fd7c.mp3",
   "songs": [
@@ -1725,7 +1725,7 @@
   "date": "2018-01-05",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 172845369,
   "url": "https://hardware-yd.nosdn.127.net/2bd8b3e05ef1eee0f3032d7c302fe6a1.mp3",
   "songs": [
@@ -1806,7 +1806,7 @@
   "date": "2018-01-09",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 172944754,
   "url": "https://hardware-yd.nosdn.127.net/0f2a3941ee3f042be844d16c26965edc.mp3",
   "songs": [
@@ -1922,7 +1922,7 @@
   "date": "2018-01-17",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 172987930,
   "url": "https://hardware-yd.nosdn.127.net/478bcb685bd172ca4ebc345b2d05c99a.mp3",
   "songs": [
@@ -2023,7 +2023,7 @@
   "date": "2018-01-18",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 173012566,
   "url": "https://hardware-yd.nosdn.127.net/63cddc5b72fe859ea6f64c310723abe4.mp3",
   "songs": [
@@ -2079,7 +2079,7 @@
   "date": "2018-01-19",
   "title": "",
   "source": "douyu",
-  "duration_min": 63,
+  "duration_min": null,
   "size": 86449810,
   "url": "https://hardware-yd.nosdn.127.net/9af5496e23c1bddd7cede1d1a9a8779f.mp3",
   "songs": [
@@ -2135,7 +2135,7 @@
   "date": "2018-01-22",
   "title": "",
   "source": "fan",
-  "duration_min": 345,
+  "duration_min": null,
   "size": 165501811,
   "url": "https://hardware-yd.nosdn.127.net/4921e753c18a1cab57b88bac2f064994.mp3",
   "songs": [
@@ -2191,7 +2191,7 @@
   "date": "2018-01-24",
   "title": "",
   "source": "fan",
-  "duration_min": 214,
+  "duration_min": null,
   "size": 138897093,
   "url": "https://hardware-yd.nosdn.127.net/86ed98aa65e65cdc1024e9eaed61a597.mp3",
   "songs": [
@@ -63324,10 +63324,71 @@
   "date": "2026-12-27",
   "title": "好冷好冷好冷",
   "source": "official",
-  "duration_min": 61,
+  "duration_min": 155,
   "size": 123121018,
   "url": "https://hardware-yd.nosdn.127.net/1550d9612014eb4cc77a3f2813ee9888.mp3",
-  "songs": [],
+  "songs": [
+   {
+    "t": 1322,
+    "name": "Departures 〜あなたにおくるアイの歌〜",
+    "author": "Chelly"
+   },
+   {
+    "t": 1328,
+    "name": "HEART BEAT",
+    "author": "YOASOBI"
+   },
+   {
+    "t": 1340,
+    "name": "STYX HELIX",
+    "author": "MYTH & ROID"
+   },
+   {
+    "t": 1341,
+    "name": "コネクト(Connect)",
+    "author": "ClariS"
+   },
+   {
+    "t": 1347,
+    "name": "心拍数#0822",
+    "author": "初音未来,蝶々P"
+   },
+   {
+    "t": 1352,
+    "name": "雨だれの歌（雨滴之歌）",
+    "author": "水濑祈,久保由利香"
+   },
+   {
+    "t": 1365,
+    "name": "Bad Apple!!",
+    "author": "のみこ"
+   },
+   {
+    "t": 1373,
+    "name": "緋色月下、狂咲ノ絶（绯色月下、狂咲ノ绝）",
+    "author": "nayuta"
+   },
+   {
+    "t": 1381,
+    "name": "KN33S0XXX（过膝袜）",
+    "author": "にーそっくすす"
+   },
+   {
+    "t": 1390,
+    "name": "踊",
+    "author": "Ado"
+   },
+   {
+    "t": 1395,
+    "name": "怪物",
+    "author": "yoasobi"
+   },
+   {
+    "t": 1404,
+    "name": "Clock Lock Works",
+    "author": "米津玄师,初音未来"
+   }
+  ],
   "cues": []
  }
 ]
