@@ -48,7 +48,7 @@ BILI_MID = 11073
 BILI_SERIES = 407852
 LIVE_ROOM = 48743
 INTERVALS = {"bili": 300, "site": 600, "asr_poll": 300, "live": 120, "index": 86400,
-             "refresh": 6 * 3600, "full": 86400}
+             "refresh": 6 * 3600, "full": 86400, "verify": 86400}
 GIT_PATHS = ["output", "data/dates.json", "data/asr/tasks.json",
              "data/transcript_db", "data/transcript_db_stats.json"]
 
@@ -600,6 +600,17 @@ def tick(opts, log=log):
             except Exception as e:
                 log("bili index error", repr(e)[:160])
             kv_set("last_index", now)
+        if now - float(kv_get("last_verify", 0) or 0) >= INTERVALS["verify"]:
+            try:
+                r = subprocess.run([sys.executable or "python3", str(TOOLS / "mp4_archive.py"),
+                                    "verify"], cwd=str(BASE), capture_output=True, text=True,
+                                   timeout=3600)
+                tail = ((r.stdout or "") + (r.stderr or "")).strip()[-160:]
+                log("mp4 verify:", tail)
+                if "bad 0" in tail:
+                    kv_set("last_verify", now)
+            except Exception as e:
+                log("mp4 verify error", repr(e)[:160])
     # heartbeat
     if persist:
         try:
