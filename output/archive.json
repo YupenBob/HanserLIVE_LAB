@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T11:48:28",
+ "generated_at": "2026-12-27T13:10:23",
  "source": "https://song.2550505.com/livestreams (API: https://2550505.com/song)",
- "stream_count": 1040,
+ "stream_count": 1041,
  "rows": [
   {
    "date": "2017-07-18",
@@ -66965,11 +66965,32 @@
    "songs": [],
    "song_count": 0,
    "prevDate": "2026-12-18",
-   "nextDate": "",
+   "nextDate": "2026-12-27",
    "has_link": true,
    "bili_status": "matched",
    "bili_url": "https://www.bilibili.com/video/BV1S7StzMEDn",
    "stub": true
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "周日",
+   "title": "好冷好冷好冷",
+   "start": "2026-12-27 21:00:00",
+   "end": "2026-12-27 22:01:00",
+   "duration_min": 61,
+   "brief": "",
+   "content": "暂无",
+   "has_transcript": false,
+   "transcript_chars": 0,
+   "link_pure": "",
+   "link_barrage": "",
+   "info_link": "",
+   "songs": [],
+   "song_count": 0,
+   "prevDate": "2026-12-24",
+   "nextDate": "",
+   "has_link": false,
+   "bili_status": "none"
   }
  ]
 }
