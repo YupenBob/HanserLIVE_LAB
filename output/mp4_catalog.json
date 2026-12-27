@@ -8818,5 +8818,15 @@
   "files": "[\"2026-12-24.mp4\"]",
   "status": "verified",
   "error": null
+ },
+ {
+  "date": "2026-12-27",
+  "source": "official",
+  "quality": 80,
+  "height": 1080,
+  "mp4_size": 1357226225,
+  "files": "[\"2026-12-27.mp4\"]",
+  "status": "verified",
+  "error": null
  }
 ]

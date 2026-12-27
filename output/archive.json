@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:10:23",
+ "generated_at": "2026-12-27T16:06:26",
  "source": "https://song.2550505.com/livestreams (API: https://2550505.com/song)",
  "stream_count": 1041,
  "rows": [
@@ -66989,8 +66989,10 @@
    "song_count": 0,
    "prevDate": "2026-12-24",
    "nextDate": "",
-   "has_link": false,
-   "bili_status": "none"
+   "has_link": true,
+   "bili_status": "matched",
+   "bili_url": "https://www.bilibili.com/video/BV1Dv27zNEFr",
+   "bili_conf": "high"
   }
  ]
 }
