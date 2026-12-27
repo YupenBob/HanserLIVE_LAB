@@ -7922,10 +7922,10 @@
  "A_7A51E06D6AFC436DAB8FDAD1BA1E3A3F": {
   "title": "2026-12-24.mp3",
   "taskId": "b0e6a61b69683a51a825c96a82881da5",
-  "status": "running",
+  "status": "done",
   "submitted": 1798331151,
   "lang": "zh-CHS",
-  "lrcStatus": 2,
+  "lrcStatus": 1,
   "msg": null
  }
 }

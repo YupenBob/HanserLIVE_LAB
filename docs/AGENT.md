@@ -48,3 +48,11 @@ sudo journalctl -u hanser-live-agent -n 50
 
 - `@reboot scout.py` 与 `04:17 monthly_update.py --apply --commit` 已由本服务替代并移除（`tools/scout.py` 保留未删）。
 - `ydc-personal` 的 06:17 cron 仍保留：它把官方回放传到有道「hanser直播回放」文件夹（听歌库，另一套）；本服务负责 ASR 专栏 `hanser直播回放_MP3`。
+
+## 部署记录（2026-12-27）
+
+- systemd 单元安装并启用：`/etc/systemd/system/hanser-live-agent.service`（`User=ubuntu`，`Restart=always`，日志 `logs/agent.log`）；`kill -9` 后系统自动拉起验证通过。
+- 旧 cron 已移除：`@reboot scout.py`、`04:17 monthly_update.py --apply --commit`；保留 `ydc-personal` 06:17 的听歌库上传。
+- 端到端验证：`2026-12-14`、`2026-12-18`（2550505 已有转录）→ MP3 有道 + ASR + MP4 夸克（各 2 个分 P）+ 归档行（含 B 站链接）+ transcript DB + git；`2026-12-24`（B站新回放、站点尚未记录）→ 自动建 stub 行 + MP3 + ASR + MP4；下次站点记录后会自动把 stub 换成正式行（保留 B 站链接）。
+- 首轮服务 tick 重建全量 transcript DB（882 场）并提交推送；心跳 `logs/agent_state.json` 每 tick 更新。
+- 注意：ASR 取回依赖有道字幕列表的 lrc 状态刷新；若 `fetch` 立即返回 0，下一个轮询周期（5 分钟）会重试。

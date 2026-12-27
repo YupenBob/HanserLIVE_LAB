@@ -424,6 +424,12 @@ def rebuild_catalogs(log=log):
             log("  catalog error", args[1], r.stderr[-160:])
 
 
+def git_dirty() -> bool:
+    r = subprocess.run(["git", "status", "--porcelain", "--", *GIT_PATHS], cwd=str(BASE),
+                       capture_output=True, text=True)
+    return bool(r.stdout.strip())
+
+
 def git_publish(message, log=log, push=True) -> bool:
     existing = [p for p in GIT_PATHS if (BASE / p).exists()]
     subprocess.run(["git", "add", "-A", "--", *existing], cwd=str(BASE), check=True)
@@ -574,7 +580,8 @@ def tick(opts, log=log):
         # catalogs + publish when something changed
         if changed_dates or actions or any(x.startswith("mp3") or x.startswith("mp4") for x in actions):
             rebuild_catalogs(log)
-        publish_needed = bool(changed_dates or need_tdb or full_ran or "mp3" in actions or "mp4" in actions
+        publish_needed = bool(changed_dates or need_tdb or full_ran or "mp3" in actions
+                              or "mp4" in actions or git_dirty()
                               or any(a.startswith(("stubs:", "archive:")) for a in actions))
         if publish_needed and not opts.no_git:
             dates_s = ",".join(sorted(changed_dates)) or "queue"
