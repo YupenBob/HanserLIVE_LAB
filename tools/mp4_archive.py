@@ -336,6 +336,21 @@ def process_date(date: str, node: str = "agent", workdir=None, log=print,
         else:
             names, sizes, qmax, hmax = [], [], 0, 0
             for i, p in enumerate(parts, 1):
+                name_i = f"{date}.mp4" if len(parts) == 1 else f"{date}_p{i}.mp4"
+                remote_i = remote_size(token, f"{REMOTE_DIR}/{name_i}")
+                if remote_i > 0:
+                    try:
+                        v = m.bili_view(p["bvid"], p.get("page") or 1)
+                        pl = playurl_max(p["bvid"], v["cid"])
+                        vid0 = pick_video(pl.get("dash") or {})
+                        qmax = max(qmax, vid0.get("id") or 0)
+                        hmax = max(hmax, vid0.get("height") or 0)
+                    except Exception:
+                        pass
+                    log("remote exists", name_i, round(remote_i / 1e6), "MB; skip build")
+                    names.append(name_i)
+                    sizes.append(remote_i)
+                    continue
                 candidate = workdir / f"{date}_p{i}.mp4"
                 if candidate.is_file() and candidate.stat().st_size > 1 << 20:
                     out = candidate
