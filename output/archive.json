@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:14:43",
+ "generated_at": "2026-12-28T18:19:26",
  "source": "https://song.2550505.com/livestreams (API: https://2550505.com/song)",
  "stream_count": 1041,
  "rows": [
@@ -10039,32 +10039,32 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:36",
+     "time": "20:36:51",
      "name": "Lemon",
      "author": "米津玄师"
     },
     {
-     "time": "20:40",
+     "time": "20:40:06",
      "name": "平行線（平行线 ）",
      "author": "酸欠少女サユリ"
     },
     {
-     "time": "21:33",
+     "time": "21:33:21",
      "name": "白金ディスコ （白金迪斯科）",
      "author": "井口裕香"
     },
     {
-     "time": "23:41",
+     "time": "23:41:32",
      "name": "遇见",
      "author": "孙燕姿"
     },
     {
-     "time": "23:46",
+     "time": "23:46:22",
      "name": "1/6",
      "author": ""
     },
     {
-     "time": "23:52",
+     "time": "23:52:00",
      "name": "着迷",
      "author": "潘玮柏"
     }
@@ -10073,32 +10073,24 @@
    "prevDate": "2018-04-27",
    "nextDate": "2018-05-01",
    "has_link": false,
+   "bili_status": "none",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": null,
     "source": "none",
     "confidence": "none",
     "score": 0
    },
-   "bili_conf": "none",
-   "bili_url": "",
-   "bili_status": "none",
-   "replay_clips": [
-    {
-     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=99",
-     "title": "【2018.5.1】劳动节快乐！（3840s）",
-     "duration_sec": null,
-     "note": null
-    }
-   ]
+   "bili_conf": "none"
   },
   {
    "date": "2018-05-01",
    "weekday": "周二",
    "title": "",
-   "start": "2018-05-01 21:00:00",
-   "end": "2018-05-02 00:00:04",
-   "duration_min": 180,
-   "brief": "唱歌 聊天 看视频 真心话",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -10107,27 +10099,27 @@
    "info_link": "",
    "songs": [
     {
-     "time": "23:00",
+     "time": "23:00:00",
      "name": "緋色月下、狂咲ノ絶",
      "author": ""
     },
     {
-     "time": "23:07",
+     "time": "23:07:14",
      "name": "好汉歌",
      "author": "刘欢"
     },
     {
-     "time": "23:12",
+     "time": "23:12:57",
      "name": "平行线",
      "author": ""
     },
     {
-     "time": "23:34",
+     "time": "23:34:50",
      "name": "小手拉大手",
      "author": "梁静茹"
     },
     {
-     "time": "23:59",
+     "time": "23:59:00",
      "name": "金色野原",
      "author": "手岛葵"
     }
@@ -10136,16 +10128,17 @@
    "prevDate": "2018-04-30",
    "nextDate": "2018-05-14",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2018-05-14",
    "weekday": "周一",
    "title": "",
-   "start": "2018-05-14 20:00:00",
-   "end": "2018-05-15 00:00:12",
-   "duration_min": 240,
-   "brief": "唱歌 聊天 展示环节",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -10154,87 +10147,87 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:41",
+     "time": "20:41:19",
      "name": "KN33S0XX(过膝袜)",
      "author": ""
     },
     {
-     "time": "20:48",
+     "time": "20:48:07",
      "name": "猫耳开关",
      "author": ""
     },
     {
-     "time": "20:56",
+     "time": "20:56:58",
      "name": "快乐崇拜",
      "author": "潘玮柏&张韶涵"
     },
     {
-     "time": "21:00",
+     "time": "21:00:38",
      "name": "老公天下第一",
      "author": "禤道秒"
     },
     {
-     "time": "21:04",
+     "time": "21:04:06",
      "name": "想要变得可爱（可愛くなりたい）",
      "author": ""
     },
     {
-     "time": "21:09",
+     "time": "21:09:18",
      "name": "鱼玄机",
      "author": "滨崎步"
     },
     {
-     "time": "21:13",
+     "time": "21:13:24",
      "name": "猛男日记",
      "author": "罗志祥"
     },
     {
-     "time": "21:18",
+     "time": "21:18:33",
      "name": "吉原儿歌",
      "author": ""
     },
     {
-     "time": "21:23",
+     "time": "21:23:07",
      "name": "前前前世",
      "author": "RADWIMPS"
     },
     {
-     "time": "22:43",
+     "time": "22:43:13",
      "name": "アスノヨゾラ哨戒班（明日夜空哨戒班）",
      "author": "IA,Orangestar"
     },
     {
-     "time": "23:30",
+     "time": "23:30:04",
      "name": "室内系的track maker",
      "author": ""
     },
     {
-     "time": "23:34",
+     "time": "23:34:06",
      "name": "平行线",
      "author": ""
     },
     {
-     "time": "23:41",
+     "time": "23:41:09",
      "name": "深海少女",
      "author": "初音未来"
     },
     {
-     "time": "23:47",
+     "time": "23:47:30",
      "name": "纤夫的爱",
      "author": "尹相杰&于文华"
     },
     {
-     "time": "23:51",
+     "time": "23:51:45",
      "name": "抓贼",
      "author": "雪村"
     },
     {
-     "time": "23:54",
+     "time": "23:54:48",
      "name": "Lemon",
      "author": "米津玄师"
     },
     {
-     "time": "23:58",
+     "time": "23:58:47",
      "name": "离去之原",
      "author": ""
     }
@@ -10243,16 +10236,17 @@
    "prevDate": "2018-05-01",
    "nextDate": "2018-05-16",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2018-05-16",
    "weekday": "周三",
    "title": "",
-   "start": "2018-05-16 20:00:00",
-   "end": "2018-05-16 23:17:31",
-   "duration_min": 198,
-   "brief": "唱歌 聊天 看视频 提问环节",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -10261,37 +10255,37 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:27",
+     "time": "20:27:33",
      "name": "ヤキモチ（起风了）",
      "author": ""
     },
     {
-     "time": "20:37",
+     "time": "20:37:18",
      "name": "スバラシイセカイ",
      "author": ""
     },
     {
-     "time": "21:44",
+     "time": "21:44:06",
      "name": "Lemon",
      "author": "米津玄师"
     },
     {
-     "time": "21:51",
+     "time": "21:51:37",
      "name": "未来へ",
      "author": "Kiroro"
     },
     {
-     "time": "21:59",
+     "time": "21:59:04",
      "name": "やさしくしないで",
      "author": ""
     },
     {
-     "time": "22:43",
+     "time": "22:43:36",
      "name": "神的随波逐流",
      "author": ""
     },
     {
-     "time": "23:54",
+     "time": "23:54:36",
      "name": "さくら~あなたに出会えてよかった~",
      "author": ""
     }
@@ -10300,16 +10294,17 @@
    "prevDate": "2018-05-14",
    "nextDate": "2018-05-21",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2018-05-21",
    "weekday": "周一",
    "title": "",
-   "start": "2018-05-21 20:00:00",
-   "end": "2018-05-21 23:59:29",
-   "duration_min": 239,
-   "brief": "唱歌 聊天 展示环节 玩游戏",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -10318,37 +10313,37 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:20",
+     "time": "20:20:31",
      "name": "福寿草",
      "author": "初音未来,ぐによ"
     },
     {
-     "time": "20:34",
+     "time": "20:34:17",
      "name": "恋",
      "author": "星野源"
     },
     {
-     "time": "20:38",
+     "time": "20:38:34",
      "name": "ヤキモチ（起风了）",
      "author": ""
     },
     {
-     "time": "20:44",
+     "time": "20:44:16",
      "name": "sincerely",
      "author": "TRUE"
     },
     {
-     "time": "20:49",
+     "time": "20:49:51",
      "name": "小丑的品格",
      "author": "泠鸢yousa"
     },
     {
-     "time": "20:55",
+     "time": "20:55:48",
      "name": "一 都市",
      "author": ""
     },
     {
-     "time": "23:54",
+     "time": "23:54:46",
      "name": "一番の宝物",
      "author": "LiSA,karuta"
     }
@@ -10357,16 +10352,17 @@
    "prevDate": "2018-05-16",
    "nextDate": "2018-05-23",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2018-05-23",
    "weekday": "周三",
    "title": "",
-   "start": "2018-05-23 20:00:00",
-   "end": "2018-05-24 00:00:11",
-   "duration_min": 240,
-   "brief": "唱歌 聊天 展示环节 提问环节",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -10375,42 +10371,42 @@
    "info_link": "",
    "songs": [
     {
-     "time": "21:04",
+     "time": "21:04:50",
      "name": "锦鲤抄",
      "author": "银临&云の泣"
     },
     {
-     "time": "21:41",
+     "time": "21:41:37",
      "name": "阴阳先生",
      "author": "洛天依,言和,ilem"
     },
     {
-     "time": "21:46",
+     "time": "21:46:47",
      "name": "普通的disco",
      "author": ""
     },
     {
-     "time": "21:50",
+     "time": "21:50:41",
      "name": "童话镇",
      "author": "暗杠"
     },
     {
-     "time": "21:56",
+     "time": "21:56:05",
      "name": "易燃易爆炸",
      "author": "陈粒"
     },
     {
-     "time": "22:04",
+     "time": "22:04:24",
      "name": "爱的供养",
      "author": "杨幂"
     },
     {
-     "time": "22:10",
+     "time": "22:10:05",
      "name": "Lemon",
      "author": "米津玄师"
     },
     {
-     "time": "23:57",
+     "time": "23:57:55",
      "name": "スバラシイセカイ",
      "author": ""
     }
@@ -10419,7 +10415,8 @@
    "prevDate": "2018-05-21",
    "nextDate": "2018-06-01",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2018-06-01",
@@ -10437,97 +10434,97 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:19",
+     "time": "20:19:43",
      "name": "猫耳开关",
      "author": ""
     },
     {
-     "time": "20:27",
+     "time": "20:27:00",
      "name": "学猫叫",
      "author": "小潘潘,小峰峰"
     },
     {
-     "time": "20:29",
+     "time": "20:29:35",
      "name": "快乐崇拜",
      "author": "潘玮柏&张韶涵"
     },
     {
-     "time": "20:35",
+     "time": "20:35:37",
      "name": "大头儿子小头爸爸",
      "author": "群星"
     },
     {
-     "time": "20:41",
+     "time": "20:41:04",
      "name": "黑猫警长",
      "author": ""
     },
     {
-     "time": "20:44",
+     "time": "20:44:37",
      "name": "猴哥",
      "author": ""
     },
     {
-     "time": "20:46",
+     "time": "20:46:57",
      "name": "一个师傅三徒弟",
      "author": ""
     },
     {
-     "time": "20:49",
+     "time": "20:49:59",
      "name": "地厚天高",
      "author": "中国少年广播合唱团"
     },
     {
-     "time": "20:54",
+     "time": "20:54:20",
      "name": "大风车",
      "author": ""
     },
     {
-     "time": "20:56",
+     "time": "20:56:00",
      "name": "葫芦娃",
      "author": ""
     },
     {
-     "time": "21:03",
+     "time": "21:03:19",
      "name": "KN333S0XXX（过膝袜之歌）",
      "author": ""
     },
     {
-     "time": "21:13",
+     "time": "21:13:54",
      "name": "是个萝莉控真是太好啦",
      "author": ""
     },
     {
-     "time": "21:30",
+     "time": "21:30:46",
      "name": "告白气球",
      "author": "周杰伦"
     },
     {
-     "time": "21:36",
+     "time": "21:36:47",
      "name": "美酒加咖啡",
      "author": "邓丽君"
     },
     {
-     "time": "21:40",
+     "time": "21:40:16",
      "name": "猛男 记",
      "author": ""
     },
     {
-     "time": "21:45",
+     "time": "21:45:46",
      "name": "恋爱循环",
      "author": ""
     },
     {
-     "time": "21:58",
+     "time": "21:58:48",
      "name": "小永远",
      "author": "何洁"
     },
     {
-     "time": "23:03",
+     "time": "23:03:30",
      "name": "红色高跟鞋",
      "author": "蔡健雅"
     },
     {
-     "time": "23:07",
+     "time": "23:07:16",
      "name": "金色原野",
      "author": ""
     }
@@ -10536,6 +10533,8 @@
    "prevDate": "2018-05-23",
    "nextDate": "2018-06-04",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=107",
@@ -10559,8 +10558,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=107",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=107"
   },
   {
    "date": "2018-06-04",
@@ -10578,37 +10576,37 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:12",
+     "time": "20:12:19",
      "name": "ヒトリゴト",
      "author": ""
     },
     {
-     "time": "20:17",
+     "time": "20:17:45",
      "name": "パズルガール",
      "author": ""
     },
     {
-     "time": "20:23",
+     "time": "20:23:35",
      "name": "No Logic",
      "author": "巡音ルカ"
     },
     {
-     "time": "20:30",
+     "time": "20:30:07",
      "name": "Lemon",
      "author": "米津玄师"
     },
     {
-     "time": "22:57",
+     "time": "22:57:19",
      "name": "動く、動く(移动、移动)",
      "author": "水濑祈,久保由利香"
     },
     {
-     "time": "23:02",
+     "time": "23:02:30",
      "name": "遗失的美好",
      "author": "张韶涵"
     },
     {
-     "time": "23:07",
+     "time": "23:07:03",
      "name": "隐形的翅膀",
      "author": "张韶涵"
     }
@@ -10617,6 +10615,8 @@
    "prevDate": "2018-06-01",
    "nextDate": "2018-06-06",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=108",
@@ -10640,8 +10640,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=108",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=108"
   },
   {
    "date": "2018-06-06",
@@ -10659,42 +10658,42 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:15",
+     "time": "20:15:37",
      "name": "星の在り処",
      "author": ""
     },
     {
-     "time": "20:24",
+     "time": "20:24:10",
      "name": "sincerely",
      "author": "TRUE"
     },
     {
-     "time": "20:36",
+     "time": "20:36:07",
      "name": "爱情加油",
      "author": "王心凌"
     },
     {
-     "time": "20:39",
+     "time": "20:39:44",
      "name": "小手拉大手",
      "author": "梁静茹"
     },
     {
-     "time": "22:13",
+     "time": "22:13:00",
      "name": "外婆桥",
      "author": "洛天依"
     },
     {
-     "time": "22:17",
+     "time": "22:17:17",
      "name": "兔子先生",
      "author": "洛天依,小桦啊小桦"
     },
     {
-     "time": "22:22",
+     "time": "22:22:46",
      "name": "我要你做女朋友",
      "author": ""
     },
     {
-     "time": "22:33",
+     "time": "22:33:39",
      "name": "锦鲤抄",
      "author": "银临&云の泣"
     }
@@ -10703,6 +10702,8 @@
    "prevDate": "2018-06-04",
    "nextDate": "2018-06-11",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=109",
@@ -10726,8 +10727,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=109",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=109"
   },
   {
    "date": "2018-06-11",
@@ -10745,47 +10745,47 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:11",
+     "time": "20:11:05",
      "name": "悠哉 常~悠哉~悠哉",
      "author": ""
     },
     {
-     "time": "20:16",
+     "time": "20:16:54",
      "name": "流光物语",
      "author": ""
     },
     {
-     "time": "20:21",
+     "time": "20:21:40",
      "name": "星の在り処",
      "author": ""
     },
     {
-     "time": "20:27",
+     "time": "20:27:10",
      "name": "CLEAR",
      "author": "坂本真绫"
     },
     {
-     "time": "20:31",
+     "time": "20:31:30",
      "name": "一直很安静",
      "author": "阿桑"
     },
     {
-     "time": "20:36",
+     "time": "20:36:28",
      "name": "Clock Lock Works",
      "author": "米津玄师,初音未来"
     },
     {
-     "time": "20:44",
+     "time": "20:44:41",
      "name": "下雨天",
      "author": "南拳妈妈"
     },
     {
-     "time": "22:31",
+     "time": "22:31:12",
      "name": "heavenly days",
      "author": "新垣结衣"
     },
     {
-     "time": "22:41",
+     "time": "22:41:53",
      "name": "ウラオモテ?フォーチュン",
      "author": ""
     }
@@ -10794,6 +10794,8 @@
    "prevDate": "2018-06-06",
    "nextDate": "2018-06-14",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=110",
@@ -10817,8 +10819,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=110",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=110"
   },
   {
    "date": "2018-06-14",
@@ -10836,52 +10837,52 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:16",
+     "time": "20:16:48",
      "name": "心型圈",
      "author": "蔡依林"
     },
     {
-     "time": "20:21",
+     "time": "20:21:57",
      "name": "倒带",
      "author": "蔡依林"
     },
     {
-     "time": "20:30",
+     "time": "20:30:29",
      "name": "舞娘",
      "author": "蔡依林"
     },
     {
-     "time": "20:34",
+     "time": "20:34:00",
      "name": "布拉格广场",
      "author": "周杰伦&蔡依林"
     },
     {
-     "time": "20:38",
+     "time": "20:38:07",
      "name": "Mr.Q",
      "author": "蔡依林"
     },
     {
-     "time": "20:39",
+     "time": "20:39:35",
      "name": "不落",
      "author": ""
     },
     {
-     "time": "21:44",
+     "time": "21:44:36",
      "name": "学猫叫",
      "author": "小潘潘,小峰峰"
     },
     {
-     "time": "22:01",
+     "time": "22:01:04",
      "name": "妄想感傷代償連盟",
      "author": "初音未来,DECO*27"
     },
     {
-     "time": "22:12",
+     "time": "22:12:47",
      "name": "CLEAR",
      "author": "坂本真绫"
     },
     {
-     "time": "22:17",
+     "time": "22:17:07",
      "name": "インドア系ならトラックメイカー（室内系的TrackMaker）",
      "author": "hanser"
     }
@@ -10890,6 +10891,8 @@
    "prevDate": "2018-06-11",
    "nextDate": "2018-06-15",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=111",
@@ -10913,8 +10916,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=111",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=111"
   },
   {
    "date": "2018-06-15",
@@ -67011,8 +67013,8 @@
    "weekday": "周日",
    "title": "好冷好冷好冷",
    "start": "2026-12-27 21:00:00",
-   "end": "2026-12-27 23:35:00",
-   "duration_min": 155,
+   "end": "2026-12-27 23:51:00",
+   "duration_min": 171,
    "brief": "",
    "content": "暂无",
    "has_transcript": false,
