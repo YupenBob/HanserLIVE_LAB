@@ -6298,7 +6298,7 @@
   "date": "2018-12-11",
   "title": "",
   "source": "douyu",
-  "duration_min": 249,
+  "duration_min": null,
   "size": 86428085,
   "url": "https://hardware-yd.nosdn.127.net/a507367ba54481027120d1a9a8f4a7d7.mp3",
   "songs": [
@@ -6364,7 +6364,7 @@
   "date": "2018-12-12",
   "title": "",
   "source": "douyu",
-  "duration_min": 218,
+  "duration_min": null,
   "size": 86501788,
   "url": "https://hardware-yd.nosdn.127.net/8cae25aa3d3ef2326b8604fe86f8305d.mp3",
   "songs": [
