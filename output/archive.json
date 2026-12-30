@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:11:00",
+ "generated_at": "2026-12-30T19:17:19",
  "source": "https://song.2550505.com/livestreams (API: https://2550505.com/song)",
  "stream_count": 1041,
  "rows": [
@@ -19441,42 +19441,42 @@
    "info_link": "",
    "songs": [
     {
-     "time": "21:29",
+     "time": "21:29:36",
      "name": "チカっとチカ千花っ♡（书记角色歌）",
      "author": "小原好美"
     },
     {
-     "time": "23:34",
+     "time": "23:34:45",
      "name": "狐狸精",
      "author": "罗志祥"
     },
     {
-     "time": "22:50",
+     "time": "22:50:39",
      "name": "世界は恋に落ちている（我的世界已坠入爱河）",
      "author": "CHiCO"
     },
     {
-     "time": "21:19",
+     "time": "21:19:44",
      "name": "春意红包",
      "author": "三无Marblue,小缘,泠鸢yousa,祖娅纳惜,洛萱,不才"
     },
     {
-     "time": "21:25",
+     "time": "21:25:28",
      "name": "いーあるふぁんくらぶ（12 fan club）",
      "author": "GUMI&镜音リン"
     },
     {
-     "time": "23:30",
+     "time": "23:30:40",
      "name": "红色高跟鞋",
      "author": "蔡健雅"
     },
     {
-     "time": "22:56",
+     "time": "22:56:59",
      "name": "どういうことなの!?",
      "author": "初音未来,くちばしP"
     },
     {
-     "time": "22:46",
+     "time": "22:46:09",
      "name": "ワールドイズマイン（世界第一公主殿下）",
      "author": "初音未来,ryo（supercell）"
     }
@@ -19485,6 +19485,8 @@
    "prevDate": "2019-02-01",
    "nextDate": "2019-02-11",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=200",
@@ -19508,8 +19510,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=200",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=200"
   },
   {
    "date": "2019-02-11",
@@ -19527,57 +19528,57 @@
    "info_link": "",
    "songs": [
     {
-     "time": "21:02",
+     "time": "21:02:43",
      "name": "钢铁直男",
      "author": "真栗"
     },
     {
-     "time": "21:09",
+     "time": "21:09:22",
      "name": "吃货也想谈恋爱",
      "author": "Hanser"
     },
     {
-     "time": "21:14",
+     "time": "21:14:04",
      "name": "お断りします",
      "author": "初音未来"
     },
     {
-     "time": "21:20",
+     "time": "21:20:21",
      "name": "Slow Motion",
      "author": "初音ミク"
     },
     {
-     "time": "21:25",
+     "time": "21:25:38",
      "name": "チカっとチカ千花っ?（书记角色歌）",
      "author": ""
     },
     {
-     "time": "21:28",
+     "time": "21:28:20",
      "name": "好き!雪!本気マジック(喜欢！雪！真实的魔法)",
      "author": "初音未来,Mitchie Mp"
     },
     {
-     "time": "21:34",
+     "time": "21:34:01",
      "name": "交织together",
      "author": "hanser,泠鸢yousa"
     },
     {
-     "time": "21:53",
+     "time": "21:53:00",
      "name": "Freely Tomorrow",
      "author": "初音未来,Mitchie M"
     },
     {
-     "time": "22:09",
+     "time": "22:09:50",
      "name": "アヤノの幸福理論（文乃的幸福理论）",
      "author": "IA"
     },
     {
-     "time": "23:48",
+     "time": "23:48:50",
      "name": "青空のラプソディ（青空狂想曲）",
      "author": "fhána"
     },
     {
-     "time": "23:54",
+     "time": "23:54:33",
      "name": "爱し子よ(亲爱的宝贝)",
      "author": "ルルティア"
     }
@@ -19586,6 +19587,8 @@
    "prevDate": "2019-02-05",
    "nextDate": "2019-02-13",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=201",
@@ -19609,8 +19612,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=201",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=201"
   },
   {
    "date": "2019-02-13",
@@ -19628,57 +19630,57 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:34",
+     "time": "20:34:48",
      "name": "深海少女",
      "author": "初音未来"
     },
     {
-     "time": "20:41",
+     "time": "20:41:07",
      "name": "Os-宇宙人",
      "author": "大亀あすか"
     },
     {
-     "time": "20:47",
+     "time": "20:47:07",
      "name": "ダンスフロアの果実（舞池之实）",
      "author": "nicamoq"
     },
     {
-     "time": "20:51",
+     "time": "20:51:28",
      "name": "え？あぁ、そう。",
      "author": "初音ミク"
     },
     {
-     "time": "20:57",
+     "time": "20:57:12",
      "name": "I Swear",
      "author": "小寺可南子"
     },
     {
-     "time": "21:05",
+     "time": "21:05:03",
      "name": "オレンジ（橙色少女心）",
      "author": "钉宫理惠 / 堀江由衣 / 喜多村英梨"
     },
     {
-     "time": "21:21",
+     "time": "21:21:20",
      "name": "silky heart",
      "author": "堀江由衣"
     },
     {
-     "time": "21:29",
+     "time": "21:29:20",
      "name": "STEP TO YOU",
      "author": "初音未来,40mP"
     },
     {
-     "time": "21:34",
+     "time": "21:34:21",
      "name": "オマーン湖（阿曼湖）",
      "author": ""
     },
     {
-     "time": "23:14",
+     "time": "23:14:30",
      "name": "第一次爱的人",
      "author": "王心凌"
     },
     {
-     "time": "23:58",
+     "time": "23:58:55",
      "name": "金色野原",
      "author": "手岛葵"
     }
@@ -19687,6 +19689,8 @@
    "prevDate": "2019-02-11",
    "nextDate": "2019-02-14",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=202",
@@ -19710,8 +19714,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=202",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=202"
   },
   {
    "date": "2019-02-14",
@@ -19729,32 +19732,32 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:08",
+     "time": "20:08:00",
      "name": "钢铁直男",
      "author": "真栗"
     },
     {
-     "time": "20:12",
+     "time": "20:12:27",
      "name": "恋愛サーキュレーション（恋爱循环）",
      "author": "花泽香菜"
     },
     {
-     "time": "20:20",
+     "time": "20:20:05",
      "name": "世界は恋に落ちている（我的世界已坠入爱河）",
      "author": "CHiCO"
     },
     {
-     "time": "20:27",
+     "time": "20:27:24",
      "name": "レンラクマダー？（为何还没有联络？）",
      "author": "鏡音リン"
     },
     {
-     "time": "20:43",
+     "time": "20:43:55",
      "name": "分手快乐",
      "author": "梁静茹"
     },
     {
-     "time": "23:17",
+     "time": "23:17:16",
      "name": "妄想感傷代償連盟",
      "author": "初音未来,DECO*27"
     }
@@ -19763,6 +19766,8 @@
    "prevDate": "2019-02-13",
    "nextDate": "2019-02-15",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=203",
@@ -19786,8 +19791,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=203",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=203"
   },
   {
    "date": "2019-02-15",
@@ -19805,37 +19809,37 @@
    "info_link": "",
    "songs": [
     {
-     "time": "00:00",
+     "time": "00:00:35",
      "name": "re I am",
      "author": "Amier"
     },
     {
-     "time": "20:02",
+     "time": "20:02:16",
      "name": "おじゃま虫 （麻烦鬼）",
      "author": "初音ミク"
     },
     {
-     "time": "20:06",
+     "time": "20:06:50",
      "name": "ウラオモテ?フォーチュン",
      "author": ""
     },
     {
-     "time": "20:10",
+     "time": "20:10:43",
      "name": "Let Me Be With You",
      "author": "ROUND TABLE featuring Nino"
     },
     {
-     "time": "20:15",
+     "time": "20:15:32",
      "name": "不得不爱",
      "author": "潘玮柏，弦子"
     },
     {
-     "time": "20:21",
+     "time": "20:21:06",
      "name": "夜行少女",
      "author": "小野道ono&花近"
     },
     {
-     "time": "20:27",
+     "time": "20:27:39",
      "name": "ぱられループ（平行的轮回）",
      "author": "初音未来"
     }
@@ -19844,6 +19848,8 @@
    "prevDate": "2019-02-14",
    "nextDate": "2019-02-18",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=204",
@@ -19867,8 +19873,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=204",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=204"
   },
   {
    "date": "2019-02-18",
@@ -19886,47 +19891,47 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:21",
+     "time": "20:21:10",
      "name": "悠哉日常 悠哉悠哉～",
      "author": "阿澄佳奈&小岩井ことり&村川梨衣&佐仓绫音"
     },
     {
-     "time": "20:27",
+     "time": "20:27:16",
      "name": "今をかける少女（活在当下的少女）",
      "author": "鹿乃"
     },
     {
-     "time": "20:31",
+     "time": "20:31:34",
      "name": "夜明けと蛍（黎明与荧火）",
      "author": "初音未来,n-buna（ナブナ）"
     },
     {
-     "time": "20:37",
+     "time": "20:37:35",
      "name": "恋爱裁判",
      "author": "初音ミク"
     },
     {
-     "time": "20:44",
+     "time": "20:44:10",
      "name": "心拍数#0822",
      "author": "初音未来,蝶々P"
     },
     {
-     "time": "20:49",
+     "time": "20:49:24",
      "name": "からくりピエロ（活动小丑）",
      "author": "初音未来,40mP"
     },
     {
-     "time": "20:54",
+     "time": "20:54:48",
      "name": "下雨天",
      "author": "南拳妈妈"
     },
     {
-     "time": "22:19",
+     "time": "22:19:50",
      "name": "我可能放了假寒假",
      "author": "洛天依"
     },
     {
-     "time": "22:45",
+     "time": "22:45:33",
      "name": "死了都要爱",
      "author": "信乐团"
     }
@@ -19935,6 +19940,8 @@
    "prevDate": "2019-02-15",
    "nextDate": "2019-02-19",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=205",
@@ -19958,8 +19965,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=205",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=205"
   },
   {
    "date": "2019-02-19",
@@ -19977,97 +19983,97 @@
    "info_link": "",
    "songs": [
     {
-     "time": "00:03",
+     "time": "00:03:33",
      "name": "Tune The Rainbow",
      "author": "坂本真绫"
     },
     {
-     "time": "20:29",
+     "time": "20:29:15",
      "name": "鱼玄机",
      "author": "滨崎步"
     },
     {
-     "time": "20:39",
+     "time": "20:39:00",
      "name": "吉原ラメント（吉原哀歌）",
      "author": "亜沙&重音テト"
     },
     {
-     "time": "20:44",
+     "time": "20:44:10",
      "name": "PON PON PON",
      "author": "竹村桐子"
     },
     {
-     "time": "20:48",
+     "time": "20:48:50",
      "name": "千里邀月",
      "author": "泠鸢Yousa，茶理理，Hanser，三无"
     },
     {
-     "time": "20:54",
+     "time": "20:54:30",
      "name": "ハレハレヤ（朗朗晴天）",
      "author": "Flower"
     },
     {
-     "time": "20:58",
+     "time": "20:58:40",
      "name": "NINELIE",
      "author": "Amier,chelly"
     },
     {
-     "time": "21:05",
+     "time": "21:05:00",
      "name": "打上花火",
      "author": ""
     },
     {
-     "time": "21:10",
+     "time": "21:10:15",
      "name": "lemon",
      "author": "米津玄师"
     },
     {
-     "time": "21:12",
+     "time": "21:12:25",
      "name": "狐狸精",
      "author": "罗志祥"
     },
     {
-     "time": "21:16",
+     "time": "21:16:40",
      "name": "KN33S0XXX（过膝袜）",
      "author": "にーそっくすす"
     },
     {
-     "time": "21:21",
+     "time": "21:21:05",
      "name": "ろりこんでよかった～（是个萝莉控真是太好啦）",
      "author": ""
     },
     {
-     "time": "21:25",
+     "time": "21:25:10",
      "name": "シュガーソングとビターステップ （Sugar Song and Bitter Step）",
      "author": "UNISON SQUARE GARDEN"
     },
     {
-     "time": "21:28",
+     "time": "21:28:20",
      "name": "卖汤圆",
      "author": "经典儿歌"
     },
     {
-     "time": "21:29",
+     "time": "21:29:10",
      "name": "同一首歌",
      "author": "刘畅"
     },
     {
-     "time": "23:10",
+     "time": "23:10:35",
      "name": "快乐崇拜",
      "author": "潘玮柏&张韶涵"
     },
     {
-     "time": "23:18",
+     "time": "23:18:00",
      "name": "奇妙的约会",
      "author": "洪钟"
     },
     {
-     "time": "23:23",
+     "time": "23:23:50",
      "name": "气球",
      "author": "许哲珮"
     },
     {
-     "time": "23:40",
+     "time": "23:40:45",
      "name": "兔子先生",
      "author": "洛天依,小桦啊小桦"
     }
@@ -20076,6 +20082,8 @@
    "prevDate": "2019-02-18",
    "nextDate": "2019-02-26",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=206",
@@ -20099,8 +20107,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=206",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=206"
   },
   {
    "date": "2019-02-26",
@@ -20118,67 +20125,67 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:34",
+     "time": "20:34:32",
      "name": "小幸运",
      "author": "汪苏泷"
     },
     {
-     "time": "20:40",
+     "time": "20:40:00",
      "name": "爱的供养",
      "author": "杨幂"
     },
     {
-     "time": "20:45",
+     "time": "20:45:20",
      "name": "我真的受伤了",
      "author": "王菀之"
     },
     {
-     "time": "20:48",
+     "time": "20:48:40",
      "name": "酸酸甜甜就是我",
      "author": "张含韵"
     },
     {
-     "time": "20:52",
+     "time": "20:52:30",
      "name": "暖暖",
      "author": "梁静茹"
     },
     {
-     "time": "20:56",
+     "time": "20:56:40",
      "name": "说好的幸福呢",
      "author": "周杰伦"
     },
     {
-     "time": "21:01",
+     "time": "21:01:57",
      "name": "只对你有感觉",
      "author": "飞轮海&田馥甄"
     },
     {
-     "time": "21:06",
+     "time": "21:06:00",
      "name": "波斯猫",
      "author": "S.H.E"
     },
     {
-     "time": "21:10",
+     "time": "21:10:10",
      "name": "恋人未满",
      "author": "S.H.E"
     },
     {
-     "time": "21:15",
+     "time": "21:15:10",
      "name": "今天你要嫁给我",
      "author": "陶喆&蔡依林"
     },
     {
-     "time": "21:17",
+     "time": "21:17:50",
      "name": "日不落",
      "author": "蔡依林"
     },
     {
-     "time": "22:28",
+     "time": "22:28:35",
      "name": "好运来",
      "author": "祖海"
     },
     {
-     "time": "23:59",
+     "time": "23:59:15",
      "name": "love your life",
      "author": "豊崎愛生"
     }
@@ -20187,6 +20194,8 @@
    "prevDate": "2019-02-19",
    "nextDate": "2019-02-27",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=207",
@@ -20230,8 +20239,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=207",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=207"
   },
   {
    "date": "2019-02-27",
@@ -20249,127 +20257,127 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:46",
+     "time": "20:46:00",
      "name": "坐在巷口的那对男女",
      "author": "自然卷"
     },
     {
-     "time": "20:50",
+     "time": "20:50:25",
      "name": "伴宅日记",
      "author": "Hanser"
     },
     {
-     "time": "20:54",
+     "time": "20:54:40",
      "name": "钢铁直男",
      "author": "真栗"
     },
     {
-     "time": "20:59",
+     "time": "20:59:35",
      "name": "crossing field",
      "author": "LiSA"
     },
     {
-     "time": "21:03",
+     "time": "21:03:50",
      "name": "雪の華（雪之花）",
      "author": "中島美嘉"
     },
     {
-     "time": "21:10",
+     "time": "21:10:20",
      "name": "ハロ/ハワユ（Hello/How are you）",
      "author": "ナノウ,初音未来"
     },
     {
-     "time": "21:16",
+     "time": "21:16:28",
      "name": "恋",
      "author": "星野源"
     },
     {
-     "time": "21:20",
+     "time": "21:20:40",
      "name": "一番星",
      "author": "田井中彩智"
     },
     {
-     "time": "21:26",
+     "time": "21:26:30",
      "name": "ヤキモチ（吃醋）",
      "author": "高桥优"
     },
     {
-     "time": "21:31",
+     "time": "21:31:55",
      "name": "ふわふわ時間（轻飘飘的时间）",
      "author": "樱高轻音部"
     },
     {
-     "time": "21:33",
+     "time": "21:33:20",
      "name": "みちしるべ（路标）",
      "author": "茅原実里"
     },
     {
-     "time": "21:38",
+     "time": "21:38:40",
      "name": "Sincerely",
      "author": "TRUE"
     },
     {
-     "time": "21:46",
+     "time": "21:46:35",
      "name": "男の娘メモラブル",
      "author": "鏡音レン"
     },
     {
-     "time": "21:53",
+     "time": "21:53:28",
      "name": "夜明けと蛍（黎明与荧火）",
      "author": "初音未来,n-buna（ナブナ）"
     },
     {
-     "time": "21:59",
+     "time": "21:59:00",
      "name": "Calc",
      "author": "初音未来,ジミーサムP"
     },
     {
-     "time": "22:02",
+     "time": "22:02:50",
      "name": "Endless Story",
      "author": "伊藤由奈"
     },
     {
-     "time": "22:08",
+     "time": "22:08:20",
      "name": "Prisoner Of Love",
      "author": "宇多田ヒカル"
     },
     {
-     "time": "22:13",
+     "time": "22:13:33",
      "name": "First love",
      "author": "宇多田光"
     },
     {
-     "time": "22:18",
+     "time": "22:18:45",
      "name": "アスノヨゾラ哨戒班（明日夜空哨戒班）",
      "author": "IA,Orangestar"
     },
     {
-     "time": "22:24",
+     "time": "22:24:30",
      "name": "心做し（无心）",
      "author": "GUMI,蝶々P"
     },
     {
-     "time": "22:29",
+     "time": "22:29:00",
      "name": "炉心融解",
      "author": "鏡音リン"
     },
     {
-     "time": "22:38",
+     "time": "22:38:25",
      "name": "Sleeping Beauty",
      "author": "秋赤音"
     },
     {
-     "time": "22:44",
+     "time": "22:44:00",
      "name": "ハレハレヤ（朗朗晴天）",
      "author": "Flower"
     },
     {
-     "time": "22:48",
+     "time": "22:48:22",
      "name": "辿りつく詩 （追寻之诗）",
      "author": "Sound Horizon"
     },
     {
-     "time": "22:57",
+     "time": "22:57:20",
      "name": "恐山ル・ヴォワール（与恐山会面）",
      "author": "林原惠美"
     }
@@ -20378,6 +20386,8 @@
    "prevDate": "2019-02-26",
    "nextDate": "2019-03-01",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=209",
@@ -20401,8 +20411,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=209",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=209"
   },
   {
    "date": "2019-03-01",
@@ -20420,47 +20429,47 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:22",
+     "time": "20:22:40",
      "name": "Honey",
      "author": "王心凌"
     },
     {
-     "time": "20:26",
+     "time": "20:26:20",
      "name": "精舞门",
      "author": "罗志祥"
     },
     {
-     "time": "20:30",
+     "time": "20:30:45",
      "name": "Love Love Love",
      "author": "蔡依林"
     },
     {
-     "time": "20:34",
+     "time": "20:34:40",
      "name": "心型圈",
      "author": "蔡依林"
     },
     {
-     "time": "20:39",
+     "time": "20:39:30",
      "name": "我",
      "author": "蔡依林"
     },
     {
-     "time": "20:44",
+     "time": "20:44:20",
      "name": "因为我是活在二次元的女孩（Rainbow Girl）",
      "author": "バラド,初音未来"
     },
     {
-     "time": "20:50",
+     "time": "20:50:20",
      "name": "Departures ?あなたにおくるアイの歌?",
      "author": ""
     },
     {
-     "time": "20:55",
+     "time": "20:55:30",
      "name": "lemon",
      "author": "米津玄师"
     },
     {
-     "time": "23:51",
+     "time": "23:51:15",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     }
@@ -20469,6 +20478,8 @@
    "prevDate": "2019-02-27",
    "nextDate": "2019-03-04",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=210",
@@ -20492,8 +20503,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=210",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=210"
   },
   {
    "date": "2019-03-04",
@@ -20511,52 +20521,52 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:49",
+     "time": "20:49:00",
      "name": "小手拉大手",
      "author": "梁静茹"
     },
     {
-     "time": "20:55",
+     "time": "20:55:47",
      "name": "狐狸精",
      "author": "罗志祥"
     },
     {
-     "time": "21:00",
+     "time": "21:00:10",
      "name": "Reboot",
      "author": "初音未来,巡音流歌,寒音吉米,ジミーサムP"
     },
     {
-     "time": "21:05",
+     "time": "21:05:30",
      "name": "キリトリセン（剪切线）",
      "author": "GUMI,40mp"
     },
     {
-     "time": "21:10",
+     "time": "21:10:10",
      "name": "一番の宝物",
      "author": "LiSA,karuta"
     },
     {
-     "time": "21:15",
+     "time": "21:15:20",
      "name": "アヤノの幸福理論（文乃的幸福理论）",
      "author": "IA"
     },
     {
-     "time": "21:21",
+     "time": "21:21:00",
      "name": "ドレミファロンド（音阶圆舞曲）",
      "author": "初音未来,40mp"
     },
     {
-     "time": "21:25",
+     "time": "21:25:06",
      "name": "ルカルカ★ナイトフィーバー",
      "author": "samfree,巡音ルカ"
     },
     {
-     "time": "21:30",
+     "time": "21:30:20",
      "name": "ヒビカセ",
      "author": "ギガP&初音ミク"
     },
     {
-     "time": "21:37",
+     "time": "21:37:20",
      "name": "みんなみくみくにしてあげる?",
      "author": ""
     }
@@ -20565,6 +20575,8 @@
    "prevDate": "2019-03-01",
    "nextDate": "2019-03-06",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=211",
@@ -20608,8 +20620,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=211",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=211"
   },
   {
    "date": "2019-03-06",
@@ -20627,62 +20638,62 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:03",
+     "time": "20:03:30",
      "name": "小永远",
      "author": "何洁"
     },
     {
-     "time": "20:08",
+     "time": "20:08:00",
      "name": "一直很安静",
      "author": "阿桑"
     },
     {
-     "time": "20:12",
+     "time": "20:12:50",
      "name": "drop pop candy",
      "author": "巡音流歌,镜音铃,ギガP(gigaP)"
     },
     {
-     "time": "20:18",
+     "time": "20:18:30",
      "name": "Crack",
      "author": "初音ミク,Keeno"
     },
     {
-     "time": "20:24",
+     "time": "20:24:54",
      "name": "钢铁直男",
      "author": "真栗"
     },
     {
-     "time": "20:29",
+     "time": "20:29:00",
      "name": "世末歌者",
      "author": "乐正绫,洛天依"
     },
     {
-     "time": "20:34",
+     "time": "20:34:10",
      "name": "てゆって（te-yut-te）",
      "author": ""
     },
     {
-     "time": "20:36",
+     "time": "20:36:50",
      "name": "drop pop candy",
      "author": "巡音流歌,镜音铃,ギガP(gigaP)"
     },
     {
-     "time": "20:41",
+     "time": "20:41:35",
      "name": "KN33S0XXX（过膝袜）",
      "author": "にーそっくすす"
     },
     {
-     "time": "20:48",
+     "time": "20:48:15",
      "name": "チカっとチカ千花っ?（书记角色歌）",
      "author": ""
     },
     {
-     "time": "22:20",
+     "time": "22:20:00",
      "name": "雨だれの歌（雨滴之歌）",
      "author": "水濑祈,久保由利香"
     },
     {
-     "time": "23:47",
+     "time": "23:47:40",
      "name": "スバラシイセカイ（美好世界）",
      "author": "高野健一"
     }
@@ -20691,6 +20702,8 @@
    "prevDate": "2019-03-04",
    "nextDate": "2019-03-08",
    "has_link": true,
+   "bili_status": "matched",
+   "stream_status": "no_stream",
    "bili_match": {
     "bvid": "BV1Gb4y1k7MX",
     "url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=213",
@@ -20714,8 +20727,7 @@
     "deep_checked": true
    },
    "bili_conf": "medium",
-   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=213",
-   "bili_status": "matched"
+   "bili_url": "https://www.bilibili.com/video/BV1Gb4y1k7MX?p=213"
   },
   {
    "date": "2019-03-08",
