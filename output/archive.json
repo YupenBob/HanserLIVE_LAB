@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:13:31",
+ "generated_at": "2027-01-02T14:18:31",
  "source": "https://song.2550505.com/livestreams (API: https://2550505.com/song)",
  "stream_count": 1041,
  "rows": [
@@ -31404,10 +31404,10 @@
    "date": "2020-01-17",
    "weekday": "周五",
    "title": "",
-   "start": "2020-01-17 20:00:00",
-   "end": "2020-01-17 23:33:43",
-   "duration_min": 214,
-   "brief": "聊天,唱歌,看视频,看帖子",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -31416,27 +31416,27 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:59",
+     "time": "20:59:40",
      "name": "外婆桥",
      "author": "洛天依"
     },
     {
-     "time": "20:42",
+     "time": "20:42:00",
      "name": "春意红包",
      "author": "三无Marblue,小缘,泠鸢yousa,祖娅纳惜,洛萱,不才"
     },
     {
-     "time": "23:24",
+     "time": "23:24:00",
      "name": "QQ爱",
      "author": "王麟"
     },
     {
-     "time": "23:28",
+     "time": "23:28:00",
      "name": "下雨天",
      "author": "南拳妈妈"
     },
     {
-     "time": "23:32",
+     "time": "23:32:00",
      "name": "你的猫咪",
      "author": "Hanser"
     }
@@ -31445,16 +31445,17 @@
    "prevDate": "2020-01-15",
    "nextDate": "2020-01-31",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2020-01-31",
    "weekday": "周五",
    "title": "",
-   "start": "2020-01-31 19:00:00",
-   "end": "2020-02-01 23:05:44",
-   "duration_min": 1686,
-   "brief": "聊天,唱歌,看视频",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -31463,122 +31464,122 @@
    "info_link": "",
    "songs": [
     {
-     "time": "21:42",
+     "time": "21:42:00",
      "name": "ロキ(roki)",
      "author": "みきとP，鏡音リン"
     },
     {
-     "time": "21:47",
+     "time": "21:47:00",
      "name": "过膝袜",
      "author": ""
     },
     {
-     "time": "21:52",
+     "time": "21:52:00",
      "name": "好き！雪！本気マジック",
      "author": ""
     },
     {
-     "time": "21:56",
+     "time": "21:56:00",
      "name": "センチメンタルクライシス",
      "author": "halca"
     },
     {
-     "time": "22:04",
+     "time": "22:04:00",
      "name": "桃花笑",
      "author": "洛天依,言和,乐正绫,纳兰寻风"
     },
     {
-     "time": "22:08",
+     "time": "22:08:00",
      "name": "寄明月",
      "author": "泠鸢yousa,三无Marblue"
     },
     {
-     "time": "22:13",
+     "time": "22:13:00",
      "name": "彼女は旅に出る",
      "author": ""
     },
     {
-     "time": "22:16",
+     "time": "22:16:00",
      "name": "霜雪千年",
      "author": "洛天依,乐正绫"
     },
     {
-     "time": "22:21",
+     "time": "22:21:00",
      "name": "青鸟衔风",
      "author": "海伊,诗岸"
     },
     {
-     "time": "22:24",
+     "time": "22:24:00",
      "name": "牵丝戏",
      "author": "银临,Aki阿杰"
     },
     {
-     "time": "22:29",
+     "time": "22:29:00",
      "name": "八重樱",
      "author": "UNKNOWN"
     },
     {
-     "time": "22:33",
+     "time": "22:33:00",
      "name": "繁华唱遍",
      "author": "乐正绫"
     },
     {
-     "time": "22:39",
+     "time": "22:39:00",
      "name": "ハレハレヤ（朗朗晴天）",
      "author": "Flower"
     },
     {
-     "time": "22:43",
+     "time": "22:43:00",
      "name": "心拍数",
      "author": ""
     },
     {
-     "time": "22:48",
+     "time": "22:48:00",
      "name": "心做し",
      "author": ""
     },
     {
-     "time": "23:13",
+     "time": "23:13:00",
      "name": "Cyberangel",
      "author": "Hanser"
     },
     {
-     "time": "23:18",
+     "time": "23:18:00",
      "name": "啵唧",
      "author": "Hanser"
     },
     {
-     "time": "23:27",
+     "time": "23:27:00",
      "name": "パブリカ",
      "author": ""
     },
     {
-     "time": "23:30",
+     "time": "23:30:00",
      "name": "ポケットにファンタジー",
      "author": ""
     },
     {
-     "time": "23:35",
+     "time": "23:35:00",
      "name": "lemon",
      "author": "米津玄师"
     },
     {
-     "time": "23:40",
+     "time": "23:40:00",
      "name": "ヤキモチ",
      "author": ""
     },
     {
-     "time": "23:45",
+     "time": "23:45:00",
      "name": "雪の華",
      "author": ""
     },
     {
-     "time": "23:53",
+     "time": "23:53:00",
      "name": "小幸运",
      "author": "汪苏泷"
     },
     {
-     "time": "23:57",
+     "time": "23:57:00",
      "name": "告辞",
      "author": "泠鸢yousa"
     }
@@ -31587,16 +31588,17 @@
    "prevDate": "2020-01-17",
    "nextDate": "2020-02-03",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2020-02-03",
    "weekday": "周一",
    "title": "",
-   "start": "2020-02-03 20:00:00",
-   "end": "2020-02-04 00:08:02",
-   "duration_min": 248,
-   "brief": "聊天,唱歌,看帖子",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -31605,77 +31607,77 @@
    "info_link": "",
    "songs": [
     {
-     "time": "21:22",
+     "time": "21:22:00",
      "name": "小永远",
      "author": "何洁"
     },
     {
-     "time": "21:27",
+     "time": "21:27:00",
      "name": "锦鲤抄",
      "author": "银临&云の泣"
     },
     {
-     "time": "21:32",
+     "time": "21:32:00",
      "name": "辿りつく詩",
      "author": ""
     },
     {
-     "time": "21:38",
+     "time": "21:38:00",
      "name": "ヒトリゴト",
      "author": ""
     },
     {
-     "time": "21:43",
+     "time": "21:43:00",
      "name": "secret base",
      "author": ""
     },
     {
-     "time": "21:51",
+     "time": "21:51:00",
      "name": "unravel",
      "author": "TK"
     },
     {
-     "time": "21:56",
+     "time": "21:56:00",
      "name": "only my railgun",
      "author": "fripSide"
     },
     {
-     "time": "22:02",
+     "time": "22:02:00",
      "name": "taste of home",
      "author": "陶典&Hanser&花玲&多多poi"
     },
     {
-     "time": "22:04",
+     "time": "22:04:00",
      "name": "努力婊",
      "author": "洛天依，GUMI，乐正绫"
     },
     {
-     "time": "22:10",
+     "time": "22:10:00",
      "name": "生きていたんだよな（她曾活过啊）",
      "author": "あいみょん"
     },
     {
-     "time": "22:13",
+     "time": "22:13:00",
      "name": "狐狸精",
      "author": "罗志祥"
     },
     {
-     "time": "22:17",
+     "time": "22:17:00",
      "name": "坐在巷口的那对男女",
      "author": "自然卷"
     },
     {
-     "time": "22:23",
+     "time": "22:23:00",
      "name": "吉祥三宝",
      "author": "布仁巴雅尔,乌日娜,英格玛"
     },
     {
-     "time": "22:27",
+     "time": "22:27:00",
      "name": "不怕不怕",
      "author": "郭美美"
     },
     {
-     "time": "23:59",
+     "time": "23:59:00",
      "name": "美好世界",
      "author": ""
     }
@@ -31684,16 +31686,17 @@
    "prevDate": "2020-01-31",
    "nextDate": "2020-02-05",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2020-02-05",
    "weekday": "周三",
    "title": "",
-   "start": "2020-02-05 20:00:00",
-   "end": "2020-02-06 00:04:56",
-   "duration_min": 245,
-   "brief": "聊天,唱歌,提问",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -31702,52 +31705,52 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:47",
+     "time": "20:47:00",
      "name": "大鱼",
      "author": "周深"
     },
     {
-     "time": "20:52",
+     "time": "20:52:00",
      "name": "那年夏天宁静的海",
      "author": "王心凌"
     },
     {
-     "time": "20:57",
+     "time": "20:57:00",
      "name": "红豆",
      "author": "王菲"
     },
     {
-     "time": "21:01",
+     "time": "21:01:00",
      "name": "流年",
      "author": "王菲"
     },
     {
-     "time": "21:05",
+     "time": "21:05:00",
      "name": "爱的供养",
      "author": "杨幂"
     },
     {
-     "time": "23:34",
+     "time": "23:34:00",
      "name": "黑猫",
      "author": "泠鸢yousa"
     },
     {
-     "time": "23:39",
+     "time": "23:39:00",
      "name": "说好的幸福呢",
      "author": "周杰伦"
     },
     {
-     "time": "23:43",
+     "time": "23:43:00",
      "name": "不要再来伤害我",
      "author": "张振宇"
     },
     {
-     "time": "23:50",
+     "time": "23:50:00",
      "name": "kiss goodbye",
      "author": "王力宏"
     },
     {
-     "time": "23:57",
+     "time": "23:57:00",
      "name": "我不能悲伤地坐在你身旁",
      "author": ""
     }
@@ -31756,7 +31759,8 @@
    "prevDate": "2020-02-03",
    "nextDate": "2020-02-07",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2020-02-07",
@@ -31765,7 +31769,7 @@
    "start": "2020-02-07 20:00:21",
    "end": "2020-02-08 02:07:00",
    "duration_min": 367,
-   "brief": "聊天,唱歌,斗地主",
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -31774,67 +31778,67 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:23",
+     "time": "20:23:00",
      "name": "bouquet（花束）",
      "author": "初音未来,きりたんP(doriko,多丽炭)"
     },
     {
-     "time": "20:28",
+     "time": "20:28:00",
      "name": "トリノコシティ（孤雏市）",
      "author": "40mP&初音ミク"
     },
     {
-     "time": "20:15",
+     "time": "20:15:00",
      "name": "モザイクロール(马赛克卷)",
      "author": "GUMI（DECO*27 P）"
     },
     {
-     "time": "20:40",
+     "time": "20:40:00",
      "name": "お断りします",
      "author": "初音未来"
     },
     {
-     "time": "20:44",
+     "time": "20:44:00",
      "name": "夕日坂",
      "author": "初音ミク,doriko"
     },
     {
-     "time": "20:51",
+     "time": "20:51:00",
      "name": "二息歩行",
      "author": "初音ミク"
     },
     {
-     "time": "20:18",
+     "time": "20:18:00",
      "name": "上弦の月",
      "author": "Kaito（黒うさP）"
     },
     {
-     "time": "20:31",
+     "time": "20:31:00",
      "name": "ドレミファロンド（音阶圆舞曲）",
      "author": "初音未来,40mp"
     },
     {
-     "time": "20:35",
+     "time": "20:35:00",
      "name": "ルカルカ★ナイトフィーバー",
      "author": "samfree,巡音ルカ"
     },
     {
-     "time": "22:53",
+     "time": "22:53:43",
      "name": "Irony",
      "author": "ClariS"
     },
     {
-     "time": "22:58",
+     "time": "22:58:30",
      "name": "庭園にて。（在庭园中。)",
      "author": "acane_madder"
     },
     {
-     "time": "23:54",
+     "time": "23:54:24",
      "name": "Let Me Be With You",
      "author": "ROUND TABLE featuring Nino"
     },
     {
-     "time": "23:59",
+     "time": "23:59:36",
      "name": "ルル",
      "author": "药师丸悦子"
     }
@@ -31852,7 +31856,7 @@
    "start": "2020-02-10 20:25:12",
    "end": "2020-02-11 00:07:53",
    "duration_min": 223,
-   "brief": "聊天,唱歌,看帖子",
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -31861,47 +31865,47 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:50",
+     "time": "20:50:10",
      "name": "神のまにまに（神的随波逐流）",
      "author": "泠鸢Yousa"
     },
     {
-     "time": "20:57",
+     "time": "20:57:30",
      "name": "好想爱这个世界啊",
      "author": "华晨宇"
     },
     {
-     "time": "21:02",
+     "time": "21:02:00",
      "name": "口袋的天空",
      "author": "张韶涵"
     },
     {
-     "time": "21:06",
+     "time": "21:06:42",
      "name": "悠哉日常 悠哉悠哉～",
      "author": "阿澄佳奈&小岩井ことり&村川梨衣&佐仓绫音"
     },
     {
-     "time": "21:12",
+     "time": "21:12:44",
      "name": "乘云归",
      "author": "司夏"
     },
     {
-     "time": "21:19",
+     "time": "21:19:09",
      "name": "白石溪",
      "author": "洛天依,乐正绫,纯白"
     },
     {
-     "time": "21:25",
+     "time": "21:25:00",
      "name": "ねこみみスイッチ（猫耳开关）",
      "author": "初音未来,daniwell"
     },
     {
-     "time": "21:31",
+     "time": "21:31:30",
      "name": "おうちがいちばん",
      "author": "こおろぎさとみ"
     },
     {
-     "time": "23:56",
+     "time": "23:56:49",
      "name": "愛してる",
      "author": "高鈴"
     }
@@ -31919,7 +31923,7 @@
    "start": "2020-02-12 19:59:50",
    "end": "2020-02-13 00:04:04",
    "duration_min": 244,
-   "brief": "聊天,唱歌,提问",
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -31928,102 +31932,102 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:19",
+     "time": "20:19:50",
      "name": "说好不哭",
      "author": "周杰伦，阿信"
     },
     {
-     "time": "20:23",
+     "time": "20:23:32",
      "name": "开始懂了",
      "author": "孙燕姿"
     },
     {
-     "time": "20:28",
+     "time": "20:28:35",
      "name": "好想爱这个世界啊",
      "author": "华晨宇"
     },
     {
-     "time": "20:37",
+     "time": "20:37:30",
      "name": "杀破狼",
      "author": "JS"
     },
     {
-     "time": "20:42",
+     "time": "20:42:30",
      "name": "童话",
      "author": "光良"
     },
     {
-     "time": "20:54",
+     "time": "20:54:10",
      "name": "恋愛サーキュレーション（恋爱循环）",
      "author": "花泽香菜"
     },
     {
-     "time": "21:02",
+     "time": "21:02:00",
      "name": "剪刀石头布",
      "author": "郭美美"
     },
     {
-     "time": "21:05",
+     "time": "21:05:39",
      "name": "花的嫁纱",
      "author": "王心凌"
     },
     {
-     "time": "21:09",
+     "time": "21:09:58",
      "name": "睫毛弯弯",
      "author": "王心凌"
     },
     {
-     "time": "21:14",
+     "time": "21:14:38",
      "name": "热气球",
      "author": "黄淑慧"
     },
     {
-     "time": "21:18",
+     "time": "21:18:16",
      "name": "不得不爱",
      "author": "潘玮柏，弦子"
     },
     {
-     "time": "21:23",
+     "time": "21:23:18",
      "name": "打上花火",
      "author": ""
     },
     {
-     "time": "21:28",
+     "time": "21:28:03",
      "name": "勾指起誓",
      "author": "洛天依,ilem"
     },
     {
-     "time": "21:31",
+     "time": "21:31:09",
      "name": "钢铁直男",
      "author": "真栗"
     },
     {
-     "time": "21:37",
+     "time": "21:37:11",
      "name": "インドア系ならトラックメイカー（室内系的TrackMaker）",
      "author": "hanser"
     },
     {
-     "time": "21:41",
+     "time": "21:41:07",
      "name": "ダンスフロアの果実（舞池之实）",
      "author": "nicamoq"
     },
     {
-     "time": "21:45",
+     "time": "21:45:12",
      "name": "レンラクマダー？（为何还没有联络？）",
      "author": "鏡音リン"
     },
     {
-     "time": "21:50",
+     "time": "21:50:06",
      "name": "好想爱这个世界啊",
      "author": "华晨宇"
     },
     {
-     "time": "21:55",
+     "time": "21:55:34",
      "name": "ポケットにファンタジー（口袋里的幻想）",
      "author": "小林幸子,井端珠里"
     },
     {
-     "time": "23:57",
+     "time": "23:57:30",
      "name": "54273",
      "author": "DATEKEN"
     }
@@ -32041,7 +32045,7 @@
    "start": "2020-02-14 20:00:55",
    "end": "2020-02-15 00:07:44",
    "duration_min": 247,
-   "brief": "唱歌,聊天,玩游戏",
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -32050,82 +32054,82 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:15",
+     "time": "20:15:00",
      "name": "欧若拉",
      "author": "张韶涵"
     },
     {
-     "time": "20:19",
+     "time": "20:19:39",
      "name": "说散就散",
      "author": "陈泳彤"
     },
     {
-     "time": "20:23",
+     "time": "20:23:28",
      "name": "下雨天",
      "author": "南拳妈妈"
     },
     {
-     "time": "20:29",
+     "time": "20:29:00",
      "name": "カタオモイ（单相思）",
      "author": "Aimer"
     },
     {
-     "time": "20:30",
+     "time": "20:30:49",
      "name": "恋爱裁判",
      "author": "初音ミク"
     },
     {
-     "time": "20:35",
+     "time": "20:35:47",
      "name": "可愛くなりたい（想变得可爱）",
      "author": "雨宫天"
     },
     {
-     "time": "20:40",
+     "time": "20:40:30",
      "name": "世界は恋に落ちている（我的世界已坠入爱河）",
      "author": "CHiCO"
     },
     {
-     "time": "20:46",
+     "time": "20:46:05",
      "name": "平行線（平行线 ）",
      "author": "酸欠少女サユリ"
     },
     {
-     "time": "20:50",
+     "time": "20:50:43",
      "name": "坐在巷口的那对男女",
      "author": "自然卷"
     },
     {
-     "time": "20:57",
+     "time": "20:57:02",
      "name": "告白气球",
      "author": "周杰伦"
     },
     {
-     "time": "21:06",
+     "time": "21:06:18",
      "name": "心做し（无心）",
      "author": "GUMI,蝶々P"
     },
     {
-     "time": "21:17",
+     "time": "21:17:52",
      "name": "自傷無色",
      "author": "初音未来，ねこぼーろ"
     },
     {
-     "time": "21:23",
+     "time": "21:23:01",
      "name": "ろりこんでよかった～（是个萝莉控真是太好啦）",
      "author": ""
     },
     {
-     "time": "21:33",
+     "time": "21:33:47",
      "name": "好想爱这个世界啊",
      "author": "华晨宇"
     },
     {
-     "time": "21:40",
+     "time": "21:40:54",
      "name": "スキキライ",
      "author": ""
     },
     {
-     "time": "23:58",
+     "time": "23:58:37",
      "name": "茉莉花",
      "author": "un"
     }
@@ -32143,7 +32147,7 @@
    "start": "2020-02-17 19:59:31",
    "end": "2020-02-18 00:05:42",
    "duration_min": 246,
-   "brief": "聊天,唱歌,看视频,看帖子",
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -32152,72 +32156,72 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:32",
+     "time": "20:32:17",
      "name": "gimme gimme",
      "author": "初音未来，镜音铃（八王子P ,Giga）"
     },
     {
-     "time": "20:48",
+     "time": "20:48:21",
      "name": "カタオモイ（单相思）",
      "author": "Aimer"
     },
     {
-     "time": "20:44",
+     "time": "20:44:40",
      "name": "モザイクロール(马赛克卷)",
      "author": "GUMI（DECO*27 P）"
     },
     {
-     "time": "20:48",
+     "time": "20:48:30",
      "name": "天ノ弱（天之弱）",
      "author": "GUMI,164"
     },
     {
-     "time": "20:53",
+     "time": "20:53:23",
      "name": "僕みたいな君 君みたいな僕（和我相似的你 和你相似的我）",
      "author": "DECO*27,初音未来"
     },
     {
-     "time": "20:58",
+     "time": "20:58:21",
      "name": "未来へ",
      "author": "Kiroro"
     },
     {
-     "time": "21:04",
+     "time": "21:04:13",
      "name": "丸ノ内サディスティック",
      "author": ""
     },
     {
-     "time": "21:09",
+     "time": "21:09:31",
      "name": "First love",
      "author": "宇多田光"
     },
     {
-     "time": "21:14",
+     "time": "21:14:08",
      "name": "love your life",
      "author": "豊崎愛生"
     },
     {
-     "time": "21:19",
+     "time": "21:19:29",
      "name": "さくら ~あなたに出会えてよかった~（樱花樱花想见你）",
      "author": "RSP"
     },
     {
-     "time": "21:28",
+     "time": "21:28:14",
      "name": "TiK ToK",
      "author": "Kesha"
     },
     {
-     "time": "21:32",
+     "time": "21:32:40",
      "name": "ECHO",
      "author": "GUMI,Crusher-P"
     },
     {
-     "time": "21:38",
+     "time": "21:38:40",
      "name": "恋をしたのは（为何我会坠入爱河）",
      "author": "aiko"
     },
     {
-     "time": "23:58",
+     "time": "23:58:00",
      "name": "ハッピーシンセサイザ（快乐合成器）",
      "author": "GUMI,巡音ルカ,EasyPop"
     }
@@ -32232,10 +32236,10 @@
    "date": "2020-02-19",
    "weekday": "周三",
    "title": "",
-   "start": "2020-02-19 20:00:00",
-   "end": "2020-02-20 00:03:27",
-   "duration_min": 243,
-   "brief": "聊天,唱歌,看帖子",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -32244,82 +32248,82 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:17",
+     "time": "20:17:27",
      "name": "センチメンタルクライシス",
      "author": "halca"
     },
     {
-     "time": "20:22",
+     "time": "20:22:51",
      "name": "扉をあけて",
      "author": ""
     },
     {
-     "time": "20:27",
+     "time": "20:27:23",
      "name": "Freely Tomorrow",
      "author": "初音未来,Mitchie M"
     },
     {
-     "time": "20:33",
+     "time": "20:33:40",
      "name": "More One Night",
      "author": "久保ユリカ，水瀬いのり"
     },
     {
-     "time": "20:37",
+     "time": "20:37:50",
      "name": "動く、動く(移动、移动)",
      "author": "水濑祈,久保由利香"
     },
     {
-     "time": "20:43",
+     "time": "20:43:24",
      "name": "カタオモイ（单相思）",
      "author": "Aimer"
     },
     {
-     "time": "20:48",
+     "time": "20:48:14",
      "name": "About Me",
      "author": "GUMI,蝶々P"
     },
     {
-     "time": "20:51",
+     "time": "20:51:38",
      "name": "好想爱这个世界啊",
      "author": "华晨宇"
     },
     {
-     "time": "20:56",
+     "time": "20:56:14",
      "name": "雨だれの歌（雨滴之歌）",
      "author": "水濑祈,久保由利香"
     },
     {
-     "time": "21:01",
+     "time": "21:01:01",
      "name": "風になる（幻化成风）",
      "author": "辻亚弥乃"
     },
     {
-     "time": "21:06",
+     "time": "21:06:19",
      "name": "緋色月下、狂咲ノ絶（绯色月下、狂咲ノ绝）",
      "author": "nayuta"
     },
     {
-     "time": "21:21",
+     "time": "21:21:59",
      "name": "甩葱歌",
      "author": "初音ミク"
     },
     {
-     "time": "21:28",
+     "time": "21:28:08",
      "name": "牛仔很忙",
      "author": "周杰伦"
     },
     {
-     "time": "21:44",
+     "time": "21:44:36",
      "name": "おちゃめ机能",
      "author": "重音Teto,ゴジマジp"
     },
     {
-     "time": "23:54",
+     "time": "23:54:40",
      "name": "ミュージックミュージック（Music Music）",
      "author": "初音ミク,とあ"
     },
     {
-     "time": "21:40",
+     "time": "21:40:30",
      "name": "メルト（Melt）",
      "author": ""
     }
@@ -32328,16 +32332,17 @@
    "prevDate": "2020-02-17",
    "nextDate": "2020-02-21",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2020-02-21",
    "weekday": "周五",
    "title": "",
-   "start": "2020-02-21 20:00:00",
-   "end": "2020-02-22 00:50:34",
-   "duration_min": 291,
-   "brief": "聊天,唱歌,玩游戏",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -32346,12 +32351,12 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:22",
+     "time": "20:22:16",
      "name": "小丑的品格",
      "author": "泠鸢yousa"
     },
     {
-     "time": "20:27",
+     "time": "20:27:15",
      "name": "大小姐和大少爷的反派生涯",
      "author": "洛天依,JUSF周存"
     }
@@ -32360,16 +32365,17 @@
    "prevDate": "2020-02-19",
    "nextDate": "2020-02-24",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2020-02-24",
    "weekday": "周一",
    "title": "",
-   "start": "2020-02-24 20:00:00",
-   "end": "2020-02-25 00:07:09",
-   "duration_min": 247,
-   "brief": "聊天,唱歌,看帖子",
+   "start": "",
+   "end": "",
+   "duration_min": null,
+   "brief": "",
    "content": "暂无",
    "has_transcript": false,
    "transcript_chars": 0,
@@ -32378,67 +32384,67 @@
    "info_link": "",
    "songs": [
     {
-     "time": "20:29",
+     "time": "20:29:50",
      "name": "深海少女",
      "author": "初音未来"
     },
     {
-     "time": "20:35",
+     "time": "20:35:00",
      "name": "Tune The Rainbow",
      "author": "坂本真绫"
     },
     {
-     "time": "20:41",
+     "time": "20:41:04",
      "name": "MEMORIA",
      "author": "蓝井艾露"
     },
     {
-     "time": "20:52",
+     "time": "20:52:20",
      "name": "oath sign",
      "author": "LiSA"
     },
     {
-     "time": "21:02",
+     "time": "21:02:51",
      "name": "开始懂了",
      "author": "孙燕姿"
     },
     {
-     "time": "20:57",
+     "time": "20:57:21",
      "name": "lemon",
      "author": "米津玄师"
     },
     {
-     "time": "21:06",
+     "time": "21:06:03",
      "name": "君が好きだと叫びたい（好想大声说爱你）",
      "author": "BAAD"
     },
     {
-     "time": "21:13",
+     "time": "21:13:20",
      "name": "心型圈",
      "author": "蔡依林"
     },
     {
-     "time": "21:17",
+     "time": "21:17:25",
      "name": "马德里不思议",
      "author": "蔡依林"
     },
     {
-     "time": "21:20",
+     "time": "21:20:55",
      "name": "世界上的另一个我",
      "author": "阿肆,郭采洁"
     },
     {
-     "time": "21:25",
+     "time": "21:25:15",
      "name": "re I am",
      "author": "Amier"
     },
     {
-     "time": "21:31",
+     "time": "21:31:06",
      "name": "みちしるべ（路标）",
      "author": "茅原実里"
     },
     {
-     "time": "23:59",
+     "time": "23:59:34",
      "name": "男の娘メモラブル",
      "author": "鏡音レン"
     }
@@ -32447,7 +32453,8 @@
    "prevDate": "2020-02-21",
    "nextDate": "2020-02-26",
    "has_link": true,
-   "bili_status": "none"
+   "bili_status": "none",
+   "stream_status": "no_stream"
   },
   {
    "date": "2020-02-26",
