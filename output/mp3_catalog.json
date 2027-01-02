@@ -10554,7 +10554,7 @@
   "date": "2019-12-16",
   "title": "",
   "source": "douyu",
-  "duration_min": 237,
+  "duration_min": null,
   "size": 84368009,
   "url": "https://hardware-yd.nosdn.127.net/6cf021fbc9237a5c58abcdb6c826d6af.mp3",
   "songs": [],
@@ -10564,7 +10564,7 @@
   "date": "2019-12-18",
   "title": "",
   "source": "douyu",
-  "duration_min": 258,
+  "duration_min": null,
   "size": 86165591,
   "url": "https://hardware-yd.nosdn.127.net/556ab6e7b91cd1a1f6b8d571d30c0e9c.mp3",
   "songs": [
@@ -10610,7 +10610,7 @@
   "date": "2019-12-27",
   "title": "",
   "source": "douyu",
-  "duration_min": 248,
+  "duration_min": null,
   "size": 85626722,
   "url": "https://hardware-yd.nosdn.127.net/28d5f8dccd056bff1e8abdbf8772335b.mp3",
   "songs": [
@@ -10681,7 +10681,7 @@
   "date": "2019-12-30",
   "title": "",
   "source": "fan",
-  "duration_min": 123,
+  "duration_min": null,
   "size": 86435124,
   "url": "https://hardware-yd.nosdn.127.net/d79e36dba0d623332c86697e3fc0ba80.mp3",
   "songs": [
@@ -10757,7 +10757,7 @@
   "date": "2020-01-03",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 172866931,
   "url": "https://hardware-yd.nosdn.127.net/1dc0ba6942751947129becc94dbe4d4b.mp3",
   "songs": [
@@ -10848,7 +10848,7 @@
   "date": "2020-01-06",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 172890522,
   "url": "https://hardware-yd.nosdn.127.net/452f326794ec4f68419146cf55a2f759.mp3",
   "songs": [
@@ -10949,7 +10949,7 @@
   "date": "2020-01-08",
   "title": "",
   "source": "fan",
-  "duration_min": 244,
+  "duration_min": null,
   "size": 175894582,
   "url": "https://hardware-yd.nosdn.127.net/8ef585bd871d3cc3561c724e79dbe150.mp3",
   "songs": [
@@ -11050,7 +11050,7 @@
   "date": "2020-01-10",
   "title": "",
   "source": "douyu",
-  "duration_min": 248,
+  "duration_min": null,
   "size": 85712086,
   "url": "https://hardware-yd.nosdn.127.net/f7b206c1fe03d67ee37b8babae04ee7c.mp3",
   "songs": [
@@ -11131,7 +11131,7 @@
   "date": "2020-01-13",
   "title": "",
   "source": "fan",
-  "duration_min": 240,
+  "duration_min": null,
   "size": 172660891,
   "url": "https://hardware-yd.nosdn.127.net/9eb7501922ac09676d1cf7e1bb21890c.mp3",
   "songs": [
@@ -11222,7 +11222,7 @@
   "date": "2020-01-15",
   "title": "",
   "source": "douyu",
-  "duration_min": 246,
+  "duration_min": null,
   "size": 86271628,
   "url": "https://hardware-yd.nosdn.127.net/5a517a577025426625d191894717f62f.mp3",
   "songs": [
